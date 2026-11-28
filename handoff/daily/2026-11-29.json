@@ -1,0 +1,783 @@
+{
+  "edition_date": "2026-11-29",
+  "generated_at": "2026-11-29T06:25:00+09:00",
+  "window_from": "2026-11-28T06:20:00+09:00",
+  "edition_title_ja": "規制網の外側で動く半導体と、投票で区切られた認知戦",
+  "edition_title_en": "Chips Moving Outside the Control Net, and a Cognitive War Punctuated by a Vote",
+  "edition_dek_ja": "上海の融資届出、台湾の開票結果、千機規模の無人機戦が示す検証の課題。",
+  "edition_dek_en": "Loan filings in Shanghai, Taiwan's count, and thousand-drone nights, each testing what can be verified.",
+  "lead_points_ja": [
+    "11月27〜28日の動きは、規制や選挙という制度の区切りの外側で事実がどこまで確認できるかを問うた。上海の融資届出に現れたBlackwell、台湾の投票結果に残る偽情報の影響、千機規模の無人機戦の数字は、いずれも当事者の発表と独立の検証の間に距離がある。",
+    "Bloombergは、Megaspeedと所有関係でつながる上海の「長江デルタ計画」で、輸出規制対象のGB300 NVL72ラックとGB200サーバーが中国企業の融資担保として届け出られていたと報じた。シリアル番号からGigabyte製と特定されたが、中国への経路は未確認で、Megaspeed自身の関与を示す証拠はないとしている。",
+    "台湾統一地方選は国民党11、民進党10、無所属1で確定し、AI偽動画の主要な標的だった沈伯洋氏は台北で敗れた一方、民進党は台中など5県市を奪い議席を倍増させた。雲林と花蓮は数百票差で再集計の申立てが見込まれ、立法院の構成は変わらないまま国防特別条例案の審議が再開される。",
+    "ロシア国防省は一晩でウクライナの無人機1,246機を撃墜したと過去最多の数字を発表し、ウクライナ側はノボシャフチンスク製油所などへの攻撃を発表した。同じ夜のロシアの攻撃は162機でジェット推進が74機を占め、ウクライナ空軍は141機を無力化したとしている。",
+    "Reutersは米国の計算資源規制とフロンティア企業の蒸留対策が智譜とMoonshotの次期モデルを遅らせていると報じ、英国は自律型レーザー対無人機の競争を評価基準の不備で中止し、ゼレンスキー大統領はリビア沖作戦の欧州との事前調整がなかったことを認めた。"
+  ],
+  "lead_points_en": [
+    "The 27–28 November developments tested how far facts can be verified outside the institutional markers of regulation and elections. Blackwell hardware in Shanghai loan filings, the residue of disinformation in Taiwan's vote, and thousand-drone figures all sit at a distance between what the parties announce and what independent checks confirm.",
+    "Bloomberg reported that an export-controlled GB300 NVL72 rack and a GB200 server were pledged as collateral by Chinese firms at Shanghai's Yangtze River Delta Project, which is linked by ownership to Megaspeed. A serial number traced the rack to Gigabyte, but the route into China is unconfirmed and Bloomberg found no evidence of Megaspeed's own involvement.",
+    "Taiwan's local elections closed at KMT 11, DPP 10, independent 1; Puma Shen, the main target of AI fake videos, lost Taipei while the DPP took Taichung and four counties to double its posts. Yunlin and Hualien are within a few hundred votes and face recount petitions, and review of the special defence budget bill resumes in an unchanged legislature.",
+    "Russia's defence ministry announced a record 1,246 Ukrainian drones downed in one night while Ukraine reported strikes on the Novoshakhtinsk refinery and oil hubs. Russia's own attack that night used 162 drones, 74 of them jet-powered, of which the Ukrainian Air Force says it neutralised 141.",
+    "Reuters reported that US compute curbs and frontier labs' anti-distillation measures are delaying Zhipu's and Moonshot's next models; the UK halted its autonomous laser counter-drone competition over flawed evaluation criteria; and Zelensky acknowledged the Libya operation had no prior coordination with European partners."
+  ],
+  "items": [
+    {
+      "id": "cl-20261129-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "規制対象のBlackwellラック、Megaspeed関連の上海施設で融資担保に　Bloombergが届出文書で確認",
+      "title_en": "Export-controlled Blackwell rack pledged as loan collateral at a Megaspeed-linked Shanghai site, Bloomberg finds in Chinese filings",
+      "lead_ja": "Bloombergは11月27日、上海の大規模データセンター「長江デルタ計画」で、米国の輸出規制対象であるNvidiaのBlackwell世代のGB300 NVL72ラックとGB200サーバーが中国企業2社の融資担保として届け出られていたと報じた。施設はシンガポールのMegaspeedと創業者アリス・フアン氏に所有関係でつながり、商務省が11月25日に同社系7社をエンティティリストに加えた直後の報道となった。届出のシリアル番号から製造元は台湾Gigabyteと特定されたが、ラックがどの経路で中国に入ったかは明らかになっていない。",
+      "lead_en": "Bloomberg reported on 27 November that two Chinese companies had pledged Nvidia Blackwell-generation hardware, a GB300 NVL72 rack and a GB200 server, as loan collateral at the Yangtze River Delta Project, a large data centre in Shanghai. The site is linked by ownership to Singapore-based Megaspeed and its founder Alice Huang, and the report came two days after Commerce added seven Megaspeed-related entities to the Entity List. A serial number in the filings traced the rack to Taiwan's Gigabyte, but how it reached China remains undetermined.",
+      "sections": [
+        {
+          "heading_ja": "担保として届け出られたGB300ラック",
+          "heading_en": "A GB300 rack entered as collateral",
+          "paragraphs_ja": [
+            "上海碩耀（Shanghai Shuoyao）は11月に中国の規制当局へ提出した文書でGB300 NVL72ラック1台をシリアル番号付きで記載し、上海創新銀行からの9,600万元（約1,400万ドル）の融資の担保とした。Bloombergがこの番号を公開の保証データベースで照合したところ、製造元は台湾のGigabyte Technologyで型式名も一致した。Gigabyteは法令順守を強調しつつ、当初の販売先は社内方針を理由に明かさなかった。",
+            "同じ施設で活動する上海科展（Shanghai Kezhan）は、2025年後半に上海市の政府機関が全額出資するリース会社から9,000万元の融資を受けた際の文書にGB200サーバーを記載し、H200搭載サーバー32台の保有も開示していた。2025年5月にはマレーシアから上海浦東へ空輸された1,100万ドル分の貨物が「ストレージ筐体」として申告され、税関コードは計算サーバーを示していたという。"
+          ],
+          "paragraphs_en": [
+            "According to the report, Shanghai Shuoyao listed one GB300 NVL72 rack, with its serial number, in documents filed with Chinese regulators in November, pledging it against a 96 million yuan (about $14 million) loan from Shanghai Innovation Bank. Bloomberg checked the serial in a public warranty database: the manufacturer was Taiwan's Gigabyte Technology and the model name matched a GB300 NVL72 rack. Gigabyte said it conducts all business in compliance with applicable laws and regulations, and declined to say to whom it originally sold the rack.",
+            "Shanghai Kezhan, which also operates at the site, described a GB200 server in documents for a 90 million yuan loan obtained in late 2025 from a finance-leasing firm wholly owned by a Shanghai government agency, and disclosed 32 servers with H200 chips. In May 2025 an $11 million shipment flown from Malaysia to Shanghai Pudong was declared as storage chassis while its customs code indicated computing servers."
+          ]
+        },
+        {
+          "heading_ja": "Megaspeedと施設を結ぶ所有関係",
+          "heading_en": "The ownership chain linking Megaspeed to the site",
+          "paragraphs_ja": [
+            "長江デルタ計画は最大80万台のサーバーを収容する構想とされ、Megaspeedは2024年の投資家向け資料で国名を伏せた「特定地域」の最大のデータセンターとしてこの施設の完成予想図を用いていた。Megaspeedの元親会社である中国のゲーム企業第七大道は、2024年2月にアリス・フアン氏から取得した子会社を通じて上海科展の16.7%を得ており、残る83.3%は東京のNeXPower Japanが保有し、財新は同社をフアン氏が支配していると報じている。",
+            "一方でBloombergは、Megaspeed自身がNvidia製品をこの施設へ流したことを示す証拠は持たないと明記している。碩耀は今月の異例の公表でMegaspeedのサービス提供者であることを認めつつ、関係は「通常の商業協力に限られる」と説明した。NvidiaとMegaspeedは質問への回答を避け、報道後のNvidia株は一時2.6%安をつけた。"
+          ],
+          "paragraphs_en": [
+            "Local media describe the Yangtze River Delta Project as designed to hold up to 800,000 servers, and Megaspeed used a rendering of it in 2024 investor material as its largest data centre in an unnamed 'specific area'. Megaspeed's former parent, the Chinese gaming company 7Road, acquired 16.7% of Shanghai Kezhan in February 2024 through a subsidiary it bought from Alice Huang in 2019; the remaining 83.3% is held by Tokyo-based NeXPower Japan, which Caixin reports is controlled by Huang. ",
+            "Bloomberg states, however, that it has no evidence that Megaspeed itself diverted Nvidia hardware to the site. Shuoyao acknowledged in a rare public statement this month that it is a Megaspeed service provider while describing the relationship as limited to ordinary commercial cooperation. Nvidia and Megaspeed avoided answering questions, and Nvidia shares fell as much as 2.6% after the report."
+          ]
+        },
+        {
+          "heading_ja": "エンティティリスト追加後に残る追跡の空白",
+          "heading_en": "The tracing gap that outlives the Entity List designation",
+          "paragraphs_ja": [
+            "商務省が11月25日に連邦公報へ掲載したMegaspeed系7社のエンティティリスト追加は、今後の輸出を許可制とし原則不許可とする措置である。したがって今回の届出が示すのは、規制の発効前にBlackwell世代の最上位構成が中国国内の融資取引で資産計上されるまでに至っていた事実であり、指定後の執行だけでは埋まらない追跡の空白を浮かび上がらせた。12月1〜3日に下院3委員会と上院銀行委員会がNvidiaのフアン氏らを聴取する予定で、Gigabyteやシステムインテグレーターを含む流通経路の説明が焦点となる。",
+            "ラックが碩耀と施設に届いた経路、Hopper世代の出荷が米国の許可を得ていたか、NeXPower Japanの実態は、いずれも報道の時点で裏付けを欠く。Bloombergが確認したのは貸し手の届出、規制当局への提出文書、保証データベースの照合、税関記録であり、米政府の文書は含まれていない。"
+          ],
+          "paragraphs_en": [
+            "The Entity List addition of seven Megaspeed-related firms, published in the Federal Register by BIS on 25 November, subjects future exports to a licence requirement with a presumption of denial. What the filings therefore show is that a top-end Blackwell configuration had already been booked as an asset in a Chinese loan transaction before the rule took effect, exposing a tracing gap that enforcement after designation alone will not close. Hearings on 1–3 December before three House committees and the Senate Banking Committee, where Nvidia's Jensen Huang is due to appear, are likely to press on the distribution chain, including Gigabyte and system integrators.",
+            "How the rack reached Shuoyao and the site, whether the Hopper shipments had US approval, and the substance of NeXPower Japan all lack corroboration as of the report. What Bloomberg verified were lender filings, documents submitted to regulators, a warranty-database check and customs records; no US government document is among them."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月1〜3日の米議会によるNvidia聴取での長江デルタ計画への言及。BISによるGigabyte・Super Micro・Dellへの流通経路の照会の有無。上海創新銀行と上海市系リース会社の担保評価の扱い。",
+      "watch_next_en": "Whether the Yangtze River Delta Project comes up in the 1–3 December congressional hearings on Nvidia; any BIS inquiries to Gigabyte, Super Micro and Dell on the distribution chain; how Shanghai Innovation Bank and the municipal leasing firm treat the collateral.",
+      "japan_relevance": false,
+      "date": "2026-11-27",
+      "stage": "",
+      "publisher": "Bloomberg",
+      "publisher_en": "Bloomberg",
+      "sources": [
+        {
+          "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
+          "url": "https://finance.yahoo.com/technology/articles/nvidia-blackwell-chips-turn-china-114546617.html",
+          "publisher": "Bloomberg（Yahoo Finance配信）",
+          "date": "2026-11-27",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Nvidia's Blackwell chips found at China data centre linked to Alice Huang",
+          "url": "https://www.business-standard.com/world-news/nvidia-s-blackwell-chips-found-at-china-data-centre-linked-to-alice-huang-126112701497_1.html",
+          "publisher": "Business Standard（Bloomberg配信）",
+          "date": "2026-11-27",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
+          "publisher": "Tom's Hardware",
+          "date": "2026-11-28",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261126-04"
+    },
+    {
+      "id": "cl-20261129-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "台湾統一地方選は国民党11・民進党10・無所属1　AI偽動画の標的だった沈伯洋氏は台北で敗れ、民進党は台中など5県市を奪還",
+      "title_en": "Taiwan local elections: KMT 11, DPP 10, independent 1; deepfake target Puma Shen loses Taipei while the DPP retakes Taichung and four counties",
+      "lead_ja": "11月28日に投開票された台湾の統一地方選挙は、中央選挙委員会が29日0時10分に開票を終え、22の県市長のうち国民党11、民進党10、無所属1という結果になった。中国に結びつくとされるAI生成動画の主要な標的だった民進党の沈伯洋氏は台北市長選で現職の蔣万安氏に敗れた一方、民進党は台中、宜蘭、彰化、嘉義市、新竹県を奪い、2022年の5県市から10県市へ勢力を広げた。選挙戦を通じて報告されたAI偽情報の投票行動への影響は、現時点で定量的に示されていない。",
+      "lead_en": "Taiwan's local elections on 28 November ended with the Central Election Commission completing the count at 00:10 on the 29th: of 22 mayoral and magistrate posts, the KMT won 11, the DPP 10 and an independent 1. The DPP's Puma Shen, the main target of AI-generated videos attributed to China-linked networks, lost the Taipei race to incumbent Chiang Wan-an, while the DPP took Taichung, Yilan, Changhua, Chiayi City and Hsinchu County, rising from five posts in 2022 to ten. The effect of the AI disinformation reported during the campaign on voting has yet to be shown quantitatively.",
+      "sections": [
+        {
+          "heading_ja": "6直轄市は3対3、県市長は8対7の構図",
+          "heading_en": "Three-three in the six municipalities, eight-seven in the counties",
+          "paragraphs_ja": [
+            "6つの直轄市では国民党が台北・新北・桃園、民進党が台中・台南・高雄を押さえ、16の県市では国民党8、民進党7、無所属1となった。台北市は蔣万安氏が78万1,312票（53.72%）で沈伯洋氏の66万4,586票（45.69%）を退け、新北市は国民党の李四川氏が112万555票（51.21%）で民進党の蘇巧慧氏（48.25%）を抑えた。台中市は民進党の何欣純氏が77万6,310票（50.68%）で国民党の江啓臣氏（48.39%）に勝った。県市長選の投票率は64.99%で、台北市が72.14%と最も高かった。",
+            "国民党は2022年の14県市から3減で澎湖を奪い返し、民進党は5から倍増し、民衆党は議員34議席を得た。雲林県は民進党の劉建国氏が17万8,357票、国民党の張嘉郡氏が17万8,184票で差は173票、花蓮県は国民党の游淑貞氏が無所属の張峻氏を357票差で上回り、いずれも敗れた側が再集計を申し立てる意向を示している。中選会は12月2日に当選人名簿を確定する予定であり、2県の結果は確定まで留保が付く。"
+          ],
+          "paragraphs_en": [
+            "In the six special municipalities the KMT held Taipei, New Taipei and Taoyuan while the DPP took Taichung, Tainan and Kaohsiung; in the 16 counties and cities the split was KMT 8, DPP 7, independent 1. In Taipei, Chiang Wan-an won 781,312 votes (53.72%) to Puma Shen's 664,586 (45.69%); in New Taipei the KMT's Lee Shu-chuan took 1,120,555 votes (51.21%) against the DPP's Su Chiao-hui (48.25%). In Taichung the DPP's Ho Hsin-chun won 776,310 votes (50.68%) over the KMT's Johnny Chiang (48.39%). Turnout for county and city chiefs was 64.99%, highest in Taipei at 72.14%.",
+            "The KMT fell from 14 posts in 2022 to 11 while retaking Penghu, the DPP doubled from five, and the TPP won 34 council seats. In Yunlin the DPP's Liu Chien-kuo led the KMT's Chang Chia-chun by 173 votes (178,357 to 178,184); in Hualien the KMT's Yu Shu-chen led independent Chang Chun by 357 votes; the trailing candidates in both say they will petition for recounts. The CEC is due to certify the list of winners on 2 December, so both results remain provisional until then."
+          ]
+        },
+        {
+          "heading_ja": "偽動画の標的だった候補の敗北と効果測定の限界",
+          "heading_en": "The deepfake target's defeat and the limits of measuring effect",
+          "paragraphs_ja": [
+            "選挙戦終盤には、BBC Verifyが2025年5月以降に民進党を標的とした500本超のAI偽動画を確認し、台湾政府がMetaに約2,700アカウントを通報し、沈氏の偽音声を再投稿した男性が起訴されるなど、AIを用いた介入の報告が相次いだ。Metaは通報されたアカウントの削除を認めつつ、選挙に関する投稿は確認されなかったと説明している。台湾政府と沈陣営はこれらの活動を中国に帰属させ、当局者はReutersに有権者を「民主主義にうんざりさせる」ことが狙いだと述べていた。",
+            "その沈氏が台北で8ポイント差で敗れた一方、民進党は全体では議席を倍増させており、偽情報の効果を結果から読み取ることは難しい。Al Jazeeraは選挙戦が内政課題を軸に展開したと伝え、台北は1998年以降、国民党または無所属の市長が続く選挙区でもある。投票前日の27日には台湾国防部が中国軍機33機と艦艇8隻を周辺で確認したと発表しており、軍事的圧力と情報活動が同時に続く中での投票だった。"
+          ],
+          "paragraphs_en": [
+            "In the final stretch, reports of AI-enabled interference accumulated: BBC Verify counted more than 500 AI fake videos targeting the DPP since May 2025, Taiwan's government flagged about 2,700 accounts to Meta, and a man who reposted a deepfake audio of Shen was indicted. Meta confirmed removing the flagged accounts while saying none had posted about the election. Taiwan's government and Shen's campaign attribute the activity to China, and officials told Reuters the aim was to make voters disgusted with democracy.",
+            "Shen lost Taipei by eight points, yet the DPP doubled its posts overall, so reading the effect of disinformation from the result is difficult. Al Jazeera reported that campaigns centred on domestic issues rather than cross-strait ties, and Taipei has elected KMT or independent mayors continuously since 1998. On the eve of the vote Taiwan's defence ministry reported 33 Chinese military aircraft and eight ships around the island, so the vote took place under simultaneous military pressure and information activity."
+          ]
+        },
+        {
+          "heading_ja": "特別予算審議と2028年への含意",
+          "heading_en": "Implications for the special budget and 2028",
+          "paragraphs_ja": [
+            "地方選の結果は立法院の構成を変えず、国民党と民衆党が多数を握る下で1兆2,500億台湾ドル規模の国防特別条例案の審議が再開される。民進党の議席増は頼清徳政権にとって2024年総統選以来の反転であり、中国の介入を争点化した訴えが一定の支持を保ったことを示す。一方で国民党は台北・新北・桃園の大票田を守り、鄭麗文主席の下で2028年に向けた足場を維持した。同日の国民投票では「非核家園」政策の廃止が賛成712万票で成立要件を超えた。",
+            "選挙介入の総括は、国家安全局と大陸委員会による選挙後の報告、Metaや研究機関による事後分析に委ねられる。ヴァンダービルト大学とDoublethink Labが報告したAI生成ペルソナの協調行動が投票にどう結びついたかは、2028年総統選に向けた防御策の設計に直結する論点である。"
+          ],
+          "paragraphs_en": [
+            "The local result leaves the Legislative Yuan unchanged, so review of the NT$1.25 trillion special defence budget bill resumes after the election under a KMT-TPP majority. The DPP's gains are the Lai administration's first reversal of fortune since the 2024 presidential election and show that its framing of Chinese interference retained a measure of support. The KMT, for its part, held the large Taipei, New Taipei and Taoyuan electorates and kept its footing for 2028 under chair Cheng Li-wun. In the same-day referendum, abolition of the 'nuclear-free homeland' policy passed the threshold with 7.12 million yes votes.",
+            "An accounting of election interference now falls to post-election reports by the National Security Bureau and the Mainland Affairs Council and to analyses by Meta and research groups. How the coordinated AI-generated personas reported by Vanderbilt University and Doublethink Lab translated into votes bears directly on the design of defences for the 2028 presidential election."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月2日の中選会による当選人名簿の確定と雲林・花蓮の再集計。立法院での国防特別条例案の審議再開日程。国家安全局・大陸委員会による選挙介入の総括報告と、Meta・Doublethink Labの事後分析。",
+      "watch_next_en": "CEC certification on 2 December and the Yunlin and Hualien recounts; the schedule for resuming review of the special defence budget bill; post-election interference assessments by the NSB and MAC, and follow-up analyses by Meta and Doublethink Lab.",
+      "japan_relevance": false,
+      "date": "2026-11-28",
+      "stage": "",
+      "publisher": "台湾中央選挙委員会・各紙",
+      "publisher_en": "Taiwan Central Election Commission; press",
+      "sources": [
+        {
+          "title": "九合一選舉凌晨0時10分完成開票 藍拿11縣市、綠10縣市 白奪34席議員",
+          "url": "https://udn.com/news/story/124652/9908571",
+          "publisher": "聯合新聞網",
+          "date": "2026-11-29",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "2026九合一選舉結果｜22縣市長當選名單、得票數、投票率",
+          "url": "https://www.bnext.com.tw/article/93254/2026-taiwan-local-election-results",
+          "publisher": "數位時代",
+          "date": "2026-11-29",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Taiwan local elections live results",
+          "url": "https://focustaiwan.tw/politics/202611285002",
+          "publisher": "Focus Taiwan (CNA)",
+          "date": "2026-11-28",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+          "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race",
+          "publisher": "Al Jazeera",
+          "date": "2026-11-28",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "This Week In Information Warfare 22 - 28 Nov 2026",
+          "url": "https://thedisinformationobserver.substack.com/p/this-week-in-information-warfare-e47",
+          "publisher": "The Disinformation Observer",
+          "date": "2026-11-28",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cognitive",
+        "governance-norms"
+      ],
+      "actors": [
+        "TW",
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "cognitive-domain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261127-02"
+    },
+    {
+      "id": "cl-20261129-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "ロシア国防省、ウクライナ無人機1,246機の撃墜を主張し過去最多　同夜の対ウクライナ攻撃は162機、うちジェット推進74機",
+      "title_en": "Russia claims a record 1,246 Ukrainian drones downed in one night; Russia's own strike that night used 162 drones, 74 of them jet-powered",
+      "lead_ja": "ロシア国防省は11月28日早朝、ロシア全土と占領下クリミアで一晩にウクライナの無人機1,246機を撃墜したと発表し、10月29日の1,214機を上回る過去最多の数字を示した。モスクワのソビャニン市長は27日夕方以降にモスクワ圏へ462機が接近し、8時間で123機を市近郊で撃墜したとした。ウクライナ国防省はロストフ州ノボシャフチンスク製油所、サマラ州の原油集積拠点、バシコルトスタンの送油ポンプ場を攻撃したと発表し、同じ夜にロシアはウクライナへ無人機162機（ジェット推進74機）を投入した。",
+      "lead_en": "Russia's defence ministry said early on 28 November that air defences had downed 1,246 Ukrainian drones overnight across Russia and occupied Crimea, surpassing the 1,214 reported on 29 October as the highest single-night figure it has announced. Moscow mayor Sergei Sobyanin said 462 drones had approached the Moscow region since Friday evening and 123 were shot down near the city over eight hours. Ukraine's defence ministry said it struck the Novoshakhtinsk refinery in Rostov, a crude-oil hub in Samara and a pipeline pumping station in Bashkortostan, while Russia sent 162 drones, 74 of them jet-powered, against Ukraine the same night.",
+      "sections": [
+        {
+          "heading_ja": "モスクワ圏へ462機、製油所と送油拠点が標的",
+          "heading_en": "462 toward the Moscow region, refineries and oil hubs as targets",
+          "paragraphs_ja": [
+            "ロシア国防省の発表は撃墜数のみで、発射総数と目標に到達した機数には触れていない。Moscow Timesによれば、撃墜数の3分の1超がモスクワ広域圏で、ブリャンスク、クルスク、ベルゴロドの国境各州とサマラ州でも迎撃があった。ソビャニン市長はTelegramで、市近郊で123機を撃墜し大半を排除したとしつつ、被害の詳細には触れていない。サマラ州のフェドリシチェフ知事は、無人機が産業施設を狙ったが損害も負傷者も出ていないと述べた。",
+            "ウクライナ国防省は28日、Telegramでノボシャフチンスク製油所を5日間で2度目となる攻撃の対象としたほか、サマラ州の原油の輸送・貯蔵・ブレンド拠点であるLPDSサマラと、バシコルトスタンの送油ポンプ場LPDSヌルリノを攻撃したと発表した。ウクライナ側の攻撃の規模は発表されておらず、ロシア側の1,246機という数字との対応関係は確認できない。双方の主張は当事者の発表であり、製油所の被害は衛星画像などによる独立の確認を待つ段階にある。"
+          ],
+          "paragraphs_en": [
+            "The Russian ministry gave only the number downed, saying nothing about how many were launched or reached their targets. The Moscow Times reported that more than a third were intercepted in the wider Moscow region, with further interceptions in the border regions of Bryansk, Kursk and Belgorod and in Samara. Sobyanin said on Telegram that 123 were shot down near the city and most of the rest eliminated, without detailing damage. Samara governor Vyacheslav Fyodorishchev said drones had targeted industrial infrastructure without causing damage or injuries.",
+            "Ukraine's defence ministry said on Telegram on the 28th that it had struck the Novoshakhtinsk refinery for the second time in five days, along with LPDS Samara, a crude-oil transport, storage and blending hub in Samara region, and LPDS Nurlino, a pipeline pumping station in Bashkortostan. Ukraine did not state the size of its attack, so its relationship to Russia's figure of 1,246 cannot be established. Both sets of claims come from the parties themselves, and refinery damage awaits independent confirmation through satellite imagery."
+          ]
+        },
+        {
+          "heading_ja": "ジェット推進74機のうち54機を無力化",
+          "heading_en": "54 of 74 jet-powered drones neutralised",
+          "paragraphs_ja": [
+            "ウクライナ空軍は28日午前8時時点の暫定集計として、ロシアがオリョール、ミレロヴォ、クルスクと占領下のドネツク、クリミアのグヴァルジェイスコエからシャヘド型攻撃無人機162機（うちジェット推進74機）とゲルベラ、パロディ型の欺瞞無人機を投入し、141機（ジェット推進54機を含む）を撃墜または制圧したと発表した。着弾は13か所、落下物は7か所で記録され、ミサイルの使用は報告されていない。ジェット推進機の無力化率は73%で、前夜の83機中51機（61%）から回復した。",
+            "被害はチェルニヒウ州ニジンの企業への攻撃で7人が死亡、キーウでは女性1人が死亡し、クリチコ市長は重要インフラ施設への被弾で電力と水道に支障が出る恐れがあるとした。ロシア国防省はキーウの変電所とキーウ州の火力発電所への攻撃を認めている。ザポリージャ州のフェドロフ軍政長官は24時間で700機超の無人機が州内に向けられたと述べ、全国の死者は10人、負傷者は55人に上った。"
+          ],
+          "paragraphs_en": [
+            "The Ukrainian Air Force said in a preliminary tally as of 08:00 on the 28th that Russia had launched 162 Shahed-type strike drones, 74 of them jet-powered, plus Gerbera and Parody decoys from Oryol, Millerovo and Kursk and from occupied Donetsk and Hvardiiske in Crimea, and that 141, including 54 jet-powered, were shot down or suppressed. Impacts were recorded at 13 locations and debris at seven; no missiles were reported. The neutralisation rate for jet-powered drones was 73%, up from 51 of 83 (61%) the previous night.",
+            "Seven people were killed in a strike on an enterprise in Nizhyn, Chernihiv region, and one woman in Kyiv, where mayor Vitali Klitschko warned of possible electricity and water disruptions after a critical infrastructure facility was hit. Russia's ministry acknowledged striking a substation in Kyiv and a thermal power plant in the region. Ivan Fedorov, head of the Zaporizhzhia military administration, said more than 700 drones had been directed at the region in 24 hours; the national toll was 10 killed and 55 wounded."
+          ]
+        },
+        {
+          "heading_ja": "千機規模の数字と検証可能な事実の距離",
+          "heading_en": "The distance between thousand-drone figures and verifiable facts",
+          "paragraphs_ja": [
+            "1,246機という数字は、ロシア側が発射数や着弾を示さない以上、迎撃システムの稼働実績を示す以上の意味を持ちにくい。ただし10月29日の1,214機に続く千機規模の発表が1か月のうちに2度あったことは、ウクライナの長距離無人機の生産と運用が週末の夜に数百機を同時投入できる水準に達している可能性を示す。ウクライナ側が製油所と送油拠点を名指しで発表し、ロシア側が撃墜数を強調する構図は、双方がエネルギー基盤をめぐる消耗戦の成果を自国民と支援国に示す必要に迫られていることを反映している。"
+          ],
+          "paragraphs_en": [
+            "Without launch or impact figures from Russia, the number 1,246 says little beyond the activity level of its interceptor systems. Even so, two thousand-drone announcements within a month, after the 1,214 of 29 October, suggest Ukraine's long-range drone production and operations may have reached a level that allows several hundred to be committed on a single weekend night. The pattern in which Ukraine names refineries and oil hubs while Russia stresses interception counts reflects the need on both sides to show results in the attrition fight over energy infrastructure to their own publics and their backers."
+          ]
+        }
+      ],
+      "watch_next_ja": "ノボシャフチンスク製油所とLPDSサマラの被害に関する衛星画像・FIRMSによる確認。ウクライナ空軍の夜間報告におけるジェット推進機の比率と無力化率の推移。モスクワ圏の空港運用制限の有無。",
+      "watch_next_en": "Satellite and FIRMS confirmation of damage at Novoshakhtinsk and LPDS Samara; the share and neutralisation rate of jet-powered drones in Ukrainian Air Force nightly reports; any airport restrictions in the Moscow region.",
+      "japan_relevance": false,
+      "date": "2026-11-28",
+      "stage": "",
+      "publisher": "ロシア国防省・ウクライナ空軍・ウクライナ国防省",
+      "publisher_en": "Russian MoD; Ukrainian Air Force; Ukrainian MoD",
+      "sources": [
+        {
+          "title": "Russian Army Intercepts Over 1.2K Ukrainian Drones in Latest Nighttime Air Barrage",
+          "url": "https://www.themoscowtimes.com/2026/11/28/russian-army-intercepts-over-1-2k-ukrainian-drones-in-latest-nighttime-air-a812401",
+          "publisher": "The Moscow Times",
+          "date": "2026-11-28",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
+          "publisher": "Al Jazeera",
+          "date": "2026-11-28",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russia says it downed 1,246 Ukrainian drones overnight",
+          "url": "https://www.rte.ie/news/ukraine/2026/1128/1600998-ukraine-russia/",
+          "publisher": "RTÉ (Reuters)",
+          "date": "2026-11-28",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russian night attack: air defense destroyed 141 out of 162 drones — Air Force",
+          "url": "https://censor.net/en/news/4036015/russian-night-attack-air-defense-destroyed-141-out-of-162-drones-air-force",
+          "publisher": "Censor.NET",
+          "date": "2026-11-28",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": "cl-20261128-06"
+    },
+    {
+      "id": "cl-20261129-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "米の計算資源規制と蒸留対策が中国AIの開発を圧迫とReuters　GLM-5.5とKimi K4に遅れの恐れ",
+      "title_en": "US compute curbs and anti-distillation measures squeeze Chinese AI roadmaps, Reuters reports; GLM-5.5 may slip to 2027 and Kimi K4 to mid-year",
+      "lead_ja": "Reutersは11月26日、米国の新たな計算資源規制とOpenAI・Anthropicによる蒸留対策が、中国の主要AI企業の次期モデル開発を遅らせていると関係者の話として報じた。智譜（Z.AI）が11月に予定していた約3兆パラメータのGLM-5.5は2027年1〜3月期以降にずれ込む可能性があり、Moonshotは海外の計算資源を失えば6か月の公開間隔が12か月以上に延びるという。半導体の出荷規制に加え、海外データセンターの利用とモデル出力の利用という2つの経路が同時に狭まっている。",
+      "lead_en": "Reuters reported on 26 November, citing people familiar with the matter, that new US compute restrictions and anti-distillation efforts by OpenAI and Anthropic are delaying next-generation models at China's leading AI firms. Zhipu's (Z.AI) roughly 3-trillion-parameter GLM-5.5, planned for November, could slip to the first quarter of 2027 or later, and Moonshot's six-month release cadence could stretch to 12 months or more if overseas compute is cut off. Beyond chip shipments, two further channels, overseas data-centre access and the use of model outputs, are narrowing at once.",
+      "sections": [
+        {
+          "heading_ja": "GLM-5.5の11月公開が見送られた経緯",
+          "heading_en": "Why GLM-5.5 missed its November window",
+          "paragraphs_ja": [
+            "関係者によれば、Z.AIは年内に学習を終えてGLM-5.5を公開する計画だったが、新たな計算資源規制により公開は2027年第1四半期以降にずれ込みうる。同社は11月23日に7,500億パラメータのGLM-5.4を公開し、2〜3兆パラメータ級に匹敵する性能だと説明している。Moonshotは2025年7月のK2、2026年1月のK2.5、7月のK3とほぼ半年ごとに旗艦モデルを更新してきたが、海外の計算資源へのアクセスが完全に断たれ、中国国内の容量で補えない場合、次のKimi K4は2027年半ばごろになるとの見方が示された。両社は取材に応じていない。"
+          ],
+          "paragraphs_en": [
+            "According to the sources, Z.AI had hoped to finish training and release GLM-5.5 by year-end, but the new compute restrictions could push the launch into the first quarter of 2027 or later. The company released GLM-5.4, with 750 billion parameters, on 23 November, saying it matches models in the 2–3 trillion class. Moonshot has refreshed its flagship roughly every six months, with K2 in July 2025, K2.5 in January 2026 and K3 in July, but if overseas compute access were cut off entirely and domestic capacity could not fill the gap, its next model, Kimi K4, could arrive around mid-2027, one person estimated. Neither company responded to requests for comment."
+          ]
+        },
+        {
+          "heading_ja": "11月19日発効の規則が断つ海外計算資源",
+          "heading_en": "The 19 November rule and the loss of overseas compute",
+          "paragraphs_ja": [
+            "11月19日に発効した商務省の規則は、中国企業が海外のデータセンターで先端米国製チップの計算資源を一定規模（H100換算で約750基）以上利用する取引を許可制とし、既存の提供事業者には90日以内の許可取得を求める。あわせてマレーシア、シンガポール、インドネシア、タイ、ブラジルへのH100を含む先端チップの出荷も許可制となり、米企業には例外が設けられた。Nvidiaの東南アジア4か国向けサーバー出荷停止と、Moonshotがインドネシア経由でBlackwellを利用する1億5,000万ドルの契約を取りやめたとのThe Informationの報道は、この規則の直接の影響を示す。",
+            "Moonshotは計算資源を自社保有せず賃借に依存し、海外事業者を優先してきた。報道によれば同社は欧州での賃借を増やし、中国製プロセッサーでの学習について国内チップ企業に打診する計画である。したがって規則の効果は、中国企業を国産チップへ押し出す誘因として現れる一方、短期には旗艦モデルの公開間隔の延伸として観測されることになる。"
+          ],
+          "paragraphs_en": [
+            "The Commerce Department rule that took effect on 19 November requires licences for Chinese companies to use advanced US chips in overseas data centres above a threshold of roughly 750 H100-equivalents, with existing providers given 90 days to obtain them. It also imposes licensing on shipments of advanced chips, including H100s, to Malaysia, Singapore, Indonesia, Thailand and Brazil, with exceptions for qualifying US firms. Reports that Nvidia told manufacturing partners to halt server shipments to four Southeast Asian countries, and The Information's report that Moonshot scrapped a $150 million deal for Blackwell access through an Indonesian data centre, show the rule's direct effect.",
+            "Moonshot rents rather than owns compute and has prioritised overseas providers. It has reportedly stepped up renting in Europe and plans to approach Chinese chipmakers about training on their processors. The rule's effect therefore appears as an incentive pushing Chinese firms toward domestic chips, while in the near term it is observable as longer gaps between flagship releases."
+          ]
+        },
+        {
+          "heading_ja": "蒸留対策という第二の規制",
+          "heading_en": "Anti-distillation as a second layer of control",
+          "paragraphs_ja": [
+            "蒸留は他社モデルの出力を学習データに用いる手法であり、Anthropicは9月に、Alibaba、Moonshot、Z.AIに帰属させた蒸留活動とみられる自社モデルとの約2億回のやり取りを検知・遮断したと公表し、OpenAIもMoonshot関係者による類似の活動を摘発したとしている。Reutersによれば、Moonshotはその結果としてGoogleとMetaのモデルからの蒸留に移ったとされ、両社は論評していない。Moonshotは7月にK3の性能向上はアーキテクチャの変更によるものだと説明していた。",
+            "ここで注目されるのは、政府の輸出管理と並んで、フロンティア企業の利用規約と検知能力が中国の開発速度を左右する事実上の規制手段として機能している点である。米政府が蒸留そのものを規制対象とした措置は報道に含まれておらず、企業の自主的な対策が規制の空白を埋めている。"
+          ],
+          "paragraphs_en": [
+            "Distillation means training on another model's outputs. Anthropic said in September that it had detected and blocked nearly 200 million exchanges with Claude linked to suspected distillation campaigns it attributed to Alibaba, Moonshot and Z.AI, and OpenAI has reported disrupting similar activity by individuals associated with Moonshot. Reuters reports that Moonshot has in response turned to distilling from Google and Meta models; neither company commented. Moonshot said in July that K3's gains came from architectural changes.",
+            "What stands out is that, alongside government export controls, the usage terms and detection capabilities of frontier companies are functioning as a de facto regulatory lever over the pace of Chinese development. The report describes no US government measure targeting distillation itself; corporate countermeasures are filling that gap."
+          ]
+        }
+      ],
+      "watch_next_ja": "GLM-5.5の公開時期の発表。11月19日規則に基づく許可の交付状況と2月17日の90日期限。Moonshotによる中国製チップでの学習への移行の有無と、GoogleやMetaの蒸留対策の公表。",
+      "watch_next_en": "An announced release date for GLM-5.5; licence issuance under the 19 November rule ahead of the 17 February 90-day deadline; whether Moonshot moves training to Chinese chips, and whether Google or Meta publish anti-distillation measures.",
+      "japan_relevance": false,
+      "date": "2026-11-26",
+      "stage": "",
+      "publisher": "Reuters",
+      "publisher_en": "Reuters",
+      "sources": [
+        {
+          "title": "Exclusive-US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
+          "url": "https://ca.finance.yahoo.com/news/exclusive-us-chip-curbs-distillation-071923402.html",
+          "publisher": "Reuters（Yahoo Finance配信）",
+          "date": "2026-11-26",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
+          "url": "https://taipeitimes.com/News/biz/archives/2026/11/27/2003868457",
+          "publisher": "Taipei Times (Reuters)",
+          "date": "2026-11-27",
+          "kind": "media",
+          "accessed": false
+        },
+        {
+          "title": "Distillation Crackdown, U.S. Curbs Hit China's AI Roadmaps; Z.AI, Moonshot Face Potential Model Delays",
+          "url": "https://trendforce.com/news/2026/11/27/news-distillation-crackdown-u-s-curbs-hit-chinas-ai-roadmaps-z-ai-moonshot-face-potential-model-delays",
+          "publisher": "TrendForce",
+          "date": "2026-11-27",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "compute-export",
+        "frontier-safety"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261127-01"
+    },
+    {
+      "id": "cl-20261129-05",
+      "rank": 5,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "カザフスタン大統領、モスクワでロシアAI企業への「包括的な支援」を表明　先端チップの経路化をReutersが指摘",
+      "title_en": "Kazakhstan's president pledges 'comprehensive assistance' to Russian firms at Moscow AI conference; Reuters flags a possible chip channel for Russia",
+      "brief_text_ja": "カザフスタンのトカエフ大統領は11月26日、モスクワで開かれたSberbank主催のAI Journey会議でプーチン大統領と並び、SberbankとYandexのカザフスタン市場での進出を歓迎し「包括的な支援に頼ってよい」と述べた。Reutersは、対露制裁で米国製AIチップの輸入が止まったロシアにとって、10月にNvidiaのB300チップによる計算クラスタの発注と20億ドルの「ソブリンAIハブ」を発表したカザフスタンが接点になりうると指摘し、SberbankのグレフCEOが5月に中国で先端チップの調達を協議したが結論に至らなかったと伝えた。プーチン大統領は電力と部品が技術競争の「隘路」になっていると述べた。",
+      "brief_text_en": "On 26 November, at Sberbank's AI Journey conference in Moscow alongside Vladimir Putin, Kazakh President Kassym-Jomart Tokayev welcomed Sberbank and Yandex into Kazakhstan's market and said they could rely on 'comprehensive assistance'. Reuters noted that for Russia, whose imports of US AI chips were halted by sanctions, Kazakhstan, where Freedom Holding announced in October an order for an Nvidia B300 compute cluster and a $2 billion Sovereign AI Hub, could become a point of contact, and reported that Sberbank CEO German Gref's May talks in China on advanced chips were inconclusive. Putin said electricity and components were becoming bottlenecks in the technological race.",
+      "japan_relevance": false,
+      "date": "2026-11-26",
+      "stage": "",
+      "publisher": "Reuters",
+      "publisher_en": "Reuters",
+      "sources": [
+        {
+          "title": "Kazakhstan boosts AI cooperation with Russia, which is hungry for advanced US chips",
+          "url": "https://kelo.com/2026/11/26/kazakhstan-boosts-ai-cooperation-with-russia-which-is-hungry-for-advanced-us-chips/",
+          "publisher": "Reuters（KELO配信）",
+          "date": "2026-11-26",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export"
+      ],
+      "actors": [
+        "RU"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261129-06",
+      "rank": 6,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "英、自律型レーザー対無人機「Project PANOPTES」の第2段階を中止　評価基準の不備で再公募へ",
+      "title_en": "UK Defence Innovation halts Stage 2 of Project PANOPTES autonomous laser counter-drone competition over evaluation flaws, promising a revised tender",
+      "brief_text_ja": "英国防省のUK Defence Innovation（UKDI）は11月25日、陸軍車両に搭載する自律運用可能な対無人機能力を求め、レーザー指向性エネルギー兵器を優先するとした「Project PANOPTES」について、現行手続きの第2段階に進まず「近く改訂した調達で市場に戻る」と公式ページで告知し、翌26日には資金段階の日程を削除した。9月2日に公開された競争は最大500万ポンドを複数社に配分し、2月に第2段階の契約を予定していたが、業界誌によれば入札サービスの通知は第1段階の合否評価基準に問題が見つかり手続きの継続に「容認できないリスク」があるとした。",
+      "brief_text_en": "UK Defence Innovation (UKDI), acting for the Ministry of Defence, announced on its official page on 25 November that it would not proceed to Stage 2 of Project PANOPTES, a competition for an autonomously operable counter-UAS capability for Army vehicles with priority on laser directed-energy effectors, and that it 'intends to return to the market with a revised procurement in the near future'; on the 26th it removed the funding-stage dates. The competition, launched on 2 September with a share of up to £5 million across several awards and Stage 2 contracts planned for February, was halted after, according to trade press, a tender-service notice found issues with the Stage 1 pass/fail evaluation criteria and 'unacceptable risks' in continuing.",
+      "japan_relevance": false,
+      "date": "2026-11-25",
+      "stage": "cancelled",
+      "publisher": "英国防省（UK Defence Innovation）",
+      "publisher_en": "UK Ministry of Defence (UK Defence Innovation)",
+      "sources": [
+        {
+          "title": "Project PANOPTES: Protecting the Force. Enabling Manoeuvre.",
+          "url": "https://www.gov.uk/government/publications/project-panoptes-protecting-the-force-enabling-manoeuvre",
+          "publisher": "GOV.UK (UK Defence Innovation)",
+          "date": "2026-11-25",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "715928480-CUAS Exploration (tender notice, 2 September 2026)",
+          "url": "https://www.find-tender.service.gov.uk/procurement/ocds-h6vhtk-06f06f",
+          "publisher": "Find a Tender (UK MOD)",
+          "date": "2026-09-02",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "UK cancels multi-million laser counter-drone project",
+          "url": "https://www.unmannedairspace.info/counter-uas-systems-and-policies/uk-cancels-multi-million-laser-counter-drone-project/",
+          "publisher": "Unmanned Airspace",
+          "date": "2026-11-26",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "GB"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261129-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ゼレンスキー大統領、リビア沖作戦は「欧州と事前調整なし」とメローニ首相に確認",
+      "title_en": "Zelensky tells Meloni the Libya naval-drone operation was 'without prior coordination with our European partners', answering Tajani's 'nobody knew'",
+      "brief_text_ja": "ゼレンスキー大統領は11月27日、イタリアのメローニ首相との電話会談後に、11月22日にベンガジ沖で露海軍コルベット「メルクーリー」と武器を積んだ貨物船「アンガラ」を国産海上無人機7隻で攻撃した作戦について「欧州の同盟国との事前調整なしに実施した」と確認したとXに投稿し、今後は関係当局間で必要な情報を共有すると述べた。同日、タヤーニ外相はSky TG24で「誰も知らされておらず、ウクライナがリビアで何をしているか誰も知らなかった」と述べており、26日のBBCインタビューでの「調整なしに攻撃することはない」との大統領の発言を事実上修正した形である。メローニ首相は戦争が地中海に広がることへの懸念を示していた。",
+      "brief_text_en": "After a call with Italian Prime Minister Giorgia Meloni on 27 November, President Volodymyr Zelensky posted on X that he had confirmed the 22 November operation off Benghazi, in which seven domestically built naval drones struck the Russian corvette Merkury and the arms-laden cargo ship Angara, 'was carried out without prior coordination with our European partners', and said Ukraine would ensure necessary information is shared between the relevant authorities. Earlier that day Foreign Minister Antonio Tajani told Sky TG24 that 'nobody knew anything about what the Ukrainians were doing in Libya', a statement that in effect corrected Zelensky's remark in a 26 November BBC interview that Ukrainian forces never attack without coordination with partners. Meloni had cautioned against the war spreading into the Mediterranean.",
+      "japan_relevance": false,
+      "date": "2026-11-27",
+      "stage": "",
+      "publisher": "ウクライナ大統領府",
+      "publisher_en": "Office of the President of Ukraine",
+      "sources": [
+        {
+          "title": "Zelensky acknowledges Ukraine did not coordinate Libya strike with European partners",
+          "url": "https://kyivindependent.com/zelensky-says-ukraine-aligns-naval-strikes-with-partners-italy-denies-coordination-over-libya-attack/",
+          "publisher": "Kyiv Independent",
+          "date": "2026-11-27",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Zelensky confirms to Meloni that Ukraine did not coordinate Libya operation with Europe",
+          "url": "https://www.ukrinform.net/rubric-polytics/4189426-zelensky-confirms-to-meloni-that-ukraine-did-not-coordinate-libya-operation-with-europe.html",
+          "publisher": "Ukrinform",
+          "date": "2026-11-27",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "governance-norms",
+        "isr-targeting"
+      ],
+      "actors": [
+        "UA",
+        "EU"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [
+        "bilateral"
+      ],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261123-05"
+    },
+    {
+      "id": "cl-20261129-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "クウェート、技術者2人死亡の無人機攻撃でイラン大使を召致　タヤーニ外相「無人機はイラン製」",
+      "title_en": "Kuwait summons Iran's ambassador over the drone attack that killed two Italian technicians; Tajani says investigations found the drone was Iranian-made",
+      "brief_text_ja": "クウェート外務省は11月27日、Rheinmetall Italiaの技術者2人が死亡した26日の無人機攻撃をめぐりイランのトゥトゥンジ大使を召致して正式に抗議した。イタリアのタヤーニ外相は26日夜、アラグチ外相との電話会談後に「実施された調査によれば無人機はイラン製で、これらを使うイランの代理民兵も多い」と述べ、イラン領からイラン軍が発射したとは限らないとの含みを残した。アラグチ外相はイラン軍の関与を否定しつつクウェート・イタリアとの合同調査委員会への参加に応じる姿勢を示し、イラン大使館は「偽旗作戦」の可能性に言及しており、死亡した2人はクウェート軍のSkyguard防空システムのレーダー・探知アンテナの整備中だった。",
+      "brief_text_en": "Kuwait's foreign ministry summoned Iranian ambassador Mohammad Tutunji on 27 November and lodged a formal protest over the 26 November drone attack that killed two Rheinmetall Italia technicians. Italian Foreign Minister Antonio Tajani said on the evening of the 26th, after a call with Abbas Araghchi, that 'according to the investigations carried out, the drone was manufactured in Iran', adding that many Iranian proxy militias use such drones, which left open whether it was launched by Iranian forces from Iranian territory. Araghchi denied involvement by Iran's armed forces while signalling readiness to join a joint commission of inquiry with Kuwait and Italy, and Iran's embassy in Rome pointed to possible 'false-flag' activity. The two men had been maintaining radar and detection antennas of the Kuwaiti armed forces' Skyguard air-defence system.",
+      "japan_relevance": false,
+      "date": "2026-11-27",
+      "stage": "",
+      "publisher": "クウェート外務省・イタリア外務省",
+      "publisher_en": "Kuwait Ministry of Foreign Affairs; Italian Ministry of Foreign Affairs",
+      "sources": [
+        {
+          "title": "Iran-made drone killed two Italian technicians in Kuwait",
+          "url": "https://www.arabtimesonline.com/news/iran-made-drone-killed-two-italian-technicians-in-kuwait/",
+          "publisher": "Arab Times",
+          "date": "2026-11-27",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "War in the Middle East: latest news. Two Italian Rheinmetall engineers killed in an attack in Kuwait",
+          "url": "https://en.ilsole24ore.com/art/israeli-air-strikes-kill-8-people-in-gaza-AJOwSBTC",
+          "publisher": "Il Sole 24 Ore",
+          "date": "2026-11-26",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws"
+      ],
+      "actors": [],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261128-08"
+    },
+    {
+      "id": "cl-20261129-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "英NGO、Anthropic目論見書の「人間の監督が不十分となりうる」記述を論評　「完全」自律兵器の範囲を問う",
+      "title_en": "UK NGO parses Anthropic's prospectus on human oversight that 'may prove insufficient', questioning the scope of its 'fully' autonomous weapons ban and the durability of its governance",
+      "brief_text_ja": "英NGOのAction on Armed Violence（AOAV）は11月28日、Anthropicの上場目論見書を読み解く論評を公表し、自律エージェントの行動の量・速度・複雑さが人間の審査能力を超えれば「人間の監督の仕組みが実際には不十分となりうる」という記述や、2026年初めに米国防総省が自律兵器と大量監視の利用制限を外させるため国防生産法の発動を示唆したとの開示を引いた。論評は、利用規約が禁じるのが「完全に」自律的な兵器に限られる点、約90ページの危険要因が戦争における生死の判断には触れていない点、創業者が議決権の過半を持つ下で長期利益信託による統治が安全保障上の要求に耐えうるかを問うている。",
+      "brief_text_en": "On 28 November the UK NGO Action on Armed Violence (AOAV) published a commentary on Anthropic's IPO prospectus, citing its statement that human oversight mechanisms 'may prove insufficient in practice' if the volume, speed or complexity of autonomous agent actions exceeds reviewers' capacity, and its disclosure that in early 2026 the US Department of War suggested it could invoke the Defense Production Act to compel removal of limits on autonomous weapons and mass surveillance uses. The commentary questions that the usage policy bars only 'fully' autonomous weapons, that some 90 pages of risk factors do not address life-and-death decisions in warfare, and whether governance through the Long-Term Benefit Trust, with founders holding majority voting control, can withstand national-security demands.",
+      "japan_relevance": false,
+      "date": "2026-11-28",
+      "stage": "",
+      "publisher": "Action on Armed Violence",
+      "publisher_en": "Action on Armed Violence (AOAV)",
+      "sources": [
+        {
+          "title": "Comment: the fine print of war and what Anthropic's prospectus tells us about the dangers of militarised AI",
+          "url": "https://aoav.org.uk/2026/anthropic-prospectus-ai-warfare",
+          "publisher": "Action on Armed Violence",
+          "date": "2026-11-28",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "US",
+        "GB"
+      ],
+      "doc_type": "think-tank",
+      "forums": [],
+      "kill_chain": [
+        "decide"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-11-30",
+      "text_ja": "財政審建議の全文公表。防衛省「Defense AI Vision」の実行計画の策定時期",
+      "text_en": "Full text of the Fiscal System Council recommendation; timing of the MOD's Defense AI Vision implementation plan"
+    },
+    {
+      "date": "2026-12-01",
+      "text_ja": "米下院3委員会によるNvidiaフアン氏の非公開・記録付き聴取（12月2日はティーター法務責任者）。FY2027 NDAA協議文書の公表見通し。NATO外相会合（週内、日程は公式発表待ち）",
+      "text_en": "Transcribed closed-door interview of Nvidia's Jensen Huang by three House committees (general counsel Teeter on 2 December); expected release of the FY2027 NDAA conference text; NATO foreign ministers' meeting (this week, date pending)"
+    },
+    {
+      "date": "2026-12-02",
+      "text_ja": "台湾中央選挙委員会による県市長・議員の当選人名簿の確定。雲林・花蓮の再集計申立ての行方",
+      "text_en": "Taiwan CEC certification of mayoral, magistrate and council winners; recount petitions in Yunlin and Hualien"
+    },
+    {
+      "date": "2026-12-03",
+      "text_ja": "米上院銀行委員会、輸出管理の監督に関する公開公聴会（フアン氏が証言）",
+      "text_en": "Senate Banking Committee open hearing on export-control oversight (Jensen Huang to testify)"
+    },
+    {
+      "date": "2026-12-05",
+      "text_ja": "国連総会本会議でのLAWS決議（L.37）の採択（12月上旬の見通し）。日本：「総合的な国力から安全保障を考える有識者会議」の提言を首相に提出（12月前半）",
+      "text_en": "UNGA plenary adoption of the LAWS resolution (L.37), expected early December; Japan: the expert panel on security and comprehensive national power submits its recommendations to the prime minister (first half of December)"
+    },
+    {
+      "date": "2026-12-07",
+      "text_ja": "米FAAのPart 108（視程外飛行）最終規則の法定期限。中国国際航空航天博覧会（珠海、12月7〜13日）",
+      "text_en": "Statutory deadline for the FAA Part 108 (BVLOS) final rule; China International Aviation & Aerospace Exhibition (Zhuhai, 7–13 December)"
+    },
+    {
+      "date": "2026-12-11",
+      "text_ja": "米継続予算決議の期限。ゴールデンドームと自律戦争グループの予算を含む調整法案の行方",
+      "text_en": "Expiry of the US continuing resolution; fate of the reconciliation bill covering Golden Dome and the autonomous warfare group"
+    },
+    {
+      "date": "2026-12-15",
+      "text_ja": "日本：安保3文書改定の閣議決定（12月中旬の目標）と5年総額の決着。米G20首脳会合（ドラル）。12月中に米国防総省のレーザー兵器比較試験（ダグウェイ試験場、日程未公表）",
+      "text_en": "Japan: cabinet decision on the revised three security documents (mid-December target) and the five-year total; G20 summit (Doral); DoD laser-weapon comparative test at Dugway in December (date unannounced)"
+    },
+    {
+      "date": "2026-12-23",
+      "text_ja": "Megaspeed系7社のエンティティリスト追加に伴う経過措置（11月23日時点で輸送中の貨物）の期限",
+      "text_en": "End of the savings clause for goods in transit as of 23 November under the Megaspeed-related Entity List additions"
+    },
+    {
+      "date": "2026-12-31",
+      "text_ja": "グテーレス国連事務総長の任期満了。EU「欧州無人機防衛イニシアチブ」の初期能力の目標時期",
+      "text_en": "End of UN Secretary-General Guterres's term; target date for initial capability of the EU's European Drone Defence Initiative"
+    },
+    {
+      "date": "2027-01-10",
+      "text_ja": "米中貿易休戦の期限",
+      "text_en": "Expiry of the US–China trade truce"
+    },
+    {
+      "date": "2027-01-18",
+      "text_ja": "米BIS遠隔アクセス暫定最終規則の意見募集締切",
+      "text_en": "Comment deadline for the BIS interim final rule on remote access"
+    },
+    {
+      "date": "2027-01-31",
+      "text_ja": "ホワイトハウス超知能タスクフォースの政策文書（1月末までの見通し）",
+      "text_en": "White House superintelligence task force policy document (expected by end-January)"
+    },
+    {
+      "date": "2027-02-17",
+      "text_ja": "11月19日発効の米商務省規則に基づく、中国企業に計算資源を貸し出すデータセンターの90日許可取得期限（目安）",
+      "text_en": "Approximate 90-day licensing deadline for data centres providing compute to Chinese firms under the Commerce rule effective 19 November"
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（感謝祭連休で国防省・議会・主要専門メディアの新規発表は11月27〜28日に確認できず。Defense Oneの最新は11月25日）、中国（PLA関連の新規発表なし。Z.AI・Moonshotの開発遅延報道を採用）、日本（28日は土曜で防衛省・装備庁・NSS・内閣府・経産省・外務省の新規公表なし。時事の原潜報道はAI・無人の範囲外）、韓国（該当なし）、台湾（統一地方選の結果を採用）、欧州・NATO（NATO外相会合は未開催。英PANOPTES中止を採用）、英国（同上）、ロシア・ウクライナ（夜間攻撃とリビア作戦の調整問題を採用）、イスラエル・中東（クウェートのイラン大使召致を採用。ホルムズ関連の新規事実は確認できず）、インド（該当なし）、豪州（該当なし）、ASEAN（Nvidia出荷停止の続報はReuters記事内で言及）。分野別：国際規範・国連は新規動向なし、研究論文・シンクタンクはAOAV論評のみ。",
+      "japan": "防衛省報道資料・大臣会見、防衛装備庁、国家安全保障局、内閣府、経済産業省、外務省の28日付の公表を検索したが、AI・無人システム関連の新規発表は見当たらなかった。時事通信28日「原潜導入『検討し結論』 3文書明記で政府調整」はAI・無人の範囲外として不採用。日本飛行機の海自V-BAT国内運用支援の受注（11月12日発表、ドローンジャーナル11月27日掲載）は2週間前の発表のため不採用。"
+    },
+    "dropped": [
+      {
+        "title": "時事通信: 原潜導入「検討し結論」 3文書明記で政府調整（11月28日）",
+        "url": "https://www.jiji.com/jc/article?k=2026112800078&g=pol&m=rss",
+        "reason": "AI・無人システムの範囲外。安保3文書改定の続報として12月の閣議決定時にまとめて扱う。本文は取得できず（robots制限）。"
+      },
+      {
+        "title": "ドローンジャーナル: 日本飛行機、海上自衛隊向け無人機「V-BAT」の国内整備を受注（11月27日掲載、11月12日発表）",
+        "url": "https://drone-journal.impress.co.jp/docs/news/1189115.html",
+        "reason": "発表から2週間を経過しており、機数・金額・期間も未公表のため短信としても薄い。"
+      },
+      {
+        "title": "Fox News / USCC: China could exploit US technology to threaten American forces, congressional watchdog leaders warn（11月19日）",
+        "url": "https://www.yahoo.com/news/us/articles/china-could-exploit-us-technology-180852856.html",
+        "reason": "11月19日付のインタビューで、USCC年次報告は既報の範囲。"
+      },
+      {
+        "title": "Tom's Hardware: Two Californian Nvidia AI chip customers are really Chinese-owned companies（11月26日ごろ）",
+        "url": "https://www.tomshardware.com/tech-industry/big-tech/two-californian-nvidia-ai-chip-customers-are-really-chinese-owned-companies-used-as-workaround-for-government-export-controls",
+        "reason": "本文を開けず、原典（The Information等）と企業名を確認できなかった。"
+      },
+      {
+        "title": "Fortune: Inside Anthropic's culture clash（11月28日）／Gizmodo: hunger strike outside Anthropic HQ",
+        "url": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism",
+        "reason": "企業文化・抗議活動の記事で、安全保障上の新事実を含まない。"
+      },
+      {
+        "title": "The Decoder: Microsoft details how state-backed hackers use the ARTEX AI framework（11月26日ごろ）",
+        "url": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/",
+        "reason": "ARTEXは11月中に複数回扱っており、Microsoftの追加報告の原文を確認できなかった。"
+      },
+      {
+        "title": "Reuters: Helsing hands Germany ownership of combat-system software（11月4日）",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/11/04/helsing-hands-germany-ownership-of-combat-system-software",
+        "reason": "検索結果に再浮上したが11月4日の既報。"
+      }
+    ],
+    "notes_for_editor": [
+      "cl-20261129-01：BloombergとReutersの原文ページは開けず、Yahoo FinanceとBusiness Standardに配信された同一本文を確認した（accessed: true は配信先URL）。Nvidiaの声明はなく、Bloomberg自身がMegaspeedの関与を示す証拠はないと明記している点を本文に残した。",
+      "cl-20261129-02：22県市の集計は聯合新聞網（中選会発表）に拠る。雲林（173票差）と花蓮（357票差）は再集計申立てが見込まれ、數位時代は両県を「得票最高」として当選扱いにしていない。沈伯洋氏の敗北と偽情報の因果は示せないため、効果測定の限界として記述した。The News Lensの学者分析は取得できなかった。",
+      "cl-20261129-03：ロシア国防省の1,246機は当事者発表で、発射数・着弾は未公表。ソビャニン市長の462機はAl Jazeeraのみが伝え、RTÉ（Reuters）は「400機超」。ウクライナ側の製油所攻撃も当事者発表で独立確認なし。信頼度コードはB3とした。11月28〜29日夜の攻撃は執筆時点で未報告。",
+      "cl-20261129-04：Reuters記事は11月26日付で、前号・前々号で未採用だったため公表日で記録し主要動向の最後に置いた。Taipei TimesとTrendForceの転載は本文を開けていない（accessed: false）。",
+      "cl-20261129-06：業界誌が引用する入札サービスの終了通知（Notice 111580-2026）は検索で特定できず、公式ページ（GOV.UK）の11月25日更新と9月2日の入札通知を一次資料とした。終了理由の文言（合否評価基準の問題、容認できないリスク）は業界誌経由。",
+      "cl-20261129-08：クウェート・イランには actors タグがなく空欄とした。タヤーニ外相の「イラン製」発言は11月26日夜で、前号（cl-20261128-08）には含まれていなかった。",
+      "cl-20261129-09：AOAVはNGOの論評であり、目論見書の引用はAOAVの記載（ページ番号付き）に拠る。doc_type は think-tank とした。",
+      "US主要専門メディア3サイト（DefenseScoop、Breaking Defense、Defense News）の一覧ページは取得できず、感謝祭連休のため新規記事の有無は検索結果から判断した。"
+    ]
+  }
+}
