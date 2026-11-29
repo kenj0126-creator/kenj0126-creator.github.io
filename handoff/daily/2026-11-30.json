@@ -1,0 +1,566 @@
+{
+  "edition_date": "2026-11-30",
+  "generated_at": "2026-11-30T06:20:00+09:00",
+  "window_from": "2026-11-29T06:25:00+09:00",
+  "edition_title_ja": "聴取前夜の輸出管理と、演習・評価に組み込まれたAI",
+  "edition_title_en": "Export Controls on the Eve of Testimony, and AI Written into Exercises and Evaluations",
+  "edition_dek_ja": "議会聴取を控えた「引き締め」発言と、サイバー演習・無人機評価・迎撃率に見る実装の到達点。",
+  "edition_dek_en": "Pledges to tighten ahead of the Huang hearings, and where implementation stands in cyber drills, drone evaluations and interception rates.",
+  "lead_points_ja": [
+    "11月28〜29日の週末は、12月1日に始まるNvidia聴取を前に米政権と議会が輸出管理の「引き締め」を予告する一方、米イスラエルのサイバー演習、台湾陸軍の無人機評価、ウクライナ軍の週間統計が、AIと無人システムの実装の到達点を手続きと数値で示した。",
+    "米国家経済会議のハセット委員長は、最先端チップが中国側に渡っていたことが確認されれば輸出管理を「引き締めなければならない」と述べ、次世代チップの販売手続きも厳格化すると説明した。下院外交委員会のマコール議員はフアン氏のCEO復帰への大統領の介入を「前例がない」とし、輸出許可権限を商務省から安全保障の枠組みへ移す立法をNDAAで目指すと語った。",
+    "IDFと米サイバー軍は第11回「CyberDome」演習で初めてAIを防御ツールと攻撃側の課題の双方に組み込み、台湾陸軍は下半期の無人機評価にAltius-600Mを初めて加えて「双機協同攻撃」を検証した。いずれも成績や使用技術は非公表で、当事者の発表が唯一の記録である。",
+    "ウクライナ空軍が11月29日朝に発表した夜間攻撃は無人機140機のうちジェット推進が93機を占め、参謀本部の週間統計ではジェット推進型の撃破率が77.4%、通常型は約91%だった。ロシア国防省は同夜にウクライナ無人機1,017機を撃墜したと主張しており、双方の数字は独立の検証を欠く。",
+    "米陸軍は9基地の土地を発電所併設データセンター向けに25年リースで公募し、提案期限を2027年1月18日とした。日本では共同通信が、政府が2027年度からの5年間の防衛費を「60兆円弱」で調整に入り、米側が規模に難色を示していると報じた。"
+  ],
+  "lead_points_en": [
+    "Over the weekend of 28–29 November, the US administration and Congress signalled a tightening of export controls ahead of the Nvidia hearings that open on 1 December, while a US–Israel cyber exercise, a Taiwanese army drone evaluation and Ukraine's weekly statistics showed, in procedures and numbers, where the implementation of AI and unmanned systems stands.",
+    "NEC Director Kevin Hassett said export controls would have to be 'tightened up' if it is confirmed that top-end chips reached Chinese hands, and that procedures for the next generation of chips would be more rigorous. Rep. Michael McCaul called the president's intervention to reinstate Jensen Huang 'unprecedented' and said he would seek NDAA legislation moving export licensing out of Commerce and under a national-security regime.",
+    "The IDF and US Cyber Command integrated AI into both the defensive tools and the offensive challenges of the eleventh CyberDome exercise for the first time, and Taiwan's army added the Altius-600M to its second-half drone evaluation to test 'two-drone coordinated attack'. Neither disclosed scores or the technologies used; the parties' own statements are the only record.",
+    "The overnight attack reported by Ukraine's Air Force on the morning of 29 November comprised 140 drones, 93 of them jet-powered; the General Staff's weekly statistics put the kill rate against jet-powered drones at 77.4% against about 91% for conventional types. Russia's defence ministry claimed 1,017 Ukrainian drones downed the same night, and neither side's figures have independent verification.",
+    "The US Army put land at nine installations out to bid for 25-year leases for data centres paired with power plants, with proposals due on 18 January 2027. In Japan, Kyodo reported that the government has begun settling on 'just under 60 trillion yen' for defence spending over the five years from FY2027, with the US side reportedly unhappy with the scale."
+  ],
+  "items": [
+    {
+      "id": "cl-20261130-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "米政権、チップの中国流入が事実なら輸出管理を「引き締め」と明言　下院ではフアン氏復帰を「安全保障上のリスク」とする声",
+      "title_en": "US administration says export controls will be 'tightened up' if chips reached China; House Republican calls Huang's reinstatement a 'national security risk'",
+      "lead_ja": "11月29日、米国家経済会議（NEC）のハセット委員長はCNNの番組で、最先端チップが中国側に渡っていたことが確認されれば輸出管理を「引き締めなければならない」と述べ、次世代チップの販売手続きも厳格化すると説明した。同日ABCに出演した下院外交委員会のマコール議員は、トランプ大統領によるフアン氏のCEO復帰への介入を「前例がない」とし、「安全保障上のリスク」だと批判した。12月1日から下院3委員会と上院銀行委員会がフアン氏らを聴取する直前の発言であり、Megaspeed問題は行政府の規制運用と議会の制度改革の双方に波及し始めている。",
+      "lead_en": "On 29 November, National Economic Council Director Kevin Hassett told CNN's State of the Union that export controls would have to be 'tightened up' if it is confirmed that the most advanced chips reached Chinese hands, and that procedures for selling the next generation of chips would be more rigorous. On ABC's This Week the same day, Rep. Michael McCaul of the House Foreign Affairs Committee called President Trump's intervention to reinstate Jensen Huang as CEO 'unprecedented' and 'a national security risk'. The remarks came on the eve of Huang's appearances before three House committees and the Senate Banking Committee from 1 December, as the Megaspeed affair spreads from enforcement practice to institutional reform.",
+      "sections": [
+        {
+          "heading_ja": "「事実なら引き締め」にとどめた行政府の線引き",
+          "heading_en": "The administration's line: tighten 'if that's true'",
+          "paragraphs_ja": [
+            "ハセット氏は、直接または海外データセンター経由でチップが「悪い手に渡った」のであれば「絶対に引き締めなければならない」と述べる一方、現行の最上位モデルが中国に届いたこと自体は確認を避けた。旧世代チップが流出した場合の損失は「米国の大きな優位の短期的な縮小」だと位置づけ、問題のチップは「まもなく時代遅れになり、より厳しい監視の下で後継品に置き換わる」と説明した。したがって行政府の立場は、既存の流出の是正より次世代チップの手続き強化に重心を置いている。",
+            "ハセット氏はまた、商務省が本件を「1年半前に」司法省へ付託したとラトニック商務長官の対応を擁護し、「意図的に遅らせたことは全くない」と述べた。Bloombergは11月27日に、上海のデータセンターでBlackwell世代のハードウェアが融資担保として届け出られていたと報じており、ハセット氏の発言はこの報道を受けた最初の政権幹部の公式見解となった。"
+          ],
+          "paragraphs_en": [
+            "Hassett said that if chips reached 'the wrong hands' directly or through overseas data centres, 'that absolutely has to be tightened up', while stopping short of confirming that current top-end models had reached China. He framed the loss from diverted previous-generation chips as 'a short-term closing of a big advantage the US has', and said those chips 'are actually soon going to be outdated and reproduced with better chips that are going to have even closer scrutiny'. The administration's emphasis therefore falls on procedures for the next generation rather than on remedying past diversion.",
+            "Hassett also defended Commerce Secretary Howard Lutnick, saying the department referred the matter to the Justice Department 'a year and a half ago' and that it 'absolutely hasn't been slow-walked'. Bloomberg reported on 27 November that Blackwell-generation hardware had been pledged as loan collateral at a Shanghai data centre, and Hassett's remarks were the first on-the-record response by a senior administration official to that report. "
+          ]
+        },
+        {
+          "heading_ja": "「ボーダーラインの諜報活動」と呼ぶ下院",
+          "heading_en": "'Borderline espionage': the view from House Foreign Affairs",
+          "paragraphs_ja": [
+            "マコール議員は、取締役会がCEO解任を決めた後に大統領が復帰させたことを「前例がない」とし、自分なら「そうしなかった」と述べた。大統領の動機は「経済と株式市場」への懸念だと推測し、復帰は「安全保障上のリスク」で、事案は「ボーダーラインの諜報活動」に当たると表現した。Megaspeedを「書類上にしか存在しない」ペーパーカンパニーと呼び、2024年に120億ドル、2025年に70億ドルのチップが販売され「多くは中国への販売が違法となるもの」だったとして、BISの「顧客を知れ」原則に照らした「故意の無視」の成立可能性に言及した。",
+            "アリス・フアン氏について同議員は、ルビオ国家安全保障担当補佐官の覚書が同氏を中国共産党の情報資産と記していたとしつつ、「情報ブリーフィングで全ての事実を得てはいない」と留保した。CNNによれば、下院情報委員会の次期委員長となるハイムズ議員も同日、調査の焦点はアリス・フアン氏に置くべきだと述べており、両党の調査の照準が人物の経歴と販売経路の双方に向かいつつある。"
+          ],
+          "paragraphs_en": [
+            "McCaul said he 'would not have done that' after the board decided to remove Huang, calling the president's intervention 'unprecedented' and attributing it to concern 'about the economy, the stock market'. He described the reinstatement as 'a national security risk' and the affair as 'borderline espionage'. He called Megaspeed 'a shell company that existed on paper only', cited '$7 billion in chips sold in 2025 and $12 billion sold in 2024', many of which 'would be illegal to sell in China', and raised the possibility of a 'willful blindness' case under BIS's 'know thy customer' standard.",
+            "On Alice Huang, McCaul said a memo by National Security Adviser Rubio had described her as an intelligence asset of the Chinese Communist Party, while adding that he does not 'have all of those facts in intelligence briefings yet'. According to CNN, Rep. Jim Himes, the incoming chair of the House Intelligence Committee, said the same day that the investigation should focus on Alice Huang, so that both parties' inquiries are converging on the individual's background as well as the sales channel."
+          ]
+        },
+        {
+          "heading_ja": "輸出許可権限の移管案とNDAAへの接続",
+          "heading_en": "Moving export licensing, and the route through the NDAA",
+          "paragraphs_ja": [
+            "制度面でマコール議員は、輸出許可の審査を「利益と産業にしか関心のない省庁」から切り離し、安全保障の枠組みの下に置くか少なくとも共管にすべきだと主張し、国防授権法（NDAA）での立法を見込むとして「上下両院の対中強硬派は結束する」と述べた。FY2027 NDAAの協議文書は今週にも公表される見通しであり、BISの所管を揺るがす条項が入るかどうかが、聴取と並ぶ焦点となる。",
+            "聴取の日程は、12月1日に下院外交委員会・中国共産党特別委員会・情報委員会による非公開の記録付き聴取、2日にティーター法務責任者、3日に上院銀行委員会の公開公聴会である。トランプ大統領は「徹底的な調査」でフアン氏の違法行為を示す証拠はないと確約されたと述べており、行政府の結論と議会の調査の間の距離が聴取の前提になっている。"
+          ],
+          "paragraphs_en": [
+            "On institutions, McCaul argued that export licensing 'really needs to be removed from a department that is only concerned about profit and industry' and placed under, or at least jointly under, 'a national security regime', expecting legislation 'in the National Defense Authorization bill' and saying that 'China hawks' in both chambers 'will come together on this'. The FY2027 NDAA conference text is expected this week, and whether it carries a provision touching BIS's jurisdiction will be watched alongside the hearings.",
+            "The schedule is a closed, transcribed interview on 1 December before the House Foreign Affairs, Select Committee on the CCP and Intelligence committees, general counsel Tim Teter on 2 December, and an open Senate Banking Committee hearing on 3 December. President Trump has said a 'thorough investigation' assured him that the US possesses no evidence Huang engaged in unlawful conduct; the gap between that executive conclusion and the congressional inquiries frames the week."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月1〜3日の聴取で、Megaspeed向け販売額（2024年120億ドル・2025年70億ドルとされる）とBlackwell上海流入の経路がどこまで確認されるか。FY2027 NDAA協議文書に輸出許可権限の所管変更が含まれるか。BISによる次世代チップ販売手続きの具体化。",
+      "watch_next_en": "Whether the 1–3 December hearings confirm the Megaspeed sales figures ($12 billion in 2024, $7 billion in 2025 as cited) and the route of Blackwell hardware into Shanghai; whether the FY2027 NDAA conference text changes jurisdiction over export licensing; how BIS specifies procedures for next-generation chip sales.",
+      "japan_relevance": false,
+      "date": "2026-11-29",
+      "stage": "",
+      "publisher": "米国家経済会議・下院外交委員会（番組発言）",
+      "publisher_en": "US National Economic Council and House Foreign Affairs Committee (broadcast remarks)",
+      "sources": [
+        {"title": "US to Tighten Controls If Chips Reached China, Hassett Says", "url": "https://finance.yahoo.com/technology/ai/articles/us-tighten-controls-chips-reached-151450980.html", "publisher": "Bloomberg（Yahoo Finance配信）", "date": "2026-11-29", "kind": "media", "accessed": true},
+        {"title": "'This Week' Transcript 11-29-26: Rep. Michael McCaul & Jeffrey Sonnenfeld", "url": "https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638", "publisher": "ABC News", "date": "2026-11-29", "kind": "media", "accessed": true},
+        {"title": "Incoming House intel chair says investigation into Nvidia scandal should focus on Alice Huang", "url": "https://www.cnn.com/2026/11/29/politics/nvidia-scandal-house-investigation-alice-huang", "publisher": "CNN", "date": "2026-11-29", "kind": "media", "accessed": false}
+      ],
+      "themes": ["compute-export", "governance-norms"],
+      "actors": ["US", "CN"],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261129-01"
+    },
+    {
+      "id": "cl-20261130-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "IDFと米サイバー軍、「CyberDome」演習に初めてAIを組み込み　「3年間で数千回の攻撃試行、すべて失敗」と准将",
+      "title_en": "IDF and US Cyber Command integrate AI into the eleventh CyberDome exercise for the first time; general cites 'thousands of attempts, without success'",
+      "lead_ja": "イスラエル国防軍（IDF）は11月29日、米サイバー軍と米国内の専用施設で実施した合同サイバー防衛演習「CyberDome」で、初めてAIを防御ツールと攻撃側の課題の双方に組み込んだと発表した。2015年から毎年行われてきた演習の第11回で、両軍の100人超が参加した。統合サイバー防衛部門長の「L」准将は、過去3年間に「数千回」の敵の侵入試行を記録し「すべて失敗した」と述べた。",
+      "lead_en": "The Israel Defense Forces announced on 29 November that CyberDome, the joint cyber-defence exercise held with US Cyber Command at a dedicated facility in the United States, had for the first time integrated AI into both the defensive tools and the offensive challenges. It was the eleventh iteration of an exercise held annually since 2015, with more than 100 cyber specialists from both militaries. Brig. Gen. 'L', head of the Joint Cyber Defense Division, said the enemy had made 'thousands' of attempts over three years to disrupt operational processes and classified systems, 'without success'.",
+      "sections": [
+        {
+          "heading_ja": "防御ツールと攻撃課題の両側に置かれたAI",
+          "heading_en": "AI on both sides of the range",
+          "paragraphs_ja": [
+            "IDFの発表によれば、演習のシナリオは過去3年間のサイバー領域の技術的・地域的変化を踏まえて作成され、目的は「作戦上の協調の強化」にある。今回はAIが防御側のツールと攻撃側の課題の双方で「主要な要素」となり、軍事演習の枠組みでAIをサイバー防衛に統合する初の実施例になった。使用したモデルやベンダー、シナリオの数、米側の参加部隊は公表されていない。",
+            "「L」准将は、AIが防御側に脅威の「検知、分析、対応」をより速く正確に行う力を与える一方、AIを使った攻撃が「攻撃者の手の中で戦力倍加要因」になっていると述べた。この二面性の認識は、米FBIが11月13日に警報を出した自律侵入基盤ARTEXや、スイスNCSCが国内で初確認したAIエージェント攻撃と同じ時期に示されたものであり、演習の設計が防御の自動化と攻撃の自動化を同時に扱う段階に入ったことを示す。"
+          ],
+          "paragraphs_en": [
+            "According to the IDF, the scenarios were developed in response to technological and regional changes in the cyber domain over the past three years, 'with the aim of strengthening operational coordination'. AI was a leading factor in both the defenders' tools and the attackers' challenges, making this the first integration of AI into cyber defence within the framework of a military exercise. The models and vendors used, the number of scenarios and the US units involved were left unstated.",
+            "Brig. Gen. 'L' said AI 'enables defenders' to detect, analyse and respond to threats more quickly and accurately, while AI-driven attacks have proven 'a force multiplier in the hands of attackers'. That two-sided assessment arrives in the same fortnight as the FBI's 13 November alert on the ARTEX autonomous intrusion platform and Switzerland's first confirmed AI-agent attacks, and it indicates that exercise design now treats the automation of defence and of attack together."
+          ]
+        },
+        {
+          "heading_ja": "「数千回、すべて失敗」の主張と検証の余地",
+          "heading_en": "The 'thousands of attempts' claim and what remains unverified",
+          "paragraphs_ja": [
+            "「数千回の試行がすべて失敗した」という評価はIDF自身のものであり、Times of Israelはどのシステムが標的だったかは不明だと注記している。対象は「作戦プロセスと中核的な機密システム」とされ、兵站や請負企業のネットワークを含むかは示されていない。米空軍の基幹クラウド「Cloud One」への侵入が今週報じられたように、同盟国側では被害評価が進行中の事案があり、「すべて失敗」という表現は定義された範囲の中でのみ成り立つ。",
+            "米サイバー軍からの声明は確認できず、演習の実施日程や施設の所在地も公表されていない。先週には米イスラエル両国防当局が約20の対無人機システムを評価する「Black Sands」をイスラエル国内で初めて実施しており、CyberDomeはこれにサイバー層を加える形になる。いずれも結果は非公表で、当事者の発表が唯一の記録である点は共通している。"
+          ],
+          "paragraphs_en": [
+            "The judgement that thousands of attempts 'all failed' is the IDF's own, and the Times of Israel notes that it is unclear which systems were targeted. The scope is given as 'operational processes and core classified systems', without saying whether logistics or contractor networks are included. With the reported intrusion into the US Air Force's Cloud One environment still under damage assessment this week, 'without success' holds only within a defined perimeter.",
+            "No statement from US Cyber Command was found, and neither the dates of the exercise nor the location of the facility was disclosed. Last week the US and Israeli defence establishments ran 'Black Sands', the first evaluation of some 20 counter-drone systems in Israel; CyberDome adds a cyber layer to that series. In both cases results were withheld, and the parties' announcements are the only record."
+          ]
+        }
+      ],
+      "watch_next_ja": "米サイバー軍またはDVIDSによる演習の公式記録の有無。IDFのC4I・サイバー防衛局が使用したAIツールの調達先。12月の米イスラエル間の次回演習（Juniper系列）でのAI要素の明示。",
+      "watch_next_en": "Whether US Cyber Command or DVIDS publishes its own record of the exercise; the procurement source of the AI tools used by the IDF's C4I and Cyber Defense Directorate; whether AI elements are specified in the next US–Israel exercises in December.",
+      "japan_relevance": false,
+      "date": "2026-11-29",
+      "stage": "",
+      "publisher": "イスラエル国防軍",
+      "publisher_en": "Israel Defense Forces",
+      "sources": [
+        {"title": "IDF statement on the CyberDome exercise (X post)", "url": "https://x.com/IDF/status/2127014006065885352", "publisher": "イスラエル国防軍", "date": "2026-11-29", "kind": "primary", "accessed": false},
+        {"title": "IDF says thousands of cyberattacks on critical systems foiled over past 3 years", "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-thousands-of-cyberattacks-on-critical-systems-foiled-over-past-3-years/", "publisher": "The Times of Israel", "date": "2026-11-29", "kind": "media", "accessed": true},
+        {"title": "In first, IDF and US military hold joint cyber defense drill integrating AI", "url": "https://www.jpost.com/israel-news/defense-news/article-916484", "publisher": "The Jerusalem Post", "date": "2026-11-29", "kind": "media", "accessed": true},
+        {"title": "IDF: US, Israel use AI in joint cyber drills for first time", "url": "https://www.azernews.az/region/268346.html", "publisher": "Azernews", "date": "2026-11-29", "kind": "media", "accessed": true}
+      ],
+      "themes": ["cyber-ci", "c2-decision"],
+      "actors": ["IL", "US"],
+      "doc_type": "news-analysis",
+      "forums": ["bilateral"],
+      "kill_chain": ["detect"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261130-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "台湾陸軍、無人機評価にAltius-600Mを初めて加え「双機協同攻撃」を検証　同系列2,032機の追加調達計画も",
+      "title_en": "Taiwan's army adds the Altius-600M to its second-half drone evaluation and tests 'two-drone coordinated attack'; 2,032 more Altius planned through 2032",
+      "lead_ja": "台湾陸軍は11月29日、軍聞社を通じて「115年下半期無人機訓測評鑑」でAltius-600M攻撃型無人機を初めて評価項目に加え、「双機協同攻撃」を重点として検証したと発表した。陸軍司令部は受験部隊がすべて射撃を完了したとし、結果を今後の訓練と演習計画に反映するとした。291機の受領が完了した段階での評価であり、自由時報によれば国防部は2026〜2032年度に同系列2,032機を追加調達する計画である。",
+      "lead_en": "Taiwan's army announced through the Military News Agency on 29 November that its second-half 2026 drone training evaluation had, for the first time, included the Altius-600M attack drone, with 'two-drone coordinated attack' as a key test item. Army Command said every unit tested completed its live firing and that the results would feed into future training and exercise planning. The evaluation comes after delivery of all 291 aircraft, and according to the Liberty Times the defence ministry plans to procure 2,032 more Altius-series drones between 2026 and 2032.",
+      "sections": [
+        {
+          "heading_ja": "評価項目に現れた運用の重点",
+          "heading_en": "What the scored items say about intended use",
+          "paragraphs_ja": [
+            "軍聞社の報道によれば、Altius-600Mの評価は飛行操作と戦術運用を分けて行われ、採点項目は任務整備、飛行計画、区域捜索・監視、目標識別と多機協同である。個々の操作員の技量に加え、各組の任務分担と連携が確認された。陸軍司令部は「双機協同攻撃」を重点項目の一つに挙げ、機体受領後の部隊の訓練成果を点検する目的だと説明した。",
+            "一方で、成績や命中率、受験部隊の名称、機数、評価の日程と場所は公表されていない。自由時報は事前に、台南・白河の内角営区で11月24日から4日間、夜間接戦を含めて実施されると報じていたが、軍聞社の報道はこれらを確認していない。したがって公表された事実は、Altius-600Mが評価体系に組み込まれ、2機編成の協同攻撃が採点対象になったという手続き上の到達点に限られる。"
+          ],
+          "paragraphs_en": [
+            "According to the Military News Agency, the Altius-600M portion separated flight operation from tactical employment, and the scored items were mission preparation, flight planning, area search and surveillance, and target identification with multi-aircraft coordination. Individual operator skill and the division of tasks within each team were also checked. Army Command listed 'two-drone coordinated attack' among the key items and described the purpose as checking units' training after receiving the aircraft.",
+            "Scores, hit rates, the names and number of units, and the dates and location of the evaluation were left unpublished. The Liberty Times had previewed a four-day event from 24 November at the Neijiao camp in Baihe, Tainan, including night engagements, but the MNA report confirms none of those details. What is on the record is therefore procedural: the Altius-600M has entered the evaluation system, and a two-aircraft coordinated attack is now a scored item."
+          ]
+        },
+        {
+          "heading_ja": "特別条例で291機から2,323機へ",
+          "heading_en": "From 291 to 2,323: the procurement plan under the special act",
+          "paragraphs_ja": [
+            "自由時報によれば、2024年度からの「攻撃無人機飛弾系統」計画は公務予算57億元余りでAltius-600M 291機とSwitchblade 300 685機を調達し、2027年に完了する予定で、Altius-600Mは全機の受領を終えた。これに続き、立法院が今年可決した「保衛国家安全及強化不対称戦力計画採購特別条例」の下で、国防部は2026〜2032年度に「反甲型無人機飛弾系統」として約330億8,429万元を計上し、Altius-700M攻撃型1,554機とAltius-600ISR監視偵察型478機の計2,032機を調達する計画である。",
+            "計画どおりに進めば同系列は2,323機に達するが、報道は「予計」「若順利籌獲」と条件付きで記しており、契約の署名や年度別の納入計画は示されていない。11月5日のAFP報道にあった片道攻撃型無人艇1,320隻の所要と合わせ、台湾の非対称戦力の調達は無人機・無人艇の大量取得に軸足を置きつつあり、今回の評価はその前段で現行機の運用戦術を点検する位置にある。"
+          ],
+          "paragraphs_en": [
+            "According to the Liberty Times, the 'attack drone missile system' project funded from the regular budget since 2024, at just over NT$5.7 billion, covers 291 Altius-600M and 685 Switchblade 300 and is due to finish in 2027, with all Altius-600M now delivered. Under the special procurement act for asymmetric capabilities passed by the Legislative Yuan this year, the defence ministry plans an 'anti-armour drone missile system' line of about NT$33.08 billion for FY2026–2032, covering 1,554 Altius-700M attack drones and 478 Altius-600ISR reconnaissance drones, 2,032 in all.",
+            "If completed, the Altius fleet would reach 2,323, but the reporting is conditional ('planned', 'if successfully procured') and no contract signature or annual delivery schedule has been given. Together with the requirement for 1,320 one-way attack boats reported by AFP on 5 November, Taiwan's asymmetric procurement is shifting toward mass acquisition of unmanned air and sea systems, and this evaluation sits upstream of that as a check on tactics with the aircraft already in hand."
+          ]
+        },
+        {
+          "heading_ja": "公表されない成績と機体の信頼性をめぐる議論",
+          "heading_en": "Unpublished scores and the reliability debate",
+          "paragraphs_ja": [
+            "Altius系列については、米空軍の試験で2機が墜落したとするReutersの調査報道が2025年11月に出ており、Andurilは数百回の試験と2,000時間超の飛行の中の孤立した事例だと説明している。台湾側の評価が命中率や故障率を公表しなかったため、今回の発表は信頼性に関する議論に新たな材料を加えていない。2026年の国防部の次の公開情報としては、特別条例予算の年度配分と700M型の契約時期が、評価結果の反映を測る指標になる。"
+          ],
+          "paragraphs_en": [
+            "A Reuters investigation in November 2025 reported that two Altius drones crashed in US Air Force tests, which Anduril described as isolated cases across hundreds of tests and more than 2,000 flight hours. Because Taiwan's evaluation released neither hit rates nor failure rates, the announcement adds nothing new to that reliability debate. The next public indicators will be the annual allocation of the special-act budget and the timing of the Altius-700M contract, which will show how the evaluation results are being applied."
+          ]
+        }
+      ],
+      "watch_next_ja": "国防部による特別条例予算の年度配分とAltius-700M契約の時期。立法院での国防特別条例予算審議の再開。陸軍が評価結果を反映するとした2027年上半期の訓練計画。",
+      "watch_next_en": "The defence ministry's annual allocation of the special-act budget and the timing of the Altius-700M contract; resumption of Legislative Yuan review of the special defence budget; the army's first-half 2027 training plan, into which it said the results would be fed.",
+      "japan_relevance": false,
+      "date": "2026-11-29",
+      "stage": "fielded",
+      "publisher": "台湾陸軍司令部（軍聞社）",
+      "publisher_en": "Taiwan Army Command (Military News Agency)",
+      "sources": [
+        {"title": "【陸軍115年下半年無人機訓測評鑑】雙機協同攻擊 驗證飛操戰術運用", "url": "https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=651396", "publisher": "青年日報（軍聞社）", "date": "2026-11-29", "kind": "primary", "accessed": true},
+        {"title": "陸軍無人機評鑑 Altius-600M驗證雙機協同攻擊", "url": "https://news.cts.com.tw/cna/politics/202611/202611293106509.html", "publisher": "中央社（華視配信）", "date": "2026-11-29", "kind": "media", "accessed": true},
+        {"title": "陸軍「無人機比武」Altius-600M秀雙機協同攻擊 同系列還要買2032架", "url": "https://def.ltn.com.tw/article/breakingnews/5657328", "publisher": "自由時報", "date": "2026-11-29", "kind": "media", "accessed": true},
+        {"title": "Anduril Altius-600M Flies Paired Strikes in Taiwan; 2,032 More Planned", "url": "https://dronexl.co/2026/11/29/taiwan-altius-600m-paired-strike-test/", "publisher": "DroneXL", "date": "2026-11-29", "kind": "media", "accessed": true}
+      ],
+      "themes": ["autonomy-laws", "industry-procurement"],
+      "actors": ["TW", "US"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["detect", "engage"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261130-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "ロシアの夜間攻撃は無人機140機、うちジェット推進93機　ウクライナ軍の週間統計でジェット型の撃破率は77%、通常型91%",
+      "title_en": "Russia's overnight attack used 140 drones, 93 of them jet-powered; Ukraine's weekly figures put the kill rate at 77% for jet types against 91% for conventional",
+      "lead_ja": "ウクライナ空軍は11月29日朝、前夜からの攻撃で確認したShahed系無人機140機のうち93機がジェット推進で、101機（うちジェット推進55機）を撃墜または制圧したと発表した。参謀本部の週間統計（11月22〜28日）は1,900機超のうち約83%を無力化したとする一方、ジェット推進型1,126機の撃破率は77.4%にとどまり、通常型とおとり機の約91%との差を示した。ロシア国防省は同夜にウクライナ無人機1,017機を撃墜したと主張し、ウクライナ参謀本部はトリヤッチの化学工場や燃料輸送車への攻撃を発表した。",
+      "lead_en": "Ukraine's Air Force said on the morning of 29 November that 93 of the 140 Shahed-type drones recorded overnight were jet-powered and that 101, including 55 jet-powered, had been shot down or suppressed. The General Staff's weekly statistics for 22–28 November put the share neutralised at about 83% of more than 1,900 drones, but only 77.4% for the 1,126 jet-powered drones, against roughly 91% for conventional types and decoys. Russia's defence ministry claimed 1,017 Ukrainian drones downed the same night, while Ukraine's General Staff announced strikes on a chemical plant in Tolyatti and on fuel tankers.",
+      "sections": [
+        {
+          "heading_ja": "ジェット推進が3分の2を占めた夜",
+          "heading_en": "A night in which two thirds were jet-powered",
+          "paragraphs_ja": [
+            "空軍の午前7時30分時点の速報によれば、11月28日18時以降の攻撃はShahed系140機にGerberaと「Parody」型のおとり機が加わり、ジェット推進が93機と3分の2を占めた。撃墜・制圧は101機で、うちジェット推進は55機であり、27か所で着弾、13か所で落下物の被害が記録された。発表時点で複数機が領空内に残っていた。",
+            "地上の被害は、ザポリージャで女性1人が死亡し14歳の娘が救出され、オデーサでは集合住宅への着弾で女性1人が死亡し5人が負傷した。ドニプロペトロウシク州シネリニコベでは17歳の少年2人が負傷した。ウクライナ当局の集計では死者は少なくとも3人、負傷者は十数人である。"
+          ],
+          "paragraphs_en": [
+            "According to the Air Force's preliminary report as of 7:30 a.m., the attack from 6 p.m. on 28 November comprised 140 Shahed-type drones plus Gerbera and 'Parody' decoys, with 93 jet-powered, two thirds of the total. It reported 101 shot down or suppressed, 55 of them jet-powered, with impacts recorded at 27 locations and debris at 13. Several drones were still in Ukrainian airspace when the figures were issued.",
+            "On the ground, one woman was killed in Zaporizhzhia and her 14-year-old daughter rescued from rubble; in Odesa a strike on a residential block killed one woman and injured five; two 17-year-olds were injured in Synelnykove, Dnipropetrovsk Oblast. Ukrainian authorities counted at least three dead and more than a dozen injured."
+          ]
+        },
+        {
+          "heading_ja": "週間統計が示す迎撃率の二層化",
+          "heading_en": "Weekly figures show a two-tier interception rate",
+          "paragraphs_ja": [
+            "参謀本部の集計では、11月22〜28日にロシアはShahed系・Gerbera・Parodyを合わせ1,900機超、1日平均約273機を投入し、ウクライナ側は撃墜と電子戦による制圧を合わせて約1,600機、約83%を無力化した。内訳では、ジェット推進型が1,126機と全体の約6割を占め、撃破は871機（77.4%）だった。通常型とおとり機の無力化率は約91%で、ジェット推進型との間に14ポイント前後の差がある。",
+            "したがって全体の迎撃率は、ジェット推進型の比率が高まるほど押し下げられる構造にある。11月28〜29日夜の93機という数字はこの比率が3分の2に達した例であり、ゼレンスキー大統領が繰り返し課題として挙げるジェット推進型向け迎撃機の量産が、週間統計の上でも遅れを示している。ドイツのQuantum Systemsが11月26日にGeran-4・5を念頭に高速迎撃機の実証として速度記録を発表したことも、この需要を背景にしている。"
+          ],
+          "paragraphs_en": [
+            "By the General Staff's count, Russia launched more than 1,900 Shahed-type, Gerbera and Parody drones between 22 and 28 November, about 273 a day, and Ukraine neutralised nearly 1,600, or about 83%, by shooting them down or suppressing them with electronic warfare. Jet-powered drones accounted for 1,126, roughly 60% of the total, of which 871 (77.4%) were destroyed. Conventional types and decoys were neutralised at about 91%, a gap of around 14 points.",
+            "The overall rate is therefore pulled down as the jet-powered share rises; the 93 on the night of 28–29 November is a case in which that share reached two thirds. The weekly figures put numbers on the lag in mass production of interceptors for jet-powered drones that President Zelensky has repeatedly identified, and Germany's Quantum Systems framed its 26 November speed record as a demonstrator for high-speed interceptors against the Geran-4 and -5 with that demand in mind."
+          ]
+        },
+        {
+          "heading_ja": "双方の当事者発表と検証の距離",
+          "heading_en": "The distance between each side's claims and verification",
+          "paragraphs_ja": [
+            "ロシア国防省は11月28〜29日夜にウクライナ無人機1,017機を19地域と占領下クリミアで撃墜したと発表した。前夜の1,246機に続く千機規模の主張であり、発射数や着弾は公表されていない。ウクライナ参謀本部は11月29日、サマラ州トリヤッチのロケット燃料向け化学原料を製造するボルガ自動車工場、ブリャンスク州の軍用燃料輸送車3台、マキイウカとカテリニウカの物資集積所、クルスク州スナホストの兵站拠点への攻撃を発表し、被害は評価中とした。ロシア側はこれらの攻撃を確認しておらず、ブリャンスク州知事は無人機417機の損失と旅客列車への攻撃を伝えた。いずれも当事者の発表であり、信頼度はB3とする。"
+          ],
+          "paragraphs_en": [
+            "Russia's defence ministry said it had downed 1,017 Ukrainian drones over 19 regions and occupied Crimea on the night of 28–29 November, a second thousand-drone claim after the 1,246 of the previous night, again without launch or impact figures. Ukraine's General Staff announced on 29 November strikes on the Volzhsky automotive plant in Tolyatti, Samara Oblast, which it said produces chemical feedstock for rocket fuel, on three military fuel tankers in Bryansk Oblast, on depots near Makiivka and Katerynivka, and on a logistics hub at Snahost in Kursk Oblast, with damage still being assessed. The Russian side has not confirmed these strikes; Bryansk's governor reported 417 drones lost and an attack on a passenger train. All are party claims, rated B3."
+          ]
+        }
+      ],
+      "watch_next_ja": "11月29〜30日夜の攻撃規模とジェット推進機の比率。参謀本部の次回週間統計（11月29日〜12月5日）でのジェット推進型撃破率の推移。トリヤッチの工場被害に関する衛星画像の公開。",
+      "watch_next_en": "The scale of the 29–30 November attack and its jet-powered share; the jet-type kill rate in the General Staff's next weekly figures (29 November–5 December); satellite imagery of the Tolyatti plant.",
+      "japan_relevance": false,
+      "date": "2026-11-29",
+      "stage": "",
+      "publisher": "ウクライナ空軍・参謀本部、ロシア国防省",
+      "publisher_en": "Ukrainian Air Force and General Staff; Russian Ministry of Defence",
+      "sources": [
+        {"title": "UAV attack on November 29, 2026: Air defense shot down 101 out of 140 Russian drones", "url": "https://censor.net/en/news/4036107/101-out-of-140-enemy-drones-shot-down-air-force", "publisher": "Censor.NET（空軍司令部発表を引用）", "date": "2026-11-29", "kind": "media", "accessed": true},
+        {"title": "Ukrainian air defense forces shot down 83% of Russian drones in one week", "url": "https://ua.news/en/war-vs-rf/ukrayinska-ppo-zneshkodila-83-rosiiskikh-droniv-za-tizhden", "publisher": "UA.NEWS（参謀本部統計を引用）", "date": "2026-11-29", "kind": "media", "accessed": true},
+        {"title": "Russia launches 140 attack drones on Ukraine: at least three killed, over a dozen injured", "url": "https://en.h.ua/2026/11/29/russia-140-attack-drones-ukraine-night-attack-casualties", "publisher": "h.ua", "date": "2026-11-29", "kind": "media", "accessed": true},
+        {"title": "Ukraine strikes Russian logistics, fuel depots and oil sites", "url": "https://en.h.ua/2026/11/29/ukraine-strikes-russian-logistics-fuel-depots-oil-infrastructure", "publisher": "h.ua（参謀本部発表を引用）", "date": "2026-11-29", "kind": "media", "accessed": true}
+      ],
+      "themes": ["autonomy-laws", "isr-targeting"],
+      "actors": ["RU", "UA"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["engage", "assess"],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": "cl-20261129-03"
+    },
+    {
+      "id": "cl-20261130-05",
+      "rank": 5,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "米陸軍、9基地の土地を発電所併設データセンター向けに25年リースで公募　提案期限は2027年1月18日",
+      "title_en": "US Army offers land at nine installations for 25-year leases for data centres paired with power plants; proposals due 18 January 2027",
+      "lead_ja": "米陸軍は11月20日付の通知で、フォート・ブラッグやフォート・フッドなど9つの施設の土地を、発電設備を併設する商用データセンター向けに初期25年のリースで公募した（Military.comが11月24日に報道）。陸軍は「発電設備と商用データセンターを統合した事業」を優先し、データセンター単独の提案は「検討しない」と明記した。提案期限は2027年1月18日で、3月にフォート・ブリスとダグウェイで条件付き選定した2件に続く拡大となる。",
+      "lead_en": "In a notice dated 20 November, the US Army put land at nine installations, including Fort Bragg and Fort Hood, out to bid for initial 25-year leases for commercial data centres paired with power generation, as reported by Military.com on 24 November. The Army stated a preference for 'integrated power generation facility and commercial data center projects' and said data-centre-only proposals 'will not be considered'. Proposals are due on 18 January 2027, extending the two conditional selections made in March at Fort Bliss and Dugway Proving Ground.",
+      "sections": [
+        {
+          "heading_ja": "基地の電力強靭性を条件にした公募",
+          "heading_en": "A solicitation conditioned on installation power resilience",
+          "paragraphs_ja": [
+            "対象はルイス・マコード統合基地、フォート・ブラッグ、フォート・フッド、フォート・マッコイ、フォート・ラッカー、ブルーグラス陸軍補給廠、パインブラフ兵器廠、トゥーイリ陸軍補給廠、シエラ陸軍補給廠の9施設である。事業者は送電網の停電から「1時間以内に、最低14日間連続で」基地に電力を供給できることを求められ、水の使用は「正味中立以上」とされた。根拠法は10 U.S.C. 2667（強化利用リース）で、2026年2月に始まった「戦略的資本イニシアチブ」の一環である。",
+            "陸軍は3月にカーライルをフォート・ブリス（約1,384エーカー）、CyrusOneをダグウェイ試験場（約1,201エーカー）の条件付き事業者に選定していたが、いずれのリースも最終合意に至っていない。今回の通知は、電力自給を条件にデータセンターを基地の強靭性に組み込む枠組みを9か所へ広げるものであり、発電容量（MW）や国防省側が計算資源を利用できるかどうかは公表されていない。"
+          ],
+          "paragraphs_en": [
+            "The nine sites are Joint Base Lewis-McChord (WA), Fort Bragg (NC), Fort Hood (TX), Fort McCoy (WI), Fort Rucker (AL), Blue Grass Army Depot (KY), Pine Bluff Arsenal (AR), Tooele Army Depot (UT) and Sierra Army Depot (CA). Developers must be able to supply the installation 'within one (1) hour of a grid outage and for a minimum of fourteen (14) continuous days', and water use must be 'net-neutral or better'. The authority is 10 U.S.C. 2667 (enhanced use leases), under the Strategic Capital Initiative launched in February 2026.",
+            "In March the Army conditionally selected Carlyle for about 1,384 acres at Fort Bliss and CyrusOne for about 1,201 acres at Dugway Proving Ground; neither lease has been finalised. The new notice extends to nine sites a framework that ties data centres to installation resilience through self-supplied power. Generating capacity in megawatts, and whether the Defense Department would gain access to the compute, were not disclosed."
+          ]
+        },
+        {
+          "heading_ja": "公有地利用をめぐる反対と議会の動き",
+          "heading_en": "Opposition over public land, and moves in Congress",
+          "paragraphs_ja": [
+            "退役陸軍中将のジェフリー・ブキャナン氏が率いる「Veterans for Public Lands」（Vet Voice Foundationの事業）は、連邦公有地での新規データセンター開発を規則が整うまで「直ちに停止する」よう内務長官に求め、11月18日には115団体がバーガム内務長官とロリンズ農務長官に書簡を送った。ブキャナン氏は「この土地はあなたと私のものだが、データセンターを建てるかどうかについて発言権を得ていない」と述べた。ただし内務省の停止は陸軍施設には及ばない。",
+            "議会では、ガレゴ上院議員が11月16日に軍事施設での民間データセンター新設を例外付きで禁じるNDAA修正案を提出したが、採決には至っていない。陸軍、内務省、ブキャナン氏はMilitary.comの取材に応じなかった。一連の動きは2025年7月の大統領令「データセンター基盤の連邦許認可の加速」に端を発しており、軍用地を計算資源の立地として使う政策と、公有地の利用手続きを求める側との対立が、提案期限までに整理されるかが焦点となる。"
+          ],
+          "paragraphs_en": [
+            "Veterans for Public Lands, a programme of the Vet Voice Foundation chaired by retired Lt. Gen. Jeffrey Buchanan, has asked the Interior Secretary 'to immediately pause new data center development on federal public lands' until rules are in place, and on 18 November 115 organisations wrote to Interior Secretary Burgum and Agriculture Secretary Rollins. Buchanan said: 'You and I own that land, but we're not getting a voice in whether or not this land gets used to build a data center.' An Interior pause would, however, not reach Army installations.",
+            "In Congress, Sen. Gallego filed an NDAA amendment on 16 November to bar new private data centres on military installations, with exceptions; it has not been voted on. The Army, Interior and Buchanan did not respond to Military.com's requests for comment. The sequence traces to the July 2025 executive order on accelerating federal permitting of data-centre infrastructure, and whether the tension between using military land for compute and demands for public-land procedure is resolved before the proposal deadline is the question to watch."
+          ]
+        }
+      ],
+      "watch_next_ja": "2027年1月18日の提案期限と、その後の条件付き選定の時期。フォート・ブリス（カーライル）とダグウェイ（CyrusOne）のリース最終合意。FY2027 NDAA協議文書にガレゴ修正案の趣旨が残るか。",
+      "watch_next_en": "The 18 January 2027 proposal deadline and the timing of subsequent conditional selections; finalisation of the Fort Bliss (Carlyle) and Dugway (CyrusOne) leases; whether the FY2027 NDAA conference text retains the substance of the Gallego amendment.",
+      "japan_relevance": false,
+      "date": "2026-11-20",
+      "stage": "solicitation",
+      "publisher": "米陸軍",
+      "publisher_en": "US Army",
+      "sources": [
+        {"title": "Request for proposals: power generation and data center enhanced use leases at nine Army installations (SAM.gov notice)", "url": "https://sam.gov/workspace/contract/opp/73fce2ff9cb44b34808f768470b25537/view", "publisher": "米陸軍（SAM.gov）", "date": "2026-11-20", "kind": "primary", "accessed": false},
+        {"title": "Army Opens Fort Bragg, Fort Hood and 7 Other Bases to Data Centers While Veterans Push for a Pause", "url": "https://www.military.com/army-offers-land-at-9-bases-for-data-centers-as-veterans-public-land-pause", "publisher": "Military.com", "date": "2026-11-24", "kind": "media", "accessed": true},
+        {"title": "Army offers up land at nine bases for data center construction", "url": "https://www.washingtonexaminer.com/policy/defense/4813783/army-land-nine-bases-data-center-construction/", "publisher": "Washington Examiner", "date": "2026-11-24", "kind": "media", "accessed": true}
+      ],
+      "themes": ["compute-export", "industry-procurement"],
+      "actors": ["US"],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": ["sustain"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261130-06",
+      "rank": 6,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "政府、2027年度からの5年間の防衛費を「60兆円弱」で調整と共同通信　米側は規模に難色、12月初旬にも財源確保を指示",
+      "title_en": "Kyodo: government settling on 'just under 60 trillion yen' for defence over FY2027–31; US side reportedly unhappy with the scale",
+      "brief_text_ja": "共同通信は11月28日、政府が安全保障関連3文書の改定に向け、2027年度からの5年間の防衛費を60兆円弱とする方向で調整に入り、高市首相の最終判断の後、12月初旬にも防衛・財務両省に財源確保を指示する見通しだと報じた。米側はこの規模に難色を示しているという。11月中旬の報道では防衛省が70〜80兆円、財務省が50兆円台を主張し、AIと無人機を柱とする「新しい戦い方」への対応が最優先の分野とされていた。",
+      "brief_text_en": "Kyodo reported on 28 November that the government has begun settling on just under 60 trillion yen for defence spending over the five years from FY2027, to be set out in the revised three security documents, and that after Prime Minister Takaichi's final decision the defence and finance ministries are expected to be instructed as early as the first week of December to secure funding. The US side is said to object to the scale. Mid-November reporting had the Defense Ministry seeking 70–80 trillion yen and the Finance Ministry arguing for the 50-trillion range, with 'new ways of warfare' built on AI and drones as the top priority.",
+      "japan_relevance": true,
+      "date": "2026-11-28",
+      "stage": "",
+      "publisher": "共同通信",
+      "publisher_en": "Kyodo News",
+      "sources": [
+        {"title": "防衛費５年「６０兆円弱」で調整 安保３文書、米側は難色", "url": "https://ryukyushimpo.jp/kyodo/entry-5619266.html", "publisher": "共同通信（琉球新報配信）", "date": "2026-11-28", "kind": "media", "accessed": true},
+        {"title": "防衛費、５年で６０兆円規模　新たな整備計画、年末改定へ", "url": "https://www.nippon.com/ja/articles/-/57419", "publisher": "時事通信（nippon.com配信）", "date": "2026-11-14", "kind": "media", "accessed": true}
+      ],
+      "themes": ["industry-procurement", "c2-decision"],
+      "actors": ["JP", "US"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261115-02"
+    },
+    {
+      "id": "cl-20261130-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "Saab、米Mythos AIの買収を完了　「3万マイルの自律航行」実績を掲げる15人の航法ソフト企業",
+      "title_en": "Saab completes acquisition of Mythos AI, a 15-person US maritime autonomy developer claiming 30,000 autonomous miles",
+      "brief_text_ja": "Saabは11月24日、米国の海上自律航法ソフト企業Mythos AIの買収完了を発表した。同社は操船支援、自律航行、海底自動測量のソフトを既存船と新造船に組み込むもので、ダグラスCEOは「混雑した水路で3万マイルの自律航行と約4万回の回避操作」を記録したと述べた。従業員は15人で買収額は非公表、2025年にサンディエゴ湾でSaabの艇「Enforcer」を使った実証を行っている。",
+      "brief_text_en": "Saab announced on 24 November that it had completed the acquisition of Mythos AI, a US developer of maritime autonomy software for pilot assistance, autonomous navigation and automated seafloor surveys that can be fitted to vessels in service or built into new ones. CEO Geoff Douglass said the software has logged '30,000 autonomous miles in busy waterways' and nearly 40,000 avoidance manoeuvres. The 15-person firm demonstrated with Saab's Enforcer craft in San Diego Bay in 2025; the price was not disclosed.",
+      "japan_relevance": false,
+      "date": "2026-11-24",
+      "stage": "",
+      "publisher": "Saab",
+      "publisher_en": "Saab",
+      "sources": [
+        {"title": "Saab completes acquisition of Mythos AI in the U.S.", "url": "https://news.cision.com/saab/r/saab-completes-acquisition-of-mythos-ai-in-the-u-s-,c4428749", "publisher": "Saab（Cision）", "date": "2026-11-24", "kind": "primary", "accessed": true}
+      ],
+      "themes": ["industry-procurement", "autonomy-laws"],
+      "actors": ["US"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["sustain"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261130-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "独Quantum Systems、電動無人機で727km/hの速度記録　Geran-4・5向け高速迎撃機の技術実証と説明",
+      "title_en": "Quantum Systems claims a 727 km/h electric-drone speed record with 'Apex', framed as a high-speed interceptor demonstrator against the Geran-4 and -5",
+      "brief_text_ja": "ドイツのQuantum Systemsは11月26日、実験部門N3XTが開発した対無人機技術実証機「Apex Recordhunter」がドイツ国内の軍基地で100m区間の往復平均727km/hを記録し、電池駆動の飛行体として最速になったと発表した。10月の演習「Forward Edge 26」では片道777km/h、最高795km/hに達していたという。ザイベルCEOはロシアのジェット推進型Geran-4・5への対抗を必要性として挙げ、推進・電源管理の知見を対無人機システム「Skyron」と将来の高速迎撃機に反映すると述べた。",
+      "brief_text_en": "Germany's Quantum Systems said on 26 November that 'Apex Recordhunter', a counter-UAS technology demonstrator built by its N3XT experimental unit, recorded an official two-way 100 m average of 727 km/h at a German military base, which it claims as the fastest battery-electric flying object; at the Forward Edge 26 exercise in October it reportedly reached 777 km/h one way and a 795 km/h peak. CEO Florian Seibel cited Russia's jet-powered Geran-4 and -5 as the need, and said lessons in propulsion and energy management would feed the Skyron counter-UAS system and future high-speed interceptors.",
+      "japan_relevance": false,
+      "date": "2026-11-26",
+      "stage": "",
+      "publisher": "Quantum Systems",
+      "publisher_en": "Quantum Systems",
+      "sources": [
+        {"title": "Quantum Systems breaks world speed record", "url": "https://euro-sd.com/2026/11/news/air/54866/quantum-systems-apex", "publisher": "European Security & Defence", "date": "2026-11-26", "kind": "media", "accessed": true}
+      ],
+      "themes": ["autonomy-laws", "industry-procurement"],
+      "actors": ["EU"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["engage"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261130-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "中国国防部、珠海航空ショーで空軍が「無人作戦」展示区画を設けると説明　台湾の自爆無人艇1,320隻計画は「蚍蜉撼樹」",
+      "title_en": "China's MND says the PLA Air Force will show an 'unmanned combat' block at Zhuhai; calls Taiwan's 1,320 one-way attack boat plan futile",
+      "brief_text_ja": "中国国防部の陳曦報道官は11月26日の定例記者会見で、12月の珠海航空ショーで空軍が制空・戦略投送・警戒探知と並ぶ4つの主題区画の一つとして「無人作戦」を展示すると説明した。台湾が2031年末までに自爆無人艇1,320隻を調達する計画については「数件の装備で武力による統一拒否を企てるのは蚍蜉撼樹（身の程知らず）だ」と述べた。会見ではAIや輸出管理に関する質疑はなかった。",
+      "brief_text_en": "At the 26 November regular press conference, MND spokesman Senior Colonel Chen Xi said the PLA Air Force would present 'unmanned combat' as one of four themed blocks at the Zhuhai airshow in December, alongside air superiority, strategic lift and early warning. Asked about Taiwan's plan to procure 1,320 one-way attack boats by the end of 2031, he said that trying to 'resist unification by force' with a few pieces of equipment was like an ant trying to shake a tree. There were no questions on AI or export controls.",
+      "japan_relevance": false,
+      "date": "2026-11-26",
+      "stage": "",
+      "publisher": "中国国防部",
+      "publisher_en": "Ministry of National Defense of the PRC",
+      "sources": [
+        {"title": "2026年11月国防部例行记者会文字实录", "url": "https://mil.gmw.cn/2026-11/27/content_39125405.htm", "publisher": "中国国防部（光明網転載）", "date": "2026-11-26", "kind": "primary", "accessed": true}
+      ],
+      "themes": ["autonomy-laws", "governance-norms"],
+      "actors": ["CN", "TW"],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261105-10"
+    },
+    {
+      "id": "cl-20261130-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ローマ検察、クウェートで死亡したイタリア人技術者2人について殺人容疑で捜査を開始",
+      "title_en": "Rome prosecutors open a murder investigation into the deaths of two Italian technicians in Kuwait",
+      "brief_text_ja": "ローマ検察庁は11月27日、クウェートの軍事施設への無人機攻撃で死亡したRheinmetall Italiaの技術者2人（65歳と36歳）について、殺人と「その他の犯罪の可能性」を対象とする捜査を開始した（LaPresse、ロ・ヴォイ検事長が統括）。2人はクウェート軍のSkyguard防空システムの探知アンテナを整備中に破片を受けた。タヤーニ外相は無人機がイラン製だとしつつ発射地点と操作者の特定には至らないとし、イランは合同調査を提案している。",
+      "brief_text_en": "The Rome Public Prosecutor's Office, coordinated by Chief Prosecutor Francesco Lo Voi, opened on 27 November an investigation for suspected murder 'and other possible criminal offences' into the deaths of two Rheinmetall Italia technicians, aged 65 and 36, killed in a drone attack on a Kuwaiti military facility (LaPresse). They were maintaining detection antennas of the Kuwaiti armed forces' Skyguard air-defence systems when hit by shrapnel. Foreign Minister Tajani has said the drone was Iranian-made while noting that this does not establish its launch point or operator; Iran has proposed a joint investigation.",
+      "japan_relevance": false,
+      "date": "2026-11-27",
+      "stage": "",
+      "publisher": "ローマ検察庁",
+      "publisher_en": "Rome Public Prosecutor's Office",
+      "sources": [
+        {"title": "Rome opens murder probe into deaths of two Italians killed in Kuwait drone attack", "url": "https://www.arabtimesonline.com/news/rome-opens-murder-probe-into-deaths-of-two-italians-killed-in-kuwait-drone-attack/", "publisher": "Arab Times（LaPresse引用）", "date": "2026-11-28", "kind": "media", "accessed": true}
+      ],
+      "themes": ["autonomy-laws", "governance-norms"],
+      "actors": ["EU"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261129-08"
+    },
+    {
+      "id": "cl-20261130-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "李飛飛氏、AIの軍事利用は「現実的に避けられない」と発言　2018年の「原則に反する」から立場を変える",
+      "title_en": "Fei-Fei Li says military use of AI is 'hardly' avoidable, a shift from her 2018 'against my principles'",
+      "brief_text_ja": "Fortuneは11月29日、12月1日公開予定のウォルター・アイザックソン氏のポッドキャストの先行クリップとして、AMDの最高科学者となった李飛飛氏が「我々が作る道具が防衛や軍事の実践に入らないと想像するのは現実的でも実際的でもない」と述べ、戦争は「AIを使うことになる」と語ったと報じた。同氏は2018年にGoogle在籍時、AIの兵器化は「原則に深く反する」としてProject Mavenに距離を置いていた。今回は「平和が北極星だ」としつつ、シリコンバレーの軍事協力論争では立場を明言しなかった。",
+      "brief_text_en": "Fortune reported on 29 November, from a pre-release clip of Walter Isaacson's podcast due on 1 December, that Fei-Fei Li, now AMD's chief scientist, said that 'to imagine any tools we build will not enter the practice of defense and military is hardly pragmatic and realistic' and that war 'will be using AI'. In 2018, while at Google, she had called weaponising AI 'deeply against my principles' during the Project Maven dispute. She described peace as 'a North Star' while declining to take a side in Silicon Valley's debate over military work.",
+      "japan_relevance": false,
+      "date": "2026-11-29",
+      "stage": "",
+      "publisher": "Fortune",
+      "publisher_en": "Fortune",
+      "sources": [
+        {"title": "'Godmother of AI' Fei-Fei Li once said weaponizing AI went against her principles. Now she says war will use it", "url": "https://fortune.com/2026/11/29/fei-fei-li-godmother-ai-war-inevitable-defend-peace-military/", "publisher": "Fortune", "date": "2026-11-29", "kind": "media", "accessed": true}
+      ],
+      "themes": ["frontier-safety", "governance-norms"],
+      "actors": ["US"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261130-12",
+      "rank": 12,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "トランプ大統領、SEC委員長が「超知能」の用語を「まもなく義務化する」と表明　SECからの発表はなし",
+      "title_en": "Trump says the SEC chair will 'soon' make the term 'super intelligence' mandatory; the SEC has announced nothing",
+      "brief_text_ja": "トランプ大統領は11月28日、Foxのシャノン・ブリーム氏が「人工知能（AI）」と呼ぶ番組を組んでいると批判し、「超知能であってAIではない」として、アトキンズSEC委員長が「まもなくその用語を義務化する」と述べた（Washington Examiner）。9月の大統領令は連邦機関に「超知能」の用語使用を求めていたが、上場企業の開示に及ぶ規則はSECから示されておらず、同委員会の反応も報じられていない。",
+      "brief_text_en": "On 28 November President Trump criticised Fox's Shannon Bream for a programme on what she 'calls Artificial Intelligence (AI)', said 'it's Super Intelligence, not Artificial Intelligence', and added that SEC chairman Paul Atkins 'will soon be making that term mandatory' (Washington Examiner). The September executive order directed federal agencies to use 'super intelligence'; no SEC rule extending the term to listed-company disclosures has been issued and no SEC response has been reported.",
+      "japan_relevance": false,
+      "date": "2026-11-28",
+      "stage": "",
+      "publisher": "米大統領（発言）",
+      "publisher_en": "US President (remarks)",
+      "sources": [
+        {"title": "Trump: SEC chairman will soon make 'Super Intelligence' vocabulary mandatory", "url": "https://www.washingtonexaminer.com/policy/technology/4816982/trump-sec-chairman-super-intelligence-vocabulary-mandatory/", "publisher": "Washington Examiner", "date": "2026-11-28", "kind": "media", "accessed": true}
+      ],
+      "themes": ["governance-norms", "frontier-safety"],
+      "actors": ["US"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {"date": "2026-12-01", "text_ja": "米下院3委員会によるNvidiaフアン氏の非公開・記録付き聴取（12月2日はティーター法務責任者）。FY2027 NDAA協議文書の公表見通し。NATO外相会合（週内、日程は公式発表待ち）", "text_en": "Transcribed closed-door interview of Nvidia's Jensen Huang by three House committees (general counsel Teeter on 2 December); expected release of the FY2027 NDAA conference text; NATO foreign ministers' meeting (this week, date pending)"},
+    {"date": "2026-12-02", "text_ja": "台湾中央選挙委員会による県市長・議員の当選人名簿の確定。雲林・花蓮の再集計申立ての行方", "text_en": "Taiwan CEC certification of mayoral, magistrate and council winners; recount petitions in Yunlin and Hualien"},
+    {"date": "2026-12-03", "text_ja": "米上院銀行委員会、輸出管理の監督に関する公開公聴会（フアン氏が証言）", "text_en": "Senate Banking Committee open hearing on export-control oversight (Jensen Huang to testify)"},
+    {"date": "2026-12-05", "text_ja": "国連総会本会議でのLAWS決議（L.37）の採択（12月上旬の見通し）。日本：「総合的な国力から安全保障を考える有識者会議」の提言を首相に提出（12月前半）。防衛費5年総額の首相判断と防衛・財務両省への財源確保指示（12月初旬の見通し）", "text_en": "UNGA plenary adoption of the LAWS resolution (L.37), expected early December; Japan: the expert panel on security and comprehensive national power submits its recommendations (first half of December); the prime minister's decision on the five-year defence total and instruction to MOD and MOF on funding (early December)"},
+    {"date": "2026-12-07", "text_ja": "米FAAのPart 108（視程外飛行）最終規則の法定期限。中国国際航空航天博覧会（珠海、12月7〜13日、空軍が「無人作戦」区画を展示）", "text_en": "Statutory deadline for the FAA Part 108 (BVLOS) final rule; China International Aviation & Aerospace Exhibition (Zhuhai, 7–13 December, with a PLAAF 'unmanned combat' block)"},
+    {"date": "2026-12-11", "text_ja": "米継続予算決議の期限。ゴールデンドームと自律戦争グループの予算を含む調整法案の行方", "text_en": "Expiry of the US continuing resolution; fate of the reconciliation bill covering Golden Dome and the autonomous warfare group"},
+    {"date": "2026-12-15", "text_ja": "日本：安保3文書改定の閣議決定（12月中旬の目標）と5年総額の決着。米G20首脳会合（ドラル）。12月中に米国防総省のレーザー兵器比較試験（ダグウェイ試験場、日程未公表）", "text_en": "Japan: cabinet decision on the revised three security documents (mid-December target) and the five-year total; G20 summit (Doral); DoD laser-weapon comparative test at Dugway in December (date unannounced)"},
+    {"date": "2026-12-23", "text_ja": "Megaspeed系7社のエンティティリスト追加に伴う経過措置（11月23日時点で輸送中の貨物）の期限", "text_en": "End of the savings clause for goods in transit as of 23 November under the Megaspeed-related Entity List additions"},
+    {"date": "2026-12-31", "text_ja": "グテーレス国連事務総長の任期満了。EU「欧州無人機防衛イニシアチブ」の初期能力の目標時期", "text_en": "End of UN Secretary-General Guterres's term; target date for initial capability of the EU's European Drone Defence Initiative"},
+    {"date": "2027-01-10", "text_ja": "米中貿易休戦の期限", "text_en": "Expiry of the US–China trade truce"},
+    {"date": "2027-01-18", "text_ja": "米陸軍の9基地データセンター・発電設備リース公募の提案期限。米BIS遠隔アクセス暫定最終規則の意見募集締切", "text_en": "Proposal deadline for the US Army's nine-installation data-centre and power-generation lease solicitation; comment deadline for the BIS interim final rule on remote access"},
+    {"date": "2027-01-31", "text_ja": "ホワイトハウス超知能タスクフォースの政策文書（1月末までの見通し）", "text_en": "White House superintelligence task force policy document (expected by end-January)"},
+    {"date": "2027-02-17", "text_ja": "11月19日発効の米商務省規則に基づく、中国企業に計算資源を貸し出すデータセンターの90日許可取得期限（目安）", "text_en": "Approximate 90-day licensing deadline for data centres providing compute to Chinese firms under the Commerce rule effective 19 November"}
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（日曜討論番組のハセット・マコール・ハイムズ発言を採用。国防省・議会の新規公表は週末のため確認できず。陸軍の9基地公募は11月20日付で未掲載だったため公表日で記録し主要動向の最後に置いた）、中国（11月26日の国防部記者会見を短信で採用。解放軍報の新規記事は確認できず）、日本（28日土曜の共同通信「60兆円弱」報道を短信で採用。防衛省・装備庁・NSS・内閣府・経産省・外務省の28〜29日の新規公表は確認できず。防衛省の更新一覧・報道資料ページは取得できなかった）、韓国（該当なし）、台湾（陸軍の無人機評価を採用）、欧州・NATO（Quantum Systemsの速度記録を短信で採用。NATO外相会合は未開催）、英国（新規動向なし。TBIJのDigital Targeting Web報道は11月13日付で原文を特定できず）、ロシア・ウクライナ（夜間攻撃と週間統計を採用）、イスラエル・中東（CyberDome演習を採用。ローマ検察の捜査開始を短信で採用）、インド（英印防衛産業会合は原典未確認のため不採用）、豪州（該当なし）、ASEAN（該当なし）。分野別：国際規範・国連は新規動向なし、研究論文・シンクタンクは該当なし、フロンティアAI企業はFortuneの李飛飛インタビューのみ。",
+      "japan": "防衛省報道資料・大臣会見、防衛装備庁、国家安全保障局、内閣府、経済産業省、外務省の28〜29日付の公表を検索したが、AI・無人システム関連の新規発表は見当たらなかった。防衛省サイトの一覧ページは取得できず、検索結果で判断した。共同通信28日「防衛費5年『60兆円弱』で調整 安保3文書、米側は難色」はリード文のみ確認できた（琉球新報配信、以降は有料）。同日の「首相、安保3文書『果敢に決断』 外交専門誌に寄稿」は本文を取得できず不採用。"
+    },
+    "dropped": [
+      {"title": "共同通信: 首相、安保3文書「果敢に決断」 外交専門誌に寄稿（11月28日）", "url": "https://kumanichi.com/articles/2062897", "reason": "本文を取得できず、寄稿先と内容を確認できなかった。"},
+      {"title": "idrw.org / Organiser: India and UK Defence Industries Explore Joint Development of Autonomous Systems and AI Technologies（11月29日、会合は11月26〜27日）", "url": "https://idrw.org/india-uk-defence-industry-cooperation-autonomous-systems-london/", "reason": "SIDM主導の産業会合で合意事項や政府声明がなく、原典（SIDMのX投稿）を確認できなかった。"},
+      {"title": "Novara Media: The Ministry of Defence Is Designing an AI-Powered Targeting System（11月24日、TBIJの11月13日報道の再構成）", "url": "https://novaramedia.com/2026/11/24/the-ministry-of-defence-is-designing-an-ai-powered-targeting-system/", "reason": "TBIJの原文（「automation by default; human by exception」を記したDigital Targeting Webの資料）を特定・取得できず、二次報道のみでは採用基準を満たさない。原文が得られれば遅れて扱う価値がある。"},
+      {"title": "APA: Pentagon plans to integrate artificial intelligence into armored vehicles and naval drones（11月26日）", "url": "https://en.apa.az/america/pentagon-plans-to-integrate-artificial-intelligence-into-armored-vehicles-and-naval-drones-538619", "reason": "引用元は10月14日公表のGAO-27-107837（責任あるAIの実施状況）で、既報の範囲。"},
+      {"title": "Yahoo/Newsmax: FBI Alert: AI Hacking Tool Can Breach Networks Easily（11月17日）", "url": "https://www.yahoo.com/news/us/articles/fbi-alert-ai-hacking-tool-181935682.html", "reason": "11月13日のFBI FLASH警報（11月16日号で採用済み）の再報。"},
+      {"title": "JPost: Italy faces a reckoning with Iran after deadly drone attack on its nationals in Kuwait - analysis（11月29日）", "url": "https://www.jpost.com/middle-east/article-916474", "reason": "論評記事で新事実を含まない。ローマ検察の捜査開始を短信で扱った。"},
+      {"title": "Washington Post: GOP House member criticizes Trump intervention for Huang's Nvidia reinstatement（11月29日）", "url": "https://www.washingtonpost.com/politics/2026/11/29/gop-house-member-criticizes-trump-intervention-huangs-nvidia-reinstatement/", "reason": "ABCの番組書き起こしで同じ発言を直接確認できたため出典から外した。"},
+      {"title": "Zelensky: Ukraine hit oil, military facilities across 11 Russian regions over past week（Kyiv Independent、11月27日）", "url": "https://kyivindependent.com/ukraine-hit-oil-military-facilities-across-11-russian-regions-over-past-week-zelensky-says/", "reason": "11月27日付で、対象期間の大半は前号までに扱った攻撃の総括。"}
+    ],
+    "notes_for_editor": [
+      "cl-20261130-01：ハセット氏の発言はBloomberg記事（Yahoo Finance配信）経由で、CNNの番組原文は確認していない。マコール氏の発言はABCの速報書き起こし（軽微な誤記の可能性ありと注記）から引用した。ハイムズ氏の発言はCNN記事の見出しに拠り、本文は取得できなかった（accessed: false）。マコール氏が挙げた販売額（2024年120億ドル・2025年70億ドル）は同氏の発言で、出所は示されていない。",
+      "cl-20261130-02：一次資料としたIDFのX投稿は取得できず（accessed: false）、本文はTimes of Israel・JPost・Azernewsの3媒体に拠る。准将の所属はJPostが「統合サイバー防衛旅団」、Times of IsraelとAzernewsが「部門（Division）」と表記しており、後者を採用した。米サイバー軍側の声明は確認できなかった。ARTEX・スイスNCSC・Cloud One・Black Sandsへの言及は過去号の内容に基づく文脈説明である。",
+      "cl-20261130-03：軍聞社の報道を一次資料（kind: primary）として扱った。評価の日程・場所（11月24日から内角営区）は自由時報の事前報道に拠り、軍聞社は確認していない旨を本文に明記した。調達計画の数字（2,032機、330億8,429万元）は自由時報の報道で、国防部文書は確認していない。",
+      "cl-20261130-04：空軍の数字はCensor.NETが引用した空軍司令部のTelegram投稿（t.me/ComAFUA/1286）に拠り、原投稿は開いていない。ロシア国防省の1,017機はh.uaが「19地域と占領下クリミア」、Kyiv Independentの速報欄が「モスクワ州を含む20州」と伝えており、本文はh.uaの表記を採用した。h.uaの攻撃記事には年の表記に不整合（背景欄が2025年）があるため、日付は本文の記述と他紙の報道で確認した。信頼度はB3。",
+      "cl-20261130-05：陸軍の通知はSAM.govの案件（ID 73fce2ff9cb44b34808f768470b25537）で、ページは取得できず（accessed: false）。要件の文言はMilitary.comの引用に拠る。Washington Examinerは有料部分が読めず、リード文のみ確認した。11月20日付の公表で既報の号になかったため、公表日で記録し主要動向の最後に置いた。",
+      "cl-20261130-06：共同通信の記事は琉球新報配信ページでリード文のみ確認できた。米側が難色を示した理由や当事者は本文に含まれる可能性があるが確認できていない。背景の数字（防衛省70〜80兆円、財務省50兆円台）は11月14日の時事通信記事（nippon.com配信）に拠る。",
+      "cl-20261130-09：11月26日の記者会見は11月27日号・28日号で扱っていなかったため、公表日で短信に置いた。引用は光明網が転載した記者会見全文に拠る。",
+      "cl-20261130-10：クウェートとイランにはactorsタグがなく、イタリアはEUとした。",
+      "Fortuneの李飛飛記事は12月1日公開予定のポッドキャストの先行クリップに基づくため、公開後に発言の文脈が補われる可能性がある。",
+      "防衛省サイト（更新一覧・報道資料・大臣会見・装備庁）、CNN、The Hill、Bloomberg原文、Pravda、US News、Washington Timesは取得できなかった。"
+    ]
+  }
+}
