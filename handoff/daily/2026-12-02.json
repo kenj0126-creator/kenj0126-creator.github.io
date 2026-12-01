@@ -1,0 +1,1611 @@
+{
+  "edition_date": "2026-12-02",
+  "generated_at": "2026-12-02T06:55:00+09:00",
+  "window_from": "2026-12-01T06:45:00+09:00",
+  "edition_title_ja": "証言と文書で割れるチップ迂回の実像、揺らぐ安保3文書の年内改定",
+  "edition_title_en": "Chip-Diversion Testimony Versus the Paper Trail, and Japan's Wavering Year-End Security Review",
+  "edition_dek_ja": "非公開聴取の否認と同日の調査報道、与党協議の増額要求、AIが見つけた格子暗号への理論上の攻撃。",
+  "edition_dek_en": "A closed-door denial met by same-day investigations, ruling-party demands for a larger defence budget, and an AI-found theoretical attack on lattice cryptography.",
+  "lead_points_ja": [
+    "12月1日は、Nvidiaのフアン氏が下院の非公開聴取で迂回の認識を否定した同じ日に、New York TimesとReutersが中国側の末端利用者と契約の規模を文書で示した日である。証言と文書の間に残る隔たりは、2日と3日に続く聴取と、FY2027国防授権法に組み込まれる輸出管理条項の争点になる。",
+    "自民党と日本維新の会の実務者協議は、5年間の防衛費を「60兆円弱」とする政府案を「不十分」と結論し、70兆円規模の要求と改定延期論が表面化した。小泉防衛相は判断を首相に委ねる姿勢を示し、12月に予定されていた日米防衛相会談は年明けに延期された。",
+    "Anthropicは社内モデルが見いだした格子暗号への準多項式時間の量子アルゴリズムを論文として公開した。独立の暗号事案審査グループは攻撃の規模を「銀河的」とし、現行のNIST標準に実害はないとしつつ、移行の継続と設計の多様化を勧告した。",
+    "韓国のHanwha Systemsは、閉域網で動く防衛特化の大規模言語モデルを2030年5月までに開発し次世代指揮統制体系へ適用する事業を受注した。ロシアは昼間のキーウ攻撃に巡航ミサイル36発と無人機約100機を投入し、NATO事務総長はウクライナ上空での撃墜に「合意はない」と述べた。",
+    "FBIはAIで加速する侵入に対応する90日間の「Countershift」作戦を開始し、標的化から特権取得まで3時間未満の事例を挙げた。下院監視委員会は12月2日にAI支援型サイバー事案の公聴会を開く。"
+  ],
+  "lead_points_en": [
+    "On 1 December, the same day Nvidia's Jensen Huang denied any knowledge of diversion in a closed-door House interview, the New York Times and Reuters documented Chinese end users and the scale of Megaspeed's contracts. The gap between testimony and paper trail now frames the sessions of 2 and 3 December and the export-control provisions headed into the FY2027 NDAA.",
+    "Working-level talks between the LDP and Nippon Ishin concluded that the government's plan of just under 60 trillion yen for five years of defence spending is insufficient; demands near 70 trillion yen and talk of postponing the revision surfaced. Defence Minister Koizumi deferred to the Prime Minister's judgement, and the Japan–US defence ministers' meeting planned for December slipped to the new year.",
+    "Anthropic published papers on a quasi-polynomial-time quantum algorithm against lattice cryptography found by an internal model. The independent Cryptography Incident Review Group called the attack 'galactic' in scale, with no practical effect on current NIST standards, while recommending that migration continue and designs diversify.",
+    "Korea's Hanwha Systems won a programme to build a defence-specific large language model running on closed networks by May 2030 for the next-generation command-and-control system. Russia used 36 cruise missiles and about 100 drones in a daytime attack on Kyiv, and NATO's Secretary General said there is 'no consensus' on shooting down drones over Ukraine.",
+    "The FBI launched 'Countershift', a 90-day campaign against AI-accelerated intrusions, citing cases that went from targeting to privileged access in under three hours. The House Oversight Committee holds a hearing on AI-enabled cyber incidents on 2 December."
+  ],
+  "items": [
+    {
+      "id": "cl-20261202-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 3,
+      "title_ja": "フアン氏、下院の非公開聴取で迂回は「知る限りない」と陳述　同日にNYTが黄氏一族系企業の約400台のNvidiaサーバーを報道",
+      "title_en": "Huang tells House investigators Megaspeed 'did not divert chips to my knowledge' as the New York Times traces some 400 Nvidia servers to firms tied to Alice Huang's family",
+      "lead_ja": "NvidiaのフアンCEOは12月1日、下院外交委員会と中国共産党特別委員会による非公開の記録付き聴取に臨み、事前に配布した5ページの陳述で、アリス・黄氏を情報機関の協力者と認識していたことはなく、Megaspeedが中国へチップを迂回させた事実も「知る限り」ないと述べた。同じ日にNew York Timesは、中国人民銀行への担保登記からNvidia製サーバー約400台が黄氏一族に連なる企業に渡ったと報じ、ReutersはMegaspeedの内部文書に輸出管理対象のNvidia製品をめぐる総額133億ドルの契約承認が記録されていたと伝えた。トランプ大統領は陳述を「非常に正直」と評し、Politicoは同社が議会のチップ規制パッケージへの反対を取り下げたと報じている。",
+      "lead_en": "Nvidia CEO Jensen Huang appeared on 1 December for a closed-door, transcribed interview before the House Foreign Affairs Committee and the Select Committee on the CCP. In a five-page statement circulated beforehand he said he had not believed Alice Huang was an intelligence asset and that Megaspeed 'did not divert chips to China, to the best of my knowledge'. The same day the New York Times reported, from collateral filings with China's central bank, that nearly 400 Nvidia-equipped servers ended up at firms tied to Alice Huang's family, and Reuters reported that Megaspeed's internal records show $13.3 billion in approved contracts for export-controlled Nvidia hardware. President Trump called the statement 'very truthful', and Politico reported that Nvidia has stopped trying to block the congressional chip-control package.",
+      "sections": [
+        {
+          "heading_ja": "5ページの陳述が否定した三点",
+          "heading_en": "Three denials in a five-page statement",
+          "paragraphs_ja": [
+            "聴取は12月1日午前9時（東部時間）にレイバーン下院議員会館で始まり、出席は両委員会の委員長と筆頭理事（マスト、ミークス、ムーレナー、カンナの4氏）と委員会の法律顧問に限られた。マスト委員長は召喚状の威嚇のもとで行う記録付きの聴取だと説明し、ジェフリーズ民主党院内総務は宣誓の有無を疑問視した。陳述でフアン氏は、黄氏について「中国の情報機関の協力者やスパイだとは考えていなかった」と述べ、米政府から同氏に関する防御的な情報ブリーフィングを受けたことは一度もないとした。",
+            "輸出管理については「Nvidiaは、中国へチップを迂回させている、または迂回させると同社が考えた顧客に制限対象のチップを販売したことはない」とし、Megaspeedの迂回も「知る限りでは」なかったと述べた。一方で「先端技術へのアクセスにはリスクが伴い、国家安全保障が境界を定めなければならない」と記し、すべての販売を認めるべきだとの立場は取らないと譲歩した。陳述は黄氏の夫である康偉氏や、上海のデータセンターにBlackwellがあるとした11月30日のBloomberg報道には触れておらず、聴取後の各委員の発言は本稿の時点で公表されていない。"
+          ],
+          "paragraphs_en": [
+            "The interview began at 9 a.m. Eastern in the Rayburn House Office Building, with attendance limited to the chairs and ranking members of the two committees (Mast, Meeks, Moolenaar and Khanna) and committee counsel. Chairman Mast described it as a transcribed interview under threat of subpoena; Democratic Leader Jeffries questioned whether Huang was under oath. In the statement Huang said of Alice Huang, 'I did not believe she was a Chinese intelligence asset or a spy', and that he had never received a defensive intelligence briefing about her from the US government.",
+            "On export controls he wrote that 'Nvidia has not sold restricted chips to any customer it believed was diverting or would divert chips to China' and that Megaspeed did not divert chips 'to the best of my knowledge'. At the same time he conceded that 'access to advanced technology carries risks, and national security must set the boundaries', and that not every sale should be permitted. The statement did not address Alice Huang's husband Kang Wei or Bloomberg's 30 November report of Blackwell chips at a Shanghai data centre, and no post-interview remarks by the four members had been published at the time of writing."
+          ]
+        },
+        {
+          "heading_ja": "担保登記と内部文書が示す規模",
+          "heading_en": "What the collateral filings and internal records show",
+          "paragraphs_ja": [
+            "New York Timesは12月1日、中国人民銀行に提出された融資担保の登記数百ページを調べ、サーバーの製造番号をSuper MicroとGigabyteの記録と照合した結果、Nvidia製チップを積んだサーバー約400台が黄氏とその一族に連なる企業に渡ったと報じた。大半はH100とH200で、28台は中国向けに認められていないBlackwell搭載機であり、江蘇省の上場企業が約1,500万ドルで購入したとされる。黄氏の姉妹が支配する企業が共同設立したCentury LitongはNvidiaのパートナー資格を持っていたが、同紙の取材後に一覧から外れた。登記はサーバーがいつ中国に入ったかを示しておらず、Nvidiaはコメントしていない。",
+            "Reutersは同日、Megaspeedの内部文書に2024〜25年の契約承認110件、総額133億ドルにのぼる輸出管理対象のNvidia製品をめぐる取引が記録されていたと報じた。最大の相手はAlibabaのシンガポール子会社Apexで、615システム分の返金可能な預託金21.2億ドルと、Blackwell搭載440システムの15.2億ドルの発注が含まれる。文書は最終利用者や中国からの遠隔アクセスを示しておらず、Megaspeedは不正を否定し、Alibabaは迂回を否定した。Nvidiaは供給元の米サーバーメーカーAivresについて「デューデリジェンスを完了しつつあり、販売する計画はない」と述べている。"
+          ],
+          "paragraphs_en": [
+            "The New York Times reported on 1 December that it had reviewed hundreds of pages of loan-collateral filings submitted to China's central bank and matched server serial numbers against Super Micro and Gigabyte records. Nearly 400 Nvidia-equipped servers ended up at companies tied to Alice Huang and her family; most carried H100 or H200 chips, and 28 carried Blackwell processors not authorised for China, bought for about $15 million by a listed company in Jiangsu. Century Litong, co-founded by a business controlled by Alice Huang's sister, held Nvidia partner status until it disappeared from the listing after the newspaper's inquiries. The filings do not show when the servers entered China, and Nvidia did not comment.",
+            "Reuters reported the same day that Megaspeed's internal records contain 110 contract approvals from 2024–2025 totalling $13.3 billion for Nvidia hardware subject to China export controls. The largest counterparty was Apex, Alibaba's Singapore subsidiary, including a refundable deposit of $2.12 billion for 615 computing systems and a $1.52 billion order for 440 Blackwell-powered systems. The records do not show end users or remote access from China; Megaspeed denies wrongdoing and Alibaba denies any diversion. Nvidia said it is 'completing due diligence on Aivres', the California server maker that supplied the systems, 'and does not plan to sell to it'."
+          ]
+        },
+        {
+          "heading_ja": "大統領の擁護と法案への反対取り下げ",
+          "heading_en": "Presidential backing and a retreat from opposing the bills",
+          "paragraphs_ja": [
+            "トランプ大統領は同日、ホワイトハウスで陳述を「非常に正直な声明に聞こえた」と評し、黄氏がスパイだとは「考えていなかったし、少なくとも認識していなかった」と述べた。中国向け販売については「彼はできれば中国に売りたいと思っている。それは一部の人が持つ見解だ」と語り、Blackwellの規制強化論には距離を置いた。Politicoは同社に近い2人の話として、Nvidiaが議会のチップ規制パッケージを国防授権法に組み込む動きへの「阻止をもはや試みていない」と報じ、ロビイストの一人は「Nvidiaはもはや輸出管理反対の巨人ではない」と述べた。",
+            "法案面では、業界団体ASAが12月1日、交渉者が1〜2週間以内の最終文書の公表を目指し、下院側がMATCH法、AI Overwatch法、Chip Security法、Remote Access Security法の4本すべてについて修正文言を回覧していると伝えた。12月2日には法務責任者ティーター氏の聴取、3日には上院銀行委員会の公開公聴会（証人はフアン氏のみ）、10日にはラトニック商務長官の証言が続き、下院情報委員会は機密環境での別の聴取を予定している。したがって、証言と文書の隔たりがどこまで埋まるかは、今週の三つの場で順次明らかになる。"
+          ],
+          "paragraphs_en": [
+            "At the White House the same day, President Trump said the statement 'sounded to me to be a very truthful statement' and that Huang 'didn't think she was a spy, or certainly wasn't aware of that'. On China sales he said Huang 'would like to be able to sell to China. That's a view that some people have', keeping his distance from calls for tighter Blackwell controls. Politico, citing two people close to the company, reported that Nvidia 'is no longer trying to block' the chip-restriction package lawmakers want in the NDAA; one lobbyist said 'Nvidia is no longer the juggernaut of export control opposition'.",
+            "On legislation, the trade association ASA reported on 1 December that negotiators hope to release final text within one to two weeks and that House lawmakers are circulating revised language for all four proposals: the MATCH Act, the AI Overwatch Act, the Chip Security Act and the Remote Access Security Act. General Counsel Tim Teter is interviewed on 2 December, the Senate Banking Committee holds its open hearing on the 3rd with Huang as sole witness, Commerce Secretary Lutnick testifies on the 10th, and House Intelligence plans a separate classified session. How far the gap between testimony and documents closes will therefore become clear across three venues this week."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月2日のティーター法務責任者の聴取と記録の公開時期。12月3日の上院銀行委員会でBlackwellの中国国内所在とMegaspeedの契約が問われるか。FY2027 NDAA協議文書（1〜2週間以内）に4法案がどの形で入るか。",
+      "watch_next_en": "Teter's interview on 2 December and when transcripts are released; whether Senate Banking on 3 December presses on Blackwell chips inside China and the Megaspeed contracts; which of the four bills enter the FY2027 NDAA conference text expected within one to two weeks.",
+      "japan_relevance": false,
+      "date": "2026-12-01",
+      "stage": "",
+      "publisher": "米下院外交委員会・中国共産党特別委員会／Nvidia",
+      "publisher_en": "House Foreign Affairs Committee and Select Committee on the CCP / Nvidia",
+      "sources": [
+        {
+          "title": "Nvidia's Jensen Huang appears for questioning on Capitol Hill",
+          "url": "https://www.pbs.org/newshour/amp/politics/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill",
+          "publisher": "PBS NewsHour (AP)",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Huang defends China chip strategy, denies national security violations",
+          "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Jensen Huang says he didn't know Alice Huang was a spy, denies involvement in chip smuggling",
+          "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-says-he-didnt-know-alice-huang-was-a-spy-denies-involvement-in-chip-smuggling-nvidia-chief-releases-5-page-statement-for-private-session-with-house-select-committee-on-china",
+          "publisher": "Tom's Hardware",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Trump says Huang statement to Congress 'very truthful'",
+          "url": "https://sg.news.yahoo.com/trump-says-huang-statement-congress-174613030.html",
+          "publisher": "AFP (via Yahoo)",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "'No longer the juggernaut': Huang scandal reshapes Nvidia's export control lobbying",
+          "url": "https://www.yahoo.com/news/politics/articles/no-longer-juggernaut-huang-scandal-094500126.html",
+          "publisher": "Politico (via Yahoo)",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Exclusive: Megaspeed records reveal $13.3 billion in contracts for export-controlled Nvidia hardware",
+          "url": "https://ca.finance.yahoo.com/news/exclusive-megaspeed-records-reveal-13-082011813.html",
+          "publisher": "Reuters (via Yahoo)",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Restricted Nvidia chips found at firms in China linked to Alice Huang",
+          "url": "https://gvwire.com/2026/12/01/restricted-nvidia-chips-found-at-firms-in-china-linked-to-alice-huang/",
+          "publisher": "The New York Times (via GV Wire)",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "NDAA negotiators work toward final agreement",
+          "url": "https://www.asaonline.com/2026/12/01/national-defense-authorization-act-ndaa-negotiators-work-toward-final-agreement/",
+          "publisher": "American Supply Association",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Protecting America's AI Advantage: Oversight of U.S. Export Controls",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+          "publisher": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+          "date": "2026-12-03",
+          "kind": "primary",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export",
+        "governance-norms"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261201-02"
+    },
+    {
+      "id": "cl-20261202-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 3,
+      "title_ja": "自民・維新の実務者協議、政府案「60兆円弱」を「不十分」と結論　70兆円要求と改定延期論が浮上、日米防衛相会談は年明けに",
+      "title_en": "LDP–Ishin working-level talks call the government's 'just under 60 trillion yen' plan insufficient; demands for 70 trillion yen and talk of postponing the review surface as the Japan–US defence ministers' meeting slips to the new year",
+      "lead_ja": "自民党と日本維新の会は12月1日、安保3文書改定に関する実務者協議で、2027年度からの5年間の防衛費総額を「60兆円弱」とする政府案を「必要な防衛力強化には不十分」とする認識で一致し、さらなる増額を求める方針を確認した。維新は70兆円を要求し、十分な額を確保できなければ改定を来年に延期すべきだとの声も出た。小泉防衛相は同日の会見で「最後は高市早苗首相がしっかりと判断してくれると信じている」と述べ、12月に予定されていた日米防衛相会談は年明けに延期された。",
+      "lead_en": "At working-level talks on revising the three security documents on 1 December, the LDP and Nippon Ishin agreed that the government's plan of just under 60 trillion yen for defence spending over the five years from FY2027 is insufficient for the required build-up and confirmed they would seek a larger figure. Ishin demanded 70 trillion yen, and some participants said the revision should be postponed to next year if an adequate amount cannot be secured. Defence Minister Shinjiro Koizumi told reporters the same day that he trusts Prime Minister Sanae Takaichi to 'make a sound judgement in the end', and the Japan–US defence ministers' meeting planned for December was postponed to the new year.",
+      "sections": [
+        {
+          "heading_ja": "「50兆円台では中身が実現できない」で一致",
+          "heading_en": "Agreement that 'the 50-trillion range cannot deliver the content'",
+          "paragraphs_ja": [
+            "共同通信によれば、協議では防衛省が当初必要と試算した総額が70兆〜80兆円規模だったことを踏まえ、維新の前原誠司安保調査会長が70兆円を求め、出席議員からは「十分な防衛費を確保できなければ防衛産業や同志国からの信頼を失いかねない」との懸念が出た。財源については「増税、公債発行、特別会計の活用などを包括的に検討する必要がある」との意見があり、十分な額を確保できない場合は「3文書の改定を来年に延期すべきだ」との声も上がった。時事通信によれば、両党は「50兆円台では必要な予算の中身が実現できない」との認識で一致し、前原氏は「しっかり確保することが新たな戦略環境に対応する必須の条件だ」と述べた。",
+            "テレビ朝日によれば、協議では政府案が事実上の減額になるとして反発が相次ぎ、自民党の浜田靖一安保調査会長は「要望を十分に示した上で、この会議で取りまとめができる環境を整えなければ議論が進まない」と主張した。財務省は「50兆円半ば」で調整し、官邸幹部は「高市総理がまだ決めていない」と説明している。同報道は、小泉防衛相が統合幕僚長とともに木原官房長官に直接会って増額を求めたと伝える一方、首相に近い議員からは「消費税を減税する一方で増税を議論するのは矛盾」との指摘も出ており、与党内の意見は金額と財源の両面で割れている。"
+          ],
+          "paragraphs_en": [
+            "According to Kyodo, Ishin's security research council chair Seiji Maehara demanded 70 trillion yen, citing the Ministry of Defense's initial estimate of 70–80 trillion yen, and participants warned that 'if we cannot secure sufficient defence spending, we risk losing the trust of the defence industry and like-minded countries'. Views on funding called for 'comprehensive consideration of tax increases, bond issuance and the use of special accounts', and some said that without an adequate figure 'the revision of the three documents should be postponed to next year'. Jiji reported that the two parties agreed that 'the content of the necessary budget cannot be realised in the 50-trillion range', with Maehara calling adequate funding 'an essential condition for responding to the new strategic environment'.",
+            "TV Asahi reported repeated objections that the government plan amounted to a de facto cut, with the LDP's Yasukazu Hamada arguing that 'unless we fully present our requests and create the conditions for this meeting to reach a conclusion, the discussion will not move forward'. The Finance Ministry is working toward the mid-50 trillion range, and a Kantei official said 'the Prime Minister has not yet decided'. The same report said Koizumi, together with the Chief of Staff of the Joint Staff, met Chief Cabinet Secretary Kihara directly to press for an increase, while lawmakers close to the Prime Minister called it 'a contradiction to discuss tax increases while cutting the consumption tax'. Opinion within the ruling bloc is thus divided on both the amount and the funding."
+          ]
+        },
+        {
+          "heading_ja": "小泉防衛相は首相の判断に委ねる",
+          "heading_en": "Koizumi defers to the Prime Minister",
+          "paragraphs_ja": [
+            "小泉防衛相は12月1日の閣議後会見で、5年間の総額について「最後は高市早苗首相がしっかりと判断してくれると信じている」と述べた。産経新聞によれば、物価や燃料、装備品価格の上昇を踏まえ、尖閣諸島周辺の警戒監視、災害派遣、緊急発進が十分に行えない事態を避けるために予算の確保が必要だと説明し、財務省をけん制した。具体的な金額には触れておらず、防衛省が要求した水準と政府案の差をどう埋めるかは首相の判断に委ねられた形である。したがって、月内と見込まれる首相の判断と財源確保の指示が、改定の年内実現を左右する。"
+          ],
+          "paragraphs_en": [
+            "At his post-cabinet press conference on 1 December, Koizumi said of the five-year total that 'in the end I trust Prime Minister Takaichi to make a sound judgement'. According to Sankei, he argued that, given rising prices, fuel and equipment costs, funding must be secured to avoid a situation in which surveillance around the Senkaku Islands, disaster relief and scrambles cannot be carried out adequately, a remark aimed at the Finance Ministry. He gave no figure, leaving to the Prime Minister the question of how to bridge the gap between the ministry's request and the government plan. The Prime Minister's decision and funding instruction, expected within the month, will therefore determine whether the revision is completed this year."
+          ]
+        },
+        {
+          "heading_ja": "日米防衛相会談の延期と3.5%要求",
+          "heading_en": "A postponed ministerial and the 3.5% demand",
+          "paragraphs_ja": [
+            "共同通信と時事通信は12月1日、小泉防衛相とヘグセス米国防長官の会談を延期し年明けに再調整すると報じた。共同は9日、時事は8日の来日予定としており、理由はヘグセス氏が米議会対応を優先し来日が難しくなったためとされ、12月11日に期限を迎える米つなぎ予算の審議が背景にある。時事は、米政府が同盟国にGDP比3.5%の防衛費を求め、日本に対しては2027年度からの5年間の在日米軍駐留経費約3兆円を要求している文脈に触れた。11月28日には米側が「60兆円弱」の規模に難色を示したと伝えられており、総額の決着と日米間の調整の順序が入れ替わる可能性が出てきた。再設定の日程と防衛省の公式発表は本稿の時点で示されていない。"
+          ],
+          "paragraphs_en": [
+            "Kyodo and Jiji reported on 1 December that the meeting between Koizumi and US Defense Secretary Hegseth has been postponed and will be rescheduled for the new year. Kyodo had placed the visit on the 9th and Jiji on the 8th; the reason given is that Hegseth is prioritising congressional business, against the backdrop of the US continuing resolution expiring on 11 December. Jiji noted the context of Washington's call for allies to spend 3.5% of GDP on defence and its request that Japan provide about 3 trillion yen in host-nation support over the five years from FY2027. With reports on 28 November that the US side had balked at a total just under 60 trillion yen, the sequence of settling the total and coordinating with Washington may now be reversed. No new date or official ministry announcement had been given at the time of writing."
+          ]
+        }
+      ],
+      "watch_next_ja": "高市首相の総額判断と財源確保の指示の時期（12月中の見通し）。与党実務者協議の次回日程と取りまとめの可否、改定延期論の行方。日米防衛相会談の再設定日。「総合的な国力から安全保障を考える有識者会議」の提言（12月上旬）。",
+      "watch_next_en": "Timing of the Prime Minister's decision on the total and her funding instruction (expected within December); the next working-level session, whether it reaches a conclusion, and the fate of the postponement option; a new date for the Japan–US defence ministers' meeting; the expert panel's proposal in early December.",
+      "japan_relevance": true,
+      "date": "2026-12-01",
+      "stage": "",
+      "publisher": "自民党・日本維新の会安保3文書実務者協議／防衛省",
+      "publisher_en": "LDP–Nippon Ishin working-level talks on the three security documents / Ministry of Defense",
+      "sources": [
+        {
+          "title": "自民・維新、防衛費「60兆円弱」は不十分で一致　安保3文書の年内改定、延期論も",
+          "url": "https://www.toonippo.co.jp/articles/-/2414624",
+          "publisher": "東奥日報（共同通信）",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "防衛費、自民・維新が増額要求　「50兆円台では実現できず」",
+          "url": "https://nippon.com/ja/articles/-/58233",
+          "publisher": "nippon.com（時事通信）",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "防衛費の総額めぐり与党から反発相次ぐ　小泉防衛相は統幕長とともに官房長官に増額要求",
+          "url": "https://news.ksb.co.jp/ann/article/17094401",
+          "publisher": "KSB瀬戸内海放送（テレビ朝日系）",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "小泉防衛相「最後は高市首相が判断してくれると信じている」　防衛費5年総額",
+          "url": "https://www.beloud.com/news/150109017",
+          "publisher": "熊本日日新聞（共同通信）",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "小泉防衛相、尖閣監視や災害派遣「できないこと起こしてはならない」　防衛費確保を訴え",
+          "url": "https://www.beloud.com/news/150120868",
+          "publisher": "産経新聞",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "日米防衛相会談を延期　年明けに再調整",
+          "url": "https://ryukyushimpo.jp/kyodo/entry-5622790.html",
+          "publisher": "琉球新報（共同通信）",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Japan, US Postpone Defense Ministers' Meeting",
+          "url": "https://www.nippon.com/en/articles/-/58261",
+          "publisher": "nippon.com (Jiji Press)",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "governance-norms"
+      ],
+      "actors": [
+        "JP",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [
+        "bilateral"
+      ],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261201-06"
+    },
+    {
+      "id": "cl-20261202-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "Anthropic、AIが見つけた格子暗号への量子攻撃の論文4本を公開　独立審査グループは規模を「銀河的」としML-KEMへの実害を否定",
+      "title_en": "Anthropic publishes four AI-discovered lattice-cryptography papers; an independent review group calls the quantum attack 'galactic' with no practical effect on ML-KEM or ML-DSA",
+      "lead_ja": "Anthropicは11月30日（米東部時間夕方）、社内の研究用モデルが見いだした格子暗号に関する論文4本と、Lean 4による形式証明を公開した。主論文は整数格子とモジュール格子に対する準多項式時間の量子アルゴリズムを示し、NISTの耐量子標準ML-KEMとML-DSAの基礎にある構造化格子問題の一部を扱うが、「アルゴリズムは銀河的であり、ML-KEMとML-DSAのパラメータ集合に対しては実用的でない」と自ら記す。暗号研究者21人からなる暗号事案審査グループ（CIRG）は、現行標準を危うくする水準から「はるかに遠い」としつつ、攻撃が近く改良されると見込むのが妥当だと評価した。",
+      "lead_en": "On the evening of 30 November (US Eastern), Anthropic published four papers on lattice cryptography found by an internal research model, together with formal proofs in Lean 4. The main paper gives quasi-polynomial-time quantum algorithms for integral and module lattices, touching some of the structured-lattice problems beneath NIST's post-quantum standards ML-KEM and ML-DSA, while stating that 'the algorithms are galactic' and 'not practical for the parameter sets of ML-KEM and ML-DSA'. The 21-member Cryptography Incident Review Group (CIRG) judged the attack to fall 'far short of compromising the current NIST standards' while saying it is reasonable to expect it to be improved in the near future.",
+      "sections": [
+        {
+          "heading_ja": "主論文の主張と自認する限界",
+          "heading_en": "The main paper's claims and its stated limits",
+          "paragraphs_ja": [
+            "主論文「Galactic quasi-polynomial quantum algorithms for integral and module lattices」は、任意の整数格子の双対上で離散ガウス分布を標本化する手法を主たる道具とし、2のべき乗の円分環上で階数が多重対数程度のモジュール格子について、SVP・SIVP・CVPを次元に線形な近似係数で解くとする。同じ設定で、短い秘密と誤差を持つ探索Module-LWEのランダムな事例と、鍵のノルムが√q未満のNTRU格子を扱う。要約は「実行時間の上界は漸近的であり、アルゴリズムはML-KEMとML-DSAのパラメータ集合に対しては実用的でない」と明記する。",
+            "公開された資料によれば、4本の論文は541ページにわたり、132の主要命題と190の補助命題がLean 4で機械検証され、形式証明はAIモデルが書いた。Cloud Security Allianceの研究ノートは、探索Module-LWEに対する実行時間が環の次数nと階数kに対しておよそ2のO(k^8 log^2 n)乗で、ML-KEMとML-DSAがnを256に固定して階数で拡大する設計である以上、速度向上は現実の鍵長で意味を持たないと整理する。Anthropicは、結果が構造化格子への長期的な信頼を下げる一方、残る3本は非構造化格子への信頼を高めるとし、発見したモデルの名称は非公表である。"
+          ],
+          "paragraphs_en": [
+            "The main paper, 'Galactic quasi-polynomial quantum algorithms for integral and module lattices', uses as its main tool a method for sampling discrete Gaussians on the dual of any integral lattice, and for module lattices of polylogarithmic rank over power-of-two cyclotomic rings it approximates SVP, SIVP and CVP within a factor linear in the dimension. In the same setting it solves random instances of search Module-LWE with short secret and error, and handles NTRU lattices whose key has norm below the square root of q. The abstract states that 'the bounds on their running times are asymptotic, and the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA'.",
+            "According to the published materials, the four papers run to 541 pages, with 132 main and 190 supporting statements machine-checked in Lean 4 and the formal proofs written by AI models. A Cloud Security Alliance research note puts the running time against search Module-LWE at roughly 2 to the O(k^8 log^2 n) for ring degree n and rank k; since ML-KEM and ML-DSA fix n at 256 and scale the rank, the speed-up carries no meaning at real-world key sizes. Anthropic said the result lowers its long-term confidence in structured lattices while the other three papers raise confidence in unstructured lattices, and it did not name the model that found the results."
+          ]
+        },
+        {
+          "heading_ja": "CIRGの初期評価と移行継続の勧告",
+          "heading_en": "CIRG's initial assessment and the case for continuing migration",
+          "paragraphs_ja": [
+            "CIRGの初期評価は、「新しい攻撃の規模は銀河的だ」とし、攻撃者に有利な仮定を置いてもML-KEM-512やML-DSA-44に対して2の1000乗を超える量子演算が必要だと脚注で示した。そのうえで「近い将来に攻撃が改良されると見込むのが妥当だ」とし、移行の遅延は既存システムへの依存を長引かせるとして耐量子暗号への移行継続、各用途で可能な最高の安全性水準の選択、異なる数学的基盤に基づく方式のハイブリッド化、NISTによる多様な設計の追加標準化を勧告した。Anthropicは11月16日に結果をCIRGの一部メンバーと外部の暗号学者、米政府に事前共有したとされるが、受領した政府機関の名称は未公表である。",
+            "Cloudflareは12月1日、「Anthropicの結果はML-KEMやML-DSAの根本的な欠陥を示していない」とし、アルゴリズムには少なくとも数十億の論理量子ビットが必要で、量子計算機は格子より先に楕円曲線とRSAを破る可能性のほうがはるかに高いと述べた。同社への人間のトラフィックの73%は既に耐量子暗号化されている。スコット・アーロンソン氏は、結果が正しければ暗号解析上の大きな進展であるものの差し迫った危険ではないと評し、Cloud Security Allianceは構造化格子への一極集中を避けるため、SLH-DSAや標準化予定のHQCを含む設計の多様化と、研究機関の開示を監視する担当者の設置を助言した。NISTとNSAの公式見解は本稿の時点で未発表である。"
+          ],
+          "paragraphs_en": [
+            "CIRG's initial assessment says 'the scale of the new attack is galactic', noting in a footnote that even under attacker-favourable assumptions more than 2^1000 quantum operations would be needed against ML-KEM-512 or ML-DSA-44. It adds that 'it is reasonable to expect that the attack will be improved in the near future', and recommends continuing the post-quantum transition because delay would prolong reliance on existing systems, choosing the highest security level each application can support, hybrids that combine schemes based on different mathematical foundations, and NIST standardisation of additional, diverse designs. Anthropic is reported to have shared the results with some CIRG members, outside cryptologists and the US government from 16 November, though the receiving agencies were not named.",
+            "Cloudflare wrote on 1 December that 'Anthropic's results don't indicate a fundamental flaw in ML-KEM or ML-DSA', that the algorithm would need at least billions of logical qubits, and that quantum computers are far more likely to break elliptic curves and RSA before lattices; 73% of human traffic to Cloudflare is already post-quantum encrypted. Scott Aaronson called the result, if correct, a major development in cryptanalysis but not an imminent danger, and the Cloud Security Alliance advised diversifying designs, including SLH-DSA and the forthcoming HQC, to avoid a structured-lattice monoculture, and assigning staff to monitor disclosures from research labs. No official position from NIST or the NSA had been issued at the time of writing."
+          ]
+        }
+      ],
+      "watch_next_ja": "NIST・NSAの公式見解の有無とCNSA 2.0移行日程への影響。CIRGによる計算量見積もりの独立再現。NISTの追加標準（HQC等）の日程。英AISIがG20前に公表する国際標準案での扱い。",
+      "watch_next_en": "Whether NIST or the NSA issue positions and any effect on the CNSA 2.0 timeline; independent reproduction of the cost estimates by CIRG; the schedule for NIST's additional standards such as HQC; how the UK AISI's pre-G20 standards paper treats AI-driven cryptanalysis.",
+      "japan_relevance": false,
+      "date": "2026-11-30",
+      "stage": "",
+      "publisher": "Anthropic／暗号事案審査グループ（CIRG）",
+      "publisher_en": "Anthropic / Cryptography Incident Review Group (CIRG)",
+      "sources": [
+        {
+          "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices (PDF)",
+          "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+          "publisher": "Anthropic",
+          "date": "2026-11-30",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "anthropics/formal-math — lattices",
+          "url": "https://github.com/anthropics/formal-math/tree/main/lattices",
+          "publisher": "Anthropic (GitHub)",
+          "date": "2026-11-30",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "url": "https://cirg.org/statements/1/",
+          "publisher": "Cryptography Incident Review Group",
+          "date": "2026-11-30",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "Post-quantum cryptography is still safe",
+          "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+          "publisher": "Cloudflare",
+          "date": "2026-12-01",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "CSA Research Note: Structured-lattice monoculture and post-quantum cryptography",
+          "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-structured-lattice-monoculture-pqc-2026120/",
+          "publisher": "Cloud Security Alliance",
+          "date": "2026-12-01",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Anthropic's AI discovers new attack on post-quantum lattice cryptography",
+          "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+          "publisher": "The Hacker News",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Elon Musk's RSA rumor, Anthropic's lattice papers and what they mean for post-quantum cryptography",
+          "url": "https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/",
+          "publisher": "Fortune",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Anthropic unveils algorithm that could theoretically break post-quantum encryption",
+          "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc",
+          "publisher": "Al Jazeera",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "cyber-ci"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "academic",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261201-15"
+    },
+    {
+      "id": "cl-20261202-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "Hanwha Systems、韓国初の防衛特化LLM開発を受注　閉域網で動く「超巨大AI指揮統制」を次世代KCCSへ、2030年5月まで",
+      "title_en": "Hanwha Systems wins Korea's first defence-specific LLM programme: a 'mega-AI command and control' system for closed networks, feeding the next-generation KCCS by May 2030",
+      "lead_ja": "韓国のHanwha Systemsは12月1日、国防技術振興研究所（KRIT）の「超巨大AI基盤指揮統制体系技術開発事業」を受注したと発表した。Naver Cloud、NHN Cloud、ITCEN ENTECと組み、2030年5月までに防衛特化の大規模言語モデル、AIプラットフォーム、戦場データ基盤を開発し、外部インターネットから分離した軍の閉域網で運用する。成果は次世代の韓国軍指揮統制体系（KCCS）の中核技術として適用される計画であり、段階としては技術開発の契約である。",
+      "lead_en": "Hanwha Systems announced on 1 December that it has won the 'mega-AI-based command and control system technology development' project of the Korea Research Institute for Defense Technology Planning and Advancement (KRIT). With Naver Cloud, NHN Cloud and ITCEN ENTEC, it will develop a defence-specific large language model, an AI platform and battlefield data infrastructure by May 2030, to run on military networks separated from the external internet. The results are to be applied as core technology in the next-generation Korean Command and Control System (KCCS); in stage terms this is a technology-development contract.",
+      "sections": [
+        {
+          "heading_ja": "二つの作業区分と閉域運用の設計",
+          "heading_en": "Two work packages designed for closed networks",
+          "paragraphs_ja": [
+            "News1によれば、事業は「超巨大AIモデルとプラットフォーム」と「データファブリックと知識ベース」の二つの区分からなる。前者では軍の作戦と指揮統制を理解する防衛特化LLMと運用基盤を、後者では各種センサーや部隊から集まるデータを統合する戦場データ基盤を構築し、いずれも外部インターネットから分離された閉域環境で動かす。Chosun Bizの報道を引くSeoulzによれば、想定する機能は偵察監視の映像、無人機・衛星画像、無線音声、レーダー・センサー信号の分析と、脅威の評価・予測、兵器体系の推奨、作戦計画案の提示に及ぶ。",
+            "Hanwha SystemsのDE事業部長ホン・ソクジュン氏は「国防AIは軍の作戦と指揮統制体系を正確に理解し、実際の戦場で動作するよう実装する技術が何より重要だ」と述べ、「C4Iと国防AIの技術力を結集し、韓国軍の未来の指揮決心体系の発展を先導する」とした。契約額はNews1の記事には示されておらず、Seoulzは韓国メディアの報道として約242億ウォン（約1,820万ドル）と伝えるが、公式の数字は確認できていない。事業期間は2030年5月までで、Seoulzは42か月と記す。"
+          ],
+          "paragraphs_en": [
+            "According to News1, the project has two work packages: a 'mega-AI model and platform' and a 'data fabric and knowledge base'. The first builds a defence-specific LLM that understands military operations and command and control together with its operating platform; the second builds battlefield data infrastructure integrating inputs from sensors and units; both run in a closed environment separated from the external internet. Seoulz, citing Chosun Biz, lists the intended functions as analysis of ISR video, drone and satellite imagery, radio voice and radar and sensor signals, plus threat assessment and prediction, weapon-system recommendation and the drafting of operational plans.",
+            "Hong Seok-jun, head of Hanwha Systems' DE business unit, said that 'what matters most in defence AI is technology that accurately understands the military's operations and command-and-control system and is implemented to work on the actual battlefield', adding that the company would 'bring together our C4I and defence-AI capabilities to lead the development of the Korean military's future command-decision system'. News1 gives no contract value; Seoulz, citing Korean media, puts it at about 24.2 billion won (roughly $18.2 million), a figure not officially confirmed. The project runs to May 2030, which Seoulz describes as 42 months."
+          ]
+        },
+        {
+          "heading_ja": "主権AIをめぐる韓国の文脈",
+          "heading_en": "Korea's sovereign-AI context",
+          "paragraphs_ja": [
+            "受注は、国内のクラウド事業者と組み、外部に依存しない閉域のモデルを軍の中核システムに組み込む点で、韓国が進める「主権的な国防AI」の方向を具体化する。11月30日にはShield AIがソウルで、韓国の開発者が書いたコードと知的財産は韓国側に帰属すると強調しており、外資の自律化ソフトと国産の指揮統制LLMが並行して進む構図である。段階は技術開発にとどまり、配備や実戦評価の日程は示されていない。したがって、2030年に向けた試作の評価と、KCCS次世代化の調達日程との接続が今後の焦点になる。"
+          ],
+          "paragraphs_en": [
+            "The award gives concrete form to Korea's push for 'sovereign defence AI': a closed model built with domestic cloud providers and embedded in the military's core system. On 30 November Shield AI stressed in Seoul that code and intellectual property written by Korean developers would belong to Korea, so foreign autonomy software and a domestic command-and-control LLM are advancing in parallel. The stage remains technology development, with no schedule given for fielding or operational evaluation; the link between prototype evaluation toward 2030 and the procurement timeline for the next-generation KCCS is therefore the point to watch."
+          ]
+        }
+      ],
+      "watch_next_ja": "契約額の公式公表。KRITによる中間評価と試作の時期。KCCS次世代化の調達計画への組み込み。",
+      "watch_next_en": "Official disclosure of the contract value; KRIT's interim evaluation and prototype timing; incorporation into the procurement plan for the next-generation KCCS.",
+      "japan_relevance": false,
+      "date": "2026-12-01",
+      "stage": "awarded",
+      "publisher": "Hanwha Systems／国防技術振興研究所（KRIT）",
+      "publisher_en": "Hanwha Systems / Korea Research Institute for Defense Technology Planning and Advancement (KRIT)",
+      "sources": [
+        {
+          "title": "한화시스템, '초거대 AI 기반 지휘통제체계' 기술개발 사업 수주",
+          "url": "https://www.news1.kr/industry/general-industry/6371349",
+          "publisher": "News1",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Hanwha Systems wins contract for AI-based military command and control system",
+          "url": "https://www.seoulz.com/news/hanwha-systems-wins-contract-ai-based-military-command-control-system",
+          "publisher": "Seoulz",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "한화시스템, 초거대 AI 지휘통제체계 개발 사업 수주",
+          "url": "https://www.ajunews.com/view/20261201092723074",
+          "publisher": "아주경제",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "c2-decision",
+        "industry-procurement"
+      ],
+      "actors": [
+        "KR"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "decide"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261202-05",
+      "rank": 5,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "ロシア、昼間のキーウ攻撃に巡航ミサイル36発と無人機約100機　前夜はジェット型が105機中86機、NATOは「上空撃墜に合意なし」",
+      "title_en": "Russia sends 36 cruise missiles and about 100 drones against Kyiv in daylight; 86 of 105 overnight drones were jet-powered, and NATO says there is 'no consensus' on shooting them down over Ukraine",
+      "lead_ja": "ウクライナ空軍によれば、ロシアは12月1日の昼間にキーウとチェルカーシ方面へ弾道ミサイル4発、巡航ミサイル36発、無人機約100機の複合攻撃を行い、15時時点で巡航ミサイル23発と小型ジェット巡航ミサイル「バンデロール」6発を撃墜した。キーウでは5人が死亡し58人が負傷、英国大使公邸にも破片が当たった。前夜の攻撃は無人機105機のうち86機（82%）がジェット推進で、無力化は76機にとどまった。同日、NATOのラッテ事務総長はウクライナ上空での無人機・ミサイルの撃墜について「合意はない」と述べ、ゼレンスキー大統領はパトリオット迎撃弾48発の供与合意にヘグセス国防長官の署名が得られていないと明らかにした。",
+      "lead_en": "According to Ukraine's Air Force, Russia launched a daytime combined attack on 1 December toward Kyiv and Cherkasy with four ballistic missiles, 36 cruise missiles and about 100 drones; as of 15:00 it had downed 23 cruise missiles and six small turbojet 'Banderol' missiles. Five people were killed and 58 injured in Kyiv, and shrapnel struck the British ambassador's residence. The preceding night's attack used 105 drones, 86 of them jet-powered (82%), of which 76 were neutralised. The same day NATO Secretary General Mark Rutte said there is 'no consensus' on shooting down drones or missiles over Ukraine, and President Zelensky said Defense Secretary Hegseth has yet to sign an agreement for 48 Patriot interceptors.",
+      "sections": [
+        {
+          "heading_ja": "ジェット型82%の夜と昼間の大規模攻撃",
+          "heading_en": "A night of 82% jet drones and a mass daytime raid",
+          "paragraphs_ja": [
+            "空軍の12月1日朝の発表では、11月30日18時以降にオリョール、ミレロヴォ、クルスク、ブリャンスク、占領下ドネツク、クリミアから発射された無人機105機のうち86機がジェット推進のShahed型で、8時時点で76機（うちジェット型57機）を撃墜または電子的に抑止し、16か所で着弾があった。ジェット型に限った無力化率は約66%で、参謀本部が前週（11月22〜28日）に示した77%を下回る。キーウでは4区で倉庫や施設が燃え、ザポリージャでは1人が死亡した。",
+            "昼間の攻撃について空軍は15時時点の暫定値として、ブリャンスク方面からのイスカンデルMまたはS-400の弾道ミサイル4発、ヴォログダとクルスク方面からのKh-101とイスカンデルKの巡航ミサイル36発、無人機100機超を挙げ、巡航ミサイル23発とS8000「バンデロール」6発を撃墜し、20か所で着弾があったとした。弾道ミサイルと無人機に対する結果は未公表で、巡航ミサイルを35発とする報道もある。キーウ市当局の集計では死者5人、負傷者58人、チェルカーシでは橋が被害を受けた。ポーランド軍は戦闘機を緊急発進させ、ルブリンとジェシュフの空港を一時閉鎖したが、領空侵犯は報告していない。"
+          ],
+          "paragraphs_en": [
+            "In its morning report on 1 December the Air Force said that from 18:00 on 30 November Russia launched 105 drones from Oryol, Millerovo, Kursk, Bryansk, occupied Donetsk and Crimea, 86 of them jet-powered Shahed types; by 08:00, 76 (57 jet-powered) had been shot down or suppressed electronically and hits were recorded at 16 locations. The neutralisation rate for jet drones alone was about 66%, below the 77% the General Staff reported for the previous week (22–28 November). Warehouses and facilities burned in four districts of Kyiv, and one person was killed in Zaporizhzhia.",
+            "For the daytime attack the Air Force gave preliminary figures as of 15:00: four Iskander-M or S-400 ballistic missiles from the Bryansk direction, 36 Kh-101 and Iskander-K cruise missiles from the Vologda and Kursk directions, and more than 100 drones, with 23 cruise missiles and six S8000 'Banderol' missiles downed and impacts at 20 locations. Results against the ballistic missiles and drones were not given, and some outlets put the cruise missiles at 35. Kyiv authorities counted five dead and 58 injured, and a bridge was damaged in Cherkasy. Poland scrambled fighters and temporarily closed Lublin and Rzeszów airports but reported no airspace violation."
+          ]
+        },
+        {
+          "heading_ja": "英国大使公邸への被弾とロシア側の主張",
+          "heading_en": "Shrapnel at the British residence and Russia's counterclaims",
+          "paragraphs_ja": [
+            "キーウの英国大使公邸には現地時間6時ごろ破片が当たり、職員は無事だった。バーナム英首相は攻撃を「無謀」と呼び、「彼らはこの攻撃に屈しない」と述べ、ミリバンド外相はロシアの臨時代理大使を召致して「ロシアは自らの行動の結果に対する責任を免れることはできない」とした。ロシア国防省は11月30日夜から12月1日朝にかけてウクライナの固定翼無人機408機を撃墜したと発表し、レニングラード州知事は51機、ノヴゴロド州は32機、オリョール州は15機で変電所の被害を認めた。",
+            "ウクライナ参謀本部は12月1日、レニングラード州のモロゾフ工場（イスカンデルMの固体推進薬を製造するロステク傘下の工場）と、トヴェリ州のホティロヴォ飛行場を攻撃し、MiG-31を「暫定情報では」破壊したと発表した。レニングラード州知事は工場への攻撃に「影響はなかった」としており、衛星画像などによる独立の確認はない。これらはいずれも当事者の発表である。"
+          ],
+          "paragraphs_en": [
+            "Shrapnel struck the British ambassador's residence in Kyiv at about 06:00 local time; staff were unharmed. Prime Minister Andy Burnham called the attack 'reckless' and said Ukrainians 'will not be cowed by this attack', and Foreign Secretary Ed Miliband summoned Russia's chargé d'affaires, saying 'Russia cannot evade responsibility for the consequences of its actions'. Russia's Defence Ministry claimed 408 Ukrainian fixed-wing drones destroyed between the evening of 30 November and the morning of 1 December; the Leningrad governor reported 51, Novgorod 32, and Oryol 15 with damage to substations.",
+            "Ukraine's General Staff said on 1 December that its forces struck the Morozov plant in Leningrad Oblast, a Rostec facility producing solid propellant for Iskander-M missiles, and Khotilovo airfield in Tver Oblast, where a MiG-31 was destroyed 'according to preliminary information'. The Leningrad governor said the plant strike 'caused no consequences', and there is no independent confirmation from satellite imagery. All of these are the parties' own claims."
+          ]
+        },
+        {
+          "heading_ja": "外相会合前日の「合意なし」とパトリオット供給の食い違い",
+          "heading_en": "'No consensus' before the ministerial, and a Patriot discrepancy",
+          "paragraphs_ja": [
+            "ラッテ事務総長は12月2日の外相会合を前にした記者会見で、ウクライナ上空での無人機やミサイルの撃墜について「この点に合意はない」と述べ、同盟は「航空警備から防空へ移行した」として、欧州連合軍最高司令官がAWACSの前方展開を承認し追加の資産を検討していると説明した。PURLの枠組みで同盟国が資金を出したPAC-3迎撃弾は「すべてウクライナに引き渡された」とし、11月22日のリビアの港でのロシア艦艇への無人艇攻撃には「ウクライナはそれらの地域の安全と安定を積極的に考慮しなければならない」と注文をつけた。",
+            "同じ日にゼレンスキー大統領はDefense Newsなどに対し、パトリオット迎撃弾の確保は「彼（ヘグセス氏）だけにかかっている」と述べ、48発の供与合意について「残念ながらヘグセス氏はまだ署名していない」と明らかにした。FTによれば割り当て済みの約60発が署名待ちで、フメリャ国防相は同盟国に備蓄から300発の供出を求めている。国防総省は方針に「変更はない」と答えており、資金拠出済みの弾は引き渡したとするNATOの説明と、割り当て分が止まっているとするウクライナの説明の差は、資金と承認のどちらを数えるかで生じていると見られる。2日のNATO・ウクライナ理事会ではシビハ外相が戦況と冬季の所要を説明する。"
+          ],
+          "paragraphs_en": [
+            "At his press conference ahead of the 2 December ministerial, Rutte said of shooting down drones or missiles over Ukraine that 'there is no consensus on this', that the Alliance has 'moved from air policing to air defence', and that SACEUR had approved the forward deployment of an AWACS aircraft and is weighing further assets. He said that 'all PAC-3 interceptor missiles funded by allies under the PURL initiative have been delivered to Ukraine', and on Ukraine's 22 November naval-drone strike on a Russian vessel in a Libyan port he said 'Ukraine has to give active consideration to security and stability in those areas'.",
+            "The same day Zelensky told Defense News and others that securing Patriot interceptors 'depends solely on him' (Hegseth) and that of a 48-missile agreement, 'unfortunately, Hegseth has not signed it yet'. According to the FT about 60 allocated interceptors await signature, and Defence Minister Khmara has asked allies for 300 interceptors from their stocks. The Pentagon said there was 'no change' in policy. The gap between NATO's account that funded missiles have been delivered and Ukraine's that allocated ones are stuck appears to turn on whether funding or approval is being counted. At the NATO–Ukraine Council on the 2nd, Foreign Minister Sybiha briefs on the battlefield and winter needs."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月2日朝の空軍発表（1日夜分）と昼間攻撃の最終集計。NATO外相会合とNATO・ウクライナ理事会の結果、パトリオット迎撃弾の承認。ホティロヴォ飛行場とモロゾフ工場の被害の衛星画像による確認。",
+      "watch_next_en": "The Air Force's 2 December morning report and final figures for the daytime raid; outcomes of the NATO ministerial and the NATO–Ukraine Council, including Patriot approvals; satellite confirmation of damage at Khotilovo and the Morozov plant.",
+      "japan_relevance": false,
+      "date": "2026-12-01",
+      "stage": "",
+      "publisher": "ウクライナ空軍／NATO",
+      "publisher_en": "Ukrainian Air Force / NATO",
+      "sources": [
+        {
+          "title": "Russia launches 105 drones at Ukraine overnight, 76 downed",
+          "url": "https://en.lb.ua/news/2026/12/01/52278_russia_launches_105_drones.html",
+          "publisher": "LB.ua",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Air defense forces down 23 cruise missiles, six Banderols used by Russia in attack on Ukraine",
+          "url": "https://www.ukrinform.net/rubric-ato/4190507-air-defense-forces-down-23-cruise-missiles-six-banderols-used-by-russia-in-attack-on-ukraine.html",
+          "publisher": "Ukrinform",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russia launches massive combined attack on Kyiv",
+          "url": "https://en.interfax.com.ua/news/general/1245189.html",
+          "publisher": "Interfax-Ukraine",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Andy Burnham condemns Russia after UK ambassador's residence in Kyiv hit",
+          "url": "https://uk.news.yahoo.com/andy-burnham-condemns-russia-uk-123710010.html",
+          "publisher": "HuffPost UK (via Yahoo)",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russian air defenses down 408 Ukrainian drones overnight — Defense Ministry",
+          "url": "https://tass.com/politics/2227267",
+          "publisher": "TASS",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Ukraine strikes Morozov plant, Khotilovo airfield",
+          "url": "https://www.kyivpost.com/post/91709",
+          "publisher": "Kyiv Post",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Pre-ministerial press conference by the NATO Secretary General",
+          "url": "https://www.nato.int/en/news-and-events/events/transcripts/2026/12/01/pre-ministerial-press-conference-by-the-nato-secretary-general",
+          "publisher": "NATO",
+          "date": "2026-12-01",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Delivery of Patriot missiles to Ukraine 'depends solely on' Hegseth, Zelenskyy says",
+          "url": "https://www.defensenews.com/pentagon/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says/",
+          "publisher": "Defense News",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Poland scrambles jets, closes airports during Russian strike on Ukraine",
+          "url": "https://eutoday.net/poland-scrambles-jets-closes-airports/",
+          "publisher": "EU Today",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Ukraine shot down 77% of Russia's jet Shaheds in a week, General Staff says",
+          "url": "https://euromaidanpress.com/2026/11/30/ukraine-shot-down-77-of-russias-jet-shaheds-in-a-week-general-staff-says/",
+          "publisher": "Euromaidan Press",
+          "date": "2026-11-30",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "RU",
+        "UA",
+        "NATO",
+        "GB"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [
+        "nato"
+      ],
+      "kill_chain": [
+        "engage",
+        "assess"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261201-05"
+    },
+    {
+      "id": "cl-20261202-06",
+      "rank": 6,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "FBI、AI加速型の侵入に対する90日間の「Countershift」を開始　「標的化から特権取得まで3時間未満」の事例、下院は2日に公聴会",
+      "title_en": "FBI launches 'Countershift', a 90-day campaign against AI-accelerated intrusions, citing cases that went from targeting to privileged access in under three hours; the House holds a hearing on 2 December",
+      "lead_ja": "米連邦捜査局（FBI）は11月30日、AIで加速する侵入に対応する90日間の防御・レジリエンス作戦「Countershift」を開始した。全55の支局を通じて実施し、CISAとNSAの知見を取り込み、攻撃者の行動の6つの変化（シフト）と対応する防御措置を提示する。サイバー部門のレザーマン次官補は「標的化から特権アクセスの取得まで3時間未満だった事例がある」と述べた。下院監視委員会は12月2日に「AI支援型サイバー事案への対応」をテーマとする公聴会を開き、英国では年金省への攻撃を受けた国家サイバー行動計画が12月9日に示される。",
+      "lead_en": "The FBI launched 'Countershift' on 30 November, a 90-day cyber defence and resilience campaign aimed at AI-accelerated intrusions. Run through all 55 field offices and drawing on CISA and NSA expertise, it sets out six shifts in attacker behaviour with a paired defensive action for each. Brett Leatherman, head of the Cyber Division, said that 'in some cases, they went from targeting an organization to gaining privileged access in under 3 hours'. The House Oversight Committee holds a hearing on 2 December titled 'Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents', and the UK will present a National Cyber Action Plan on 9 December following the attack on the Department for Work and Pensions.",
+      "sections": [
+        {
+          "heading_ja": "6つの「シフト」と最初の指針",
+          "heading_en": "Six 'shifts' and the first guidance",
+          "paragraphs_ja": [
+            "FBIが挙げる6つのシフトは、「機械の速度で防御する」「機械のアイデンティティを保護する」「信頼するソフトウェアを保護する」「SIを保護し活用する」「誰にアクセスを与えるかを検証する」「混乱の中で運用を続ける」である。詳細な指針が公表されているのは最初の1項目で、緊急時に誰が行動でき、どの保護を自動で発動させるかを事前に決めること、警告後に影響を受ける全システムの対処を確認すること、アカウント乗っ取り時にアクセスを遮断することを求める。残りはキャンペーン期間中（2027年3月1日まで）に順次公表するとし、10項目からなる前回の「Winter SHIELD」作戦を土台とする。",
+            "レザーマン氏は「すべての侵入を防ぐ防御はない。侵入を疑ったら地元のFBI支局かic3.govに連絡してほしい」と述べ、「早く知らせてもらえるほど、早く他者に警告し、責任者を追跡できる」とした。CyberScoopによれば、CIA、財務省、College Boardへの侵入は大規模言語モデル駆動の侵入基盤ARTEXに結びつけられており、Microsoftはカンボジアを拠点とする集団が東南アジアの金融機関にARTEXを使うのを観測している。CISAとNSAの具体的な役割、事案の件数、3時間未満の事例がどの程度一般的かは示されていない。"
+          ],
+          "paragraphs_en": [
+            "The six shifts are 'Defend at machine speed', 'Secure machine identities', 'Secure the software you trust', 'Secure and harness SI', 'Verify who gets access' and 'Operate through disruption'. Detailed guidance exists so far only for the first: decide in advance who can act in an emergency and which protections take effect automatically, confirm after a warning that every affected system is covered, and cut off access on account takeover. The rest is to follow during the campaign, which runs to 1 March 2027 and builds on the ten-action 'Winter SHIELD' operation.",
+            "Leatherman said that 'no defense stops every intrusion. So, if you suspect one, contact your local FBI field office or report it at ic3.gov', adding that 'the sooner we hear from you, the sooner we can warn others and go after the people responsible'. According to CyberScoop, breaches at the CIA, the Treasury and the College Board have been linked to ARTEX, the LLM-driven intrusion framework, and Microsoft has observed a Cambodia-based group using ARTEX against financial institutions in Southeast Asia. The precise roles of CISA and the NSA, incident counts and how common the sub-three-hour timeline is were not disclosed."
+          ]
+        },
+        {
+          "heading_ja": "議会の公聴会と英国の行動計画",
+          "heading_en": "A congressional hearing and the UK's action plan",
+          "paragraphs_ja": [
+            "下院監視・政府改革委員会は12月2日午後1時（東部時間）、サイバーセキュリティ・IT小委員会と経済成長・エネルギー政策小委員会の合同で公聴会を開く。証人はAbundance Instituteのチルソン氏、Palo Alto Networks Unit 42のルービン氏、Americans for Responsible Innovationのプラマー氏、少数党側のCenter for Advancing Cybersecurityのライサーソン氏で、書面証言は既に掲載されている。AI支援型のサイバー事案を主題に掲げた初の議会公聴会であり、ARTEXに関するFBIとMicrosoftの警告、College Boardの事案、Countershiftの開始から数日後の開催となる。",
+            "英国では、バーナム首相が年金省への攻撃を「AI支援型の攻撃だったと確認しつつある」と述べ、マクファデン雇用年金相は下院で「AIツールによって可能になった意図的で悪意ある攻撃だったと考える」と説明した。同省は1,400人を電話対応に回し、オンラインサービスは12月1日時点で停止が続く。首相は省庁のサイバー防御の横断的な緊急点検を指示し、12月9日に国家サイバー行動計画を示す。AI安全保障研究所は12月14〜15日のマイアミG20首脳会合前に国際標準の詳細を公表し、英国は来年のG20議長国として「マンチェスター・コンパクト」と呼ぶ4つの指針を最優先議題に据える。スイスの国家サイバーセキュリティセンターは11月24日、AIエージェントによる侵入を初めて確認し、公開されたエージェント基盤のインターネット上の露出数が10月以降ほぼ倍増したと報告している。"
+          ],
+          "paragraphs_en": [
+            "The House Committee on Oversight and Government Reform holds the hearing at 1 p.m. Eastern on 2 December, jointly between its cybersecurity and IT subcommittee and its economic growth and energy policy subcommittee. Witnesses are Neil Chilson of the Abundance Institute, Sam Rubin of Palo Alto Networks' Unit 42, Morgan Plummer of Americans for Responsible Innovation and, for the minority, Nicholas Leiserson of the Center for Advancing Cybersecurity; written testimony is already posted. It is the first congressional hearing framed specifically on AI-enabled cyber incidents, coming days after the FBI and Microsoft warnings on ARTEX, the College Board breach and the launch of Countershift.",
+            "In the UK, Prime Minister Burnham said the government is 'confirming that it was an AI-enabled attack' on the DWP, and Work and Pensions Secretary Pat McFadden told the Commons 'we believe that this was a deliberate and malicious attack enabled by AI tools'. The department moved 1,400 staff to phone lines, and online services remained offline as of 1 December. The Prime Minister ordered a rapid cross-government review of departmental cyber defences and will present a National Cyber Action Plan on 9 December. The AI Security Institute is to publish more detail on international standards before the G20 summit in Miami on 14–15 December, and the UK will put four guardrails it calls the 'Manchester Compact' at the top of its G20 presidency next year. Switzerland's National Cyber Security Centre reported on 24 November its first confirmed intrusions by AI agents and said the number of publicly exposed agent frameworks on the internet had almost doubled since October."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月2日の下院監視委員会公聴会での証言。Countershiftの残る5項目の指針の公表時期。英国の国家サイバー行動計画（12月9日）とAISIの国際標準案の内容。",
+      "watch_next_en": "Testimony at the House Oversight hearing on 2 December; publication of guidance for Countershift's remaining five shifts; the UK National Cyber Action Plan on 9 December and the content of the AISI standards paper.",
+      "japan_relevance": false,
+      "date": "2026-11-30",
+      "stage": "announced",
+      "publisher": "米連邦捜査局（FBI）",
+      "publisher_en": "Federal Bureau of Investigation",
+      "sources": [
+        {
+          "title": "Countershift",
+          "url": "https://www.fbi.gov/investigate/cyber/countershift",
+          "publisher": "FBI",
+          "date": "2026-11-30",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "FBI launches 'Countershift' campaign against AI-powered cyberattacks",
+          "url": "https://thenextweb.com/news/fbi-countershift-campaign-ai-cyberattacks",
+          "publisher": "The Next Web",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "FBI Countershift: six shifts for defending at machine speed",
+          "url": "https://news.sulat.com/2026/12/01/fbi-countershift/",
+          "publisher": "Sulat",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "FBI launches Countershift campaign as AI-driven attacks tied to ARTEX mount",
+          "url": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/",
+          "publisher": "CyberScoop",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents",
+          "url": "https://oversight.house.gov/hearing/defend-detect-disclose-responding-to-ai-enabled-cyber-incidents",
+          "publisher": "U.S. House Committee on Oversight and Government Reform",
+          "date": "2026-12-02",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Cyberattack on DWP was AI-enabled, says PM",
+          "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+          "publisher": "The Record",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "UK prime minister urges global safeguards against losing control of AI",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631",
+          "publisher": "The Register",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Erste bestätigte Angriffe durch KI-Agenten",
+          "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+          "publisher": "Swiss National Cyber Security Centre (BACS)",
+          "date": "2026-11-24",
+          "kind": "primary",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "frontier-safety"
+      ],
+      "actors": [
+        "US",
+        "GB"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261201-01"
+    },
+    {
+      "id": "cl-20261202-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "",
+      "title_ja": "トランプ大統領のNvidia株式取得構想、ホワイトハウス高官は「真剣に受け止めるべきだ」とSemafor　同社株は時間外で4%上昇",
+      "title_en": "Semafor: White House officials say Trump's idea of a government stake in Nvidia 'should be taken seriously'; shares rise 4% premarket",
+      "brief_text_ja": "Semaforは12月1日、複数のホワイトハウス高官・顧問の話として、トランプ大統領がNvidiaへの政府出資に言及してきたことは「真剣に受け止めるべきだ」と報じた。大統領はまだ同社に打診しておらず、規模や形態、時期は示されていない。前例となる2025年のIntelへの約10%出資はCHIPS法の補助金を転換したものだったが、Nvidiaは連邦補助金を受けておらず、輸出管理の監督対象企業に政府が持分を持つことの利益相反は未整理である。同社株は時間外取引で4.3%上昇した。",
+      "brief_text_en": "Semafor reported on 1 December, citing several senior White House officials and advisers, that President Trump's remarks about a government equity stake in Nvidia 'should be taken seriously'. The President has not yet raised it with the company, and no size, structure or timing has been given. The precedent, the roughly 10% Intel stake of 2025, converted CHIPS Act grants; Nvidia takes no federal grants, and the conflict between a government shareholding and export-control oversight of the same company remains unaddressed. Nvidia shares rose 4.3% in premarket trading.",
+      "date": "2026-12-01",
+      "publisher": "Semafor",
+      "publisher_en": "Semafor",
+      "sources": [
+        {
+          "title": "Nvidia shares jump 4% after report says Trump is weighing government stake in chipmaker",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/01/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker/",
+          "publisher": "Forbes",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Trump serious about Nvidia stake as White House monitors Huang",
+          "url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang",
+          "publisher": "Semafor",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "compute-export",
+        "industry-procurement"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis"
+    },
+    {
+      "id": "cl-20261202-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "",
+      "title_ja": "米空軍、General AtomicsのYFQ-42Aが内装弾倉からAIM-120を初発射　CCA増分1の実弾試験は2機種目、12月のEmerald Flagに両機が参加",
+      "title_en": "US Air Force: General Atomics' YFQ-42A fires an AIM-120 from its internal bay, the second CCA Increment 1 live shot; both aircraft fly in Emerald Flag this month",
+      "brief_text_ja": "米空軍は11月30日、協調戦闘航空機（CCA）増分1のGeneral Atomics製YFQ-42A「Vengeance」が11月にチャイナレイク海軍航空兵器基地上空で内装弾倉からAIM-120を発射し、デジタル標的に対する試験に成功したと発表した。Anduril製YFQ-44Aの7月の翼下発射に続く2例目で、ウィルスバック空軍参謀総長は「成功した実弾射撃のたびにCCA計画全体の勢いが増す」と述べた。両機は12月のEmerald Flag演習に参加するが、搭載する自律化ソフトの提供元は明らかにされておらず、空軍は射撃の判断を人間が行うと説明している。",
+      "brief_text_en": "The US Air Force announced on 30 November that the General Atomics YFQ-42A 'Vengeance', a Collaborative Combat Aircraft Increment 1 prototype, released an AIM-120 from its internal weapons bay over Naval Air Weapons Station China Lake in November against a digital target. It is the second live shot after Anduril's YFQ-44A fired from an underwing station in July; Chief of Staff Gen. Wilsbach said 'each successful live fire builds momentum across the Collaborative Combat Aircraft program'. Both aircraft take part in the Emerald Flag exercise in December; the supplier of the autonomy software has not been identified, and the Air Force says humans make the fire decision.",
+      "date": "2026-11-30",
+      "publisher": "米空軍",
+      "publisher_en": "U.S. Air Force",
+      "sources": [
+        {
+          "title": "Air Force's YFQ-42 Vengeance executes live-fire test",
+          "url": "https://www.af.mil/News/Article-Display/Article/4661434/air-forces-yfq-42-vengeance-executes-live-fire-test/",
+          "publisher": "U.S. Air Force",
+          "date": "2026-11-30",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "Air Force completes CCA live-fire test with General Atomics' YFQ-42A",
+          "url": "https://defensescoop.com/2026/12/01/air-force-cca-live-fire-test-general-atomics",
+          "publisher": "DefenseScoop",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "General Atomics drone wingman marks first live shot",
+          "url": "https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot/",
+          "publisher": "Breaking Defense",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis"
+    },
+    {
+      "id": "cl-20261202-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "",
+      "title_ja": "米国務省、中国国務院の6政令を「米企業への高まるリスク」とする事業勧告を発出　中国外交部は「主権国家の正当な権利」と反論",
+      "title_en": "State Department issues a business advisory calling six State Council decrees a 'heightened risk' for US firms; China's Foreign Ministry replies that revising its laws is 'the legitimate right of sovereign countries'",
+      "brief_text_ja": "米国務省は11月30日、国土安全保障省、通商代表部と連名で、中国国務院の6つの政令が米企業にとって高まるリスクになるとする事業勧告を出した。報道によれば、米国や同盟国の規則に従う外国企業を対象とする「悪意ある主体リスト」（835号）、国家緊急時に外国半導体企業の知的財産保護を剥奪しうる842号、技術移転違反を理由に中国人職員の出国を禁じうる841号などを挙げる。中国外交部の毛寧報道官は12月1日の会見で、渉外法規の整備は「主権国家の正当な権利」であり国際的に一般的な慣行だと述べ、米側こそ制限的で差別的な規則を頻繁に導入していると反論した。勧告の原文は本稿の時点で開けていない。",
+      "brief_text_en": "On 30 November the State Department, with DHS and USTR, issued a business advisory describing six State Council decrees as a heightened risk for US companies. According to reporting, these include a 'Malicious Entities List' (Decree 835) targeting foreign firms that comply with US or allied rules, Decree 842 allowing the stripping of IP protections from foreign semiconductor firms in a broadly defined national emergency, and Decree 841 permitting exit bans on Chinese staff over alleged technology-transfer violations. At the 1 December briefing, Foreign Ministry spokesperson Mao Ning said that improving foreign-related laws is 'the legitimate right of sovereign countries' and common practice, and that it is the US that frequently introduces restrictive and discriminatory rules. The advisory's text could not be opened at the time of writing.",
+      "date": "2026-11-30",
+      "publisher": "米国務省／中国外交部",
+      "publisher_en": "U.S. Department of State / PRC Ministry of Foreign Affairs",
+      "sources": [
+        {
+          "title": "China Business Advisory: Recent China State Council Decrees Represent Heightened Risks for American Businesses",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/china-business-advisory-recent-china-state-council-decrees-represent-heightened-risks-for-american-businesses-operating-in-or-doing-business-with-the-peoples-republic-of-china",
+          "publisher": "U.S. Department of State",
+          "date": "2026-11-30",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "Foreign Ministry Spokesperson Mao Ning's Regular Press Conference on December 1, 2026",
+          "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/lxjzh/202612/t20261201_12070867.html",
+          "publisher": "PRC Ministry of Foreign Affairs",
+          "date": "2026-12-01",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Trump admin warns that new Chinese decrees threaten U.S. firms and staff",
+          "url": "https://thenationalpulse.com/2026/12/01/trump-admin-warns-that-new-chinese-decrees-threaten-u-s-firms-and-staff/",
+          "publisher": "The National Pulse",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export",
+        "governance-norms"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "declaration"
+    },
+    {
+      "id": "cl-20261202-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "",
+      "title_ja": "OpenAI、脆弱性発見モデル「GPT-6 Cyber」をAmazon Bedrockで提供　重要サービス企業に2,500万ドルの利用枠、元ONCDのAI政策担当者を安全保障分野で採用",
+      "title_en": "OpenAI brings its vulnerability-finding GPT-6 Cyber to Amazon Bedrock with $25 million in credits for essential-services firms, and hires the former ONCD AI-policy lead for national-security work",
+      "brief_text_ja": "OpenAIとAWSは12月1日のre:Inventで、11月に承認済みのセキュリティチーム向けに提供を始めた脆弱性発見モデル「GPT-6 Cyber」を、Amazon Bedrock上で「適格な」顧客に提供すると発表した。顧客が自社システムを攻撃して防御を試す環境「Daybreak」を備え、JPMorganが侵入テストに利用済みで、医療・金融・エネルギー・水道の事業者向けに2027年3月31日までの総額2,500万ドル（1社5万ドルまで）のAWS利用枠を用意する。政府機関の適格性は示されていない。The Informationによれば、同社は国家サイバー長官室（ONCD）でAI政策を率いたトーマス・リンド氏を国家安全保障関連の業務で採用した。",
+      "brief_text_en": "At re:Invent on 1 December, OpenAI and AWS announced that GPT-6 Cyber, the vulnerability-finding model launched in November for approved security teams, is available on Amazon Bedrock to 'eligible' customers. It comes with 'Daybreak', an environment in which customers attack their own systems to test defences; JPMorgan has used it for penetration testing. Up to $25 million in AWS credits, capped at $50,000 per company, is offered to healthcare, banking, energy and water operators until 31 March 2027. Eligibility for government agencies was not stated. The Information reported that OpenAI has hired Thomas Lind, who led AI policy at the Office of the National Cyber Director, for national-security work.",
+      "date": "2026-12-01",
+      "publisher": "OpenAI／AWS",
+      "publisher_en": "OpenAI / AWS",
+      "sources": [
+        {
+          "title": "OpenAI brings GPT-6 Cyber to AWS Bedrock with 'Daybreak' and $25M in credits",
+          "url": "https://thenextweb.com/news/openai-aws-gpt-6-cyber-bedrock-daybreak-credits",
+          "publisher": "The Next Web",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "OpenAI hires top Trump AI official to work on national security",
+          "url": "https://www.theinformation.com/articles/openai-hires-top-trump-ai-official-work-national-security",
+          "publisher": "The Information",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "frontier-safety"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis"
+    },
+    {
+      "id": "cl-20261202-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": true,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "",
+      "title_ja": "MATCH法がNDAAに入れば韓国の中国内工場に波及と韓国紙　Samsung西安・SK hynix無錫は既存工場として対象外の見込み、商務省は大連の増設機器を保留",
+      "title_en": "Korean press: if the MATCH Act rides on the NDAA, Korean fabs in China are exposed; Samsung Xi'an and SK hynix Wuxi likely exempt as existing fabs while Commerce withholds approval for Dalian expansion equipment",
+      "brief_text_ja": "韓国のEdailyは12月1日、Bloombergの報道を引きつつ、リケッツ上院議員らが提出し超党派12人が共同提案するMATCH法が12月の国防関連立法に組み込まれた場合、同盟国の製造装置メーカーが米国の対中規制と同等の措置を取るかを150日以内に報告させ、取らなければ米国が管轄権を主張する仕組みになると整理した。懸念国向けの装置輸出と遠隔のソフト更新を含む保守は原則不許可となる一方、中国本社以外の企業が持つ既存工場（Samsung西安、SK hynix無錫・大連）は対象外で、新設工場は対象になる見込みである。VEU資格の取り消し後は年次の数量上限付き許可に移行しており、商務省はSK hynix大連の増設用機器の承認を保留していると伝えられる。日本とオランダの装置メーカーも同法の対象であり、12月第1週がNDAAへの組み込みを見極める期間とされる。",
+      "brief_text_en": "Korea's Edaily reported on 1 December, drawing on Bloomberg, that if the MATCH Act, introduced by Senator Ricketts with eleven bipartisan co-sponsors, is attached to December's defence legislation, it would require a report within 150 days on whether allied equipment makers match US China controls and otherwise have the US assert jurisdiction. Equipment exports and maintenance, including remote software updates, to countries of concern would face a presumption of denial, while existing fabs owned by non-China-headquartered firms (Samsung Xi'an, SK hynix Wuxi and Dalian) would be exempt and new fabs would not. Since the revocation of VEU status the fabs operate under annual licences with quantity caps, and Commerce is reported to be withholding approval for SK hynix's Dalian expansion equipment. Japanese and Dutch toolmakers also fall under the bill, and the first week of December is seen as the window for its inclusion in the NDAA.",
+      "date": "2026-12-01",
+      "publisher": "Edaily",
+      "publisher_en": "Edaily",
+      "sources": [
+        {
+          "title": "MATCH Act looms over Korean chipmakers' China fabs",
+          "url": "https://en.edaily.co.kr/news/eda202612015103/",
+          "publisher": "Edaily",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Nvidia, chip export controls and the NDAA: what's under negotiation",
+          "url": "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm",
+          "publisher": "Insurance Journal (Bloomberg)",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export"
+      ],
+      "actors": [
+        "KR",
+        "US",
+        "JP"
+      ],
+      "doc_type": "news-analysis"
+    },
+    {
+      "id": "cl-20261202-12",
+      "rank": 12,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261130-09",
+      "title_ja": "珠海航空ショーの事前公開：AVICの高速複合ヘリ型無人機が会場で撮影、中国メディアは「猟錘」無人打撃システムやCH-7を初公開展示と紹介",
+      "title_en": "Zhuhai previews: an AVIC high-speed compound-helicopter drone photographed on site; Chinese media flag the 'Lie Chui' unmanned strike system and CH-7 among first-time exhibits",
+      "brief_text_ja": "12月7〜13日の中国国際航空航天博覧会（珠海）を前に、会場で撮影された同軸二重反転ローターと後部推進プロペラを備えるAVICロゴの無人機の画像が中国のSNSに出回り、South China Morning Postが12月1日に「異例の設計」の高速ヘリ型無人機として報じた。名称、速度、正式展示の有無は確認されていない。中国網は同日、展示品の約1割が初公開で、「猟錘」無人打撃システム、艦載の無人ヘリと無人潜水艇、FK-3000を載せた「機器狼」四足プラットフォーム、全翼型のCH-7が含まれ、J-20Aが無人機群を指揮できると紹介した。空軍は33種60点超を展示し、「無人知能システム」のフォーラムを主催する。",
+      "brief_text_en": "Ahead of Airshow China in Zhuhai (7–13 December), images circulated on Chinese social media of an AVIC-marked drone with coaxial contra-rotating rotors and a rear pusher propeller, which the South China Morning Post reported on 1 December as a high-speed helicopter drone of 'unusual design'; its designation, speed and formal presentation are unconfirmed. China.com said the same day that about a tenth of the exhibits are first-time showings, including the 'Lie Chui' unmanned strike system, shipborne unmanned helicopters and an underwater vehicle, 'robot wolf' quadrupeds carrying the FK-3000 and the flying-wing CH-7, and claimed the J-20A can command drone swarms. The PLA Air Force will show more than 60 items of 33 types and host a forum on 'unmanned intelligent systems'.",
+      "date": "2026-12-01",
+      "publisher": "South China Morning Post／中国網",
+      "publisher_en": "South China Morning Post / China.com",
+      "sources": [
+        {
+          "title": "Unusual design: new high-speed helicopter drone set to be revealed at Zhuhai air show",
+          "url": "https://www.scmp.com/news/china/military/article/3376390/unusual-design-new-high-speed-helicopter-drone-set-be-revealed-zhuhai-air-show",
+          "publisher": "South China Morning Post",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": false
+        },
+        {
+          "title": "China set to unveil high-speed helicopter drone at Zhuhai air show",
+          "url": "https://web.matrixnews.in/news/4bysb4pexjq6w/china-set-to-unveil-high-speed-helicopter-drone-at-zhuhai-air-show",
+          "publisher": "Matrix News (SCMP syndication)",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "珠海航展看点：约一成展品首次公开亮相",
+          "url": "https://news.china.com/socialgd/10000169/20261201/49925608.html",
+          "publisher": "中国網",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "What to watch at Airshow China 2026 in Zhuhai",
+          "url": "https://news.cgtn.com/news/2026-11-28/What-to-watch-at-Airshow-China-2026-in-Zhuhai-1SrsTcTMqYw/p.html",
+          "publisher": "CGTN",
+          "date": "2026-11-28",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "CN"
+      ],
+      "doc_type": "news-analysis"
+    },
+    {
+      "id": "cl-20261202-13",
+      "rank": 13,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "",
+      "title_ja": "インドのラジナート・シン国防相、DRDO所長会議でAI・量子・極超音速・指向性エネルギー・サイバーを優先分野に　「軍事力はもはや兵器の量では定まらない」",
+      "title_en": "India's Rajnath Singh tells the DRDO Directors' Conference to lead in AI, quantum, hypersonics, directed energy and cyber: 'military strength is no longer defined by the quantity of weaponry'",
+      "brief_text_ja": "インドのラジナート・シン国防相は11月30日、ニューデリーで開かれた第42回DRDO所長会議（テーマ「Defending Frontiers 2047」）で、「軍事力はもはや兵器の量では定まらない」と述べ、DRDOに人工知能、量子計算、極超音速、指向性エネルギー兵器、サイバー戦で先導するよう求めた。ロシア・ウクライナ戦争を引いて無人機を不可欠と位置づけ、技術移転制度とDRDO内の財務権限委譲が効率と説明責任を高めるとし、「10年前に立てた目標を世界が追い越す事態は避けねばならない」と語った。統合参謀長と陸海空の参謀長が出席したが、新規の計画や数値は示されていない。",
+      "brief_text_en": "At the 42nd DRDO Directors' Conference in New Delhi on 30 November, themed 'Defending Frontiers 2047', Defence Minister Rajnath Singh said that 'military strength is no longer defined by the quantity of weaponry' and urged DRDO to lead in artificial intelligence, quantum computing, hypersonics, directed-energy weapons and cyber warfare. Citing the Russia–Ukraine war, he called drones indispensable, said the technology-transfer mechanism and the delegation of financial powers within DRDO enhance efficiency and accountability, and warned that 'we must avoid a situation where the world moves beyond the goals we set 10 years ago'. The Chief of Defence Staff and the three service chiefs attended; no new programmes or figures were announced.",
+      "date": "2026-11-30",
+      "publisher": "インド国防省（PIB）",
+      "publisher_en": "Ministry of Defence of India (PIB)",
+      "sources": [
+        {
+          "title": "Raksha Mantri addresses 42nd DRDO Directors' Conference",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2343938&reg=48&lang=2",
+          "publisher": "Press Information Bureau",
+          "date": "2026-11-30",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Rajnath Singh calls for qualitative shift in security paradigm at DRDO conference",
+          "url": "https://indianmasterminds.com/news/defence/rajnath-singh-drdo-qualitative-security-paradigm-254736/",
+          "publisher": "Indian Masterminds",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement"
+      ],
+      "actors": [
+        "IN"
+      ],
+      "doc_type": "speech-testimony"
+    },
+    {
+      "id": "cl-20261202-14",
+      "rank": 14,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "awarded",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261130-08",
+      "title_ja": "独Quantum Systems、ドイツ政府資金でモルドバに対無人機迎撃システムを供給　ロケット推進の迎撃機「Skyron-400」の初受注",
+      "title_en": "Quantum Systems to supply German-funded counter-drone interceptors to Moldova: first order for the rocket-powered Skyron-400",
+      "brief_text_ja": "独Quantum Systemsは、ドイツ連邦政府の資金によりモルドバ共和国へ統合型の対無人機システムを供給すると発表し、独防衛専門メディアhartpunktが12月1日に伝えた。ロケットモーターで推進する迎撃無人機「Skyron-400」にとって初の受注で、数量、金額、納期は示されていない。共同CEOのクルック氏は、最近の無人機による領空侵犯が「欧州がいかに切実に実効的な無人機防衛を必要としているか」を示したと述べた。同社は11月26日に電動無人機で727km/hの速度記録を公表している。",
+      "brief_text_en": "Germany's Quantum Systems announced that it will supply an integrated counter-drone system to the Republic of Moldova with German federal funding, as reported by the German defence outlet hartpunkt on 1 December. It is the first order for the rocket-motor-powered interceptor drone Skyron-400; quantity, value and delivery timeline were not disclosed. Co-CEO Sven Kruck said recent drone airspace violations showed 'how urgently Europe needs effective drone defence'. The company published a 727 km/h speed record for an electric drone on 26 November.",
+      "date": "2026-11-30",
+      "publisher": "Quantum Systems",
+      "publisher_en": "Quantum Systems",
+      "sources": [
+        {
+          "title": "Quantum Systems liefert Abfangsysteme zur Drohnenabwehr an die Republik Moldau",
+          "url": "https://hartpunkt.de/quantum-systems-liefert-abfangsysteme-zur-drohnenabwehr-an-die-republik-moldau",
+          "publisher": "hartpunkt",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Moldova to acquire Quantum Systems counter-drone solutions with German government funding",
+          "url": "https://news.europawire.eu/moldova-to-acquire-quantum-systems-counter-drone-solutions-with-german-government-funding/2026/11/30/13/00/09/190408/",
+          "publisher": "Quantum Systems (via EuropaWire)",
+          "date": "2026-11-30",
+          "kind": "primary",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "EU"
+      ],
+      "doc_type": "news-analysis"
+    },
+    {
+      "id": "cl-20261202-15",
+      "rank": 15,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261201-10",
+      "title_ja": "シュトゥットガルト高裁、ポーランドのStarlink地上局放火でトルコ国籍2人のポーランドへの引き渡しを承認　指示役とされる3人目はドイツで別途手続き",
+      "title_en": "Stuttgart court approves extradition of two Turkish nationals to Poland over the Starlink ground-station arson; a third suspect said to have directed it is held in Germany",
+      "brief_text_ja": "シュトゥットガルト高等地方裁判所は、9月23日にポーランドのヴォラ・クロボフスカでStarlink地上局に放火した容疑でポーランドが引き渡しを求めていたトルコ国籍の2人について、引き渡しを承認したと11月30日夜に報じられた。2人は10月12日にニュルティンゲンで逮捕され、中東欧の衛星インターネットを妨害するため「ロシア情報機関のために」行動したとされる。引き渡しはポーランド側の拘禁条件と独領事の面会を条件とし、ドイツ領内から放火を指示したとされる3人目はドイツで別の手続きにかかっている。ドイツ連邦憲法擁護庁が3か国の放火をロシア情報機関の委託と判断したとする前日の報道に続く司法上の措置である。",
+      "brief_text_en": "The Stuttgart Higher Regional Court approved the extradition to Poland of two Turkish nationals sought over the 23 September arson of a Starlink ground station at Wola-Krobowska, Poland, according to reports late on 30 November. The two were arrested in Nürtingen on 12 October and are alleged to have acted 'on behalf of Russian intelligence' to disrupt satellite internet in Central and Eastern Europe. Extradition is conditional on Polish detention standards and German consular access; a third suspect, said to have directed the arson from German territory, is subject to separate proceedings in Germany. The step follows reporting that the Federal Office for the Protection of the Constitution attributed the arson attacks in three countries to Russian intelligence tasking.",
+      "date": "2026-11-30",
+      "publisher": "シュトゥットガルト高等地方裁判所",
+      "publisher_en": "Stuttgart Higher Regional Court",
+      "sources": [
+        {
+          "title": "Germany approves extradition of suspects in Russia-linked arson attack on Starlink station in Poland",
+          "url": "https://militarnyi.com/en/news/germany-approves-extradition-of-suspects-in-russia-linked-arson-attack-on-starlink-station-in-poland/",
+          "publisher": "Militarnyi",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "German court clears extradition of two Turkish nationals to Poland over Starlink arson",
+          "url": "https://tvpworld.com/96797932/german-court-clears-extradition-of-two-turkish-nationals-to-poland-over-starlink-arson",
+          "publisher": "TVP World",
+          "date": "2026-11-30",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci"
+      ],
+      "actors": [
+        "RU",
+        "EU"
+      ],
+      "doc_type": "news-analysis"
+    },
+    {
+      "id": "cl-20261202-16",
+      "rank": 16,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "C3",
+      "continuation_of": "cl-20261201-16",
+      "title_ja": "サウジ主導連合、リヤド方面の巡航ミサイル2発と東部州の無人機6機を迎撃と発表　AFPはフーシ派の攻撃でサウジ国内のイエメン政府軍部隊に60人死亡と報道",
+      "title_en": "Saudi-led coalition says it intercepted two cruise missiles toward Riyadh and six drones over the Eastern Province; AFP reports a Houthi strike killed 60 Yemeni government soldiers inside Saudi Arabia",
+      "brief_text_ja": "サウジアラビア主導の連合軍は12月1日、リヤド方面へ向かうフーシ派の巡航ミサイル2発と東部州上空の無人機6機を撃墜したと発表し、民間人やインフラへの攻撃には「断固として」対応すると警告した。AFPは同日、匿名のイエメン軍関係者3人の話として、サウジ国境近くのアッ＝スワイラに駐留するイエメン政府軍部隊へのフーシ派のミサイル攻撃で60人が死亡し150人超が負傷したと報じたが、フーシ派の声明と独立の確認はない。連合軍報道官はハミース・ムシャイトのガス施設への無人機攻撃で「限定的な火災」が起きたと認め、フーシ派のサリー報道官は24時間で100回のサウジ軍の空爆への報復だと主張した。",
+      "brief_text_en": "The Saudi-led coalition said on 1 December it shot down two Houthi cruise missiles heading toward the Riyadh region and six drones over the Eastern Province, warning it would respond 'firmly' to attacks on civilians and infrastructure. AFP reported the same day, citing three anonymous Yemeni military sources, that a Houthi missile attack on a Yemeni government unit at Al-Thuwaylah near the Saudi border killed 60 soldiers and wounded more than 150; there is no Houthi statement and no independent confirmation. The coalition spokesman acknowledged a 'limited fire' from a drone strike on a gas facility in Khamis Mushait, and Houthi spokesman Yahya Saree claimed it as retaliation for 100 Saudi air strikes in 24 hours.",
+      "date": "2026-12-01",
+      "publisher": "サウジ主導連合軍／AFP",
+      "publisher_en": "Saudi-led coalition / AFP",
+      "sources": [
+        {
+          "title": "Saudi-led coalition intercepts Houthi cruise missiles, drones",
+          "url": "https://www.jpost.com/middle-east/article-916681",
+          "publisher": "The Jerusalem Post",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Houthi missile attack kills 60 Yemeni soldiers in Saudi Arabia",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-missile-attack-kills-60-yemeni-soldiers-saudi-arabia",
+          "publisher": "Middle East Eye (AFP)",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+          "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000",
+          "publisher": "Al Jazeera",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [],
+      "doc_type": "news-analysis"
+    },
+    {
+      "id": "cl-20261202-17",
+      "rank": 17,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261201-17",
+      "title_ja": "クウェート無人機攻撃の続報：ウクライナ外務省がイランの「偽旗」示唆を「証拠なし」と退ける　ローマ検察は殺人容疑で捜査",
+      "title_en": "Kuwait drone attack follow-up: Ukraine's Foreign Ministry rejects Iran's 'false flag' insinuation as evidence-free; Rome prosecutors investigate for homicide",
+      "brief_text_ja": "ウクライナ外務省のティーヒー報道官は11月30日、イタリア人技術者2人が死亡したクウェートの無人機攻撃について、イランが「何の証拠も示さずにウクライナがクウェートを攻撃したと非難している」とし、「イランは挑発の口実を探しているのかもしれないが、ウクライナに近づくべきでない」と述べた。イラン外務省のバガイ報道官が事件を「偽旗」と呼びウクライナの関与を示唆したことへの反応である。被害に遭ったのはRheinmetall Italiaの技術者2人で、タヤーニ伊外相は「イラン製の無人機だ」と述べ、アラグチ外相はイラン軍が発射したものではないとして伊・イラン・クウェートの合同調査を提案した。機種と発射地点、クウェート側の鑑識結果は公表されていない。",
+      "brief_text_en": "Ukrainian Foreign Ministry spokesman Heorhii Tykhyi said on 30 November that Iran 'accuses Ukraine of attacking Kuwait without providing any evidence' over the drone strike that killed two Italian technicians, adding that 'perhaps Iran is looking for a pretext for provocation, but it should stay away from Ukraine'. The remarks answer Iranian Foreign Ministry spokesman Baghaei, who called the incident a 'false flag' and suggested Ukrainian involvement. The victims were two Rheinmetall Italia technicians; Italian Foreign Minister Tajani said 'it is a drone built in Iran', while Foreign Minister Araghchi said it was not launched by Iran's armed forces and proposed a joint Italy–Iran–Kuwait inquiry. The drone model, launch point and Kuwaiti forensic findings have not been released.",
+      "date": "2026-11-30",
+      "publisher": "ウクライナ外務省",
+      "publisher_en": "Ministry of Foreign Affairs of Ukraine",
+      "sources": [
+        {
+          "title": "Ukraine denies Iranian insinuation over deadly drone attack in Kuwait",
+          "url": "https://kyivpost.com/post/91667",
+          "publisher": "Kyiv Post",
+          "date": "2026-11-30",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Italiani morti in Kuwait, Tajani: 'È un drone costruito in Iran'",
+          "url": "https://www.adnkronos.com/internazionale/esteri/italiani-morti-kuwait_33AiisvTqEV9MLduBiVvhp",
+          "publisher": "Adnkronos",
+          "date": "2026-11-27",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "governance-norms"
+      ],
+      "actors": [
+        "UA",
+        "EU"
+      ],
+      "doc_type": "news-analysis"
+    },
+    {
+      "id": "cl-20261202-18",
+      "rank": 18,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "",
+      "title_ja": "イラン革命防衛隊が迎撃無人機「Sayeh」と自爆無人機「Qasedak」を展示　CENTCOMはホルムズ海峡で機雷敷設を試みた無人艇を破壊と発表",
+      "title_en": "IRGC displays the 'Sayeh' interceptor drone and 'Qasedak' one-way attack drone; CENTCOM says it destroyed an IRGC unmanned surface vessel attempting to lay mines in the Strait of Hormuz",
+      "brief_text_ja": "イラン革命防衛隊航空宇宙軍は11月28日のマシュハドでの展示で、対無人機用の迎撃機「Sayeh」、自爆型の「Qasedak」、米Switchblade 300に似た小型徘徊弾を公開したとTasnimが伝え、イラン側は電子戦下での自律運用を主張しているが、性能と生産状況は独立に確認されていない。米中央軍は、米軍機が11月29日にホルムズ海峡で「機雷の敷設を試みていた」革命防衛隊の無人水上艇を精密攻撃で破壊したと発表し、機雷は敷設されなかったとしている。使用した航空機と兵器、イラン側の反応は明らかにされていない。",
+      "brief_text_en": "Tasnim reported that at a 28 November exhibition in Mashhad the IRGC Aerospace Force displayed the 'Sayeh' counter-drone interceptor, the one-way attack 'Qasedak' and a small loitering munition resembling the US Switchblade 300; Iranian media claim autonomous operation under electronic warfare, but performance and production status are unverified. US Central Command said a US military aircraft conducted a precision strike on 29 November destroying an IRGC unmanned surface vessel 'attempting to lay sea mines' in the Strait of Hormuz, and that no mines were laid. The aircraft and weapon used, and any Iranian response, were not disclosed.",
+      "date": "2026-11-29",
+      "publisher": "米中央軍／Tasnim",
+      "publisher_en": "U.S. Central Command / Tasnim",
+      "sources": [
+        {
+          "title": "CENTCOM forces destroy Iranian sea drone in Strait of Hormuz",
+          "url": "https://www.eurasiareview.com/01122026-centcom-forces-destroy-iranian-sea-drone-in-strait-of-hormuz/",
+          "publisher": "Eurasia Review",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Iran debuts new anti-personnel attack drones",
+          "url": "https://worldisraelnews.com/iran-debuts-new-anti-personnel-attack-drones/",
+          "publisher": "World Israel News",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis"
+    },
+    {
+      "id": "cl-20261202-19",
+      "rank": 19,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "",
+      "title_ja": "Rafael会長「政府の未払いはRafael・Elbit・IAIで60億ドル超」　IDFはハマスの航空部門副責任者（無人機開発担当）をハンユニスで殺害と発表",
+      "title_en": "Rafael's chairman says the state's overdue payments to Rafael, Elbit and IAI exceed $6 billion; the IDF says it killed Hamas's deputy aerial-array chief, a UAV developer, in Khan Yunis",
+      "brief_text_ja": "イスラエルのRafael Advanced Defense Systemsのシュタイニッツ会長は12月1日、政府のRafael、Elbit、IAIに対する期限超過の未払いが60億ドルを超えると警告した。Elbitと政府の合意は金融費用のみを対象とし元本には及ばないとし、Rafaelの2026年第3四半期の新規受注の82%は輸出だと述べたが、国防省の反応は伝えられていない。同日、イスラエル軍と総保安庁は、ハマスの航空部門副責任者でガザ旅団航空部門の指揮官として「無人機やドローンを含む多数の兵器の開発に責任を負った」サタリ氏をハンユニスへの空爆で殺害したと発表した。発表は軍側のもので、標的選定の手法は示されていない。",
+      "brief_text_en": "Yuval Steinitz, chairman of Rafael Advanced Defense Systems, warned on 1 December that the state's overdue payments to Rafael, Elbit and IAI exceed $6 billion, that Elbit's agreement with the government covers only financing costs and not principal, and that 82% of Rafael's new orders in the third quarter of 2026 were exports; no response from the Ministry of Defense was reported. The same day the IDF and Shin Bet announced that an air strike in Khan Yunis killed Muhammad Satari, deputy head of Hamas's aerial array and commander of the Gaza Brigade's aerial array, 'responsible for developing numerous weapons, including unmanned aerial vehicles and drones'. The claim is the military's own, and the targeting method was not described.",
+      "date": "2026-12-01",
+      "publisher": "Rafael／イスラエル国防軍",
+      "publisher_en": "Rafael / Israel Defense Forces",
+      "sources": [
+        {
+          "title": "Israel's debt to major defense firms exceeds $6 billion, Rafael chairman warns",
+          "url": "https://ssbulten.com.tr/en/gundem/detay/israels-debt-to-major-defense-firms-exceeds-dollar6-billion-rafael-chairman-warns--31543",
+          "publisher": "SSBülten",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "IDF says it killed Hamas deputy aerial-array chief in Khan Yunis strike",
+          "url": "https://www.jpost.com/israel-news/defense-news/article-916787",
+          "publisher": "The Jerusalem Post",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Liveblog December 1, 2026",
+          "url": "https://www.timesofisrael.com/liveblog-december-1-2026/",
+          "publisher": "The Times of Israel",
+          "date": "2026-12-01",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "isr-targeting"
+      ],
+      "actors": [
+        "IL"
+      ],
+      "doc_type": "news-analysis"
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-02",
+      "text_ja": "米下院外交委員会・中国特別委員会によるNvidiaティーター法務責任者の非公開聴取。NATO外相会合（ブリュッセル、NATO・ウクライナ理事会を含む）。米下院監視委員会「AI支援型サイバー事案への対応」公聴会（午後1時）。ウクライナ空軍の朝の発表（1日夜分）",
+      "text_en": "Closed-door interview of Nvidia General Counsel Teter by House Foreign Affairs and the China Select Committee; NATO foreign ministers' meeting in Brussels including the NATO–Ukraine Council; House Oversight hearing 'Defend, Detect, Disclose' (1 p.m.); Ukrainian Air Force morning report for the night of 1 December"
+    },
+    {
+      "date": "2026-12-03",
+      "text_ja": "米上院銀行委員会、輸出管理の監督に関する公開公聴会（午前10時、証人はフアン氏のみ）",
+      "text_en": "Senate Banking Committee public hearing on export-control oversight (10 a.m., Huang as sole witness)"
+    },
+    {
+      "date": "2026-12-04",
+      "text_ja": "レーガン国防フォーラム（4〜5日、トランプ大統領の基調講演）。FY2027 NDAA協議文書の公表の目安（1〜2週間以内）。イスラエル軍の無人システム・AI軍種の発足（ハヌカ、4日夕方から）の予告時期",
+      "text_en": "Reagan National Defense Forum (4–5 Dec, keynote by President Trump); indicative window for FY2027 NDAA conference text (one to two weeks); announced timeframe for the IDF's unmanned systems and AI branch (Hanukkah, from the evening of 4 Dec)"
+    },
+    {
+      "date": "2026-12-05",
+      "text_ja": "国連総会本会議でのLAWS決議（L.37）の採択（12月上旬の見通し、日程は未確認）。日本：「総合的な国力から安全保障を考える有識者会議」の提言（12月上旬、7日にも最終会合）。防衛費5年総額の首相判断と財源確保指示（12月中の見通し）。与党実務者協議の次回日程",
+      "text_en": "UNGA plenary adoption of the LAWS resolution (L.37) expected in early December (date unconfirmed); Japan: expert panel proposal (early December, final meeting possibly 7 Dec); PM's decision on the five-year defence total and funding instruction (within December); next LDP–Ishin working-level session"
+    },
+    {
+      "date": "2026-12-07",
+      "text_ja": "米FAAのPart 108（視程外飛行）最終規則の法定期限。中国国際航空航天博覧会（珠海、12月7〜13日、空軍が「無人知能システム」フォーラムを主催）",
+      "text_en": "Statutory deadline for the FAA's Part 108 (BVLOS) final rule; Airshow China in Zhuhai (7–13 Dec, PLAAF forum on unmanned intelligent systems)"
+    },
+    {
+      "date": "2026-12-09",
+      "text_ja": "英国：国家サイバー行動計画の公表（年金省への攻撃を受けて）",
+      "text_en": "UK: National Cyber Action Plan following the DWP attack"
+    },
+    {
+      "date": "2026-12-10",
+      "text_ja": "ラトニック商務長官の上院銀行委員会証言（報道ベース）",
+      "text_en": "Commerce Secretary Lutnick's testimony before Senate Banking (as reported)"
+    },
+    {
+      "date": "2026-12-11",
+      "text_ja": "米継続予算決議の期限。ゴールデンドーム50億ドルの例外措置要請と調整法案の行方",
+      "text_en": "US continuing resolution expires; fate of the $5 billion Golden Dome anomaly request and the reconciliation bill"
+    },
+    {
+      "date": "2026-12-14",
+      "text_ja": "米G20首脳会合（マイアミ・ドラル、14〜15日）。英AISIは会合前に国際標準の詳細を公表予定",
+      "text_en": "G20 summit at Doral, Miami (14–15 Dec); the UK AISI is to publish details on international standards beforehand"
+    },
+    {
+      "date": "2026-12-15",
+      "text_ja": "日本：安保3文書改定の閣議決定（12月中旬の目標、延期論あり）と5年総額の決着。12月中に米国防総省のレーザー兵器比較試験（ダグウェイ試験場、日程未公表）。米空軍Emerald Flag演習（CCA2機種が参加）",
+      "text_en": "Japan: Cabinet decision on the three security documents (mid-December target, postponement under discussion) and the five-year total; DoD laser-weapon comparative test at Dugway during December (date unannounced); USAF Emerald Flag with both CCA prototypes"
+    },
+    {
+      "date": "2026-12-23",
+      "text_ja": "Megaspeed系7社のエンティティリスト追加に伴う経過措置（11月23日時点で輸送中の貨物）の期限",
+      "text_en": "End of the savings clause for shipments in transit as of 23 Nov under the Megaspeed-related Entity List additions"
+    },
+    {
+      "date": "2026-12-31",
+      "text_ja": "グテーレス国連事務総長の任期満了。EU「欧州無人機防衛イニシアチブ」の初期能力の目標時期。現行NDAAの授権期限",
+      "text_en": "End of Secretary-General Guterres's term; target for initial capability of the EU's European Drone Defence Initiative; expiry of current NDAA authorities"
+    },
+    {
+      "date": "2027-01-10",
+      "text_ja": "米中貿易休戦の期限。日米防衛相会談の再設定（年明け、日程未定）",
+      "text_en": "Expiry of the US–China trade truce; rescheduled Japan–US defence ministers' meeting (new year, date TBD)"
+    },
+    {
+      "date": "2027-01-18",
+      "text_ja": "米陸軍の9基地データセンター・発電設備リース公募の提案期限。米BIS遠隔アクセス暫定最終規則の意見募集締切",
+      "text_en": "Proposal deadline for the Army's nine-base data-centre and power lease RFP; comment deadline for the BIS remote-access interim final rule"
+    },
+    {
+      "date": "2027-01-31",
+      "text_ja": "ホワイトハウス超知能タスクフォースの政策文書（1月末までの見通し）。Anthropicの次期モデル事前学習の再開判断（1月）",
+      "text_en": "White House superintelligence task force policy document (by end-January); Anthropic's decision on resuming next-model pretraining (January)"
+    },
+    {
+      "date": "2027-02-17",
+      "text_ja": "11月19日発効の米商務省規則に基づく、中国企業に計算資源を貸し出すデータセンターの90日許可取得期限（目安）",
+      "text_en": "Indicative 90-day licence deadline under the Commerce rule effective 19 Nov for data centres leasing compute to Chinese firms"
+    },
+    {
+      "date": "2027-03-01",
+      "text_ja": "FBI「Countershift」作戦の終了",
+      "text_en": "End of the FBI's Countershift campaign"
+    },
+    {
+      "date": "2027-04-07",
+      "text_ja": "第4回REAIMサミット（ナイロビ、4月7〜8日）",
+      "text_en": "Fourth REAIM summit in Nairobi (7–8 April)"
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（議会、ホワイトハウス、国務省、国防総省・空軍、FBI、フロンティアAI企業、シンクタンク）、欧州・NATO（NATO、EU、英国、独、ポーランド、チェコ、モルドバ）、ロシア・ウクライナ、日本、韓国、台湾、中国、インド、イスラエル・中東、イラン、豪州・ASEAN、国連・規範、サイバーを確認。該当なし：国防総省・CDAO・DIUの新規公式発表（12月1日）、BIS新規則、CAISI、ホワイトハウスAI政策、DOJの密輸起訴、国連総会本会議のLAWS決議日程（未公表）、CCW・REAIMの新規動向、NC3関連、中国国防部会見（12月は未開催）、台湾の特別予算・米国の対台武器売却、韓国DAPAの新規契約、インドのLR-AAV続報、豪州の発表、OpenAI・Anthropic・Googleの脅威情報報告、シンクタンク報告（12月1日付の該当なし）。フアン氏の聴取後の各委員の発言は執筆時点で未公表。ウクライナ空軍の12月2日朝の発表は執筆時点で未公表。",
+      "japan": "防衛省報道発表・大臣会見録・統幕発表・防衛装備庁（いずれも公式ページを開けず、報道で代替。小泉大臣会見は共同・産経経由）、首相官邸「総理の一日」（12月1日は人口戦略本部の申入れ等、防衛費関連の掲載は確認できず）、内閣官房・有識者会議（12月1日の開催報道なし）、内閣府・経産省・デジタル庁・総務省・警察庁（該当なし）、外務省（12月1日・11月30日の報道発表を全件確認。日蘭ACSAの公文交換、太平洋島嶼地域政策室の設置。LAWS決議の本会議採択の発表なし）、国会（参院内閣委の警職法改正、衆院の定数削減法案通過。防衛・AI関連の委員会質疑は未確認）、主要報道（共同、時事、NHK、テレビ朝日、産経、日経、Bloomberg Japan、マイナビ、電波新聞）。"
+    },
+    "dropped": [
+      {
+        "title": "Pistorius visits Panzerbrigade 45 in Lithuania; Militarnyi headline on German air-defence deployment to Lithuania",
+        "url": "https://militarnyi.com/en/news/germany-air-defense-lithuania-threat-russia/",
+        "reason": "本文を開けず、配備の内容と日付を確認できない。訪問自体にAI・無人機の要素なし"
+      },
+      {
+        "title": "Czech Republic submits >€2.32bn second-round SAFE loan request (army-technology)",
+        "url": "https://www.army-technology.com/news/czech-republic-eu-safe-loan/",
+        "reason": "拘束力のない予備的申請で、AI・無人機の内訳が示されていない。第2回の申請国が3か国にとどまるとの報道は本文未確認"
+      },
+      {
+        "title": "Dutch Motanka VC targets €80m fund for Ukrainian dual-use tech; first deal Pai Defence (Kyiv Independent)",
+        "url": "https://kyivindependent.com/dutch-fund-seeks-80-million-euros-for-ukrainian-tech",
+        "reason": "目標額の段階で出資者も非公開。規模が小さく11月30日公開"
+      },
+      {
+        "title": "PLA Southern Theater Command November review vs AFP denial; WZ-7 near Bajo de Masinloc (Manila Times)",
+        "url": "https://newswav.com/article/china-deploys-military-forces-near-bajo-de-masinloc-ph-stays-vigilant-A2612_QSFRTe",
+        "reason": "双方の主張にとどまり、無人機の要素はWZ-7の存在のみ。原典のManila Timesを開けず"
+      },
+      {
+        "title": "Nvidia/SpaceX 'Kyber Galaxy' orbital AI data-centre platform (GTC Washington)",
+        "url": "https://www.unite.ai/nvidia-codesigns-kyber-galaxy-for-orbital-ai-data-centers-with-spacex/",
+        "reason": "民生の宇宙計算の構想段階で日程なし。防衛用途の発表を伴わない"
+      },
+      {
+        "title": "USCC 2026 Annual Report, Chapter 5 'Active Intercept' on China's undersea push",
+        "url": "https://www.uscc.gov/annual-report/2026/chapter-5-active-intercept-chinas-efforts-to-narrow-us-undersea-advantage",
+        "reason": "11月18日公表で対象期間外。週報の候補"
+      },
+      {
+        "title": "Czechia's citizen portals restored after cyberattack (Radio Prague)",
+        "url": "https://english.radio.cz/czechias-citizen-portals-restored-after-cyberattack-8904058",
+        "reason": "帰属未定で当局はAIの関与を主張していない。復旧の続報にとどまる"
+      },
+      {
+        "title": "外務省：日蘭ACSAの効力発生のための公文交換（11月30日）",
+        "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04538.html",
+        "reason": "AI・無人システムとの関わりが薄い。本サイトの対象外として記録のみ"
+      },
+      {
+        "title": "Taiwan MND: 'no unusual signs' of large PLA drills after elections; CCG patrols east of Taiwan (CNA)",
+        "url": "https://focustaiwan.tw/politics/202612010012",
+        "reason": "選挙後の活動の基準値として有用だが、AI・無人システムとの関わりが薄い"
+      },
+      {
+        "title": "Sakana Defense follow-up details (employee nationality limits, closed-network operations, overseas investment policy) — techshift.jp",
+        "url": "https://techshift.jp/2026/12/01/post-3028/",
+        "reason": "ブログ系の記事で出典の対応関係が不明。公式発表や日経原典で裏取りできるまで保留"
+      },
+      {
+        "title": "兼原信克氏「高市首相は防衛費70〜80兆円で決断を」（Bloomberg Japan）",
+        "url": "https://www.bloomberg.com/jp/news/articles/2026-12-01/TPARAZT9NJLS00",
+        "reason": "見出しのみ確認で本文を開けず、引用を取れない"
+      },
+      {
+        "title": "Mustafa Suleyman tells Axios AI companies should stop developing models they cannot reliably control",
+        "url": "https://justsecurity.org/166351/early-edition-december-1-2026",
+        "reason": "原典のAxios記事を開けず、発言の日付と文脈を確認できない"
+      },
+      {
+        "title": "Taiwan looks to autonomous swarms / The Diplomat 'Taiwan needs to build its drone arsenal'",
+        "url": "https://thediplomat.com/2026/12/taiwan-needs-to-build-its-drone-arsenal-before-a-war-starts/",
+        "reason": "論評記事で本文を開けず、新規事実を確認できない"
+      }
+    ],
+    "notes_for_editor": [
+      "cl-20261202-01（フアン氏聴取）：聴取後のマスト、ムーレナー、ミークス、カンナ各氏の発言は執筆時点で公表が確認できず、本文は事前配布の陳述と聴取前の発言、トランプ大統領の発言で構成した。委員会の報道発表ページとNYT原典は開けず、陳述の引用はTechCrunch・Tom's Hardware・AP経由、NYT報道はGV Wire転載、Reuters報道はYahoo転載で確認した。聴取が「3時間超」で終了したとする報道は党派色の強い1媒体のみで採用しなかった。",
+      "cl-20261202-02（防衛費）：防衛省の大臣会見録と装備庁のページは取得できず、小泉大臣の発言は共同・産経経由。時事は日米防衛相会談の予定日を8日、共同は9日としており、本文では両方を併記した。兼原氏のBloombergインタビューは本文未確認のため不採用。",
+      "cl-20261202-03（格子暗号）：主論文PDFの要約は直接確認したが、GitHubのREADME、CIRGの声明、Cloudflareのブログ、アーロンソン氏の投稿は取得許可が得られず、引用はThe Hacker News、Fortune、CSAの研究ノート経由。発見したモデルの名称はAnthropicが公表しておらず、本文では「社内の研究用モデル」とした。NIST・NSAの反応は確認できていない。",
+      "cl-20261202-04（Hanwha Systems）：契約額はNews1の記事になく、Seoulzが韓国メディアの報道として伝える約242億ウォンは未確認として明記した。Hanwha Systemsの公式発表ページは見つからず、News1とSeoulzの2媒体に依拠した。",
+      "cl-20261202-05（ウクライナ）：空軍の発表はLB.ua・Ukrinform・Interfax-Ukraine経由（Telegram原文は未確認）。巡航ミサイルの数は36発（空軍15時時点・ゼレンスキー氏）と35発（Interfax-Ukraineの後続見出し）で揺れがあり、本文に併記した。ホティロヴォ飛行場のMiG-31破壊はウクライナ参謀本部の「暫定情報」で、独立確認はない。ラッテ氏のPURL発言とゼレンスキー氏のパトリオット発言の差についての解釈（資金と承認の違い）は編集上の推定である。",
+      "cl-20261202-06（Countershift）：FBIの公式ページは開けず、6つのシフトの名称と初回指針はSulat・TNW・CyberScoop経由。下院監視委員会の公聴会ページは直接確認した。英国の国家サイバー行動計画（12月9日）とAISIのG20前公表はThe Register・The Record経由で、政府の公式発表は未確認。",
+      "cl-20261202-09（国務省勧告）：国務省の原文は開けず、政令の内容は党派色のあるThe National Pulseの要約に依拠した。中国外交部の会見録は直接確認した。",
+      "cl-20261202-11（MATCH法）：Edailyの1媒体の整理に依拠しており、法案原文（goodlander.house.gov掲載PDF）との照合は行えていない。商務省が大連の増設機器の承認を保留しているとの記述は同紙経由。",
+      "cl-20261202-16（サウジ・イエメン）：イエメン政府軍部隊への攻撃で60人死亡はAFPの匿名3人の証言のみで、信頼度コードをC3とした。",
+      "検索上限に達したため、フアン氏聴取後の発言、CIRG声明の原文、Anthropicの発表原文の再確認、OpenAI・Anthropicの国家安全保障関連の追加発表、日本の国会審議の確認は行えていない。",
+      "検証のWARN：主要動向1（フアン氏）の見出しは英字固有名詞を含み字数が目安を超える。主要動向5（ウクライナ）と主要動向6（Countershift）の本文は3節構成で目安上限に近い。段落の字数超過は内容上の区切りとして残した。"
+    ]
+  }
+}
