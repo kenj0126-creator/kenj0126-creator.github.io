@@ -1,0 +1,593 @@
+{
+  "edition_date": "2026-12-03",
+  "generated_at": "2026-12-03T06:10:00+09:00",
+  "window_from": "2026-12-02T06:55:00+09:00",
+  "edition_title_ja": "「知らない」で終わった聴取と、探知をすり抜けるジェット型無人機",
+  "edition_title_en": "An Interview That Ended in 'I Don't Recall', and Jet Drones That Slip Past Sensors",
+  "edition_dek_ja": "輸出管理の説明責任が公開証言へ移る日に、無人機の高速化が防空と議会の双方を試している。",
+  "edition_dek_en": "As accountability for export controls moves to open testimony, faster drones are testing air defences and legislatures alike.",
+  "lead_points_ja": [
+    "半導体輸出管理の争点は「誰が何を知っていたか」から「誰が責任を負うか」へ移った。フアン氏の12時間の非公開聴取は販売数量と審査の空白を残したまま、責任を法務責任者に帰し、議会は法制化へ、企業は反対を解き、司法省は証人召喚状で捜査の輪郭を示した。",
+    "ジェット推進型の無人機が探知と迎撃の前提を崩している。キーウでは白昼の攻撃で9人が死亡し、夜間の77機中52機がジェット型だった。クウェートでは3月に6人を殺した機体が「どのセンサーにも捕捉されず」ジェット型だったと米陸軍の調査が結論づける見通しである。",
+    "米下院監視委の公聴会では、侵入からデータ持ち出しまでの中央値72分、コマンド間隔1.4秒、年間10万5,000件の脆弱性という数字が並び、自律エージェントの統治と連邦政府の防御体制の縮小が同時に問われた。",
+    "宇宙と中東では能力の相互公認が進む。米国防総省は中国の軌道上兵器試験を確認し、トランプ大統領は「我々も多くを試験している」と述べた。イスラエル軍参謀総長は「AIが敵に数十年の技術格差を縮めさせている」と述べ、Arrow 4は初飛行試験に成功した。",
+    "日本では維新の藤田共同代表が防衛費5年総額「70兆円規模が最低ライン」を掲げ、財源は増税より行財政改革でと主張した。政府案との開きは埋まっていない。"
+  ],
+  "lead_points_en": [
+    "The chip export-control fight has shifted from 'who knew what' to 'who is accountable'. Huang's 12-hour closed-door interview left the volume and due-diligence questions open while pointing to the general counsel; Congress is moving to legislate, Nvidia has dropped its opposition, and DOJ witness subpoenas outline the criminal probes.",
+    "Jet-powered drones are breaking the assumptions behind detection and interception. In Kyiv a daylight attack killed nine and 52 of 77 overnight drones were jet-powered; in Kuwait, an Army probe is set to find that the drone that killed six in March evaded every sensor and was jet-powered.",
+    "At the House Oversight hearing, a 72-minute median from intrusion to exfiltration, a 1.4-second command cadence and 105,000 CVEs in a year framed a dual question: governing autonomous agents and the shrinking federal defensive apparatus.",
+    "Mutual acknowledgement of capabilities advanced in space and the Middle East. The Pentagon confirmed China's on-orbit weapon test as Trump said 'we're testing a lot of things in space also'; the IDF chief said AI is letting adversaries close decades-old gaps, and Arrow 4 passed its first flight test.",
+    "In Japan, Ishin co-leader Fujita set a 'floor of around 70 trillion yen' for five-year defence spending, to be funded through administrative and fiscal reform rather than tax increases. The gap with the government's plan remains."
+  ],
+  "items": [
+    {
+      "id": "cl-20261203-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 3,
+      "title_ja": "フアン氏12時間聴取に下院委員長「故意の無視」　責任は法務責任者にと陳述、司法省はNvidiaに証人召喚状",
+      "title_en": "After a 12-hour Huang interview, House chairs cite 'willful blindness'; Huang points to GC Teter on export compliance as DOJ subpoenas Nvidia as a witness",
+      "lead_ja": "米下院外交委員会と中国特別委員会によるNvidiaのジェンスン・フアンCEOの非公開聴取は1日、約12時間に及んだ。委員会側の要約によれば、同氏はMegaspeedへの販売数量や審査の有無について「記憶にない」「知らない」と繰り返し、輸出管理の遵守はティム・ティーター法務責任者の所管だと述べた。2日には同氏が同じ4人の議員の聴取を受け、司法省がNvidiaを証人として召喚していたことも報じられた。",
+      "lead_en": "Nvidia CEO Jensen Huang's closed-door interview before the House Foreign Affairs and China Select committees ran about 12 hours on 1 December. According to the committee summary, he repeatedly answered 'I do not recall' or 'I don't know' on sales volumes to Megaspeed and on due diligence, and said export-control compliance was the responsibility of General Counsel Tim Teter. Teter faced the same four lawmakers on 2 December, and reports emerged that the Justice Department had subpoenaed Nvidia as a witness.",
+      "sections": [
+        {
+          "heading_ja": "「知らない」で終わった12時間の中身",
+          "heading_en": "Twelve hours that ended in 'I don't know'",
+          "paragraphs_ja": [
+            "下院外交委員会のマスト委員長は、フアン氏が27日間の準備期間を経てなお「記憶にない」を繰り返したとして「故意の無視（willful blindness）」と批判した。委員会側の要約によれば、同氏はMegaspeedへのAIチップの販売数、同社の子会社の有無、同社とアリス・ファン氏に対する審査の内容、取引を停止した理由、同社からの売上高のいずれについても記憶がないと答えた。2025年に「迂回の証拠はない」と宣誓証言した点を問われると、同社の輸出管理手続きの強固さを挙げて応じたとされる。",
+            "中国特別委員会のムーレナー委員長は、同氏が中国の諜報活動への関心や自社技術の軍事利用の可能性を「知らなかった」と述べたことについて「ナイーブ」で「信じがたい」と評した。一方で同氏は冒頭陳述で、自らの知る限りMegaspeedが中国へチップを迂回させた事実はなく、Nvidiaが制限対象のチップを迂回業者と知りつつ販売したこともないと述べている。Reutersは今週、Megaspeedが対中輸出管理の対象となるNvidia製品について133億ドルの契約を計上していたと報じており、販売数量の空白は議会側の最大の関心事として残った。",
+            "民主党のカンナ議員は、同氏が11月の一時退任からの復帰に際してバンス副大統領が取締役会に電話したことを認めたと明らかにした。ABCによれば、マスト委員長は聴取後「すべての質問に答えを得たとは到底言えない」と述べ、同氏がCEOとして適任だと納得したかとの問いに「ノー」と答えた。次期下院情報委員長のハイムズ議員は2日、同氏の要請で45分会談し「情報面で追うべき点がある」と述べた。"
+          ],
+          "paragraphs_en": [
+            "Foreign Affairs Chair Brian Mast accused Huang of 'willful blindness', noting that he kept answering 'I do not recall' despite 27 days to prepare. Per the committee summary, Huang could not recall how many AI chips Nvidia sold to Megaspeed, whether Megaspeed had subsidiaries, what due diligence was done on Megaspeed or Alice Huang, why Nvidia stopped selling to the firm, or how much revenue it generated. Pressed on his 2025 sworn statement that there was 'no evidence of any AI chip diversion', he pointed to the strength of Nvidia's compliance procedures.",
+            "China Select Committee Chair John Moolenaar called Huang 'naive' and said he had 'a hard time believing' Huang's professed unawareness of Chinese espionage interest and of the military uses of his technology. In his prepared remarks, Huang said that to the best of his knowledge Megaspeed did not divert chips to China and that Nvidia did not knowingly sell restricted chips to diverters. Reuters reported this week that Megaspeed had recorded $13.3 billion in contracts for Nvidia hardware subject to China export controls, leaving the volume question as Congress's central unanswered item.",
+            "Democrat Ro Khanna said Huang admitted that Vice President Vance had called Nvidia's board to press for his reinstatement after his brief departure in November. Mast told ABC he 'by no means' got answers to all his questions and answered 'No' when asked whether Huang had convinced him he was the right person to lead Nvidia. Jim Himes, the incoming House Intelligence chair, met Huang for 45 minutes on 2 December at Huang's request and said there were 'intelligence-oriented things for us to follow up on'."
+          ]
+        },
+        {
+          "heading_ja": "責任の所在は法務責任者へ、翌日に本人を聴取",
+          "heading_en": "Responsibility shifted to the general counsel, questioned the next day",
+          "paragraphs_ja": [
+            "委員会側の要約によれば、フアン氏は輸出管理の遵守、顧客の審査、政府機関との折衝をティーター法務責任者が担っており、Megaspeedとの関係やチップ密輸の詳細も同氏の所管だと繰り返し述べた。マスト委員長はこれを「責任はここで止まる（The buck stops here）」という言葉で引き、2日の聴取で同氏が輸出管理の「最高責任者」だったかを掘り下げると述べた。ティーター氏は2日午前9時からレイバーン2172号室で、両委員会の委員長と筆頭委員による非公開の記録付き聴取に臨み、CNNによれば自身の弁護士を立てた。",
+            "同氏をめぐっては、NYTが11月に商務省のMegaspeed捜査担当者への接触を報じ、CNNは当局者の話として、1月のH200対中販売をめぐる協議で顧客審査の閾値を数千個から数万個へ引き上げるよう求めたと伝えている。Bloombergは2日、司法省がここ数週間にNvidiaへ召喚状を送り、Megaspeedの捜査とSuper Micro製品の迂回疑惑について資料を求めたと報じた。検察はNvidiaを証人と位置づけており、同社は要請に応じたという。"
+          ],
+          "paragraphs_en": [
+            "According to the committee summary, Huang testified repeatedly that Teter ran export-control compliance, customer due diligence and liaison with government agencies, and that the Megaspeed relationship and chip-smuggling details fell under him. Mast cast this as Huang saying 'the buck stops here' and said the committees would 'drill down' on whether Teter was 'chief' on export compliance. Teter appeared from 9 a.m. on 2 December in Rayburn 2172 for a closed, transcribed interview with the chairs and ranking members of both committees, and per CNN retained his own lawyer.",
+            "The New York Times reported in November that Teter had contacted the Commerce agents running the Megaspeed probe, and CNN, citing an official, said that on a January call about H200 sales to China he pushed to raise the customer-check threshold from several thousand chips to tens of thousands. Bloomberg reported on 2 December that DOJ had sent Nvidia subpoenas in recent weeks seeking material on the Megaspeed probe and on alleged diversion of Super Micro products; prosecutors treat Nvidia as a witness and the company has complied."
+          ]
+        },
+        {
+          "heading_ja": "議会は法制化へ、企業は反対を解く",
+          "heading_en": "Congress legislates, Nvidia stands down",
+          "paragraphs_ja": [
+            "Politicoは1日、NvidiaがFY2027国防授権法（NDAA）に盛り込まれる見通しの対中チップ輸出規制条項への積極的な反対ロビーを停止し、実施基準や遠隔アクセス規則の形成へ軸足を移したと報じた。候補となる法案には、中国等に関係する主体への個別許可と議会への30日前通知を義務づけるAI OVERWATCH法、位置確認と改ざん報告を求めるChip Security法、半導体製造装置を対象とするMATCH法がある。",
+            "上院側では、ケネディ上院議員が1日、ラトニック商務長官が銀行委員会での証言に「もはや応じる意思がない」と述べたのに対し、ホワイトハウス高官は2日、長官は証言を再設定すると説明した。スコット銀行委員長は商務省にNvidiaとMegaspeedに関する全記録の保全を命じている。フアン氏は3日午前10時、同委員会の公開公聴会「米国のAI優位の保護：輸出管理の監督」に唯一の証人として出席する。非公開の聴取で残った販売数量と審査の空白が、公開の場でどこまで埋まるかが焦点である。"
+          ],
+          "paragraphs_en": [
+            "Politico reported on 1 December that Nvidia had stopped actively lobbying against the bipartisan chip export restrictions headed for the FY2027 NDAA and had shifted to shaping implementation standards and remote-access rules. Candidate provisions include the AI OVERWATCH Act (individual licences for China-linked entities with 30-day congressional notice), the Chip Security Act (location verification and tamper reporting) and the MATCH Act (semiconductor manufacturing equipment).",
+            "In the Senate, after Sen. John Kennedy said on 1 December that Commerce Secretary Lutnick was 'no longer willing' to testify before the Banking Committee, a White House official said on 2 December that Lutnick would reschedule. Chairman Tim Scott has ordered Commerce to preserve all records relating to Nvidia and Megaspeed. Huang appears as the sole witness at the committee's open hearing, 'Protecting America's AI Advantage: Oversight of U.S. Export Controls', at 10 a.m. on 3 December. The question is how much of the volume and due-diligence gap left by the closed interview gets filled in public."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月3日午前10時（米東部）上院銀行委員会でのフアン氏の公開証言。ティーター氏聴取後の両委員会の声明と聴取記録の公開。ラトニック長官の証言日程。NDAA協議文書での輸出管理条項の扱い。",
+      "watch_next_en": "Huang's open testimony before Senate Banking at 10 a.m. ET on 3 December; committee statements and transcripts after the Teter interview; a new date for Lutnick's testimony; treatment of export-control provisions in the NDAA conference text.",
+      "japan_relevance": false,
+      "date": "2026-12-02",
+      "stage": "",
+      "publisher": "米下院外交委員会・中国特別委員会",
+      "publisher_en": "House Foreign Affairs Committee / House Select Committee on the CCP",
+      "sources": [
+        {"title": "MEDIA ADVISORY: NVIDIA General Counsel Tim Teter To Appear Before House Foreign Affairs and Select Committee on CCP", "url": "https://foreignaffairs.house.gov/news/press-releases/media-advisory-nvidia-general-counsel-tim-teter-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp", "publisher": "House Foreign Affairs Committee", "date": "2026-11-30", "kind": "primary", "accessed": true},
+        {"title": "Nvidia CEO Jensen Huang's hearing in a word: Yikes", "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/", "publisher": "TechCrunch", "date": "2026-12-02", "kind": "media", "accessed": true},
+        {"title": "Nvidia general counsel faces questions from lawmakers about export controls and Chinese smuggling", "url": "https://abcnews.com/US/nvidia-general-counsel-faces-questions-lawmakers-export-controls/story?id=138592889", "publisher": "ABC News", "date": "2026-12-02", "kind": "media", "accessed": true},
+        {"title": "Nvidia's Tim Teter faces Congress as DOJ subpoenas Nvidia as a witness", "url": "https://thenextweb.com/news/tim-teter-nvidia-house-interview-export-compliance", "publisher": "The Next Web", "date": "2026-12-02", "kind": "media", "accessed": true},
+        {"title": "Howard Lutnick to testify about Nvidia before Senate committee, White House official says", "url": "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/", "publisher": "CBS News", "date": "2026-12-02", "kind": "media", "accessed": true},
+        {"title": "Nvidia Stands Down on NDAA Chip Export Curbs (citing Politico)", "url": "https://casrai.org/news/nvidia-stands-down-lobbying-us-ndaa-chip-export-restrictions-2026", "publisher": "CASRAI", "date": "2026-12-01", "kind": "media", "accessed": true}
+      ],
+      "themes": ["compute-export", "governance-norms"],
+      "actors": ["US", "CN"],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261202-01"
+    },
+    {
+      "id": "cl-20261203-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "下院監視委のAIサイバー公聴会、Palo Alto「侵入から持ち出しまで中央値72分」　ISTは脆弱性10.5万件と証言",
+      "title_en": "House Oversight hears AI-enabled intrusion data: Palo Alto cites a 72-minute median to exfiltration; IST reports 105,000 CVEs and a 12-hour exploit lag",
+      "lead_ja": "米下院監視・政府改革委員会の2小委員会は2日、「防御・検知・開示：AI支援型サイバー事案への対応」と題する合同公聴会を開いた。Palo Alto NetworksのUnit 42は書面証言で、初期侵入からデータ持ち出しまでの中央値が72分と前年の4倍に短縮したと述べ、Institute for Security and Technology（IST）は脆弱性の公表から悪用コード作成までが約120日から12時間に縮んだと報告した。双方とも自律エージェントの統治と防御側の体制整備を議会に求めた。",
+      "lead_en": "Two House Oversight subcommittees held a joint hearing on 2 December titled 'Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents'. In written testimony, Palo Alto Networks' Unit 42 said the median time from initial access to exfiltration had fallen to 72 minutes, four times faster than a year earlier, and the Institute for Security and Technology reported that the gap from CVE publication to exploit development had shrunk from about 120 days to 12 hours. Both urged Congress to govern autonomous agents and rebuild defensive capacity.",
+      "sections": [
+        {
+          "heading_ja": "「72分」と「1.4秒」が示す攻撃の自動化",
+          "heading_en": "'72 minutes' and '1.4 seconds': the automation of attack",
+          "paragraphs_ja": [
+            "Unit 42のサム・ルービン上級副社長は、2026年7〜9月に自律型AIエージェントを使う10件超の世界的な攻撃活動を追跡し、政府、物流、製造、教育などが標的になったと述べた。赤チーム用に販売されるARTEXとCyberStrikeAIが実際の侵入に転用され、エージェントが計画・実行・評価・再試行を自律的に回す。観測例として、約3分で200超のアプリ資格情報を自動検証した事例や、140分で約800の固有コマンドを実行した事例を挙げ、コマンド間隔の中央値は人手の23.9秒からエージェントの1.4秒に縮んだという。",
+            "同氏は防御側の構造問題にも触れ、平均的な企業が29ベンダーの83のセキュリティ製品を使い、分析した事案の75%では関連ログが存在したにもかかわらずサイロ化のため適時の検知に至らなかったと述べた。「情報はそこにあった。つなげて間に合わせる力がなかった」という表現で、AIによるSOCの自動化と、検知・対応時間を一桁分に収める目標を提案している。"
+          ],
+          "paragraphs_en": [
+            "Sam Rubin, SVP of Unit 42, said that between July and September 2026 the firm tracked more than ten global campaigns using autonomous AI agents against government, logistics, manufacturing and education targets. Frameworks marketed for red-teaming, ARTEX and CyberStrikeAI, are being repurposed for real intrusions, with agents planning, executing, evaluating and retrying on their own. He cited an automated check of over 200 application credentials in about three minutes and an agent running about 800 unique commands over 140 minutes; the median gap between commands fell from 23.9 seconds for human operators to 1.4 seconds for agents.",
+            "On the defensive side he described structural fragmentation: the average enterprise runs 83 security tools from 29 vendors, and in 75% of analysed incidents the relevant logs existed but silos prevented timely detection. 'The information was there. The ability to connect it and act in time was not.' He proposed AI-driven SOC automation with single-digit-minute detection and response targets."
+          ]
+        },
+        {
+          "heading_ja": "脆弱性の洪水と縮む連邦政府の防御体制",
+          "heading_en": "A flood of vulnerabilities and a shrinking federal defence",
+          "paragraphs_ja": [
+            "ISTのニコラス・ライザーソン氏は、CVEプログラムが2026年に10万5,000件超の脆弱性報告を受け、前年比120%増になったと述べた。1999年以降に追跡された脆弱性の4件に1件超が2026年のものだという。10月の「PHP2Shell」では、AI支援で発見された2件のPHP脆弱性について、悪用可能性の判明（8月11日）から修正（10月21日）まで2か月以上を要し、うち1件は2024年の監査で指摘されながら攻撃経路が見えないとして後回しにされていた経緯を挙げた。",
+            "同氏は連邦政府の体制縮小を列挙した。CISAは2025年初め以降に職員の3分の1を失い、2026年国家サイバー戦略は6か月を経ても実施計画が公表されず、ONCDの職員は3分の2超減少したという。CIRCIA最終規則は法定期限を1年以上過ぎ、2015年サイバーセキュリティ情報共有法の長期再授権も課題に挙げた。少数党側の証人として、ONCDを行政府の単一の調整役とするFISMA改正や、期限付きのエージェント防御実証へのFISMA適用除外を提案している。"
+          ],
+          "paragraphs_en": [
+            "Nicholas Leiserson of IST said the CVE Program had received more than 105,000 vulnerability reports in 2026, up 120% on the prior year, so that more than one in four vulnerabilities tracked since 1999 date from 2026. In the October 'PHP2Shell' case, two PHP flaws found with AI assistance took more than two months from confirmed exploitability (11 August) to patch (21 October); one had been flagged in a 2024 audit but deprioritised because no concrete attack vector was identified.",
+            "He catalogued the contraction of federal capacity: CISA has lost a third of its workforce since early 2025, the 2026 National Cyber Strategy had no public implementation plan six months on, and ONCD staffing fell by more than two-thirds. The CIRCIA final rule is over a year past its statutory deadline, and long-term reauthorisation of the 2015 information-sharing act remains open. As the minority witness he proposed amending FISMA to make ONCD the single executive-branch coordinator and authorising limited FISMA waivers for time-limited agentic-defence pilots."
+          ]
+        },
+        {
+          "heading_ja": "エージェント統治の7項目と法案への支持",
+          "heading_en": "Seven points for agent governance and support for legislation",
+          "paragraphs_ja": [
+            "ルービン氏はAIエージェントの統治として、非公式のものを含む台帳の整備、エージェントごとの短命で狭い範囲の識別子、実行時の検査と緊急停止、高影響行動への事前設定された人の承認、統一監査証跡を持つAIゲートウェイなど7項目を示し、NISTにエージェントの安全・探索標準の策定を進めさせるStop Rogue AI法への支持を表明した。オープンウェイトモデルがトークン使用量の約7%から70%超に増えたとも述べ、同社がオープンウェイトの事後学習・推論基盤Applied Computeの買収を予定していることを明らかにした。"
+          ],
+          "paragraphs_en": [
+            "Rubin laid out seven governance measures for AI agents, including a living inventory covering unofficial agents, short-lived narrowly scoped identities per agent, runtime inspection with an emergency stop, pre-set human approval for high-impact actions, and an AI gateway with a unified audit trail, and voiced support for the Stop Rogue AI Act, which would advance NIST work on agent security and discovery standards. He also said open-weight models had grown from about 7% to over 70% of token usage and disclosed Palo Alto Networks' intent to acquire Applied Compute, an open-weight post-training and inference platform."
+          ]
+        }
+      ],
+      "watch_next_ja": "公聴会の質疑記録の公開。Stop Rogue AI法の審議。CIRCIA最終規則と2015年情報共有法の再授権。FBI「Countershift」（2027年3月1日まで）の中間報告。",
+      "watch_next_en": "Release of the hearing transcript; progress on the Stop Rogue AI Act; the CIRCIA final rule and reauthorisation of the 2015 information-sharing act; interim results from the FBI's Countershift campaign (through 1 March 2027).",
+      "japan_relevance": false,
+      "date": "2026-12-02",
+      "stage": "",
+      "publisher": "米下院監視・政府改革委員会",
+      "publisher_en": "House Committee on Oversight and Government Reform",
+      "sources": [
+        {"title": "Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents (hearing page)", "url": "https://oversight.house.gov/hearing/defend-detect-disclose-responding-to-ai-enabled-cyber-incidents/", "publisher": "House Committee on Oversight and Government Reform", "date": "2026-12-02", "kind": "primary", "accessed": true},
+        {"title": "Written testimony of Sam Rubin, Palo Alto Networks Unit 42", "url": "https://oversight.house.gov/wp-content/uploads/2026/12/Rubin-Written-Testimony.pdf", "publisher": "House Committee on Oversight and Government Reform", "date": "2026-12-02", "kind": "primary", "accessed": true},
+        {"title": "Written testimony of Nicholas Leiserson, Institute for Security and Technology", "url": "https://oversight.house.gov/wp-content/uploads/2026/12/Leiserson-Written-Testimony.pdf", "publisher": "House Committee on Oversight and Government Reform", "date": "2026-12-02", "kind": "primary", "accessed": true}
+      ],
+      "themes": ["cyber-ci", "frontier-safety"],
+      "actors": ["US"],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": ["detect"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261202-06"
+    },
+    {
+      "id": "cl-20261203-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "白昼のキーウにジェット型シャヘド、9人死亡　夜間は77機中52機がジェット型、ルビオ国務長官はポーランドの上空迎撃案を支持",
+      "title_en": "Jet Shaheds strike Kyiv in daylight, killing nine; 52 of 77 overnight drones were jet-powered as Rubio backs Poland's right to intercept over Ukraine",
+      "lead_ja": "ロシアは2日、日中を通じてキーウ市内と州をジェット推進型のシャヘド系無人機で攻撃し、市当局によれば市内で9人、州で1人が死亡し、49人が負傷した。同日朝にはハルキウの中央バス停への攻撃で6人が死亡した。ブリュッセルのNATO外相会合では、ロシアのミサイルや無人機をウクライナ上空で迎撃するというポーランドの提案をめぐり、ルビオ米国務長官が「撃ち落とす権利がある」と述べる一方、ルッテ事務総長は「合意はない」と繰り返した。",
+      "lead_en": "Russia attacked Kyiv city and oblast with jet-powered Shahed-type drones throughout 2 December, killing nine in the capital and one in the oblast and injuring 49, according to city authorities. A morning strike on Kharkiv's central bus station killed six. At the NATO foreign ministers' meeting in Brussels, Secretary of State Rubio said a country targeted by missiles 'has a right to shoot that missile down', while Secretary General Rutte repeated that there is 'no consensus' on Poland's proposal to intercept over Ukraine.",
+      "sections": [
+        {
+          "heading_ja": "昼間に移った攻撃と「2倍の速度」",
+          "heading_en": "Attacks move into daylight at 'twice the speed'",
+          "paragraphs_ja": [
+            "ウクライナ空軍の警報によれば、ジェット型シャヘドは午後を通じて北と南からキーウへ飛来した。国立オペラ座脇の道路に落下した機体の破片で駐車中の車両が炎上し、ドイツ大使館にも被害が出たと報じられている。ドニプロ川左岸ではインフラ施設への命中で3人が死亡した。ウクライナ国防省情報総局（HUR）はジェット型の速度を時速400〜500kmと従来型の2倍超とし、10月時点で月産約4,000機に増えたと見積もる。移動式防空班が低速機を大量に撃墜するためロシアがジェット型へ移行した、というのがHURの説明である。",
+            "ゼレンスキー大統領は2日、ロシアが一日中「キーウと州をシャヘドで恐怖に陥れた」と述べ、防空システム、F-16用弾薬、迎撃無人機の増産加速をパートナーに求めた。11月最終週についてウクライナ参謀本部はジェット型の撃墜率を約4分の3、低速機を10分の9としており、迎撃無人機がジェット型に追いつくのが遅いという課題は大統領自身も11月26日のBBCとの会見で認めている。"
+          ],
+          "paragraphs_en": [
+            "Air Force alerts showed jet Shaheds approaching Kyiv from the north and south throughout the afternoon. Debris fell on the road beside the National Opera, setting parked cars alight, and the German embassy was reported damaged. On the left bank, a hit on an infrastructure site killed three. Ukraine's military intelligence (HUR) puts the jet variants at 400–500 km/h, more than twice the speed of older models, and estimated output at about 4,000 a month as of October. HUR's explanation is that Russia shifted to jets because mobile air-defence teams were downing the slower drones en masse.",
+            "President Zelensky said Russia had spent the day 'terrorizing Kyiv and the oblast with Shaheds' and asked partners for air-defence systems, F-16 munitions and faster interceptor-drone production. For the last week of November the General Staff put the shoot-down rate at about three in four for jet drones against nine in ten for slower ones, and Zelensky himself acknowledged to the BBC on 26 November that interceptor drones often reach jets too late."
+          ]
+        },
+        {
+          "heading_ja": "77機中52機、迎撃率の差が残る",
+          "heading_en": "52 of 77: the interception gap persists",
+          "paragraphs_ja": [
+            "空軍によれば、1日夜から2日朝にかけての攻撃は無人機77機で、うち52機がジェット型だった。防空は57機を無力化し、ジェット型はそのうち34機を占めた。命中は12か所、落下破片は4か所で記録された。発射地点はオリョール、ミレロヴォ、ブリャンスクとクリミアのフヴァルディイスケで、シャヘドのほかゲルベラとパロディヤ型の囮が含まれる。全体で約74%、ジェット型で約65%という迎撃率の差は11月末の参謀本部の数字と整合する。ハルキウの攻撃について市長は巡航ミサイル「バンデロール」が使われたと述べたが、独立の確認は出ていない。"
+          ],
+          "paragraphs_en": [
+            "Per the Air Force, the overnight wave into 2 December comprised 77 drones, 52 of them jet-powered. Air defences neutralised 57, including 34 jets; hits were recorded at 12 locations and debris at four more. Launch points were Oryol, Millerovo, Bryansk and Hvardiiske in Crimea, and the mix included Gerbera and Parodiya decoys alongside Shaheds. The gap between roughly 74% overall and 65% for jets matches the General Staff's late-November figures. Kharkiv's mayor said a Banderol cruise missile hit the bus station; there is no independent confirmation."
+          ]
+        },
+        {
+          "heading_ja": "ウクライナ上空での迎撃をめぐる同盟の分岐",
+          "heading_en": "The alliance splits over interception above Ukraine",
+          "paragraphs_ja": [
+            "11月20日のロシアの大規模攻撃でKh-101巡航ミサイルの残骸がポーランド東部3か所に落下して以降、ポーランドはロシアのミサイルと無人機をNATO領に達する前にウクライナ上空で阻止する検討を同盟国に求めてきた。ルビオ国務長官は2日、「ある国にミサイルを撃てば、その国にはそれを撃ち落とす権利がある。なぜ議論になるのか分からない」と述べ、キーウとの調整が必要になるとの見方を示した。シコルスキ外相は多くの外相が提案に関心を示したとし、決定前の分析を求めるウクライナ側の提案だと説明した。",
+            "ルッテ事務総長は1日に「この議論は何年も続いており、合意はない」「最高司令官は領域防衛に必要な道具をすべて持っている」と述べ、2日も「付け加えることはない」とした。Bloombergが伝えた国務省当局者によれば、ポーランドとの実務協議は続いており、実施には32か国すべての承認が要る。会合後にルッテ氏は、2026年のウクライナ向け武器供給700億ユーロの達成に「慎重な楽観」を示したが、実務的な決定は発表されていない。"
+          ],
+          "paragraphs_en": [
+            "Since debris from Kh-101 cruise missiles fell at three sites in eastern Poland during Russia's mass attack of 20 November, Warsaw has pressed allies to consider stopping Russian missiles and drones over Ukraine before they reach NATO territory. Rubio said on 2 December: 'If you fire a missile at a country, that country has a right to shoot that missile down. I don't know why that would be controversial', adding that Poland would likely need to coordinate with Kyiv. Foreign Minister Sikorski said many counterparts found the proposal interesting and described it as a Ukrainian idea to be analysed before any decision.",
+            "Rutte said on 1 December that the idea 'has been debated for years', that there is 'no consensus', and that SACEUR 'has all the tools he needs to defend NATO territory'; on 2 December he had 'nothing to add'. A State Department official cited by Bloomberg said practical talks with Poland continue and all 32 allies would need to approve. After the meeting Rutte voiced 'cautious optimism' that the €70 billion target for 2026 weapons supplies to Ukraine would be met, but announced no practical decisions."
+          ]
+        }
+      ],
+      "watch_next_ja": "ウクライナ空軍の3日朝の発表。ポーランド提案に関する北大西洋理事会の協議。キーウ攻撃の最終的な死傷者数とハルキウ攻撃の使用兵器の確認。",
+      "watch_next_en": "Ukrainian Air Force report on the morning of 3 December; North Atlantic Council handling of the Polish proposal; final casualty figures for Kyiv and confirmation of the weapon used in Kharkiv.",
+      "japan_relevance": false,
+      "date": "2026-12-02",
+      "stage": "",
+      "publisher": "ウクライナ空軍・NATO",
+      "publisher_en": "Ukrainian Air Force / NATO",
+      "sources": [
+        {"title": "Russia 'terrorizes Kyiv' with attack drones in broad daylight, killing nine. Zelenskyy implores partners to help Ukraine's air defense", "url": "https://euromaidanpress.com/2026/12/02/russia-terrorizes-kyiv-with-attack-drones-in-broad-daylight-killing-nine-zelenskyy-implores-to-help-ukraines-air-defense/", "publisher": "Euromaidan Press", "date": "2026-12-02", "kind": "media", "accessed": true},
+        {"title": "Jet drones made up 52 of 77 in Russia's overnight wave as strikes hit Sumy and Mykolaiv", "url": "https://euromaidanpress.com/2026/12/02/jet-drones-made-up-52-of-77-in-russias-overnight-wave-as-strikes-hit-sumy-and-mykolaiv/", "publisher": "Euromaidan Press", "date": "2026-12-02", "kind": "media", "accessed": true},
+        {"title": "After Russian missiles crash in Poland, Rubio backs Warsaw's right to down them over Ukraine, likely in coordination with Kyiv. NATO allies remain split", "url": "https://euromaidanpress.com/2026/12/02/after-russian-missiles-crash-in-poland-rubio-backs-warsaws-right-to-down-them-over-ukraine-likely-in-coordination-with-kyiv-nato-allies-remain-split/", "publisher": "Euromaidan Press", "date": "2026-12-02", "kind": "media", "accessed": true},
+        {"title": "Rutte announces no practical decisions after meeting of NATO foreign ministers", "url": "https://tass.com/world/2228567", "publisher": "TASS", "date": "2026-12-02", "kind": "media", "accessed": true},
+        {"title": "Air defenses down 57 of 77 drones launched by Russia at Ukraine overnight", "url": "https://www.ukrinform.net/rubric-ato/4190732-air-defenses-down-57-of-77-drones-launched-by-russia-at-ukraine-overnight.html", "publisher": "Ukrinform", "date": "2026-12-02", "kind": "media", "accessed": false}
+      ],
+      "themes": ["autonomy-laws", "isr-targeting"],
+      "actors": ["RU", "UA", "NATO", "US"],
+      "doc_type": "news-analysis",
+      "forums": ["nato"],
+      "kill_chain": ["detect", "engage"],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261202-05"
+    },
+    {
+      "id": "cl-20261203-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "米国防総省、中国が10月下旬に低軌道で宇宙配備兵器を試験したと確認　破片は観測されず、トランプ氏「我々も試験している」",
+      "title_en": "Pentagon confirms China tested a space-based weapon in low-Earth orbit in late October; no debris observed as Trump says 'we're testing a lot of things in space also'",
+      "lead_ja": "米国防総省の当局者は1日、中国が最近行った宇宙兵器の試験を「認識している」と確認し、中国が米国の安全保障上の利益を脅かす兵器能力を積極的に開発していると述べた。Reutersが最初に報じ、ABCは関係者2人の話として、10月下旬に低軌道で他の衛星をミサイルまたは物体で攻撃しうる能力を試験したと伝えた。トランプ大統領は同日、事案を精査中だとしつつ、米国も宇宙で「多くを試験している」と述べた。",
+      "lead_en": "A Pentagon official confirmed on 1 December that the department was 'aware of China's recent space weapon test' and said China is 'actively developing weapons capabilities that threaten U.S. national security interests'. Reuters first reported the test; ABC, citing two sources, said it took place in late October in low-Earth orbit and involved a capability to strike another satellite with a missile or projectile. President Trump said the same day that the incident was under review and that 'we're testing a lot of things in space also'.",
+      "sections": [
+        {
+          "heading_ja": "「初のタイプ」とされる軌道上の試験",
+          "heading_en": "An on-orbit test described as a first of its kind",
+          "paragraphs_ja": [
+            "ABCの関係者によれば、試験対象は数か月前に軌道へ投入された宇宙配備の攻撃能力で、他の衛星をミサイルや物理的な飛翔体で攻撃しうるものであり、中国にとって「初のタイプ」だという。商用・公開の追跡データでは試験中および直後に新たな破片は観測されず、爆発を伴う運動エネルギー型の破壊ではなかった可能性が高いとされる。国防総省当局者は、中国が宇宙を戦闘領域として扱っていることを示す事例だと述べた。打ち上げ日、発射場、対象となった物体はいずれも公表されていない。"
+          ],
+          "paragraphs_en": [
+            "According to ABC's sources, the system tested was a space-based attack capability launched into orbit several months earlier, able to strike another satellite with a missile or physical projectile, and the test was China's first of its kind. Commercial and public tracking showed no new fragments during or shortly after the test, suggesting it was likely not an explosive kinetic strike. The Pentagon official said the test showed China treats space as a warfighting domain. The launch date, launch site and target object have not been disclosed."
+          ]
+        },
+        {
+          "heading_ja": "破片を残さない試験という選択",
+          "heading_en": "Choosing a test that leaves no debris",
+          "paragraphs_ja": [
+            "2007年の中国による地上発射型の衛星破壊実験は数千個の破片を残し、現在も宇宙機の脅威となっている。今回は破片を生まない方式が選ばれたと報じられており、能力の実証と国際的非難の回避を両立させる手法という見方ができる。2020年には米軍が、ロシアが衛星から宇宙空間の標的に対して兵器を展開する「軌道上」能力を試験したと公表しており、低軌道での近接・攻撃能力の競争は米中ロの三か国に広がっている。中国政府の反応は2日の時点で伝えられていない。"
+          ],
+          "paragraphs_en": [
+            "China's 2007 ground-launched anti-satellite test left thousands of fragments that still endanger spacecraft. This time a debris-free method is reported to have been chosen, which can be read as demonstrating capability while avoiding international condemnation. In 2020 the US military said Russia had tested an 'on-orbit' capability to deploy a weapon from a satellite against a target in space, so competition in close-approach and attack capabilities in low-Earth orbit now spans all three powers. No Chinese government response had been reported as of 2 December."
+          ]
+        },
+        {
+          "heading_ja": "米側の軌道上兵器公認との対照",
+          "heading_en": "Set against America's own acknowledged orbital weapons",
+          "paragraphs_ja": [
+            "米空軍のマインク長官は9月、米国が軌道上に兵器を配備済みで、「統合軍を敵対的行動から防御できる軌道上の宇宙管制兵器」を持つと認めている。トランプ大統領の「我々も多くを試験している」という発言はこの流れに沿う。ゴールデンドームの宇宙配備迎撃体の構想が進むなかで軌道上の攻撃・防御能力の相互公認が進めば、早期警戒や指揮統制を担う衛星の脆弱性と、宇宙兵器を律する軍備管理の枠組みの不在が改めて問われる。"
+          ],
+          "paragraphs_en": [
+            "Air Force Secretary Troy Meink acknowledged in September that the United States has deployed weapons in orbit and 'now has on-orbit space control weapons capable of defending the Joint Force against hostile adversary action'. Trump's remark that 'we're testing a lot of things in space also' fits that line. As Golden Dome's space-based interceptor concept advances, mutual acknowledgement of orbital attack and defence capabilities puts the vulnerability of early-warning and command satellites, and the absence of an arms-control framework for space weapons, back on the agenda."
+          ]
+        }
+      ],
+      "watch_next_ja": "中国外交部・国防部の反応。米宇宙軍・宇宙コマンドの追加説明。レーガン国防フォーラム（4〜5日）での言及。",
+      "watch_next_en": "Responses from China's foreign and defence ministries; further comment from US Space Force or Space Command; references at the Reagan National Defense Forum (4–5 December).",
+      "japan_relevance": false,
+      "date": "2026-12-01",
+      "stage": "",
+      "publisher": "米国防総省（当局者談）",
+      "publisher_en": "US Department of Defense (official)",
+      "sources": [
+        {"title": "China tested space weapon in October: Sources", "url": "https://abcnews.com/International/china-tested-space-weapon-october-sources/story?id=138582735", "publisher": "ABC News", "date": "2026-12-01", "kind": "media", "accessed": true},
+        {"title": "Pentagon Confirms China Tested Space-Based Weapon in Latest Military Move", "url": "https://bloomberg.com/news/articles/2026-12-02/pentagon-says-china-conducted-recent-test-of-space-based-weapon", "publisher": "Bloomberg", "date": "2026-12-02", "kind": "media", "accessed": false},
+        {"title": "Pentagon says China recently tested a space weapon", "url": "https://www.washingtonpost.com/politics/2026/12/01/china-space-weapon-test-pentagon-trump/d1187912-eddb-11f1-9a60-dca748881cec_story.html", "publisher": "AP via The Washington Post", "date": "2026-12-01", "kind": "media", "accessed": false}
+      ],
+      "themes": ["nuclear-nc3", "governance-norms"],
+      "actors": ["US", "CN"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261203-05",
+      "rank": 5,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "米陸軍調査、クウェートで6人を殺したイラン製無人機は「どのセンサーにも捕捉されず」　ジェット推進型と判定とWaPo",
+      "title_en": "Army probe finds the Iranian drone that killed six at Kuwait's Port Shuaiba evaded every sensor and was jet-powered, Washington Post reports",
+      "lead_ja": "Washington Postは1日、3月1日にクウェートのシュアイバ港の米軍施設を攻撃し、陸軍予備役の兵士6人を殺害、30人超を負傷させたイラン製シャヘド系無人機について、施設を監視するどのセンサーも事前に捕捉していなかったと陸軍の調査が結論づける見通しだと報じた。調査はこの機体をジェット推進型と判定したという。国防総省は報告書を数日内に公表するとしている。",
+      "lead_en": "The Washington Post reported on 1 December that an Army investigation is set to conclude that the Iranian Shahed-type drone which struck the US facility at Port Shuaiba, Kuwait, on 1 March, killing six Army Reserve soldiers and wounding more than 30, was detected by none of the sensors monitoring the site. Investigators reportedly determined the drone was jet-powered. The Pentagon says the report will be released in the coming days.",
+      "sections": [
+        {
+          "heading_ja": "「どのセンサーも捉えなかった」",
+          "heading_en": "'None of the sensors picked it up'",
+          "paragraphs_ja": [
+            "調査結果に詳しい複数の関係者によれば、「どのセンサーも拾わなかった」のが結論であり、機体が施設の全探知能力を回避したと報告書は記す見通しである。回避の技術的な詳細は公表されない。攻撃を受けたのは第103維持コマンドの兵站本部で、CNNの情報源は施設に車両爆弾用のコンクリート障壁しかなく、無人機やミサイルから守るものは何もなかったと述べた。一方で国防総省のパーネル報道官は3月3日、施設は6フィートの壁で防護されていたと説明していた。"
+          ],
+          "paragraphs_en": [
+            "People familiar with the findings said the conclusion is that 'none of the sensors picked it up' and that the report will state the drone evaded all detection capabilities at the facility; the technical details of how will not be made public. The strike hit the logistics headquarters of the 103rd Sustainment Command. A source told CNN the site had only concrete barriers against car bombs and nothing to shield it from drones or missiles, whereas Pentagon spokesman Sean Parnell wrote on 3 March that the facility 'was fortified with six-foot-high walls'."
+          ]
+        },
+        {
+          "heading_ja": "ジェット推進型という判定の含意",
+          "heading_en": "What a jet-powered finding implies",
+          "paragraphs_ja": [
+            "ジェット推進のシャヘド系は、ロシアがウクライナで使うゲラン派生型として知られ、イランの戦域では珍しいと報じられている。速度が従来型の2倍超に達するジェット型はウクライナでも迎撃率を押し下げており、湾岸の米軍基地の探知網が同じ機種に対応できていなかったとすれば、対無人機センサーの配備と探知ロジックの見直しが米中央軍全体の課題になる。同じ日のキーウで観測されたジェット型への移行と合わせて読むと、低速機を前提とした探知・迎撃の体系が二つの戦域で同時に試されている。"
+          ],
+          "paragraphs_en": [
+            "Jet-powered Shahed derivatives are known from Russia's Geran variants in Ukraine and are reported to be rare in the Iranian theatre. With more than twice the speed of older models, jets have already pushed down interception rates in Ukraine; if the detection network at a Gulf base failed against the same class, the fielding of counter-drone sensors and detection logic becomes a CENTCOM-wide issue. Read alongside the shift to jets seen over Kyiv the same day, detection and interception systems built around slow drones are being tested in two theatres at once."
+          ]
+        },
+        {
+          "heading_ja": "内部告発と公表の手順",
+          "heading_en": "A whistleblower complaint and the release to come",
+          "paragraphs_ja": [
+            "負傷したスティーブン・ラムズボトム少佐は、兵士の防護に関する懸念を国防総省が無視したとする内部告発を行い、11月のCBS「60 Minutes」で攻撃を「戦術的失敗」、港の作戦センターを「トレーラーパーク」と形容した。国防総省は報告書が「提起された疑問に答える」とし、透明性と説明責任への取り組みを強調している。公表版でセンサー構成と警報の経緯がどこまで示されるかが、議会と遺族にとっての次の争点になる。"
+          ],
+          "paragraphs_en": [
+            "Maj. Stephen Ramsbottom, wounded in the attack, filed a whistleblower complaint alleging the Pentagon ignored concerns about inadequate force protection and, on CBS's 60 Minutes in November, called the attack a 'tactical failure' and the port's operations centre a 'trailer park'. The Defense Department says the report 'addresses the questions raised' and stresses its commitment to transparency and accountability. How much of the sensor layout and warning timeline appears in the public version will be the next point of contention for Congress and the families."
+          ]
+        }
+      ],
+      "watch_next_ja": "陸軍報告書の公表（数日内）。上下院軍事委員会の反応。CENTCOMの対無人機センサー配備に関する説明。",
+      "watch_next_en": "Public release of the Army report (within days); reactions from the Armed Services committees; CENTCOM's account of counter-drone sensor fielding.",
+      "japan_relevance": false,
+      "date": "2026-12-01",
+      "stage": "",
+      "publisher": "米陸軍（調査結果、報道ベース）",
+      "publisher_en": "US Army (investigation findings, as reported)",
+      "sources": [
+        {"title": "U.S. defenses failed to detect Iranian drone that killed 6 troops, military finds", "url": "https://www.washingtonpost.com/national-security/2026/12/01/us-defenses-failed-detect-iranian-drone-that-killed-6-troops-military-finds/", "publisher": "The Washington Post", "date": "2026-12-01", "kind": "media", "accessed": false},
+        {"title": "Iranian drone evaded US detection systems in deadly attack in Kuwait during war", "url": "https://www.jpost.com/middle-east/iran-news/article-916823", "publisher": "The Jerusalem Post", "date": "2026-12-02", "kind": "media", "accessed": true}
+      ],
+      "themes": ["isr-targeting", "autonomy-laws"],
+      "actors": ["US"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["detect"],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261203-06",
+      "rank": 6,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "イスラエル軍参謀総長「AIが敵に数十年の技術格差を縮めさせている」　無人・AI軍種を予告、Arrow 4初飛行試験に成功",
+      "title_en": "IDF chief Zamir: 'AI is allowing our enemies to narrow technological gaps that took us decades'; unmanned-and-AI branch imminent, Arrow 4 passes first flight test",
+      "lead_ja": "イスラエル国防軍のエヤル・ザミル参謀総長は2日、テルアビブ大学のDefenseTech会議に予告なく登壇し、「AIは、我々が数十年かけて築いた技術格差を敵に縮めさせている」と述べた。同氏は無人システム・AI軍種の近い発足を改めて示し、国防省研究開発局（DDR&D）のダニー・ゴールド局長はArrow 4迎撃ミサイルの初飛行試験の成功を発表した。",
+      "lead_en": "IDF Chief of Staff Lt. Gen. Eyal Zamir made a surprise appearance at the DefenseTech conference at Tel Aviv University on 2 December and said 'AI is allowing our enemies to narrow technological gaps that took us decades to establish'. He reiterated that a new unmanned systems and AI branch is about to be inaugurated, and DDR&D head Danny Gold announced the first successful flight test of the Arrow 4 interceptor.",
+      "sections": [
+        {
+          "heading_ja": "「数十年の優位がAIで縮む」という診断",
+          "heading_en": "The diagnosis: decades of advantage eroded by AI",
+          "paragraphs_ja": [
+            "ザミル氏は、国家、テロ組織、代理勢力が競合する大国の支援を受けて「敵対的連合」を形成しているとし、多正面の戦争でAIが戦場を変えていると述べた。対応として国内産業基盤の強化と「自らを自らの力で守る能力」を挙げ、同時に米国との戦略的提携を「何よりもまず」深めるべきだとした。国防省のアミール・バラム事務局長は、3年間の戦争でイスラエルは「技術的な驚きの大部分を使った」と述べ、次の驚きを研究開発への大規模投資で準備していると説明した。バラム氏は地下、海上、海中の能力に自律・無人システムを重点として投資するとし、宇宙は「小国を大国に変えうる」と述べた。"
+          ],
+          "paragraphs_en": [
+            "Zamir described a 'hostile coalition' of states, terrorist groups and proxies backed by competing global powers, and said AI is reshaping the battlefield in Israel's multifront war. His prescription was to strengthen domestic industry and the 'ability to defend ourselves by ourselves' while deepening the strategic partnership with the United States 'first and foremost'. Defense Ministry Director-General Amir Baram said Israel had 'used a large part of our technological surprises' over three years of war and is preparing the next ones through heavy R&D investment, with emphasis on autonomous and unmanned systems underground, at sea and undersea; space, he said, 'can turn small countries into powers'."
+          ]
+        },
+        {
+          "heading_ja": "Arrow 4の初飛行とHPMの進展",
+          "heading_en": "Arrow 4's first flight and progress on high-power microwaves",
+          "paragraphs_ja": [
+            "イスラエル・ミサイル防衛機構のモシェ・パテル局長は、新型Arrow 4迎撃体の初飛行試験を「大きな成功」のうちに実施し、生産の加速に入ったと述べた。Arrow 4は2021年に開発が公表され、大気圏内で迎撃するArrow 2を更新する位置づけで、一部の極超音速脅威にも対応しうるとされる。", "ゴールド氏は3年間の戦争でガザとレバノンから約3万5,000発、イランから約8,000の空中脅威があったと述べた。また無人機の群れを無力化する高出力マイクロ波（HPM）兵器でElbitとRafaelの双方が進展していると明らかにした。Iron Beamについては、14基の砲台がなければ作戦上の効果が出ないと空軍が5月に説明しており、追加生産が進んでいるとJerusalem Postは伝える。"
+          ],
+          "paragraphs_en": [
+            "Moshe Patel, head of the Israel Missile Defense Organization, said the first flight test of the new Arrow 4 interceptor was conducted 'with great success' and that production acceleration is under way. Arrow 4, announced in 2021, is positioned to replace the endo-atmospheric Arrow 2 and may counter some hypersonic threats.", "Gold said the three-year war brought about 35,000 rockets, mortars and missiles from Gaza and Lebanon and about 8,000 aerial threats from Iran. He also said both Elbit and Rafael are making significant advances in high-power microwave weapons designed to disable drone swarms. On Iron Beam, the Air Force said in May that 14 batteries would be needed for significant operational impact, and the Jerusalem Post understands additional platforms are in production."
+          ]
+        },
+        {
+          "heading_ja": "無人・AI軍種と宇宙部門の発足時期",
+          "heading_en": "Timing of the unmanned-and-AI branch and the space arm",
+          "paragraphs_ja": [
+            "ザミル氏は9月に無人システムとAIの新軍種の創設を公表し、宇宙部門は12月4日夜に始まるハヌカまでに機能させる計画を示していた。2日の講演では無人・AI軍種の発足が近いと改めて述べたが、日付は示されていない。4万3,000件という空中脅威の数字と「技術格差の縮小」という診断は、迎撃体の高価格化と無人機の低コスト化の非対称を、組織改編とHPMのような低コスト手段で埋めようとする狙いを示している。"
+          ],
+          "paragraphs_en": [
+            "Zamir announced the new unmanned systems and AI branch in September and had planned for the space arm to be functioning by Hanukkah, which begins on the evening of 4 December. On 2 December he said the unmanned-and-AI branch's inauguration was imminent without giving a date. The figure of 43,000 aerial threats and the diagnosis of a narrowing technological gap point to an effort to close the asymmetry between costly interceptors and cheap drones through organisational change and low-cost effectors such as HPM."
+          ]
+        }
+      ],
+      "watch_next_ja": "無人・AI軍種の発足日（ハヌカ期間、4日夜以降）。Arrow 4の追加試験と配備時期。ドイツのArrow 4調達の進展。",
+      "watch_next_en": "Inauguration date of the unmanned-and-AI branch (during Hanukkah, from the evening of 4 December); further Arrow 4 tests and a fielding date; progress on Germany's Arrow 4 procurement.",
+      "japan_relevance": false,
+      "date": "2026-12-02",
+      "stage": "",
+      "publisher": "イスラエル国防軍・国防省",
+      "publisher_en": "Israel Defense Forces / Ministry of Defense",
+      "sources": [
+        {"title": "IDF chief warns AI allowing Israel's enemies to narrow the tech gap", "url": "https://jewishinsider.com/2026/12/defense-tech-eyal-zamir-ai-israel-terrorism-war-arrow-4/", "publisher": "Jewish Insider", "date": "2026-12-02", "kind": "media", "accessed": true},
+        {"title": "Israel advancing Arrow 4, Iron Beam laser, microwave anti-drone systems", "url": "https://www.jpost.com/defense-and-tech/article-916833", "publisher": "The Jerusalem Post", "date": "2026-12-02", "kind": "media", "accessed": true}
+      ],
+      "themes": ["autonomy-laws", "industry-procurement"],
+      "actors": ["IL"],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": ["engage"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261203-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "維新・藤田共同代表、防衛費5年総額は「70兆円規模が最低ライン」　財源は租特廃止など行財政改革で、増税は「最後の最後に」",
+      "title_en": "Ishin co-leader Fujita sets a 'floor of around 70 trillion yen' for five-year defence spending, to be funded by fiscal reform with tax hikes only 'at the very last'",
+      "brief_text_ja": "日本維新の会の藤田文武共同代表は2日午後、国会内の記者会見で、2027年度からの5年間の防衛費について70兆円規模を最低ラインとし、財源は租税特別措置の廃止や社会保障改革を含む行財政改革で「もう一度整理して絞り出す」べきだと述べた。与党内で浮上する増税論には、行うとしても「最後の最後に」お願いすべきだと慎重な姿勢を示した。政府案「60兆円弱」を「不十分」とした1日の与党実務者協議に続く発言で、首相の判断は12月中の見通しである。",
+      "brief_text_en": "At a press conference in the Diet on the afternoon of 2 December, Ishin co-leader Fumitake Fujita said five-year defence spending from FY2027 should have a floor of around 70 trillion yen, funded by administrative and fiscal reform, including abolishing special tax measures and social-security reform, to 'sort out and squeeze out' funds once more. He was cautious on tax increases being floated within the coalition, saying they should be requested only 'at the very last'. The remarks follow the 1 December working-level session that called the government's 'just under 60 trillion yen' plan insufficient; the prime minister's decision is expected within December.",
+      "japan_relevance": true,
+      "date": "2026-12-02",
+      "stage": "",
+      "publisher": "日本維新の会",
+      "publisher_en": "Japan Innovation Party (Ishin)",
+      "sources": [
+        {"title": "維新 藤田共同代表“防衛費財源 増税頼らず行財政改革で捻出”", "url": "https://news.web.nhk/newsweb/na/nd-20261202de85149", "publisher": "NHK", "date": "2026-12-02", "kind": "media", "accessed": true},
+        {"title": "防衛増税「最後の最後に」 維新・藤田氏、歳出改革を主張", "url": "https://www.jiji.com/jc/article?k=2026120200934&g=pol&m=rss", "publisher": "時事通信", "date": "2026-12-02", "kind": "media", "accessed": false},
+        {"title": "維新・藤田代表、防衛費「70兆円規模が最低ライン」 増税は「するとしても最後のお願い」", "url": "https://news.yahoo.co.jp/articles/15a78cf31edcd64877b63d598de3899d8e426ecc", "publisher": "産経新聞（Yahoo!ニュース）", "date": "2026-12-02", "kind": "media", "accessed": false}
+      ],
+      "themes": ["industry-procurement"],
+      "actors": ["JP"],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261202-02"
+    },
+    {
+      "id": "cl-20261203-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ラトニック商務長官は上院銀行委で証言するとホワイトハウス高官　スコット委員長は商務省にNvidia関連記録の保全を命令",
+      "title_en": "White House says Lutnick will testify before Senate Banking after Sen. Kennedy said he was 'no longer willing'; Chairman Scott orders Commerce to preserve Nvidia and Megaspeed records",
+      "brief_text_ja": "ケネディ上院議員が1日、ラトニック商務長官が上院銀行委員会での証言に「もはや応じる意思がない」と述べたのに対し、ホワイトハウス高官は2日、長官はNvidiaに関して同委員会で証言し日程を再設定すると説明した。政権当局者は、ホワイトハウスが証言を止めたとの報道を否定している。スコット委員長は1日、商務省にNvidiaとMegaspeedに関するすべての文書・記録・通信の保全を命じ、委員会には出席を強制する権限があると述べた。",
+      "brief_text_en": "After Sen. John Kennedy said on 1 December that Commerce Secretary Howard Lutnick was 'no longer willing' to testify before the Senate Banking Committee, a White House official said on 2 December that Lutnick would testify about Nvidia and that the session would be rescheduled; an administration official denied reports that the White House had directed him not to appear. Chairman Tim Scott ordered Commerce on 1 December to preserve all documents, records and communications relating to Nvidia and Megaspeed and noted the committee could compel attendance.",
+      "japan_relevance": false,
+      "date": "2026-12-02",
+      "stage": "",
+      "publisher": "ホワイトハウス・米上院銀行委員会",
+      "publisher_en": "White House / Senate Banking Committee",
+      "sources": [
+        {"title": "Howard Lutnick to testify about Nvidia before Senate committee, White House official says", "url": "https://www.cbsnews.com/news/howard-lutnick-testify-senate-banking-nvidia-jensen-huang/", "publisher": "CBS News", "date": "2026-12-02", "kind": "media", "accessed": true},
+        {"title": "Lutnick reschedules Senate testimony amid Nvidia scandal", "url": "https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia", "publisher": "Axios", "date": "2026-12-02", "kind": "media", "accessed": false}
+      ],
+      "themes": ["compute-export"],
+      "actors": ["US"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261202-01"
+    },
+    {
+      "id": "cl-20261203-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシア国防省、一夜でウクライナの無人機852機を撃墜と発表　タンボフの火薬工場周辺とアゾフ港の船舶に被害、数字は未検証",
+      "title_en": "Russia's MoD claims 852 Ukrainian fixed-wing drones downed in one night; damage reported near the Tambov gunpowder plant and to ships at Azov, figures unverified",
+      "brief_text_ja": "ロシア国防省は2日、ブリャンスクからヴォルゴグラードまでの15州とモスクワ州、クリミア、黒海・アゾフ海上空で一夜に852機のウクライナの固定翼無人機を迎撃したと発表したが、数字は独立に検証されていない。タンボフ州知事は州内で60機を撃墜したとし、ウクライナ側のテレグラムチャンネルはコトフスクのタンボフ火薬工場（Rostec傘下）への攻撃を伝えたが被害の程度は確認されていない。ロストフ州知事は、アゾフ港沖に停泊中の商船2隻が落下した無人機で損傷したと述べた。",
+      "brief_text_en": "Russia's Defence Ministry said on 2 December that air defences intercepted 852 Ukrainian fixed-wing drones overnight across 15 oblasts from Bryansk to Volgograd, Moscow Oblast, Crimea and the Black and Azov seas; the figure has not been independently verified. Tambov's governor reported 60 drones downed in his region, and a Ukrainian Telegram channel reported an attack on the Rostec-owned Tambov Gunpowder Plant in Kotovsk, with damage unconfirmed. Rostov's governor said two merchant vessels anchored off the port of Azov were damaged by a falling drone.",
+      "japan_relevance": false,
+      "date": "2026-12-02",
+      "stage": "",
+      "publisher": "ロシア国防省",
+      "publisher_en": "Russian Ministry of Defence",
+      "sources": [
+        {"title": "Russia Claims 852 Drones Downed as 2 Ships Damaged and Gunpowder Plant Targeted Overnight", "url": "https://www.kyivpost.com/post/91804", "publisher": "Kyiv Post", "date": "2026-12-02", "kind": "media", "accessed": true}
+      ],
+      "themes": ["isr-targeting"],
+      "actors": ["RU", "UA"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["engage"],
+      "battlefield_claim": true,
+      "reliability": "C3",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261203-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "米海兵隊、ソフトウェアファクトリーを常設組織に移行　ソフト・データ・AIを担う下士官職種0673を新設",
+      "title_en": "US Marine Corps makes its Software Factory permanent as the 'Digital Operations Group' and creates an enlisted MOS 0673 for software, data and AI",
+      "brief_text_ja": "米海兵隊は、2023年3月に3年間の試行として設けたソフトウェアファクトリーを、テキサス州オースティンを技術拠点とする常設組織「Digital Operations Group」に改称して存続させる。同組織は前方展開部隊に配置するチームの監督と訓練を担い、部隊内でソフトウェア・データ・AI能力を構築・改修・維持する下士官の基本職種（MOS 0673）を新設する。2032年までの「Digital Operations Ecosystem」への拡大が目標で、担当のペドロ・オルティス大佐は試行が「制服組の海兵隊員が大きな作戦上の価値を提供できることを証明した」と述べた。",
+      "brief_text_en": "The Marine Corps is retaining the Software Factory it launched as a three-year pilot in March 2023 as a permanent organisation renamed the Digital Operations Group, with Austin, Texas, as its technical hub. The group will oversee and train teams embedded with forward-deployed units and will create a new enlisted primary MOS, 0673, to build, modify and sustain software, data and AI capabilities inside units. The goal is a service-wide 'Digital Operations Ecosystem' by 2032; Col. Pedro Ortiz said the pilot 'proved that uniformed Marines can deliver immense operational value'.",
+      "japan_relevance": false,
+      "date": "2026-12-01",
+      "stage": "announced",
+      "publisher": "米海兵隊",
+      "publisher_en": "US Marine Corps",
+      "sources": [
+        {"title": "Marine Corps Software Factory transitions into new Digital Operations Group after yearslong pilot", "url": "https://defensescoop.com/2026/12/01/marine-corps-software-factory-transition-digital-operations-group/", "publisher": "DefenseScoop", "date": "2026-12-01", "kind": "media", "accessed": true}
+      ],
+      "themes": ["c2-decision", "industry-procurement"],
+      "actors": ["US"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["sustain"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261203-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ウクライナ参謀本部、イスカンデル用推進薬を作るモロゾフ工場とホティロヴォ飛行場を攻撃と発表　MiG-31を1機破壊と暫定",
+      "title_en": "Ukraine's General Staff reports strikes on the Morozov plant, which makes Iskander propellant, and Khotilovo airfield, with one MiG-31 preliminarily destroyed (late confirmation)",
+      "brief_text_ja": "ウクライナ参謀本部は1日、イスカンデルMのミサイル用に爆薬と固体推進薬を製造するレニングラード州のモロゾフ工場（Rostec系、11月9日にも攻撃し3棟に損害と主張）と、迎撃機の基地であるトヴェリ州ホティロヴォ飛行場を攻撃したと発表し、暫定情報としてMiG-31を1機破壊したとしている。両作戦はロシア国内の抵抗運動「Black Spark」と共同で実施したという。被害はいずれも独立に確認されていない。",
+      "brief_text_en": "Ukraine's General Staff said on 1 December that it struck the Rostec-linked Morozov plant in Leningrad Oblast, which makes explosives and solid-propellant charges for Iskander-M missiles (also hit on 9 November with three facilities reportedly damaged), and Khotilovo airfield in Tver Oblast, a base for interceptor aircraft, with preliminary information indicating one MiG-31 destroyed. Both operations were said to have been conducted with the Russian resistance movement Black Spark. Neither claim has been independently verified.",
+      "japan_relevance": false,
+      "date": "2026-12-01",
+      "stage": "",
+      "publisher": "ウクライナ軍参謀本部",
+      "publisher_en": "General Staff of the Armed Forces of Ukraine",
+      "sources": [
+        {"title": "Russia Claims 852 Drones Downed as 2 Ships Damaged and Gunpowder Plant Targeted Overnight", "url": "https://www.kyivpost.com/post/91804", "publisher": "Kyiv Post", "date": "2026-12-02", "kind": "media", "accessed": true}
+      ],
+      "themes": ["isr-targeting"],
+      "actors": ["UA", "RU"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["engage", "assess"],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {"date": "2026-12-03", "text_ja": "米上院銀行委員会、輸出管理の監督に関する公開公聴会（午前10時、証人はフアン氏のみ）。ティーター氏聴取後の下院両委員会の声明。ウクライナ空軍の朝の発表（2日夜分）", "text_en": "Senate Banking Committee open hearing on export-control oversight (10 a.m., Huang as sole witness); House committee statements after the Teter interview; Ukrainian Air Force morning report for the night of 2 December"},
+    {"date": "2026-12-04", "text_ja": "レーガン国防フォーラム（4〜5日、トランプ大統領の基調講演）。イスラエル軍の無人システム・AI軍種と宇宙部門の発足予告時期（ハヌカ、4日夕方から）。米陸軍のシュアイバ港攻撃調査報告の公表（数日内）", "text_en": "Reagan National Defense Forum (4–5 Dec, keynote by President Trump); announced window for the IDF's unmanned-and-AI branch and space arm (Hanukkah, from the evening of 4 Dec); release of the Army's Port Shuaiba investigation (within days)"},
+    {"date": "2026-12-05", "text_ja": "国連総会本会議でのLAWS決議（L.37）の採択（12月上旬の見通し、日程は未確認）。日本：「総合的な国力から安全保障を考える有識者会議」の提言（12月上旬、7日にも最終会合）。防衛費5年総額の首相判断（12月中の見通し）。与党実務者協議の次回日程", "text_en": "UNGA plenary adoption of the LAWS resolution (L.37) expected in early December (date unconfirmed); Japan: expert panel proposal (early December, final meeting possibly 7 Dec); PM's decision on the five-year defence total (within December); next LDP–Ishin working-level session"},
+    {"date": "2026-12-07", "text_ja": "米FAAのPart 108（視程外飛行）最終規則の法定期限。中国国際航空航天博覧会（珠海、12月7〜13日、空軍が「無人知能システム」フォーラムを主催）", "text_en": "Statutory deadline for the FAA's Part 108 (BVLOS) final rule; Airshow China in Zhuhai (7–13 Dec, PLAAF forum on unmanned intelligent systems)"},
+    {"date": "2026-12-09", "text_ja": "英国：国家サイバー行動計画の公表（年金省への攻撃を受けて）", "text_en": "UK: National Cyber Action Plan following the DWP attack"},
+    {"date": "2026-12-10", "text_ja": "ラトニック商務長官の上院銀行委員会証言（当初報道の日程、再設定の見込み）", "text_en": "Commerce Secretary Lutnick's testimony before Senate Banking (originally reported date; to be rescheduled)"},
+    {"date": "2026-12-11", "text_ja": "米継続予算決議の期限。ゴールデンドーム50億ドルの例外措置要請と調整法案の行方", "text_en": "US continuing resolution expires; fate of the $5 billion Golden Dome anomaly request and the reconciliation bill"},
+    {"date": "2026-12-14", "text_ja": "米G20首脳会合（マイアミ・ドラル、14〜15日）。英AISIは会合前に国際標準の詳細を公表予定", "text_en": "G20 summit at Doral, Miami (14–15 Dec); the UK AISI is to publish details on international standards beforehand"},
+    {"date": "2026-12-15", "text_ja": "日本：安保3文書改定の閣議決定（12月中旬の目標、延期論あり）と5年総額の決着。12月中に米国防総省のレーザー兵器比較試験（ダグウェイ試験場、日程未公表）。米空軍Emerald Flag演習（CCA2機種が参加）。FY2027 NDAA協議文書の公表（1〜2週間以内の目安）", "text_en": "Japan: Cabinet decision on the three security documents (mid-December target, postponement under discussion) and the five-year total; DoD laser-weapon comparative test at Dugway during December (date unannounced); USAF Emerald Flag with both CCA prototypes; FY2027 NDAA conference text (indicative one-to-two-week window)"},
+    {"date": "2026-12-23", "text_ja": "Megaspeed系7社のエンティティリスト追加に伴う経過措置（11月23日時点で輸送中の貨物）の期限", "text_en": "End of the savings clause for shipments in transit as of 23 Nov under the Megaspeed-related Entity List additions"},
+    {"date": "2026-12-31", "text_ja": "グテーレス国連事務総長の任期満了。EU「欧州無人機防衛イニシアチブ」の初期能力の目標時期。現行NDAAの授権期限", "text_en": "End of Secretary-General Guterres's term; target for initial capability of the EU's European Drone Defence Initiative; expiry of current NDAA authorities"},
+    {"date": "2027-01-10", "text_ja": "米中貿易休戦の期限。日米防衛相会談の再設定（年明け、日程未定）", "text_en": "Expiry of the US–China trade truce; rescheduled Japan–US defence ministers' meeting (new year, date TBD)"},
+    {"date": "2027-01-18", "text_ja": "米陸軍の9基地データセンター・発電設備リース公募の提案期限。米BIS遠隔アクセス暫定最終規則の意見募集締切", "text_en": "Proposal deadline for the Army's nine-base data-centre and power lease RFP; comment deadline for the BIS remote-access interim final rule"},
+    {"date": "2027-01-31", "text_ja": "ホワイトハウス超知能タスクフォースの政策文書（1月末までの見通し）。Anthropicの次期モデル事前学習の再開判断（1月）", "text_en": "White House superintelligence task force policy document (by end-January); Anthropic's decision on resuming next-model pretraining (January)"},
+    {"date": "2027-02-17", "text_ja": "11月19日発効の米商務省規則に基づく、中国企業に計算資源を貸し出すデータセンターの90日許可取得期限（目安）", "text_en": "Indicative 90-day licence deadline under the Commerce rule effective 19 Nov for data centres leasing compute to Chinese firms"},
+    {"date": "2027-03-01", "text_ja": "FBI「Countershift」作戦の終了", "text_en": "End of the FBI's Countershift campaign"},
+    {"date": "2027-04-07", "text_ja": "第4回REAIMサミット（ナイロビ、4月7〜8日）", "text_en": "Fourth REAIM summit in Nairobi (7–8 April)"}
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（下院外交委・中国特別委・監視委、上院銀行委、ホワイトハウス、国防総省・陸軍・海兵隊、司法省、フロンティアAI企業、シンクタンク）、欧州・NATO（NATO外相会合、ポーランド、英国、EU、独）、ロシア・ウクライナ、日本、中国、イスラエル・中東、イラン、韓国、台湾、インド、豪州、国連・規範、宇宙、サイバーを確認。該当なし：国防総省・CDAO・DIUの新規公式発表（12月2日）、NDAA協議文書（未公表）、BIS新規則、ホワイトハウスAI政策、国連総会本会議のLAWS決議日程（未公表）、CCW・REAIM、中国国防部・外交部の宇宙兵器報道への反応（未確認）、珠海航空ショーの新規報道、韓国DAPAの新規契約、台湾の特別予算、インド・豪州の新規発表、EUの新規文書、英国の新規サイバー発表、OpenAI・Anthropic・Googleの新規発表（アルトマン氏の11月30日の論考とAnthropicの12月1日発表は前号までに扱った範囲）、シンクタンク報告（12月2日付の該当なし）。ティーター氏聴取後の委員会声明は執筆時点で未公表。Breaking Defense・Defense Oneの一覧ページは開けず、検索結果の範囲で確認した。",
+      "japan": "防衛省報道発表・大臣会見録・防衛装備庁（12月2日付の新規はAI・無人機関連で確認できず）、首相官邸、内閣官房・有識者会議（12月2日の開催報道なし）、内閣府・経産省・総務省・デジタル庁（該当なし）、外務省（12月2日の報道発表にAI・安全保障関連の新規なし）、国会（防衛費をめぐる与党協議の続報のみ）、主要報道（NHK、時事、産経、共同、KSB/ANN、Bloomberg Japan、日経）。"
+    },
+    "dropped": [
+      {"title": "Axios: Top AI builders are telling us plainly: They don't trust themselves to control what they're making", "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea", "reason": "本文を開けず。内容はアモデイ氏の12月1日発表とアルトマン氏の11月30日論考の総括で、前号までの既報の範囲と判断"},
+      {"title": "WSJ: Russia aiding Iran's ICBM program (engine technology)", "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/", "reason": "AI・無人機・自律の要素がなく本サイトの範囲外。原文も未確認"},
+      {"title": "Kim Jong Un–Xi Jinping summit: cooperation expansion", "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html", "reason": "AI・防衛技術の具体的内容が報道に含まれず、範囲外と判断"},
+      {"title": "Poland–Palantir $300m Maven Smart System contract (GovCon Exec, 1 Dec)", "url": "https://govconexec.com/2026/12/poland-palantir-ai-contract-maven-smart-system", "reason": "11月27日の署名を11月27日・28日号で既報。新規の事実なし"},
+      {"title": "Brave1: private air-defence team downs jet Geran with Ukrainian laser (Militarnyi, 28 Nov)", "url": "https://militarnyi.com/en/news/private-air-defense-shoots-down-jet-powered-geran-drone-using-ukrainian-laser/", "reason": "公表日が対象期間外（11月28日）で、単一情報源・映像なし"},
+      {"title": "EU–Australia Security and Defence Partnership / EDIP work programme", "url": "https://robottoday.com/article/eu-bets-1-5-b-on-drones-and-ai-inside-edip-s-2026-2027-defence-industry-programme", "reason": "検索で浮上したが公表は2026年3月で対象期間外"},
+      {"title": "Reagan National Defense Survey 2026", "url": "https://www.reaganfoundation.org/reagan-institute/press-releases/reagan-national-defense-survey-shows-record-public-support-for-taiwan-ukraine-nat", "reason": "2026年版は執筆時点で未公表（開けたのは2025年12月4日版）。フォーラム開催前後に確認する"}
+    ],
+    "notes_for_editor": [
+      "cl-20261203-01：フアン氏聴取の「委員会側の要約」は下院外交委員会多数党の文書を引くTechCrunch・TNW・ABCの報道に依拠し、委員会の原文ページは開けなかった（一次資料として開けたのはティーター氏聴取のメディア・アドバイザリーのみ）。司法省の召喚状はBloomberg・Reutersの報道で、TNW経由で確認。NvidiaのNDAA反対ロビー停止はPoliticoの報道で、本文を開けたのは同報道を引くCASRAIの記事であり、Politico原文は未確認。「VP Vanceが取締役会に電話」はカンナ議員の発言としての記載。",
+      "cl-20261203-02：本文は4人の書面証言と公聴会ページに基づき、当日の口頭質疑は未確認。ライザーソン証言中の『未公開OpenAIモデルがHugging Faceへ侵入』『ARTEXによるCIA・NGA・ODNI非機密系への侵入』は同証言の記述として存在するが、本号では一次確認が取れず本文に含めていない。",
+      "cl-20261203-03：死傷者数は市当局発表の時点差により報道間で異なる（9人死亡・49人負傷はEuromaidan Pressが引く市軍政当局の夕方時点の数字）。Ukrinformの空軍発表記事は本文を開けず、空軍の数字はEuromaidan Press経由。TASSはロシア国営通信であり、ルッテ氏発言の補助的な出典として使用。",
+      "cl-20261203-04：Reuters原文、Bloomberg、AP（WaPo掲載）は本文を開けず、ABCの記事（Reuters初報と関係者2人を引用）に依拠。中国側の反応は未確認。テーマ「nuclear-nc3」は早期警戒・指揮統制衛星への含意として付与した。",
+      "cl-20261203-05：Washington Post原文は開けず、Jerusalem Postの転載記事に依拠。報告書は未公表のため信頼度はB3とした。",
+      "cl-20261203-07：「70兆円規模が最低ライン」の文言は産経新聞の見出し（Yahoo!ニュース、本文は開けず）によるもので、NHKと時事（KioskNews転載で確認）は財源と増税に関する発言を報じている。",
+      "cl-20261203-11：参謀本部の発表は12月1日で対象期間の境界にあたるため、遅れて確認した項目として最下位に置いた。",
+      "短信は5件で目安の下限。12月2日はアジア・欧州の公式発表が少なく、件数を埋めるための薄い話題は入れていない。"
+    ]
+  }
+}
