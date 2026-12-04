@@ -1,0 +1,1104 @@
+{
+  "week": "2026-W49",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T06:46:41+09:00",
+  "coverage_from": "2026-11-30",
+  "coverage_to": "2026-12-04",
+  "title_ja": "AIの発見速度が、暗号と防御の更新期限を決め始めた",
+  "title_en": "The pace of AI discovery has begun to set the deadlines for cryptography and defence",
+  "lead_ja": "今週、暗号の更新期限を動かしたのは量子計算機の進歩よりも、AIが見いだした数学上の発見であった。11月30日の格子暗号に関する論文公開から4日のうちに、NSAは国家安全保障システムに耐量子暗号への即時移行を勧告し、ChromeはP-256を使う認証局の鍵を2027年3月15日に信頼対象から外すと決め、NISTは廃止期限の前倒しを予告した。同じ週、米議会の証言では侵入から持ち出しまでの中央値が72分と示され、攻撃側の時計も分単位に縮んでいる。対照的に、輸出管理の追及、軍の組織改編、日本の安保3文書は月と年の単位で動いている。政策の中心課題は、技術側が切る期限に合わせて制度を更新する仕組みと、発見の情報を誰がいつ受け取るかという開示の秩序に移ったと考えられる。",
+  "lead_en": "This week the deadline for replacing cryptography was moved less by progress in quantum hardware than by a mathematical discovery made with AI. Within four days of the 30 November publication of lattice-cryptography papers, the NSA advised national security systems to move immediately to post-quantum cryptography, Chrome decided to distrust certificate-authority keys using P-256 from 15 March 2027, and NIST signalled earlier deprecation deadlines. In the same week congressional testimony put the median time from intrusion to data exfiltration at 72 minutes, showing that the attacker's clock has also shrunk to minutes. Export-control investigations, military reorganisation and Japan's three security documents, by contrast, move in months and years. The central policy task now appears to lie in mechanisms that update institutions to deadlines set by technology, and in an order of disclosure that decides who learns of a discovery and when.",
+  "themes": [
+    "cyber-ci",
+    "frontier-safety",
+    "compute-export",
+    "governance-norms",
+    "autonomy-laws"
+  ],
+  "sections": [
+    {
+      "id": "cryptographic-deadlines-pulled-forward",
+      "title_ja": "暗号の期限は発見の側から引き寄せられた",
+      "title_en": "Cryptographic deadlines were pulled forward by discovery",
+      "claim_ja": "暗号移行の期日を今週動かしたのは、AIによる暗号解析の発見とその開示であり、政府・標準機関・ブラウザは数日のうちに期日を切り直した。",
+      "claim_en": "What moved the dates of cryptographic migration this week was an AI-assisted cryptanalytic discovery and its disclosure; government, standards bodies and browsers reset their dates within days.",
+      "paragraphs_ja": [
+        "Anthropicは11月30日（米東部時間）、社内の研究用モデルが見いだした格子暗号への準多項式時間の量子アルゴリズムを含む論文4本を公開した。主論文は自ら「銀河的」と記し、独立の暗号事案審査グループ（CIRG）も、ML-KEM-512に対して2の1000乗を超える量子演算が必要だと見積もった。それでもNSAは12月2日、AI企業が「現在使われている一部の暗号システム」に影響する発見を開示したとして、国家安全保障システムにCNSA 2.0への移行を直ちに優先するよう勧告した。",
+        "翌3日にはGoogleが、2027年3月15日からP-256の鍵を使う認証局の証明書を信頼しないと発表した。有効な証明書の約4分の1が該当する。Mozillaは開示された発見を「広く配備された公開鍵暗号系に対する古典的暗号解析の実質的な進展」と理解していると述べ、十分な資源を持つ国家には「即時だが狭い脅威」が生じうるとした。NISTは、10月に公表した移行計画（IR 8547）の2030年の非推奨化と2035年の使用禁止に代えて、「より積極的な廃止期限」を近く示すと表明した。",
+        "この連鎖が示すのは、暗号の寿命を測る時計の交代である。従来の移行計画は量子計算機がいつ実用になるかという工学上の見通しに期日を合わせていた。今週は、数学上の発見が開示された時点から数日で期日が決まった。AIが暗号解析の探索を加速するなら、期日を決める主体は標準機関の工程表から発見の当事者へと移りつつあると考えられる。",
+        "ただし、反対の読みも有力である。NSA・CISA・国家サイバー局長室の共同声明はAIの進歩が「即時かつ広範な脅威」をもたらすことを否定し、元NSAサイバーセキュリティ部長のジョイス氏は勧告を戦略的な行動要請と位置づけた。発見の中身は非公開のままで、P-256の弱点も推測の域を出ていない。それでも、ブラウザが期日を切った事実は弱点の真偽と独立に移行作業を発生させており、制度上の効果はすでに確定している。"
+      ],
+      "paragraphs_en": [
+        "On 30 November (US Eastern time) Anthropic published four papers, including a quasi-polynomial-time quantum algorithm for lattice problems found by an internal research model. The main paper calls itself \"galactic\", and the independent Cryptography Incident Review Group (CIRG) estimated that attacking ML-KEM-512 would need more than 2^1000 quantum operations. Even so, on 2 December the NSA, saying an AI company had disclosed a discovery affecting \"some cryptographic systems in use today\", advised national security systems to prioritise migration to CNSA 2.0 immediately.",
+        "On 3 December Google announced that from 15 March 2027 Chrome will distrust certificates from certificate authorities whose keys use P-256, about a quarter of valid certificates. Mozilla said it understood the disclosed finding as \"substantial progress in classical cryptanalysis\" against a widely deployed public-key system, creating an \"immediate but narrow threat\" from well-resourced states. NIST said it would soon set \"more aggressive deprecation deadlines\" in place of the 2030 deprecation and 2035 disallowance in the transition plan (IR 8547) it published in October.",
+        "This chain shows a change in the clock that measures the life of cryptography. Migration plans were pegged to an engineering forecast of when quantum computers would become practical. This week, dates were set within days of a mathematical discovery being disclosed. If AI speeds up cryptanalytic search, the actors who set deadlines appear to be shifting from standards roadmaps to those who make the discoveries.",
+        "A contrary reading carries weight. The joint statement by the NSA, CISA and the National Cyber Director denied that AI progress poses an \"immediate and broad threat\", and former NSA cybersecurity director Rob Joyce described the advisory as a strategic call to action. The content of the discovery remains undisclosed and the weakness in P-256 is still inference. Yet the browser deadline creates migration work regardless of whether the weakness is real, so its institutional effect is already fixed."
+      ],
+      "item_ids": [
+        "cl-20261202-03",
+        "cl-20261204-02",
+        "cl-20261205-01"
+      ],
+      "source_ids": [
+        "W1",
+        "W2",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W7",
+        "W8",
+        "W9"
+      ]
+    },
+    {
+      "id": "order-of-disclosure",
+      "title_ja": "発見を誰が先に知るかが統治の争点になった",
+      "title_en": "Who learns of a discovery first has become a governance question",
+      "claim_ja": "AIによる発見は、開示の順序と範囲を管理する新しい統治の問題を生み、今週その手順は米国の政府と企業の間で即興的に組み立てられた。",
+      "claim_en": "AI-driven discovery has created a new governance problem of managing the order and scope of disclosure, and this week that procedure was improvised between the US government and companies.",
+      "paragraphs_ja": [
+        "報道と当事者の説明によれば、Anthropicは11月16日に結果をCIRGの一部メンバー、外部の暗号学者、米政府に事前共有した。受領した機関名は公表されていない。21人の研究者は個人の資格でCIRGを結成し、CloudflareのプリンスCEOは「説明を受けた」と書いた。The Informationによれば、OpenAIは11月30日に暗号を破りうる数学問題へのAI利用を社内で禁じ、NYTはNSAが両社に暗号研究の一時停止を求めたと報じた。両社とNSAはこの要請を確認していない。",
+        "この手順は、ソフトウェアの脆弱性で定着した協調開示に近い。違いは、対象が特定製品の欠陥にとどまらず、社会全体が依存する数学的前提に及ぶ点にある。誰が事前に説明を受けたかで、移行に使える時間が変わる。暗号資産市場は3日に一時8%超下落し、情報の非対称が価格に表れた。下院国土安全保障委員会の小委員会は10日に公聴会を開き、民主党議員は両社による機密ブリーフィングを求めている。",
+        "一方で、研究の停止や限定には強い異論がある。MITのヴァイクンタナタン氏は4日、フロンティアAI企業は暗号を破る試みを続けるべきだと述べ、破れなかった試みこそが安全性の根拠になると論じた。停止要請が拘束するのは要請を受けた米企業に限られ、他国の研究機関には及ばない。したがって研究を止める手法は、発見の時期を遅らせるより、発見の所在を見えにくくする効果のほうが大きいと考えられる。"
+      ],
+      "paragraphs_en": [
+        "According to reports and the parties' own accounts, Anthropic shared its results on 16 November with some CIRG members, outside cryptographers and the US government; the receiving agency has not been named. Twenty-one researchers formed the CIRG in a personal capacity, and Cloudflare CEO Matthew Prince wrote that his company had been \"briefed\". The Information reported that OpenAI barred internal use of its AI on mathematics that could break cryptography on 30 November, and the NYT reported that the NSA asked both labs to pause cryptography research. Neither the labs nor the NSA have confirmed that request.",
+        "The procedure resembles coordinated disclosure as practised for software vulnerabilities. The difference is that the object is a mathematical assumption on which whole societies rely, extending beyond a defect in one product. Who is briefed in advance changes how much time they have to migrate. Crypto-asset markets fell more than 8% at one point on 3 December, an information asymmetry showing up in prices. A House Homeland Security subcommittee will hold a hearing on 10 December, and Democratic members have asked for a classified briefing by both labs.",
+        "Halting or restricting research faces strong objections. MIT's Vinod Vaikuntanathan said on 4 December that frontier AI companies should keep trying to break cryptography, arguing that failed attempts are what ground confidence in security. A pause request binds only the US firms that receive it and reaches no research institution abroad. Halting research therefore seems more likely to obscure where discoveries occur than to delay them."
+      ],
+      "item_ids": [
+        "cl-20261201-15",
+        "cl-20261202-03",
+        "cl-20261204-02",
+        "cl-20261205-01"
+      ],
+      "source_ids": [
+        "W10",
+        "W11",
+        "W12",
+        "W13",
+        "W14",
+        "W15",
+        "W16"
+      ]
+    },
+    {
+      "id": "intrusion-clock-in-minutes",
+      "title_ja": "侵入の時計も分単位に縮んだ",
+      "title_en": "The intrusion clock has shrunk to minutes",
+      "claim_ja": "攻撃の側でもAIは侵入の所要時間を分単位に縮め、防御の制度は時間で成果を測る運用への組み替えを迫られている。",
+      "claim_en": "On the attack side, AI has cut intrusion timelines to minutes, pressing defensive institutions to reorganise around operations measured in time.",
+      "paragraphs_ja": [
+        "12月2日の下院監視委員会の公聴会で、Palo Alto NetworksのUnit 42は初期侵入からデータ持ち出しまでの中央値を72分と証言した。前年の4分の1である。コマンド間隔の中央値は人手の23.9秒から自律エージェントの1.4秒に縮んだ。ISTは、脆弱性の公表から悪用コード作成までが約120日から12時間に縮み、2026年のCVE報告が10万5,000件を超えたと述べた。FBIは11月30日、「標的化から特権取得まで3時間未満」の事例を挙げて90日間の「Countershift」を始め、最初の指針に「機械の速度で防御する」を掲げた。",
+        "英国では11月30日、バーナム首相が年金省へのサイバー攻撃を「AIツールによって可能になった」と評価し、11月にNCSCへ報告されたAI支援型攻撃が過去6か月の合計を上回ったと述べた。College Boardも侵入にAI駆動の侵入基盤ARTEXの特徴があるとした。防御側の弱点は情報の欠如より統合にある。Unit 42の分析では、事案の75%で関連ログが存在したが、製品の分断で適時の検知に至らなかった。ISTは、CISAが2025年初め以降に職員の3分の1を失ったと指摘した。",
+        "反対の見方として、AIの寄与を過大に見積もる危険もある。米空軍の基幹クラウド「Cloud One」への侵入について、専門家は今回の攻撃にAIは要らなかっただろうと見ている。英NCSCも悪用される弱点は既知のものだとしている。IDFは米サイバー軍との演習で、過去3年の数千回の侵入試行が「すべて失敗した」と主張した。この主張は独立に検証されていないが、基本的な衛生管理と統合の徹底が今も成否を分けることを示唆する。AIが変えたのは攻撃の手段の種類より、既知の弱点を突くまでの時間だと考えられる。"
+      ],
+      "paragraphs_en": [
+        "At the House Oversight Committee hearing on 2 December, Palo Alto Networks' Unit 42 testified that the median time from initial access to data exfiltration is 72 minutes, a quarter of the previous year's figure. The median interval between commands fell from 23.9 seconds for humans to 1.4 seconds for autonomous agents. IST said the time from vulnerability disclosure to exploit code had fallen from about 120 days to 12 hours, with more than 105,000 CVE reports in 2026. On 30 November the FBI launched its 90-day \"Countershift\" campaign, citing a case of \"under three hours from targeting to privileged access\", and made \"defend at machine speed\" its first guidance.",
+        "In Britain, Prime Minister Andy Burnham said on 30 November that the cyberattack on the Department for Work and Pensions was \"enabled by AI tools\" and that AI-assisted attacks reported to the NCSC in November exceeded the previous six months combined. The College Board also said its intrusion bore the marks of the AI-driven framework ARTEX. The defender's weakness lies more in integration than in missing information: in 75% of incidents Unit 42 analysed, relevant logs existed but fragmented tools prevented timely detection. IST noted that CISA has lost a third of its staff since early 2025.",
+        "A contrary view warns against overstating AI's role. Experts on the breach of the US Air Force's Cloud One judged that the attack probably needed no AI, and the UK NCSC says the weaknesses exploited are known ones. The IDF claimed that thousands of intrusion attempts over three years \"all failed\" in the context of its exercise with US Cyber Command. That claim is unverified, but it suggests that basic hygiene and integration still decide outcomes. What AI appears to have changed is the time needed to exploit known weaknesses, more than the kinds of attack."
+      ],
+      "item_ids": [
+        "cl-20261203-02",
+        "cl-20261202-06",
+        "cl-20261201-01",
+        "cl-20261201-14",
+        "cl-20261205-13",
+        "cl-20261130-02"
+      ],
+      "source_ids": [
+        "W17",
+        "W18",
+        "W19",
+        "W20",
+        "W21",
+        "W22",
+        "W23",
+        "W24",
+        "W25"
+      ]
+    },
+    {
+      "id": "institutions-move-in-months",
+      "title_ja": "統制と組織は月と年の単位で動いている",
+      "title_en": "Controls and organisations move in months and years",
+      "claim_ja": "輸出管理の追及や軍の組織改編は数週間から年の単位で進み、技術と戦場が切る期限との差が今週の最大の政策課題として現れた。",
+      "claim_en": "Export-control investigations and military reorganisation proceed over weeks to years, and the gap with deadlines set by technology and the battlefield emerged as this week's central policy problem.",
+      "paragraphs_ja": [
+        "NvidiaのフアンCEOは12月1日の下院の非公開聴取で販売数量などについて「記憶にない」を繰り返し、3日の上院銀行委員会では自社チップを積んだコンピュータの密輸を初めて公に認めた。同日、委員会はラトニック商務長官への条件付き召喚状を承認し、長官は17日の公開公聴会に応じる。トランプ大統領は4日、「犯罪性は見当たらなかった」と述べて聴聞の終了を求めた。AI Overwatch法など3法案のNDAAへの組み込みも、11日の暫定予算期限と重なって見通しが立っていない。",
+        "制度の遅れを企業が先回りして埋める動きも出た。Anthropicは11月30日、次期モデルの事前学習を6週間以上延期し、フロンティアモデルを後継の改良に使う前の60〜90日の待機期間を法制化するよう議会に求めた。Nvidiaは同日、米国外のネオクラウド事業者にGPUの所在確認を義務づけた。いずれも拘束力を欠く自主措置であり、遵守の検証は企業の開示に依存する。それでも、技術の進む速さに歯止めを組み込む設計図が企業側から先に示された事実は、立法の速度の限界を映している。",
+        "戦場では適応の周期がさらに短い。ロシアの夜間攻撃に占めるジェット推進型の比率は、11月29日の66%から12月1日の82%まで上がり、4日も72%であった。参謀本部の週間統計ではジェット型の撃破率は77.4%にとどまる。クウェートで米兵6人を殺した機体は「どのセンサーにも捕捉されず」ジェット型だったと米陸軍の調査が結論づける見通しである。これに対し、米国防総省の自律戦コマンドの初期運用能力は2027年10月1日、NATO東翼の対無人機初期能力は2027年が目標である。",
+        "もっとも、制度が常に遅いとは限らない。ウクライナはジェット型の撃破率を4日には76%まで戻し、NATOはルーマニアで3種のセンサーを約4日で管制報告センターに統合した。データの形式を公開し、更新を小さく刻む組織は、週の単位で追随できることを示している。したがって問われるのは組織の規模より、更新を小さく速く回す権限と手続きをどこに置くかである。"
+      ],
+      "paragraphs_en": [
+        "In a closed House interview on 1 December Nvidia CEO Jensen Huang repeatedly said he did not recall sales volumes and other details; at the Senate Banking Committee on 3 December he publicly acknowledged for the first time that computers carrying Nvidia chips were being smuggled. The committee approved a conditional subpoena for Commerce Secretary Howard Lutnick, who agreed to a public hearing on 17 December. On 4 December President Trump said he saw \"nothing criminal\" and called for the hearings to end. Inclusion of three bills, including the AI Overwatch Act, in the NDAA remains uncertain as it collides with the 11 December stopgap-funding deadline.",
+        "Companies also moved to fill the institutional gap. On 30 November Anthropic delayed pre-training of its next model by more than six weeks and asked Congress to legislate a 60–90-day waiting period before frontier models are used to improve their successors. Nvidia the same day required neoclouds outside the United States to verify GPU locations. Both are non-binding voluntary measures whose compliance depends on corporate disclosure. Still, the fact that blueprints for building brakes into the pace of technology came first from companies reflects the limits of legislative speed.",
+        "On the battlefield the adaptation cycle is shorter still. The jet-powered share of Russia's overnight drone attacks rose from 66% on 29 November to 82% on 1 December and was 72% on 4 December. In the General Staff's weekly statistics, the kill rate against jet types was only 77.4%. A US Army investigation is expected to conclude that the drone that killed six US soldiers in Kuwait was jet-powered and \"not picked up by any sensor\". By contrast, the Pentagon's Autonomous Warfare Command targets initial operating capability on 1 October 2027, and NATO's eastern-flank counter-drone initial capability is set for 2027.",
+        "Institutions are not always slow. Ukraine brought its kill rate against jet types back to 76% by 4 December, and NATO integrated three types of sensors into a control and reporting centre in Romania in about four days. Organisations that open their data formats and update in small increments can keep pace on a weekly cycle. The question is therefore less the size of an organisation than where it places the authority and procedures to run small, fast updates."
+      ],
+      "item_ids": [
+        "cl-20261202-01",
+        "cl-20261203-01",
+        "cl-20261204-01",
+        "cl-20261205-03",
+        "cl-20261201-04",
+        "cl-20261201-02",
+        "cl-20261130-04",
+        "cl-20261202-05",
+        "cl-20261205-06",
+        "cl-20261203-05",
+        "cl-20261204-03",
+        "cl-20261205-07",
+        "cl-20261205-08"
+      ],
+      "source_ids": [
+        "W26",
+        "W27",
+        "W28",
+        "W29",
+        "W30",
+        "W31",
+        "W32",
+        "W33",
+        "W34",
+        "W35",
+        "W36",
+        "W37",
+        "W38",
+        "W39"
+      ]
+    }
+  ],
+  "japan_paragraphs_ja": [
+    "日本政府は、内閣官房国家サイバー統括室の2025年11月の中間とりまとめで、政府機関等の耐量子計算機暗号への移行を原則2035年までに完了する目標を掲げ、2026年度に工程表を策定するとしている。G7サイバー作業部会も2026年5月の声明で、民間の移行完了を2030年代と見込んだ。今週の動きは、この時間軸を外部から短くする。ChromeのP-256の期日は政府の工程表と関係なく国内のウェブサイトと認証局に及び、NISTが期限を前倒しすれば、米国の国家安全保障システムと接続する防衛・同盟の情報システムも同じ期日を求められる可能性が高い。日本政府がNSAの勧告に対する公式な見解を示したことは確認されておらず、発見の事前共有の輪に日本が入っていたかも明らかでない。",
+    "同じ週、政府は2027年度からの5年間の防衛費を60兆円弱から約70兆円へ積み増す方向で調整し、首相が11日にも総額を表明し、安保3文書を18日に閣議決定する日程案が報じられた。3文書は5年から10年の枠組みを定める一方、今週の暗号とサイバーの期限は数日で動いた。したがって改定では総額の水準に加えて、暗号移行、AIを使った防御、対無人機の探知といった分野に、技術側の期日に合わせて計画を見直す条項と権限を書き込めるかが問われる。同盟の観点では、米国がAI企業から受ける開示を日本が同時に受け取る取り決めを持てるかも、相互運用の前提として検討に値する。"
+  ],
+  "japan_paragraphs_en": [
+    "In an interim report of November 2025, the National Cybersecurity Office in the Cabinet Secretariat set a goal of completing government agencies' migration to post-quantum cryptography by 2035 in principle, with a roadmap due in fiscal 2026. The G7 Cybersecurity Working Group's May 2026 statement expected private-sector migration to finish in the 2030s. This week's events shorten that timeline from outside. Chrome's P-256 date reaches Japanese websites and certificate authorities regardless of the government roadmap, and if NIST brings deadlines forward, defence and alliance systems that connect with US national security systems are likely to face the same dates. No official Japanese government view on the NSA advisory has been confirmed, nor is it clear whether Japan was among those briefed in advance.",
+    "In the same week the government was reported to be moving its five-year defence budget from fiscal 2027 from just under ¥60 trillion towards about ¥70 trillion, with the prime minister to announce the total as early as 11 December and the three security documents to be approved by cabinet on 18 December. The documents set a five-to-ten-year framework, while this week's cryptographic and cyber deadlines moved in days. The revision should therefore be judged not only on the total but on whether it writes in clauses and authority to revise plans for cryptographic migration, AI-enabled defence and counter-drone detection in step with technology-driven deadlines. For the alliance, whether Japan can secure arrangements to receive, at the same time as the United States, disclosures that AI companies make to Washington deserves consideration as a premise of interoperability."
+  ],
+  "verification": [
+    {
+      "text_ja": "NISTが予告した「改定された、より積極的な廃止期限」の公表時期と内容。2030年非推奨・2035年禁止からどこまで前倒しされ、P-256など特定の曲線を名指しするか。",
+      "text_en": "Timing and content of NIST's announced \"revised, more aggressive deprecation deadlines\": how far they move from 2030/2035 and whether they name specific curves such as P-256."
+    },
+    {
+      "text_ja": "12月10日の下院国土安全保障小委員会の公聴会で、AI企業の開示の手順、NSAによる研究停止要請の有無、事前共有の範囲が公式に示されるか。",
+      "text_en": "Whether the House Homeland Security subcommittee hearing on 10 December officially clarifies the AI companies' disclosure procedure, any NSA request to pause research, and the scope of advance briefing."
+    },
+    {
+      "text_ja": "Chromeの2027年3月15日の期日が前倒しされるか。該当認証局の週次報告と、Let's EncryptのMerkle Tree Certificates一般提供（2027年2月初め目標）の進捗。",
+      "text_en": "Whether Chrome brings forward its 15 March 2027 date; weekly reports from affected CAs and progress towards Let's Encrypt's general availability of Merkle Tree Certificates (target early February 2027)."
+    },
+    {
+      "text_ja": "12月17日のラトニック商務長官の上院公聴会と、クリスマス前に予定されるNDAA協議文書にAI Overwatch法・Chip Security法・MATCH法が入るか。",
+      "text_en": "Commerce Secretary Lutnick's Senate hearing on 17 December, and whether the AI Overwatch, Chip Security and MATCH acts make it into the NDAA conference text expected before Christmas."
+    },
+    {
+      "text_ja": "12月11日前後の首相の防衛費総額表明と18日予定の安保3文書で、耐量子暗号への移行、AIを用いたサイバー防御、計画の見直し条項がどう書かれるか。",
+      "text_en": "How the prime minister's defence-budget announcement around 11 December and the three security documents due on 18 December treat post-quantum migration, AI-enabled cyber defence and plan-review clauses."
+    }
+  ],
+  "developments": [
+    {
+      "date": "2026-11-29",
+      "title_ja": "ウクライナ参謀本部の週間統計、ジェット推進型無人機の撃破率は77.4%",
+      "title_en": "Ukrainian General Staff weekly data: kill rate against jet-powered drones 77.4%",
+      "actor_ja": "ウクライナ参謀本部",
+      "actor_en": "Ukrainian General Staff",
+      "stage_ja": "統計発表",
+      "stage_en": "Statistics",
+      "source_ids": [
+        "W33"
+      ],
+      "confidence": "B3",
+      "item_id": "cl-20261130-04"
+    },
+    {
+      "date": "2026-11-30",
+      "title_ja": "Anthropic、AIが見いだした格子暗号への量子攻撃の論文4本を公開",
+      "title_en": "Anthropic publishes four papers on an AI-found quantum attack on lattice cryptography",
+      "actor_ja": "Anthropic、CIRG",
+      "actor_en": "Anthropic, CIRG",
+      "stage_ja": "論文公開",
+      "stage_en": "Paper release",
+      "source_ids": [
+        "W1",
+        "W2"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261202-03"
+    },
+    {
+      "date": "2026-11-30",
+      "title_ja": "Anthropic、次期モデルの事前学習を6週間以上延期し待機期間の法制化を要請",
+      "title_en": "Anthropic delays next-model pre-training by 6+ weeks and urges a legislated waiting period",
+      "actor_ja": "Anthropic",
+      "actor_en": "Anthropic",
+      "stage_ja": "発表",
+      "stage_en": "Announcement",
+      "source_ids": [
+        "W31"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261201-04"
+    },
+    {
+      "date": "2026-11-30",
+      "title_ja": "Nvidia、米国外ネオクラウドにGPU所在確認を義務化",
+      "title_en": "Nvidia requires neoclouds outside the US to verify GPU locations",
+      "actor_ja": "Nvidia",
+      "actor_en": "Nvidia",
+      "stage_ja": "発表",
+      "stage_en": "Announcement",
+      "source_ids": [
+        "W32"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261201-02"
+    },
+    {
+      "date": "2026-11-30",
+      "title_ja": "英首相、年金省へのサイバー攻撃は「AIツールで可能になった」と評価",
+      "title_en": "UK prime minister says DWP cyberattack was \"enabled by AI tools\"",
+      "actor_ja": "英国政府",
+      "actor_en": "UK government",
+      "stage_ja": "議会証言",
+      "stage_en": "Parliamentary testimony",
+      "source_ids": [
+        "W21",
+        "W22"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261201-01"
+    },
+    {
+      "date": "2026-11-30",
+      "title_ja": "FBI、AI加速型侵入に対する90日間の「Countershift」を開始",
+      "title_en": "FBI launches 90-day \"Countershift\" campaign against AI-accelerated intrusions",
+      "actor_ja": "FBI",
+      "actor_en": "FBI",
+      "stage_ja": "作戦開始",
+      "stage_en": "Campaign launch",
+      "source_ids": [
+        "W20"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261202-06"
+    },
+    {
+      "date": "2026-11-30",
+      "title_ja": "College Board、侵入にAI駆動の侵入基盤ARTEXの特徴があると説明",
+      "title_en": "College Board says breach bears marks of AI-driven framework ARTEX",
+      "actor_ja": "College Board",
+      "actor_en": "College Board",
+      "stage_ja": "被害公表",
+      "stage_en": "Incident disclosure",
+      "source_ids": [
+        "W23"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261201-14"
+    },
+    {
+      "date": "2026-12-01",
+      "title_ja": "フアン氏、下院の非公開聴取で販売数量などを「記憶にない」と陳述",
+      "title_en": "Huang tells closed House interview he does not recall sales volumes",
+      "actor_ja": "米下院外交委・中国特別委",
+      "actor_en": "House Foreign Affairs / China Select Committee",
+      "stage_ja": "議会聴取",
+      "stage_en": "Congressional interview",
+      "source_ids": [
+        "W26"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261203-01"
+    },
+    {
+      "date": "2026-12-01",
+      "title_ja": "自民・維新、防衛費5年総額「60兆円弱」を不十分と結論",
+      "title_en": "LDP and Ishin judge \"just under ¥60tn\" five-year defence budget insufficient",
+      "actor_ja": "自民党、日本維新の会",
+      "actor_en": "LDP, Japan Innovation Party",
+      "stage_ja": "与党協議",
+      "stage_en": "Coalition talks",
+      "source_ids": [
+        "W40"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261202-02"
+    },
+    {
+      "date": "2026-12-01",
+      "title_ja": "クウェートで米兵6人を殺した無人機は「どのセンサーにも捕捉されず」とWaPo",
+      "title_en": "WaPo: drone that killed six US troops in Kuwait \"not picked up by any sensor\"",
+      "actor_ja": "米陸軍（報道）",
+      "actor_en": "US Army (reported)",
+      "stage_ja": "調査報告（報道）",
+      "stage_en": "Investigation (reported)",
+      "source_ids": [
+        "W36"
+      ],
+      "confidence": "B3",
+      "item_id": "cl-20261203-05"
+    },
+    {
+      "date": "2026-12-01",
+      "title_ja": "ロシアの夜間攻撃、無人機105機中86機がジェット推進型",
+      "title_en": "Russian overnight attack: 86 of 105 drones jet-powered",
+      "actor_ja": "ウクライナ空軍",
+      "actor_en": "Ukrainian Air Force",
+      "stage_ja": "戦況発表",
+      "stage_en": "Battlefield report",
+      "source_ids": [
+        "W34"
+      ],
+      "confidence": "B2",
+      "item_id": "cl-20261202-05"
+    },
+    {
+      "date": "2026-12-02",
+      "title_ja": "NSA、国家安全保障システムに耐量子暗号への即時移行を勧告",
+      "title_en": "NSA advises national security systems to move immediately to post-quantum cryptography",
+      "actor_ja": "NSA、CISA、国家サイバー局長室",
+      "actor_en": "NSA, CISA, ONCD",
+      "stage_ja": "勧告",
+      "stage_en": "Advisory",
+      "source_ids": [
+        "W3",
+        "W4"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261204-02"
+    },
+    {
+      "date": "2026-12-02",
+      "title_ja": "下院監視委の公聴会、侵入から持ち出しまで中央値72分と証言",
+      "title_en": "House Oversight hearing: median 72 minutes from intrusion to exfiltration",
+      "actor_ja": "米下院監視・政府改革委員会",
+      "actor_en": "House Oversight and Government Reform Committee",
+      "stage_ja": "公聴会",
+      "stage_en": "Hearing",
+      "source_ids": [
+        "W17",
+        "W18",
+        "W19"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261203-02"
+    },
+    {
+      "date": "2026-12-02",
+      "title_ja": "国防総省、自律戦コマンドの期日表を設定（司令官指名は1月7日まで）",
+      "title_en": "Pentagon sets Autonomous Warfare Command milestones (commander by 7 January)",
+      "actor_ja": "米国防総省",
+      "actor_en": "US Department of Defense",
+      "stage_ja": "内部覚書（報道）",
+      "stage_en": "Internal memo (reported)",
+      "source_ids": [
+        "W37"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261204-03"
+    },
+    {
+      "date": "2026-12-02",
+      "title_ja": "韓国の2027年度国防予算が成立、国防AIは倍増",
+      "title_en": "South Korea passes FY2027 defence budget; defence AI doubled",
+      "actor_ja": "韓国国会、国防部",
+      "actor_en": "National Assembly, Ministry of National Defense",
+      "stage_ja": "成立予算",
+      "stage_en": "Enacted budget",
+      "source_ids": [
+        "W41"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261205-05"
+    },
+    {
+      "date": "2026-12-03",
+      "title_ja": "Chrome、P-256の認証局鍵を2027年3月15日に不信頼化と発表",
+      "title_en": "Chrome to distrust P-256 CA keys from 15 March 2027",
+      "actor_ja": "Google",
+      "actor_en": "Google",
+      "stage_ja": "方針発表",
+      "stage_en": "Policy announcement",
+      "source_ids": [
+        "W5",
+        "W6"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261205-01"
+    },
+    {
+      "date": "2026-12-03",
+      "title_ja": "Mozilla、「古典的暗号解析の実質的な進展」と説明",
+      "title_en": "Mozilla describes \"substantial progress in classical cryptanalysis\"",
+      "actor_ja": "Mozilla",
+      "actor_en": "Mozilla",
+      "stage_ja": "声明",
+      "stage_en": "Statement",
+      "source_ids": [
+        "W7"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261205-01"
+    },
+    {
+      "date": "2026-12-03",
+      "title_ja": "NIST、「より積極的な廃止期限」を近く公表と表明",
+      "title_en": "NIST says it will soon publish \"more aggressive deprecation deadlines\"",
+      "actor_ja": "NIST",
+      "actor_en": "NIST",
+      "stage_ja": "声明",
+      "stage_en": "Statement",
+      "source_ids": [
+        "W8",
+        "W42"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261205-01"
+    },
+    {
+      "date": "2026-12-03",
+      "title_ja": "Let's Encrypt、Merkle Tree Certificatesの一般提供を2027年2月初めに目標",
+      "title_en": "Let's Encrypt targets early February 2027 for Merkle Tree Certificates",
+      "actor_ja": "Let's Encrypt",
+      "actor_en": "Let's Encrypt",
+      "stage_ja": "計画発表",
+      "stage_en": "Plan announcement",
+      "source_ids": [
+        "W43"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261205-01"
+    },
+    {
+      "date": "2026-12-03",
+      "title_ja": "フアン氏、上院公聴会でチップ搭載機の密輸を初めて公に認める",
+      "title_en": "Huang publicly acknowledges smuggling of computers with Nvidia chips at Senate hearing",
+      "actor_ja": "米上院銀行委員会",
+      "actor_en": "Senate Banking Committee",
+      "stage_ja": "公聴会",
+      "stage_en": "Hearing",
+      "source_ids": [
+        "W27",
+        "W28"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261204-01"
+    },
+    {
+      "date": "2026-12-03",
+      "title_ja": "上院銀行委、ラトニック長官への条件付き召喚状を承認",
+      "title_en": "Senate Banking approves conditional subpoena for Secretary Lutnick",
+      "actor_ja": "米上院銀行委員会",
+      "actor_en": "Senate Banking Committee",
+      "stage_ja": "委員会議決",
+      "stage_en": "Committee vote",
+      "source_ids": [
+        "W27"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261205-03"
+    },
+    {
+      "date": "2026-12-03",
+      "title_ja": "NATO、東翼の対無人機初期能力を2027年に、ルーマニアで3センサーを約4日で統合",
+      "title_en": "NATO sets 2027 for eastern-flank counter-drone capability; three sensors integrated in about four days",
+      "actor_ja": "NATO陸上軍司令部、米欧州・アフリカ陸軍",
+      "actor_en": "NATO LANDCOM, US Army Europe and Africa",
+      "stage_ja": "計画・実証",
+      "stage_en": "Plan / demonstration",
+      "source_ids": [
+        "W39"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261205-08"
+    },
+    {
+      "date": "2026-12-03",
+      "title_ja": "政府、防衛費5年総額を約70兆円へ引き上げる案を視野とReuters",
+      "title_en": "Reuters: government eyes about ¥70tn five-year defence budget",
+      "actor_ja": "日本政府（報道）",
+      "actor_en": "Japanese government (reported)",
+      "stage_ja": "予算調整（報道）",
+      "stage_en": "Budget coordination (reported)",
+      "source_ids": [
+        "W44"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261204-07"
+    },
+    {
+      "date": "2026-12-04",
+      "title_ja": "首相、防衛費総額を11日にも表明、安保3文書は18日閣議決定案と共同",
+      "title_en": "Kyodo: PM to announce total around 11 Dec; security documents to cabinet on 18 Dec",
+      "actor_ja": "日本政府（報道）",
+      "actor_en": "Japanese government (reported)",
+      "stage_ja": "日程案（報道）",
+      "stage_en": "Schedule (reported)",
+      "source_ids": [
+        "W45"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261205-04"
+    },
+    {
+      "date": "2026-12-04",
+      "title_ja": "トランプ大統領、フアン氏の証言に「犯罪性はない」として聴聞の終了を要求",
+      "title_en": "Trump says \"nothing criminal\" in Huang testimony, calls for hearings to end",
+      "actor_ja": "トランプ大統領",
+      "actor_en": "President Trump",
+      "stage_ja": "発言",
+      "stage_en": "Remarks",
+      "source_ids": [
+        "W29"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261205-03"
+    },
+    {
+      "date": "2026-12-04",
+      "title_ja": "ロシアの夜間攻撃、71機中51機がジェット型、その76%を無力化",
+      "title_en": "Russian overnight attack: 51 of 71 jet-powered; 76% of jet types neutralised",
+      "actor_ja": "ウクライナ空軍",
+      "actor_en": "Ukrainian Air Force",
+      "stage_ja": "戦況発表",
+      "stage_en": "Battlefield report",
+      "source_ids": [
+        "W35"
+      ],
+      "confidence": "B2",
+      "item_id": "cl-20261205-06"
+    },
+    {
+      "date": "2026-12-04",
+      "title_ja": "米空軍Cloud One侵入、侵入者はコントロールプレーンに到達と報道",
+      "title_en": "Cloud One breach: intruder reached the control plane, report says",
+      "actor_ja": "米空軍（報道）",
+      "actor_en": "US Air Force (reported)",
+      "stage_ja": "被害報道",
+      "stage_en": "Incident report",
+      "source_ids": [
+        "W24"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261205-13"
+    },
+    {
+      "date": "2026-12-04",
+      "title_ja": "MITのヴァイクンタナタン氏、AI企業は暗号を破る試みを続けるべきと発言",
+      "title_en": "MIT's Vaikuntanathan says AI companies should keep trying to break cryptography",
+      "actor_ja": "研究者",
+      "actor_en": "Researcher",
+      "stage_ja": "発言（報道）",
+      "stage_en": "Remarks (reported)",
+      "source_ids": [
+        "W16"
+      ],
+      "confidence": "",
+      "item_id": ""
+    }
+  ],
+  "reading": [
+    {
+      "source_id": "W7",
+      "reason_ja": "発見を「古典的暗号解析の進展」と言語化し、脅威を「即時だが狭い」と範囲づけた唯一の公式説明であり、今週の期日変更の根拠を読み解く出発点になる。",
+      "reason_en": "The only official account that frames the finding as \"progress in classical cryptanalysis\" and bounds the threat as \"immediate but narrow\"; the starting point for understanding this week's date changes."
+    },
+    {
+      "source_id": "W2",
+      "reason_ja": "独立の研究者集団が、公開された量子攻撃の規模を計算量で示した初期評価で、AIによる発見を第三者が検証する手続きの先例として読める。",
+      "reason_en": "An initial assessment by independent researchers quantifying the published quantum attack; a precedent for third-party verification of AI-made discoveries."
+    },
+    {
+      "source_id": "W3",
+      "reason_ja": "期限を示さず「即時」の語で移行を求めた勧告の文面から、政府がAI企業の開示をどう扱ったかを確かめられる。",
+      "reason_en": "Its wording, which demands migration \"immediately\" without a deadline, shows how the government handled an AI company's disclosure."
+    },
+    {
+      "source_id": "W18",
+      "reason_ja": "72分、1.4秒、ログの75%が活用されなかったという数字とエージェント統治の7項目が、防御を時間で測る議論の具体的な材料になる。",
+      "reason_en": "The 72-minute, 1.4-second and 75%-of-logs figures and the seven agent-governance items give concrete material for measuring defence in time."
+    },
+    {
+      "source_id": "W31",
+      "reason_ja": "待機期間や評価者の常駐など、技術の速度に歯止めを組み込む制度案を企業側が具体的に示した文書である。",
+      "reason_en": "A company's concrete proposal for building brakes on the pace of technology, including waiting periods and resident evaluators."
+    }
+  ],
+  "sources": [
+    {
+      "id": "W1",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices (PDF)",
+      "publisher": "Anthropic",
+      "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "date": "2026-11-30",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W2",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "publisher": "Cryptography Incident Review Group",
+      "url": "https://cirg.org/statements/1/",
+      "date": "2026-11-30",
+      "kind": "primary",
+      "accessed": false
+    },
+    {
+      "id": "W3",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect Nation",
+      "publisher": "NSA",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "date": "2026-12-02",
+      "kind": "primary",
+      "accessed": false
+    },
+    {
+      "id": "W4",
+      "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+      "publisher": "The Register",
+      "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+      "date": "2026-12-02",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W5",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "publisher": "Google (Chrome Security Team)",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "date": "2026-12-03",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W6",
+      "title": "Why your CA is about to have a busy December",
+      "publisher": "Unmitigated Risk (Ryan Hurst)",
+      "url": "https://unmitigatedrisk.com/2026/12/why-your-ca-is-about-to-have-a-busy-december/",
+      "date": "2026-12-04",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W7",
+      "title": "Accelerating Mozilla's post-quantum cryptography transition",
+      "publisher": "Mozilla",
+      "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+      "date": "2026-12-03",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W8",
+      "title": "NIST Statement on Implications of Recent Research on Cryptographic Security",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+      "date": "2026-12-03",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W9",
+      "title": "NIST starts the countdown to retire quantum-vulnerable encryption",
+      "publisher": "Help Net Security",
+      "url": "https://www.helpnetsecurity.com/2026/10/28/nist-post-quantum-cryptography-migration-roadmap/",
+      "date": "2026-10-28",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W10",
+      "title": "Exclusive: Anthropic plans announcement around the security of post-quantum encryption, sources say",
+      "publisher": "Reuters (via The Star)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/30/exclusive-anthropic-plans-announcement-around-the-security-of-post-quantum-encryption-sources-say",
+      "date": "2026-11-30",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W11",
+      "title": "Cryptographers form incident review group amid AI encryption rumors",
+      "publisher": "CyberScoop",
+      "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+      "date": "2026-11-29",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W12",
+      "title": "Post-quantum cryptography is still safe",
+      "publisher": "Cloudflare",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "date": "2026-12-01",
+      "kind": "primary",
+      "accessed": false
+    },
+    {
+      "id": "W13",
+      "title": "NSA asked OpenAI and Anthropic to pause crypto research, NYT reports",
+      "publisher": "Chip Dispatch (citing NYT)",
+      "url": "https://chipdispatch.com/articles/nsa-asked-openai-and-anthropic-to-pause-crypto-research-nyt-reports",
+      "date": "2026-12-03",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W14",
+      "title": "Bitcoin tumbles to $51,000 after Anthropic and tech giants back NSA call to prepare for quantum computing",
+      "publisher": "Fortune",
+      "url": "https://fortune.com/2026/12/03/bitcoin-tumbles-anthropic-tech-giants-nsa-call-quantum-computing",
+      "date": "2026-12-03",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W15",
+      "title": "House to Examine U.S. Readiness for AI-Driven Encryption Threats",
+      "publisher": "Legis1",
+      "url": "https://legis1.com/news/anthropic-encryption-research-house-panel-will",
+      "date": "2026-12-04",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W16",
+      "title": "Anthropic's AI is trying to break encryption. An MIT expert says that's a good thing",
+      "publisher": "PCWorld",
+      "url": "https://www.pcworld.com/article/3306685/anthropics-ai-is-trying-to-break-encryption-an-mit-expert-says-thats-a-good-thing.html",
+      "date": "2026-12-04",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W17",
+      "title": "Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents (hearing page)",
+      "publisher": "House Committee on Oversight and Government Reform",
+      "url": "https://oversight.house.gov/hearing/defend-detect-disclose-responding-to-ai-enabled-cyber-incidents/",
+      "date": "2026-12-02",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W18",
+      "title": "Written testimony of Sam Rubin, Palo Alto Networks Unit 42",
+      "publisher": "House Committee on Oversight and Government Reform",
+      "url": "https://oversight.house.gov/wp-content/uploads/2026/12/Rubin-Written-Testimony.pdf",
+      "date": "2026-12-02",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W19",
+      "title": "Written testimony of Nicholas Leiserson, Institute for Security and Technology",
+      "publisher": "House Committee on Oversight and Government Reform",
+      "url": "https://oversight.house.gov/wp-content/uploads/2026/12/Leiserson-Written-Testimony.pdf",
+      "date": "2026-12-02",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W20",
+      "title": "Countershift",
+      "publisher": "FBI",
+      "url": "https://www.fbi.gov/investigate/cyber/countershift",
+      "date": "2026-11-30",
+      "kind": "primary",
+      "accessed": false
+    },
+    {
+      "id": "W21",
+      "title": "Cyberattack on DWP was AI-enabled, says PM",
+      "publisher": "The Record",
+      "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
+      "date": "2026-12-01",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W22",
+      "title": "Letter to Prime Minister Andy Burnham from AI Security Institute, 29 November 2026 (PDF)",
+      "publisher": "AI Security Institute (GOV.UK)",
+      "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf",
+      "date": "2026-11-29",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W23",
+      "title": "College Board says cyberattack likely facilitated by AI tool",
+      "publisher": "The Record",
+      "url": "https://therecord.media/cyberattack-college-board-ai",
+      "date": "2026-11-30",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W24",
+      "title": "Cyber experts call for accountability following Cloud One breach",
+      "publisher": "DefenseScoop",
+      "url": "https://defensescoop.com/2026/12/04/cyber-experts-call-for-accountability-following-cloud-one-breach/",
+      "date": "2026-12-04",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W25",
+      "title": "IDF says thousands of cyberattacks on critical systems foiled over past 3 years",
+      "publisher": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-thousands-of-cyberattacks-on-critical-systems-foiled-over-past-3-years/",
+      "date": "2026-11-29",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W26",
+      "title": "Nvidia CEO Jensen Huang's hearing in a word: Yikes",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "date": "2026-12-02",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W27",
+      "title": "Protecting America's AI Advantage: Oversight of U.S. Export Controls (hearing page)",
+      "publisher": "U.S. Senate Banking Committee",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+      "date": "2026-12-03",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W28",
+      "title": "Nvidia CEO Jensen Huang's Senate hearing: Live updates",
+      "publisher": "The Boston Globe",
+      "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/",
+      "date": "2026-12-03",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W29",
+      "title": "Trump: Nothing criminal in Huang testimony, Congress should end hearings",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+      "date": "2026-12-04",
+      "kind": "media",
+      "accessed": false
+    },
+    {
+      "id": "W30",
+      "title": "U.S. Chip Trio of Bills Faces Hurdles in Congress",
+      "publisher": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/world/2026/12/03/us-chip-trio-of-bills-faces-hurdles-in-congress",
+      "date": "2026-12-03",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W31",
+      "title": "We Must Pace the Frontier, Part 2",
+      "publisher": "Dario Amodei",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "date": "2026-11-30",
+      "kind": "primary",
+      "accessed": false
+    },
+    {
+      "id": "W32",
+      "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+      "publisher": "Nvidia",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "date": "2026-11-30",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W33",
+      "title": "Ukraine shot down 77% of Russia's jet Shaheds in a week, General Staff says",
+      "publisher": "Euromaidan Press",
+      "url": "https://euromaidanpress.com/2026/11/30/ukraine-shot-down-77-of-russias-jet-shaheds-in-a-week-general-staff-says/",
+      "date": "2026-11-30",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W34",
+      "title": "Russia launches 105 drones at Ukraine overnight, 76 downed",
+      "publisher": "LB.ua",
+      "url": "https://en.lb.ua/news/2026/12/01/52278_russia_launches_105_drones.html",
+      "date": "2026-12-01",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W35",
+      "title": "Air defenses intercept 44 of 71 Russian drones launched against Ukraine overnight",
+      "publisher": "Ukrinform",
+      "url": "https://www.ukrinform.net/rubric-ato/4191581-air-defenses-intercept-44-of-71-russian-drones-launched-against-ukraine-overnight.html",
+      "date": "2026-12-04",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W36",
+      "title": "U.S. defenses failed to detect Iranian drone that killed 6 troops, military finds",
+      "publisher": "The Washington Post",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/01/us-defenses-failed-detect-iranian-drone-that-killed-6-troops-military-finds/",
+      "date": "2026-12-01",
+      "kind": "media",
+      "accessed": false
+    },
+    {
+      "id": "W37",
+      "title": "Internal Pentagon memo sets near-term deadlines to firm up Autonomous Warfare Command",
+      "publisher": "DefenseScoop",
+      "url": "https://defensescoop.com/2026/12/02/pentagon-memo-autonomous-warfare-command-deadlines/",
+      "date": "2026-12-02",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W38",
+      "title": "Project Agincourt Establishes Accelerated Milestones to Launch U.S. Autonomous Warfare Command by October 2027",
+      "publisher": "U.S. Department of War",
+      "url": "https://www.war.gov/News/Releases/Release/Article/4668362/project-agincourt-establishes-accelerated-milestones-to-launch-us-autonomous-wa/",
+      "date": "2026-12-03",
+      "kind": "primary",
+      "accessed": false
+    },
+    {
+      "id": "W39",
+      "title": "NATO to launch counter-drone eastern flank deterrence initiative next year",
+      "publisher": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
+      "date": "2026-12-04",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W40",
+      "title": "自民・維新、防衛費「60兆円弱」は不十分で一致　安保3文書の年内改定、延期論も",
+      "publisher": "東奥日報（共同通信）",
+      "url": "https://www.toonippo.co.jp/articles/-/2414624",
+      "date": "2026-12-01",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W41",
+      "title": "내년 국방비 7.3% 늘어난 72조6천억원 확정…70조원 첫 돌파(종합)",
+      "publisher": "연합뉴스（Supple配信）",
+      "url": "https://supple.kr/news/cmx6zy78kjrfcqv7ivx6em2do",
+      "date": "2026-12-03",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W42",
+      "title": "NIST mulls more 'aggressive' timeline on PQC migration as Google phases out older forms of encryption",
+      "publisher": "CyberScoop",
+      "url": "https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/",
+      "date": "2026-12-04",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W43",
+      "title": "Cryptographic Algorithm Plans and Recommendations",
+      "publisher": "Let's Encrypt",
+      "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms",
+      "date": "2026-12-03",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W44",
+      "title": "5年間の防衛費70兆円前後視野、政府が増額調整＝関係者",
+      "publisher": "ニューズウィーク日本版（Reuters）",
+      "url": "https://www.newsweekjapan.jp/articles/-/342186",
+      "date": "2026-12-03",
+      "kind": "media",
+      "accessed": false
+    },
+    {
+      "id": "W45",
+      "title": "首相、来週にも防衛費総額表明へ 安保３文書、１８日閣議決定案",
+      "publisher": "共同通信（デイリースポーツ配信）",
+      "url": "https://www.daily.co.jp/society/main/2026/12/04/0021103446.shtml",
+      "date": "2026-12-04",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W46",
+      "title": "日本政府、2035年までに耐量子計算機暗号（PQC）に移行する方針：内閣官房国家サイバー統括室の中間とりまとめ",
+      "publisher": "@IT（アイティメディア）",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2512/08/news045.html",
+      "date": "2025-12-08",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W47",
+      "title": "G7 Cybersecurity Working Group Statement on preparing for a post-quantum cryptography migration",
+      "publisher": "G7 Cybersecurity Working Group (Canadian Centre for Cyber Security)",
+      "url": "https://www.cyber.gc.ca/en/news-events/g7-cybersecurity-working-group-statement-preparing-post-quantum-cryptography-migration",
+      "date": "2026-05-29",
+      "kind": "primary",
+      "accessed": true
+    }
+  ],
+  "item_ids": [
+    "cl-20261130-02",
+    "cl-20261130-04",
+    "cl-20261201-01",
+    "cl-20261201-02",
+    "cl-20261201-04",
+    "cl-20261201-14",
+    "cl-20261201-15",
+    "cl-20261202-01",
+    "cl-20261202-02",
+    "cl-20261202-03",
+    "cl-20261202-05",
+    "cl-20261202-06",
+    "cl-20261203-01",
+    "cl-20261203-02",
+    "cl-20261203-05",
+    "cl-20261204-01",
+    "cl-20261204-02",
+    "cl-20261204-03",
+    "cl-20261204-07",
+    "cl-20261205-01",
+    "cl-20261205-03",
+    "cl-20261205-04",
+    "cl-20261205-05",
+    "cl-20261205-06",
+    "cl-20261205-07",
+    "cl-20261205-08",
+    "cl-20261205-13"
+  ],
+  "internal": {
+    "scan": "handoff/daily/2026-11-30〜2026-12-05の6号（JSONとMarkdown）を全件読んだ。補足として、NISTのIR 8547確定版の期限（Help Net Security、10月28日）、日本の国家サイバー統括室の中間とりまとめ（2025年11月、2035年目標）、G7サイバー作業部会のPQC声明（2026年5月29日）、MITのヴァイクンタナタン氏の発言（PCWorld、12月4日）を確認した。日本政府によるNSA勧告・ChromeのP-256方針への公式見解は見つからなかった。12月4日に新たなNIST期限の公表は確認できなかった。",
+    "japan_source_ids": [
+      "W46",
+      "W47",
+      "W5",
+      "W8",
+      "W45",
+      "W44"
+    ],
+    "notes_for_editor": [
+      "第1・2節の「発見の中身」は非公開で、P-256の弱点はMozillaの理解とブラウザ・CAの行動からの推論である。本文では推論として書き分けた。",
+      "NSAが両社に研究停止を求めたとの点はNYT報道（W5はChip Dispatchによる要約）に依拠し、当事者は確認していない。原典のNYT記事は直接開けていない。",
+      "OpenAIの社内禁止（The Information）とプリンスCEOの投稿は日次原稿（12月4日号）の記述に依拠しており、個別の出典は付けていない。",
+      "CIRG声明、Cloudflare、FBI、Amodei論考、WaPo、CNBC、Reuters日本語版は accessed:false（日次原稿の段階で直接開けなかったもの）。",
+      "日本の2035年目標は2025年11月の中間とりまとめに基づく。2026年度の工程表が既に公表されているかは確認できておらず、本文では「策定するとしている」と書いた。"
+    ]
+  }
+}
