@@ -1,0 +1,1022 @@
+{
+  "edition_date": "2026-12-05",
+  "generated_at": "2026-12-05T06:55:00+09:00",
+  "window_from": "2026-12-04T06:40:00+09:00",
+  "edition_title_ja": "古典的暗号解析の進展が動かす証明書基盤と、軌道上迎撃の実像",
+  "edition_title_en": "A Classical Cryptanalytic Advance Moves the Web's Certificate Base, and the Shape of an Orbital Intercept",
+  "edition_dek_ja": "ブラウザと認証局が先に期日を切り、宇宙と半導体の監督は議会と報道が追う。",
+  "edition_dek_en": "Browsers and certificate authorities set the deadlines first; oversight of space and chips is left to Congress and the press.",
+  "lead_points_ja": [
+    "NSAの勧告から48時間で、脅威の性格が「将来の量子」から「現在の古典的解析」へ書き換わった。MozillaはAI企業の発見を「広く使われる公開鍵暗号への古典的暗号解析の実質的な進展」と説明し、ChromeはP-256で署名する認証局の鍵を2027年3月15日に信頼対象から外す。NISTは廃止期限の前倒しを予告した。",
+    "Reutersは、中国が10月に実験衛星「実践33号」から地上発射ミサイルへ向けて迎撃体を発射したと3人の関係者の話として報じた。成否は未確認である一方、ゴールデンドームの宇宙配備迎撃体と同じ原理の初の公知の実証となり、衛星攻撃への転用可能性が米当局の懸念の中心にある。",
+    "上院銀行委員会はラトニック商務長官への召喚状を発声投票で承認し、17日の公開公聴会への出席を条件に発動を留保した。トランプ大統領は4日、フアン氏の証言に「犯罪性は見当たらない」として聴聞の終了を求め、中国外交部は「イデオロギーで線を引く」姿勢に反対すると述べた。",
+    "日本では首相が5年総額を11日にも表明し、安保3文書を18日に閣議決定する日程案が報じられた。韓国では2日に成立した2027年度国防予算が72兆6,559億ウォンとなり、AI・有人無人複合体系は45%増、国防AIは倍増、群集ドローン研究が新設された。",
+    "ロシアの夜間攻撃は無人機71機のうち51機がジェット型で、構成比は7割を超えた。迎撃率はジェット型でも76%に達し、NATOは東翼の対無人機初期能力を2027年とする工程を示した。"
+  ],
+  "lead_points_en": [
+    "Within 48 hours of the NSA advisory the threat was recharacterised from future quantum to present-day classical cryptanalysis. Mozilla described the AI companies' disclosure as a substantial advance in classical cryptanalysis of a widely deployed public-key system, Chrome will distrust CA keys that use P-256 on 15 March 2027, and NIST promised a more aggressive deprecation timeline.",
+    "Reuters reported, citing three people, that China fired an interceptor from the Shiyan-33 satellite at a ground-launched missile in October. The outcome is unknown, but it is the first publicly known demonstration of the principle behind Golden Dome's space-based interceptors, and U.S. officials worry most about its use against satellites.",
+    "The Senate Banking Committee authorised a subpoena for Commerce Secretary Lutnick by voice vote, to take effect only if he skips the public hearing on 17 December. President Trump said on 4 December he saw 'nothing criminal' in Huang's testimony and wants the hearings to end; China's foreign ministry objected to 'drawing lines along ideological differences'.",
+    "In Japan, the prime minister is reported to be preparing to state the five-year defence total as early as 11 December, with cabinet approval of the three security documents targeted for 18 December. South Korea's FY2027 defence budget, enacted on 2 December, totals 72.6559 trillion won, with AI and manned-unmanned teaming up 45 per cent, defence AI doubled and a new swarm-drone research line.",
+    "Russia's overnight attack used 71 drones, 51 of them jet-powered, a share above 70 per cent; the intercept rate for jet types still reached 76 per cent. NATO set 2027 for initial counter-drone capability on the eastern flank."
+  ],
+  "items": [
+    {
+      "id": "cl-20261205-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 3,
+      "title_ja": "Chrome、P-256の認証局鍵を3月15日に不信頼化　Mozillaは「古典的解析の進展」、NISTは廃止前倒しを予告",
+      "title_en": "Chrome to Distrust P-256 CA Keys on 15 March; Mozilla Calls the Disclosure a 'Substantial Advance in Classical Cryptanalysis', NIST Promises a Faster Deprecation Timeline",
+      "lead_ja": "GoogleのChromeセキュリティチームは12月3日、2027年3月15日からECDSA P-256（secp256r1）の鍵を使う認証局（CA）の証明書を信頼対象から外すと発表し、該当する連鎖を持つサイトには全画面の警告を表示するとした。同日Mozillaは、AI企業が開示した発見について「少なくとも一つの広く配備された公開鍵暗号系に対する古典的暗号解析の実質的な進展」と理解していると述べ、十分な資源を持つ国家主体には「即時だが狭い脅威」が生じうると位置づけた。米国立標準技術研究所（NIST）は同日夕、耐量子標準への信頼を再確認した上で「改定された、より積極的な廃止期限」を近く公表すると表明した。",
+      "lead_en": "On 3 December Google's Chrome security team announced that from 15 March 2027 it will stop trusting certification-authority keys that use ECDSA P-256 (secp256r1) and will show a full-page warning on sites whose chains include such a key. The same day Mozilla said it understood the AI companies' disclosure to be 'a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem', creating an 'immediate but narrow threat' from well-resourced state actors. That evening NIST reaffirmed confidence in its post-quantum standards and promised 'a revised and more aggressive deprecation timeline'.",
+      "sections": [
+        {
+          "heading_ja": "ウェブ証明書の約4分の1に期日が切られた",
+          "heading_en": "A Deadline for About a Quarter of Web Certificates",
+          "paragraphs_ja": [
+            "Chromeの告知は、信頼を打ち切る対象をCAの署名鍵に限定し、サイト自身の鍵は当面の対象外とする。置き換え先は「P-256を使わないCA、理想的にはCNSA 1.0準拠」の証明書とし、サーバー鍵もP-256から移し、鍵交換はハイブリッドのX25519MLKEM768へ移るよう求めた。理由は「緊急性が高まった」と述べるにとどまり、特定の弱点には触れていない。",
+            "元Google幹部のライアン・ハースト氏の集計では、有効期限内の証明書の約23%（Chromeの推計では約25%）がP-256のCAを経由し、43のCA事業者のうち8社の340のCA証明書が該当する。Google Trust Services、Sectigo、SSL.comでほぼ全てを占め、Let's Encryptは中間CAがP-384のため対象外である。Chromeは該当CAにP-256のCAからの発行を直ちに止めて週次で報告するよう求め、期日は「前倒しもありうる」と伝えた。",
+            "Let's Encryptは同日、ML-DSAを用いるMerkle Tree Certificates（MTC）の一般提供を2027年2月初めに目標とすると表明し、ACMEクライアントにECDSAは384ビット、RSAは3072ビットを既定とするよう勧めた。ブラウザとCAが同じ週に期日を切ったことで、更新周期が60〜90日のサイトは自動的に移行が進む一方、長期証明書や手動設定の中間証明書を持つ組織に作業が集中する。"
+          ],
+          "paragraphs_en": [
+            "Chrome's notice limits the distrust to CA signing keys and leaves site keys alone for now. Replacement certificates should come from a CA that does not use P-256, 'ideally' one compliant with CNSA 1.0; operators are also asked to move server keys off P-256 and adopt hybrid X25519MLKEM768 key agreement. The post cites only 'increased urgency' and names no specific weakness.",
+            "Ryan Hurst, a former Google executive, counts about 23 per cent of unexpired certificates (Chrome says about 25 per cent) chaining through a P-256 CA: 340 CA certificates across eight of 43 CA owners, almost all at Google Trust Services, Sectigo and SSL.com; Let's Encrypt is unaffected because its intermediates use P-384. Chrome has asked affected CAs to stop issuing from P-256 CAs immediately and report weekly, and has said the date could move earlier.",
+            "Let's Encrypt said the same day that it is targeting general availability of ML-DSA-based Merkle Tree Certificates (MTCs) in early February 2027 and advised ACME clients to default to 384-bit ECDSA and 3072-bit RSA. With browsers and CAs setting dates in the same week, sites on 60–90-day renewal cycles will migrate automatically, while the work falls on organisations with long-lived certificates or hand-installed intermediates."
+          ]
+        },
+        {
+          "heading_ja": "Mozillaが示した「即時だが狭い脅威」",
+          "heading_en": "Mozilla's 'Immediate but Narrow Threat'",
+          "paragraphs_ja": [
+            "Mozillaの説明は、NSAの勧告の性格を最も具体的に言語化した。発見の内容は開示されていないとした上で、古典的な暗号解析に実質的な進展があったと理解しており、少なくとも一つの広く配備された非対称暗号が「十分な資源を持つ国家主体の手の届く範囲」に入ったと仮定する、と書いた。したがって脅威は高価値の標的には即時であり、一般利用者には狭い。P-384とRSA-4096は「今回の進展による即時の危険はないと考えられる」とし、Firefoxの52%のTLS接続は既に耐量子の鍵交換で保護されているとした。",
+            "この整理は、前日までの「格子暗号への量子攻撃」という理解を上書きする。AnthropicがNSAに開示した内容は非公開のままであるが、Google、Mozilla、Let's Encryptが同じ日に楕円曲線P-256を避け、P-384以上とRSA-3072以上を推奨した事実は、弱点が現在使われている曲線の側にあるという読みを業界が共有したことを示す。"
+          ],
+          "paragraphs_en": [
+            "Mozilla's post gives the most concrete public account of what the NSA advisory is about. It says the nature of the discovery has not been disclosed, that it understands there was a substantial advance in classical cryptanalysis, and that it assumes at least one widely deployed asymmetric system may now be within reach of well-resourced state actors. The threat is therefore immediate for high-value targets and narrow for ordinary users. P-384 and RSA-4096 are 'not believed to be at immediate risk from the latest advance', and 52 per cent of Firefox TLS handshakes already use post-quantum key agreement.",
+            "That framing overwrites the previous day's reading of a quantum attack on lattice schemes. What Anthropic disclosed to the NSA remains private, but the fact that Google, Mozilla and Let's Encrypt all steered away from the P-256 curve on the same day, recommending P-384 or better and RSA-3072 or better, shows the industry converging on the view that the weakness lies with curves now in use."
+          ]
+        },
+        {
+          "heading_ja": "NISTの前倒し予告と専門家の見解の幅",
+          "heading_en": "NIST's Promised Acceleration and the Range of Expert Views",
+          "paragraphs_ja": [
+            "NISTは3日17時33分（米東部時間）の声明で、Anthropicの研究結果を評価した結果として耐量子標準の安全性に「引き続き自信を持っている」と述べ、高リスクかつ重要なシステムを優先した移行の加速と、量子脆弱なアルゴリズムの許容期間の再評価を求めた。現行のIR 8547が定める2030年の非推奨化と2035年の使用禁止に対し、「改定された、より積極的な廃止期限」を近く公表するという。",
+            "専門家の見解には幅がある。ブルース・シュナイアー氏は「信頼できる情報源」からP-256が破られたと聞いたと書き、「壊れた」が設計より弱いという意味にとどまる可能性と「詳細を知らず、詳細が重要だ」という留保を添えた。アダム・バック氏はNSAの承認リストが2015年からP-256を外していた点を挙げ、推測を「伝言ゲーム」と呼んだ。元NSAサイバーセキュリティ部長のロブ・ジョイス氏は政府勧告を「読み込みすぎている」とし、英NCSCのオリー・ホワイトハウス最高技術責任者は発見を「妥当」と認めつつ「即時の脅威はない」とした。",
+            "議会の関与も始まった。下院国土安全保障委員会のサイバーセキュリティ・基盤保護小委員会（オグルズ委員長）は12月10日に、連邦機関と重要インフラのAI脅威・暗号リスク・大規模IT障害への備えを扱う公聴会を開く。ウォーキンショー議員とトンプソン筆頭委員は1日、AnthropicとOpenAI、関係機関による機密ブリーフィングを求めており、NSAが両社に暗号研究の一時停止を求めたとするNYT報道の扱いが焦点になる。"
+          ],
+          "paragraphs_en": [
+            "NIST's statement at 17:33 ET on 3 December said that, having assessed Anthropic's results, it 'remains confident in the security of our post-quantum cryptography standards', and called both for faster migration prioritising high-risk and critical systems and for a reassessment of how long quantum-vulnerable algorithms remain adequate. Against IR 8547's schedule of deprecation in 2030 and disallowance in 2035, it will 'soon release a revised and more aggressive deprecation timeline'.",
+            "Expert opinion spans a range. Bruce Schneier wrote that a 'reliable source' told him P-256 had been broken, while cautioning that 'broken' may mean weaker than designed and that 'I don't know the details (and they matter)'. Adam Back noted that the NSA's approved list has excluded P-256 since 2015 and called the speculation 'Chinese whispers'. Rob Joyce, formerly head of NSA cybersecurity, said people are 'reading too much into the government advisories', and Ollie Whitehouse, the UK NCSC's chief technology officer, called the discovery 'valid' but said there was 'no immediate threat'.",
+            "Congress is engaging. The House Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection, chaired by Andy Ogles, will hold a hearing on 10 December on federal and critical-infrastructure readiness for AI-enabled threats, encryption risks and large IT failures. Representatives Walkinshaw and Thompson requested a classified briefing with Anthropic, OpenAI and the agencies on 1 December, and the New York Times report that the NSA asked both companies to pause cryptographic research will be a focus."
+          ]
+        }
+      ],
+      "watch_next_ja": "NISTの改定廃止期限の公表時期と内容。12月10日：下院国土安全保障小委員会の公聴会。12月15日以降に発行される90日証明書の連鎖。2027年2月初め：Let's EncryptのMTC一般提供目標。2027年3月15日：ChromeのP-256 CA鍵の不信頼化（前倒しの可能性）。",
+      "watch_next_en": "Timing and content of NIST's revised deprecation timeline. 10 December: House Homeland Security subcommittee hearing. Chains of 90-day certificates issued from 15 December. Early February 2027: Let's Encrypt MTC general availability target. 15 March 2027: Chrome's distrust of P-256 CA keys (may move earlier).",
+      "japan_relevance": false,
+      "date": "2026-12-03",
+      "stage": "announced",
+      "publisher": "Google Chromeセキュリティチーム／Mozilla／NIST／Let's Encrypt",
+      "publisher_en": "Google Chrome Security Team / Mozilla / NIST / Let's Encrypt",
+      "sources": [
+        {
+          "title": "Keeping HTTPS Connections Safe in Chrome",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+          "publisher": "Google (Chrome Security Team)",
+          "date": "2026-12-03",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Accelerating Mozilla's post-quantum cryptography transition",
+          "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+          "publisher": "Mozilla",
+          "date": "2026-12-03",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "NIST Statement on Implications of Recent Research on Cryptographic Security",
+          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+          "publisher": "NIST",
+          "date": "2026-12-03",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Cryptographic Algorithm Plans and Recommendations",
+          "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms",
+          "publisher": "Let's Encrypt",
+          "date": "2026-12-03",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Why your CA is about to have a busy December",
+          "url": "https://unmitigatedrisk.com/2026/12/why-your-ca-is-about-to-have-a-busy-december/",
+          "publisher": "Unmitigated Risk (Ryan Hurst)",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Chrome to ditch widely used cryptography as rumors of 'break' circulate",
+          "url": "https://therecord.media/cryptography-google-chrome-security",
+          "publisher": "The Record",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "NIST mulls more 'aggressive' timeline on PQC migration as Google phases out older forms of encryption",
+          "url": "https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/",
+          "publisher": "CyberScoop",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "NSA Encryption Warning: What Is Known and What Is Not",
+          "url": "https://www.implicator.ai/nsa-encryption-alarm-bitcoin-experts-divided/",
+          "publisher": "Implicator",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "House to Examine U.S. Readiness for AI-Driven Encryption Threats",
+          "url": "https://legis1.com/news/anthropic-encryption-research-house-panel-will",
+          "publisher": "Legis1",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "frontier-safety"
+      ],
+      "actors": [
+        "US",
+        "GB"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261204-02"
+    },
+    {
+      "id": "cl-20261205-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "中国、10月に衛星「実践33号」からミサイルへ迎撃体を発射とReuters　成否は未確認、米は衛星攻撃への転用を警戒",
+      "title_en": "China Fired an Interceptor from the Shiyan-33 Satellite at a Ground-Launched Missile in October, Reuters Reports; Outcome Unknown, U.S. Officials Fear Use Against Satellites",
+      "lead_ja": "Reutersは12月4日、中国が10月に低軌道の実験衛星「実践33号」から地上発射のミサイルへ向けて迎撃体を発射したと、3人の関係者の話として報じた。命中したかどうか、ミサイルの発射地点と落下地点は確認できていない。国防総省が1日に「宇宙配備兵器の試験」と確認した事案の中身が、宇宙配備迎撃の初の公知の実証として具体化した。",
+      "lead_en": "Reuters reported on 4 December, citing three people familiar with the test, that in October China fired an interceptor from the low-orbit Shiyan-33 satellite at a ground-launched missile. Whether it hit, and where the missile was launched from and came down, could not be determined. The event the Pentagon confirmed on 1 December as a 'space-based weapon test' thus takes shape as the first publicly known demonstration of space-based intercept.",
+      "sections": [
+        {
+          "heading_ja": "SUV大の衛星と10月末の軌道変化",
+          "heading_en": "An SUV-Sized Satellite and Late-October Orbital Changes",
+          "paragraphs_ja": [
+            "実践33号は3月に酒泉から長征2号Cで打ち上げられ、高度約500キロを周回する。中国国営メディアは任務を「宇宙環境探査に関する科学実験」と説明する一方、米当局者は宇宙兵器と位置づける。米宇宙情報企業Vantorの画像は幅約10メートルの太陽電池パネルと可動式と見られるスラスター、アンテナを示し、HEO Spaceのアナリストは進行方向へ「一貫して」向く突起を指摘した。LeoLabsのダレン・マックナイト氏は9月2日と10月27日前後に軽微な異常挙動を認めつつ、報道の試験と結びつける証拠は足りないとした。",
+            "Reutersによれば2人の関係者は、成否にかかわらず試みそのものが中国の軍事宇宙計画に有益なデータをもたらしたと見る。国防総省の報道官は「中国の最近の宇宙兵器試験を認識している」とし、「米国の安全保障上の利益を脅かす兵器能力を積極的に開発している」と述べた。中国国防部と駐米大使館はReutersの問い合わせに応じず、大使館はBreaking Defenseに宇宙の平和利用を唱える従来の立場を繰り返した。トランプ大統領は「我々も宇宙で兵器を試験している。宇宙では我々が先行している」と語った。"
+          ],
+          "paragraphs_en": [
+            "Shiyan-33 was launched in March on a Long March-2C from Jiuquan into an orbit of about 500 km. Chinese state media describe its mission as 'scientific experiments related to space environment exploration'; U.S. officials call it a space weapon. Imagery from Vantor shows solar panels spanning about 10 metres, what appear to be movable thrusters and an antenna, and an HEO Space analyst noted protrusions pointing 'consistently' in the direction of motion. LeoLabs' Darren McKnight found minor anomalous behaviour around 2 September and 27 October but said the evidence is insufficient to link it to the reported test.",
+            "Two of Reuters' sources judge that the attempt alone yielded useful data for China's military space programme, whatever the result. A Pentagon spokesperson said the department 'is aware of China's recent space weapon test', which 'emphasizes that China is actively developing weapons capabilities that threaten U.S. national security interests'. China's defence ministry and its Washington embassy did not respond to Reuters; the embassy repeated to Breaking Defense its position favouring peaceful use of space. President Trump said: 'We test weapons in space. We're leading in space right now.'"
+          ]
+        },
+        {
+          "heading_ja": "ゴールデンドームと「多数の標的を持つシステム」",
+          "heading_en": "Golden Dome and a 'System of Many Targets'",
+          "paragraphs_ja": [
+            "米国はゴールデンドーム計画で数百から数千基の宇宙配備迎撃体を想定し、国防総省は最初の10年で約1,850億ドル、議会予算局は20年で1.2兆ドルと見積もる。宇宙軍は2028年の初試験を目標に12社へ計32億ドルを配分した。中国の試験は同じ原理を先に軌道上で試したことになり、2人の関係者は迎撃体が衛星へ向け直せる点から「多数の標的を持つシステム」と表現した。Secure World Foundationのヴィクトリア・サムソン氏は、地球規模の防護には数千基が要り「地球は動く」というゴールデンドームと同じ制約に直面すると指摘する。",
+            "情報の確度は報道段階にとどまる。国防総省は試験の事実を認めるが対象や結果には触れず、中国側の公式説明はない。したがって現時点で言えるのは、低軌道からの対ミサイル迎撃という構想が米中双方で実験段階に入ったこと、および対衛星能力との区別が技術的に成り立ちにくいことである。宇宙配備迎撃の軍備管理上の扱いは、11日の暫定予算期限と並行するゴールデンドームの50億ドルの例外措置要請の審議でも論点になりうる。"
+          ],
+          "paragraphs_en": [
+            "Golden Dome envisages hundreds or thousands of space-based interceptors; the Pentagon projects about $185 billion over the first ten years and the Congressional Budget Office $1.2 trillion over twenty. The Space Force has committed $3.2 billion across twelve companies toward an initial test in 2028. China's test tried the same principle in orbit first, and two sources described the system as one 'of many targets' because interceptors can be redirected at satellites. Victoria Samson of the Secure World Foundation notes that global coverage would need thousands of interceptors and faces the same constraint as Golden Dome: 'the Earth moves.'",
+            "The information remains at the level of reporting. The Pentagon confirms a test but says nothing about the target or outcome, and there is no Chinese official account. What can be said now is that missile intercept from low orbit has entered the experimental stage in both countries, and that it is technically hard to separate from anti-satellite capability. How space-based intercept is treated in arms control may surface in the debate over the $5 billion Golden Dome anomaly request that runs alongside the 11 December funding deadline."
+          ]
+        }
+      ],
+      "watch_next_ja": "中国国防部・外交部の公式説明の有無。LeoLabs等による実践33号の軌道追跡の続報。12月11日の暫定予算期限とゴールデンドーム50億ドルの例外措置の扱い。宇宙軍の宇宙配備迎撃体の2028年初試験に向けた契約進捗。",
+      "watch_next_en": "Any official account from China's defence or foreign ministry. Further orbital tracking of Shiyan-33 by LeoLabs and others. Treatment of the $5 billion Golden Dome anomaly at the 11 December funding deadline. Contract progress toward the Space Force's 2028 space-based interceptor test.",
+      "japan_relevance": false,
+      "date": "2026-12-04",
+      "stage": "",
+      "publisher": "Reuters（関係者3人）",
+      "publisher_en": "Reuters (three people familiar with the test)",
+      "sources": [
+        {
+          "title": "Exclusive: China fired satellite weapon at missile in unprecedented space test, sources say",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/exclusive-china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
+          "publisher": "Reuters (via Internazionale)",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "China tested a space-based interceptor: Report",
+          "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+          "publisher": "Breaking Defense",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "nuclear-nc3",
+        "governance-norms"
+      ],
+      "actors": [
+        "CN",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261203-04"
+    },
+    {
+      "id": "cl-20261205-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "上院銀行委、ラトニック長官への召喚状を発声投票で承認　17日は公開公聴会に、トランプ氏は「犯罪性はない」と聴聞の終了を要求",
+      "title_en": "Senate Banking Committee Authorises a Lutnick Subpoena by Voice Vote; 17 December Becomes a Public Hearing, Trump Says 'Nothing Criminal' and Wants the Hearings to End",
+      "lead_ja": "上院銀行委員会は12月3日、フアン氏への約3時間の質疑の後、ラトニック商務長官への召喚状を発声投票で承認し、発動は長官が17日の公聴会に出席しない場合に限るとした。長官は「公開公聴会をお望みか、隠すものはない、17日に会おう」と応じた。トランプ大統領は4日、記者団に「犯罪性は見当たらなかった」と述べ、フアン氏が仕事に戻れるよう聴聞の終了を望むと語った。",
+      "lead_en": "On 3 December, after roughly three hours of questioning of Jensen Huang, the Senate Banking Committee authorised a subpoena for Commerce Secretary Howard Lutnick by voice vote. It takes effect only if he fails to appear at the hearing on 17 December; Lutnick replied, 'You guys want a public hearing? I have nothing to hide. See you on the 17th!' On 4 December President Trump told reporters he 'saw nothing criminal' and would like the hearings to end so Huang can get back to work.",
+      "sections": [
+        {
+          "heading_ja": "条件付き召喚と公開の場への切り替え",
+          "heading_en": "A Conditional Subpoena and a Switch to Open Session",
+          "paragraphs_ja": [
+            "動議はティリス議員（共和）が提起し、ギャレゴ議員（民主）が起草したもので、目立った反対なく可決された。ティリス氏は以前の公聴会が延期された経緯を挙げ「ラトニック氏はこの機関に敬意を示す必要がある」と述べた。承認により、長官が17日に欠席した場合はスコット委員長が単独で召喚状を発出できる。長官はSNSで17日の公開公聴会に出席すると表明しており、前日までに伝えられていた非公開の聴取は、公開の場に置き換わった。",
+            "Nvidia側への追及も続く。リケッツ議員が取締役会への召喚を提案し、スコット委員長は異論はないという趣旨を述べ、ウォーレン筆頭委員も同調の姿勢を示した。下院中国特別委員会のムーレナー委員長はフアン氏を批判し、チップの位置追跡の義務化を求めた。スコット氏による文書保全命令の遵守確認期限は10日、ウォーレン氏が委員長に就く1月以降も調査は続く見通しであり、上院は公開公聴会、下院は非公開聴取、司法省は証人召喚状と、三つの経路が並行する。"
+          ],
+          "paragraphs_en": [
+            "The motion was introduced by Thom Tillis (R) and authored by Ruben Gallego (D) and passed without audible opposition. Tillis cited an earlier postponed hearing and said, 'Mr. Lutnick needs to show this body some respect.' With the authorisation, Chairman Tim Scott can issue the subpoena on his own if Lutnick does not appear on 17 December. Lutnick said on social media that he will attend the public hearing, replacing the closed interview that had been reported until the day before.",
+            "Pressure on Nvidia continues. Senator Ricketts proposed subpoenaing the board, Scott indicated the committee did not disagree, and Ranking Member Warren signalled similar openness. House China Select Committee Chair Moolenaar criticised Huang and called for mandatory chip tracking. Scott's document-preservation order has a compliance deadline of 10 December, and the inquiry is expected to continue after Warren takes the gavel in January, leaving three parallel tracks: public Senate hearings, closed House interviews and a Justice Department subpoena."
+          ]
+        },
+        {
+          "heading_ja": "大統領の擁護と中国外交部の反応",
+          "heading_en": "The President's Defence and Beijing's Response",
+          "paragraphs_ja": [
+            "トランプ大統領は4日、「長い間見た中で最も厳しい質問だった」としつつ、「彼が会社を去るべき理由は何も見なかった」「犯罪性は確かに見当たらなかった」と述べ、「彼が仕事に戻れるよう聴聞が終わるのを見たい」と語った。前日にはNew York Timesに、公聴会を見て「考えを変えることは十分ありうる」とも話していた。公聴会中のTruth Socialの投稿では民主党委員を批判する一方、共和党議員の調査は自由に進めるべきだとした。フアン氏は証言で、辞任後に大統領から2度電話を受け、取締役会が11日後に復帰を決めたと明かしている。",
+            "中国外交部の郭嘉昆報道官は4日の記者会見で、フアン氏が議会で中国共産党を米国の安全保障上の脅威と認め、旧世代チップの対中販売継続を訴えたことへの見解を問われ、「イデオロギーの違いで線を引き」経済・貿易・技術の問題を政治・安全保障問題として扱うことに反対すると述べた。同じ会見では、中国が提出した「国際安全保障の文脈における平和利用の国際協力促進」決議の国連総会での採択を歓迎し、輸出管理の濫用は支持を得られないと付け加えた。"
+          ],
+          "paragraphs_en": [
+            "Trump said on 4 December that Huang 'had the toughest questions that I've seen in a long time', that 'I saw nothing that would make him leave the company', and 'I saw nothing criminal, certainly', adding, 'I'd like to see the hearings end so he can get back to work.' The previous day he had told the New York Times he could 'very easily change my mind' after watching the hearing. His Truth Social posts during the hearing attacked Democratic members while saying Republicans should be free to pursue their investigations. Huang testified that Trump called him twice after his resignation and that the board reinstated him eleven days later.",
+            "Asked on 4 December about Huang's acknowledgement that the Communist Party poses a threat to U.S. security and his call to keep selling older chips to China, foreign ministry spokesperson Guo Jiakun said China opposes 'drawing lines along ideological differences' and treating economic, trade and technological issues as political and security matters. At the same briefing he welcomed the General Assembly's adoption of China's resolution on 'promoting international cooperation on peaceful uses in the context of international security' and said that abusing export controls wins no support."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月10日：Nvidiaの文書保全の遵守確認期限。12月17日：ラトニック商務長官の公開公聴会。取締役会への召喚状の判断。NDAA協議文書での輸出管理3法案の扱い（週末にも文書公表との上院多数党院内総務の見通し）。",
+      "watch_next_en": "10 December: Nvidia's document-preservation compliance deadline. 17 December: Lutnick's public hearing. Decision on a board subpoena. Treatment of the three chip-export bills in the NDAA conference text (the Senate majority leader expects text as early as the weekend).",
+      "japan_relevance": false,
+      "date": "2026-12-04",
+      "stage": "",
+      "publisher": "米上院銀行委員会／ホワイトハウス／中国外交部",
+      "publisher_en": "U.S. Senate Banking Committee / White House / PRC Ministry of Foreign Affairs",
+      "sources": [
+        {
+          "title": "Foreign Ministry Spokesperson Guo Jiakun's Regular Press Conference on December 4, 2026",
+          "url": "https://www.fmprc.gov.cn/eng/xw/fyrbt/202612/t20261204_12073630.html",
+          "publisher": "PRC Ministry of Foreign Affairs",
+          "date": "2026-12-04",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Trump admits Jensen Huang had a rough time during Senate grilling",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4822984/trump-jensen-huang-rough-senate-grilling-nvidia/",
+          "publisher": "Washington Examiner",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Senate Panel Authorizes Lutnick Subpoena Over Nvidia Chip Exports",
+          "url": "https://aiweekly.co/alerts/senate-panel-authorizes-lutnick-subpoena-over-nvidia-chip-exports",
+          "publisher": "AI Weekly (citing CBS News)",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Senate panel threatens Lutnick with subpoena after Huang testimony",
+          "url": "https://theprimary.com/government/2026-12-04/senate-lutnick-subpoena-jensen-huang-nvidia",
+          "publisher": "The Primary (citing NBC News, Reuters)",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Trump: Nothing criminal in Huang testimony, Congress should end hearings",
+          "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+          "publisher": "CNBC",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "compute-export",
+        "governance-norms"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261204-01"
+    },
+    {
+      "id": "cl-20261205-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "首相、防衛費5年総額を11日にも表明へ　安保3文書は18日閣議決定案、自民国防部会長は「70兆円規模が必要」",
+      "title_en": "Prime Minister to State the Five-Year Defence Total as Early as 11 December; Cabinet Decision on the Three Security Documents Targeted for the 18th, LDP Defence Chief Says 'About 70 Trillion Yen Is Needed'",
+      "lead_ja": "共同通信は12月4日、高市首相が2027〜31年度の防衛費総額について来週にも、有識者会議の報告を受けた11日を軸に考えを表明する方向で調整していると報じた。財務相と防衛相に裏付けとなる予算措置の確保を指示し、改定する安保3文書は18日の閣議決定を目指す。自民党の本田太郎国防部会長は3日夜のBSフジで「70兆円規模が必要だ」と述べ、予算折衝は来週が正念場との見通しを示した。",
+      "lead_en": "Kyodo reported on 4 December that Prime Minister Takaichi is preparing to state her position on the FY2027–31 defence total as early as next week, around 11 December after the expert panel reports. She would instruct the finance and defence ministers to secure the backing budget measures, with cabinet approval of the revised three security documents targeted for 18 December. LDP defence division chair Taro Honda said on BS Fuji on the evening of the 3rd that 'about 70 trillion yen is needed' and that next week would be decisive for the budget talks.",
+      "sections": [
+        {
+          "heading_ja": "11日の表明、14日のG20、18日の閣議決定",
+          "heading_en": "A Statement on the 11th, the G20 on the 14th, a Cabinet Decision on the 18th",
+          "paragraphs_ja": [
+            "報道によれば、表明の時期と規模の最終判断は、同じく大きな財源を要する消費税減税法案の国会審議の状況を見ながら決める。政府が表明を先送りしてきたのは、防衛費の増額と安定財源を求める有識者会議の報告が増税論を勢いづかせ、減税法案の審議に影響しかねないと見たためだという。首相は14〜15日に米国で開かれるG20首脳会合に出席する予定で、出発前に防衛政策の方向を定めたい意向とされる。",
+            "日程案が固まれば、12月中旬を目標としてきた3文書改定は、11月末から取り沙汰された延期論を退けて年内に収まる。一方で、年明けに再設定された日米防衛相会談より先に総額を確定させる順序となり、米側が求める水準との調整は首相判断の中で行われることになる。閣議決定と同時に公表される新たな防衛力整備計画に、AI・無人機・統合防空の優先順位がどの規模で書き込まれるかが、総額の数字の次に確認すべき点である。"
+          ],
+          "paragraphs_en": [
+            "According to the report, the final decision on timing and scale will depend on Diet deliberations on the consumption-tax cut bills, which also require large funding. The government had held off because a panel report calling for higher defence spending and stable revenue could strengthen the case for tax increases and affect those bills. The prime minister plans to attend the G20 summit in the United States on 14–15 December and wants to settle the direction of defence policy before leaving.",
+            "If the schedule holds, the revision of the three documents, long targeted for mid-December, will be completed within the year despite the postponement talk that surfaced in late November. The total would then be fixed before the Japan–U.S. defence ministers' meeting rescheduled for early next year, so alignment with the level Washington seeks falls to the prime minister's own decision. After the headline figure, the next thing to check is how far the new defence build-up programme, published with the cabinet decision, specifies priorities for AI, unmanned systems and integrated air defence."
+          ]
+        },
+        {
+          "heading_ja": "60兆円弱の政府案と70兆円要求の距離",
+          "heading_en": "The Distance Between the Sub-60 Trillion Draft and the 70 Trillion Ask",
+          "paragraphs_ja": [
+            "政府案の「60兆円弱」には与党議員の反発が強く、上積みの幅が最大の争点である。本田氏の「70兆円規模」は、維新の藤田共同代表が2日に示した「70兆円規模が最低ライン」、Reutersが3日に報じた約70兆円への引き上げ案と重なる。防衛省の当初要求は約80兆円であった。したがって来週の折衝は、60兆円弱から70兆円の間のどこで決着し、不足分の財源をどう示すかに集約される。",
+            "総額は無人機・AI分野の規模を直接左右する。2026年度予算で無人機の沿岸防衛体制に1,000億円を計上した流れを5年計画でどこまで伸ばせるかは、総額が10兆円単位で動く中では二次的な論点になりやすい。有識者会議の報告が「総合的な国力」の観点から研究開発・産業基盤・サイバーをどう位置づけるかが、首相の表明の文言に反映される見通しである。"
+          ],
+          "paragraphs_en": [
+            "Ruling-party lawmakers have pushed back hard against the government's draft of just under 60 trillion yen, and the size of the increase is the main point of contention. Honda's 'about 70 trillion' matches Ishin co-leader Fujita's '70 trillion as the minimum' on the 2nd and the roughly 70 trillion option Reuters reported on the 3rd. The Defence Ministry's original request was about 80 trillion. Next week's talks therefore come down to where between the two figures the number lands and how the shortfall in revenue is shown.",
+            "The total directly governs the scale of unmanned and AI programmes. How far the 100 billion yen for a coastal drone defence posture in the FY2026 budget can be extended over five years is easily overshadowed when the total moves in units of ten trillion. How the expert panel frames research and development, the industrial base and cyber under 'comprehensive national power' is expected to shape the wording of the prime minister's statement."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月7日前後：有識者会議の最終会合と報告。12月11日：首相の総額表明の目標日と財務相・防衛相への指示。12月14〜15日：G20首脳会合。12月18日：安保3文書改定の閣議決定目標。",
+      "watch_next_en": "Around 7 December: final meeting and report of the expert panel. 11 December: target date for the prime minister's statement and instructions to the finance and defence ministers. 14–15 December: G20 summit. 18 December: target for the cabinet decision on the three documents.",
+      "japan_relevance": true,
+      "date": "2026-12-04",
+      "stage": "",
+      "publisher": "共同通信／時事通信",
+      "publisher_en": "Kyodo News / Jiji Press",
+      "sources": [
+        {
+          "title": "首相、来週にも防衛費総額表明へ 安保３文書、１８日閣議決定案",
+          "url": "https://www.daily.co.jp/society/main/2026/12/04/0021103446.shtml",
+          "publisher": "共同通信（デイリースポーツ配信）",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "防衛費折衝、来週ヤマ場＝自民部会長「７０兆円」主張",
+          "url": "https://www.nippon.com/ja/articles/-/58402",
+          "publisher": "時事通信（nippon.com配信）",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "governance-norms"
+      ],
+      "actors": [
+        "JP",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261204-07"
+    },
+    {
+      "id": "cl-20261205-05",
+      "rank": 5,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "韓国の2027年度国防予算72兆6,559億ウォンが成立　AI・有人無人複合は45%増、群集ドローン研究を新設",
+      "title_en": "South Korea's FY2027 Defence Budget Enacted at 72.6559 Trillion Won; AI and Manned-Unmanned Teaming Up 45%, Swarm-Drone Research Added, Mid-Range Loitering Munition Halted",
+      "lead_ja": "韓国国会は12月2日の本会議で2027年度予算を賛成181、反対34、棄権36で可決し、国防部は国防予算を前年比7.3%増の72兆6,559億ウォンと確定した。70兆ウォン台は初めてである。政府案の73兆2,777億ウォン（8.2%増）から審議で6,218億ウォンが純減した一方、AI・有人無人複合体系への転換予算は45.2%増の7,213億ウォン、国防AIは倍増し、群集ドローンの研究開発が新たに計上された。",
+      "lead_en": "The National Assembly passed the FY2027 budget on 2 December by 181 to 34 with 36 abstentions, and the defence ministry confirmed a defence budget of 72.6559 trillion won, up 7.3 per cent and above 70 trillion for the first time. Deliberation cut a net 621.8 billion won from the government's 73.2777 trillion (8.2 per cent) proposal, while funding for the shift to AI and manned-unmanned teaming rose 45.2 per cent to 721.3 billion won, defence AI doubled, and a swarm-drone research line was added.",
+      "sections": [
+        {
+          "heading_ja": "為替前提の見直しで8.2%増が7.3%増に",
+          "heading_en": "A Revised Exchange-Rate Assumption Takes Growth from 8.2 to 7.3 Per Cent",
+          "paragraphs_ja": [
+            "減額の総額は8,144億ウォンで、事業進捗の調整が約3,455億ウォン、予算の為替前提を1ドル1,490ウォンから1,360ウォンへ下げたことによる分が約4,689億ウォンを占める。国防部は為替分の減額は事業執行に大きな影響を与えないと説明した。増額は1,926億ウォンで、光州空軍基地の戦力一時配置支援が925億ウォン増の4,094億ウォン、軍騒音補償が377億ウォン増となった。内訳は戦力運営費49兆8,446億ウォン（5.5%増）、防衛力改善費22兆2,864億ウォン（11.7%増）、兵務行政費5,250億ウォンである。",
+            "戦時作戦統制権の転換と自主国防に関わる予算は32.1%増の11兆9,224億ウォンに達し、8月の政府案で掲げたKF-21の後続量産や原子力潜水艦の着手と合わせ、改善費の伸びが運営費を大きく上回る構造が確定した。個別事業では、エンジン欠陥で納入が遅れた小型武装ヘリ（LAH）が847億ウォン減の6,176億ウォンとなった。"
+          ],
+          "paragraphs_en": [
+            "Gross cuts totalled 814.4 billion won: about 345.5 billion from project-progress adjustments and about 468.9 billion from lowering the budget exchange rate from 1,490 to 1,360 won per dollar. The ministry said the exchange-rate cuts would not materially affect execution. Increases of 192.6 billion won included 92.5 billion more, to 409.4 billion, for temporary relocation of Gwangju air base assets and 37.7 billion more for military noise compensation. The breakdown is 49.8446 trillion won for operations (+5.5%), 22.2864 trillion for force improvement (+11.7%) and 525 billion for military administration.",
+            "Funding tied to wartime operational-control transition and self-reliant defence rose 32.1 per cent to 11.9224 trillion won, and together with the KF-21 follow-on production and the nuclear-submarine start proposed in August, the pattern of force-improvement growth far outpacing operations is now fixed. Among individual programmes, the light attack helicopter (LAH) lost 84.7 billion won, to 617.6 billion, after engine defects delayed deliveries."
+          ]
+        },
+        {
+          "heading_ja": "国防AIは倍増、群集ドローン研究を新設",
+          "heading_en": "Defence AI Doubles; Swarm Drones Go from 0.1 to 15.1 Billion Won",
+          "paragraphs_ja": [
+            "AI・有人無人複合戦闘体系への転換予算7,213億ウォンは、爆発物探知・除去ロボットや多脚歩行ロボットなど無人戦力の補強に充てる。大信証券の集計によれば国防AIは110.2%増の3,363億ウォンである。ドローン戦力化と対ドローン防御は14.1%増の7,746億ウォンで、「50万ドローン戦士」養成の教育訓練基盤に44.0%増の673億ウォンを含む。国会審査では群集ドローンの研究開発が1億ウォンから151億ウォンへ増額され、中高度無人偵察機（MUAV）が100億ウォン増の611億ウォン、無人地上センサーが82億ウォン増の149億ウォンとなった。",
+            "一方で中距離自爆ドローン事業は中止となり、予算は1億ウォンに削られた。群集型の研究への振り替えと合わせると、国会は単機能の徘徊型弾薬より群制御と探知系に重みを置いた形になる。産業面では、ハンファシステムのAI基盤指揮統制体系とレーザー対空兵器、現代ロテムの多目的無人車両と多脚ロボット、KAIの有人無人複合体系が受注候補として挙がる。12月1日に報じられたHanwha Systemsの防衛特化LLMの受注は、この予算の執行の初期事例に当たる。"
+          ],
+          "paragraphs_en": [
+            "The 721.3 billion won for the shift to AI and manned-unmanned combat systems will reinforce unmanned forces such as explosive-detection and disposal robots and multi-legged walking robots. By Daishin Securities' tally, defence AI rises 110.2 per cent to 336.3 billion won. Drone fielding and counter-drone defence grow 14.1 per cent to 774.6 billion won, including 67.3 billion (+44.0%) for the training infrastructure behind the '500,000 drone warriors' goal. In review, swarm-drone R&D went from 0.1 to 15.1 billion won, the medium-altitude reconnaissance UAV (MUAV) gained 10 billion to 61.1 billion, and unmanned ground sensors 8.2 billion to 14.9 billion.",
+            "The mid-range loitering-munition programme, by contrast, was halted and its budget cut to 0.1 billion won. Taken with the shift to swarm research, the Assembly weighted swarm control and sensing over single-function loitering munitions. On the industrial side, Hanwha Systems' AI-based command-and-control and laser air-defence systems, Hyundai Rotem's multipurpose unmanned vehicles and legged robots, and KAI's manned-unmanned teaming are cited as likely beneficiaries. The defence-specific LLM award to Hanwha Systems reported on 1 December is an early instance of this budget in execution."
+          ]
+        }
+      ],
+      "watch_next_ja": "国防部・防衛事業庁による2027年度事業計画と公告（1月）。群集ドローン研究開発の実施主体と公募。中距離自爆ドローン中止の代替構想。為替前提1,360ウォンの下での海外調達（F-35、哨戒機等）の執行状況。",
+      "watch_next_en": "Ministry and DAPA programme plans and solicitations for FY2027 (January). Who will execute the swarm-drone R&D and how it is tendered. Any replacement for the halted mid-range loitering munition. Execution of foreign procurement (F-35, maritime patrol aircraft) under the 1,360-won exchange assumption.",
+      "japan_relevance": false,
+      "date": "2026-12-02",
+      "stage": "",
+      "publisher": "韓国国会／国防部",
+      "publisher_en": "National Assembly of the Republic of Korea / Ministry of National Defense",
+      "sources": [
+        {
+          "title": "내년 국방비 7.3% 늘어난 72조6천억원 확정…70조원 첫 돌파(종합)",
+          "url": "https://supple.kr/news/cmx6zy78kjrfcqv7ivx6em2do",
+          "publisher": "연합뉴스（Supple配信）",
+          "date": "2026-12-03",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "2027년도 국방예산 72조 6559억원 확정…사상 첫 70조원 시대 개막",
+          "url": "https://www.widedaily.com/news/articleView.html?idxno=305430",
+          "publisher": "와이드경제",
+          "date": "2026-12-03",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "국방예산 72조 쏟아붓는다…한화에어로·LIG·KAI 수혜 사업은",
+          "url": "https://www.hankyung.com/article/2026120488156",
+          "publisher": "한국경제",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws",
+        "c2-decision"
+      ],
+      "actors": [
+        "KR"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261205-06",
+      "rank": 6,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシアの夜間攻撃は無人機71機中51機がジェット型　ジェット型の76%を無力化、12か所に着弾",
+      "title_en": "Russia's Overnight Attack: 51 of 71 Drones Jet-Powered; 76% of Jet Types Neutralised, Hits at 12 Locations",
+      "brief_text_ja": "ウクライナ空軍によれば、3日18時から4日朝にかけてロシアはオリョール、ミレロヴォ、クリミアのフヴァルディイスケから攻撃型無人機と囮71機を発射し、うち51機がジェット推進型であった。4日8時時点で44機を撃墜または抑止し、ジェット型は51機中39機を無力化したとされ、12か所で着弾、6か所で残骸落下が記録された。ジェット型の構成比は前夜の88機中36機から7割超へ上がり、迎撃率は8割前後を保った（空軍発表、数字は未検証）。",
+      "brief_text_en": "According to the Ukrainian Air Force, from 18:00 on 3 December Russia launched 71 strike drones and decoys from Oryol, Millerovo and Hvardiiske in Crimea, 51 of them jet-powered. As of 08:00 on the 4th, 44 had been shot down or suppressed, including 39 of the 51 jet types, with hits at 12 locations and debris at six. The jet share rose from 36 of 88 the previous night to over 70 per cent, while the intercept rate held near 80 per cent (Air Force figures, unverified).",
+      "japan_relevance": false,
+      "date": "2026-12-04",
+      "stage": "",
+      "publisher": "ウクライナ空軍",
+      "publisher_en": "Ukrainian Air Force",
+      "sources": [
+        {
+          "title": "Air defenses intercept 44 of 71 Russian drones launched against Ukraine overnight",
+          "url": "https://www.ukrinform.net/rubric-ato/4191581-air-defenses-intercept-44-of-71-russian-drones-launched-against-ukraine-overnight.html",
+          "publisher": "Ukrinform",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russia attacked Ukraine with 71 drones: air defense neutralized three-quarters of the jet-powered ones",
+          "url": "https://unn.ua/en/news/russia-attacked-ukraine-with-71-drones-air-defense-neutralized-three-quarters-of-the-jet-powered-ones",
+          "publisher": "UNN",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261204-08"
+    },
+    {
+      "id": "cl-20261205-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "国防総省、自律戦コマンド設立の「経路」文書を公表　戦略工程表を確定、1月7日に司令官候補を大統領へ提案",
+      "title_en": "Pentagon Publishes 'Pathway' Document for Autonomous Warfare Command: Strategic Roadmap Finalised, Commander to Be Proposed to the President on 7 January",
+      "brief_text_ja": "国防総省は12月3日、「米自律戦コマンドへの経路の確立」と題する文書と報道発表を公開し、プロジェクト・アジャンクールの指導部が「緊急の短縮日程で」戦略工程表を確定したとした。2027年1月7日までにヘグセス長官が司令官候補を大統領へ提案し、初期運用能力は2027年10月1日とする。設立されれば12番目の統合軍となり、無人システム直轄ポートフォリオ管理官（DRPM-UxS）の取り組みを正式化するが、公式文書の本文は確認できておらず、内容は報道発表の要約と二次報道に基づく。",
+      "brief_text_en": "On 3 December the Pentagon published a document titled 'Establishing the Pathway to U.S. Autonomous Warfare Command' and a release saying Project Agincourt's leadership had finalised a strategic roadmap 'on an urgent, fast-tracked timeline'. Secretary Hegseth is to propose a commander to the President by 7 January 2027, with initial operational capability on 1 October 2027. If established it would be the twelfth unified combatant command, formalising the work of the Direct Reporting Portfolio Manager for Unmanned Systems. The full text could not be opened; this account rests on the release summary and secondary reports.",
+      "japan_relevance": false,
+      "date": "2026-12-03",
+      "stage": "announced",
+      "publisher": "米国防総省（戦争省）",
+      "publisher_en": "U.S. Department of War",
+      "sources": [
+        {
+          "title": "Project Agincourt Establishes Accelerated Milestones to Launch U.S. Autonomous Warfare Command by October 2027",
+          "url": "https://www.war.gov/News/Releases/Release/Article/4668362/project-agincourt-establishes-accelerated-milestones-to-launch-us-autonomous-wa/",
+          "publisher": "U.S. Department of War",
+          "date": "2026-12-03",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "Establishing the Pathway to U.S. Autonomous Warfare Command (PDF)",
+          "url": "https://media.defense.gov/2026/Dec/03/2004040318/-1/-1/1/ESTABLISHING-THE-PATHWAY-TO-U.S.-AUTONOMOUS-WARFARE-COMMAND.PDF",
+          "publisher": "U.S. Department of War",
+          "date": "2026-12-03",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "Pentagon Finalizes Roadmap for Autonomous Warfare Command",
+          "url": "https://wisevoter.com/world/us/2026/12/04/pentagon-autonomous-warfare-command-roadmap",
+          "publisher": "Wisevoter",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Project Agincourt Establishes Accelerated Milestones to Launch U.S. Autonomous Warfare Command by October 2027 (summary)",
+          "url": "https://www.uspress.news/project-agincourt-establishes-accelerated-milestones-to-launch-u-s-autonomous-warfare-command-by-october-2027/",
+          "publisher": "USPress.News",
+          "date": "2026-12-03",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement",
+        "c2-decision"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261204-03"
+    },
+    {
+      "id": "cl-20261205-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "NATO、東翼抑止イニシアチブの対無人機初期能力を2027年に　データ基盤に12か国、ルーマニアで3センサーを4日で統合",
+      "title_en": "NATO Targets 2027 Initial Counter-Drone Capability for the Eastern Flank Deterrence Initiative; 12 Nations on the Data Backbone, Three Sensors Integrated in Romania in Four Days",
+      "brief_text_ja": "NATO陸上軍司令部のデマール・ド・ジャブラン准将は12月3日、ヴィースバーデンのLANDEUROで、東翼抑止イニシアチブ（EFDI）の対無人機作戦の初期運用能力を2027年とし、フィンランドからブルガリアまで8か国に初期展開した後、32か国で使える形にすると述べた。米欧州・アフリカ陸軍のクライスナー大佐は、公開リポジトリで閲覧できるオープンソースのデータ基盤に12か国が加わり、ルーマニアでは3種のセンサーを管制報告センターに約4日で統合したと説明し、センサー・妨害装置・迎撃機の非機密データを基盤へ流すことがNATO内で「期待される水準」になったと語った。",
+      "brief_text_en": "At LANDEURO in Wiesbaden on 3 December, Brig. Gen. François d'Eimar de Jabrun of NATO Allied Land Command said the Eastern Flank Deterrence Initiative (EFDI) is moving toward initial operational capability for counter-drone operations in 2027, with an initial deployment across eight nations from Finland to Bulgaria before becoming usable by all 32. Col. Theodore Kleisner of U.S. Army Europe and Africa said twelve allies have joined the open-source data backbone, whose code is publicly viewable, that three sensors were integrated into Romania's control and reporting centre in about four days, and that feeding unclassified data from sensors, jammers and interceptors into the backbone is now the expectation within NATO.",
+      "japan_relevance": false,
+      "date": "2026-12-03",
+      "stage": "announced",
+      "publisher": "NATO陸上軍司令部／米欧州・アフリカ陸軍",
+      "publisher_en": "NATO Allied Land Command / U.S. Army Europe and Africa",
+      "sources": [
+        {
+          "title": "NATO to launch counter-drone eastern flank deterrence initiative next year",
+          "url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
+          "publisher": "Defense News",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "c2-decision",
+        "isr-targeting"
+      ],
+      "actors": [
+        "NATO",
+        "US"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [
+        "nato"
+      ],
+      "kill_chain": [
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261204-05"
+    },
+    {
+      "id": "cl-20261205-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "米陸軍次官、調達の二本柱は「モジュール性とオープンアーキテクチャ」　優先投資は長距離火力・AIソフト・戦術自律",
+      "title_en": "U.S. Army Under Secretary Names 'Modularity and Open Systems Architecture' as the Two Tenets of Acquisition; Priorities Are Long-Range Networked Fires, AI Software and Tactical Autonomy",
+      "brief_text_ja": "マイク・オバダル米陸軍次官は12月4日、LANDEUROで「もはや聖域はない」と述べ、指揮所や兵站拠点が常時観測・攻撃される前提で部隊を分散させるとした。技術戦略は「モジュール性とオープンシステムアーキテクチャ」の2原則で単一ベンダーの囲い込みを避け、装甲車両や重弾薬は複数年調達、センサー・無人機・対無人機は短い開発周期と迅速試作に分ける。投資の中核は長距離ネットワーク火力、AI対応ソフトウェア、戦術自律の3分野で、宇宙・空・陸のセンサーデータを結び「機械の速度」での目標設定を指揮官に与えるとした。",
+      "brief_text_en": "Speaking at LANDEURO on 4 December, Under Secretary Mike Obadal said 'there is no longer a sanctuary' and that forces must disperse on the assumption that command posts and logistics nodes are observed and targeted. The technical strategy rests on two tenets, modularity and open systems architecture, to avoid single-vendor lock-in, with multi-year procurement for armoured vehicles and heavy munitions and short cycles and rapid prototyping for sensors, drones and counter-drone systems. Core investments are long-range networked fires, AI-enabled software and tactical autonomy, fusing space, air and land sensor data to give commanders targeting 'at machine speed'.",
+      "japan_relevance": false,
+      "date": "2026-12-04",
+      "stage": "",
+      "publisher": "米陸軍",
+      "publisher_en": "U.S. Army",
+      "sources": [
+        {
+          "title": "US Army to prioritize plug-and-play features in spending on new weapons",
+          "url": "https://www.defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons/",
+          "publisher": "Defense News",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "c2-decision"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [
+        "decide"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261205-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "CENTCOM、ホルムズ海峡で機雷敷設を試みた革命防衛隊の無人艇を1週間で2隻目破壊と発表　護衛下の通航は4,000隻超",
+      "title_en": "CENTCOM Says It Destroyed a Second IRGC Mine-Laying Sea Drone in the Strait of Hormuz in a Week; Over 4,000 Escorted Transits",
+      "brief_text_ja": "米中央軍は12月4日、革命防衛隊が3日にイラン中部沿岸から発進させた機雷敷設型の無人水上艇をホルムズ海峡で航空機により破壊したと発表し、11月29日に続き約1週間で2隻目となった。中央軍は、ここ数か月で4,000隻超の商船が米軍の護衛下で海峡を通過し、原油20億バレル超を運んだとする。イランは攻撃と機雷警告で航行を妨げ、米国は海峡は開いていると主張してイラン経済への海上封鎖を続けており、双方が海峡の支配を主張する膠着が続く（中央軍発表、独立の確認なし）。",
+      "brief_text_en": "U.S. Central Command said on 4 December that an aircraft destroyed a mine-laying unmanned surface vessel in the Strait of Hormuz that the IRGC had launched from Iran's central coast on the 3rd, the second such drone in about a week after one on 29 November. CENTCOM says more than 4,000 commercial vessels carrying over 2 billion barrels of crude have transited under U.S. protection in recent months. Iran uses attacks and mine warnings to disrupt shipping while Washington says the strait is open and maintains a maritime blockade on the Iranian economy, a stalemate in which both sides claim control (CENTCOM statement, not independently confirmed).",
+      "japan_relevance": false,
+      "date": "2026-12-04",
+      "stage": "",
+      "publisher": "米中央軍",
+      "publisher_en": "U.S. Central Command",
+      "sources": [
+        {
+          "title": "US forces destroy mine-laying drone boat in Strait of Hormuz",
+          "url": "https://www.stripes.com/theaters/middle_east/2026-12-04/us-forces-destroy-mine-laying-drone-23662328.html",
+          "publisher": "Stars and Stripes",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "U.S. Destroys Second Iranian Mine-Laying Sea Drone This Week",
+          "url": "https://maritime-executive.com/article/u-s-destroys-second-iranian-mine-laying-sea-drone-this-week",
+          "publisher": "The Maritime Executive",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261202-18"
+    },
+    {
+      "id": "cl-20261205-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "WSJ、台湾の「地獄絵図」構想の4段階を報道　無人機20万機・無人艇1,300隻の計画、AIT処長は「蜂の巣」に抑止力",
+      "title_en": "WSJ Details Taiwan's Four-Stage 'Hellscape' Concept: Plans for 200,000 Drones and 1,300 USVs, AIT's Greene Says a 'Hornet's Nest' Deters",
+      "brief_text_ja": "中央社が12月4日に伝えたWall Street Journalの分析によれば、台湾の「地獄絵図」構想は、海峡中央線での長距離偵察、24海里接続水域での無人艇・無人潜航器による攪乱、12海里領海線での攻撃無人機の飽和攻撃、沿岸での小型自律無人機と対艦火力の4段階からなる。国防部は無人機20万機超と無人艇1,300隻の調達を計画し、8月成立の無人載具産業条例で6年間に2,400億台湾ドルを充てる。米国在台協会の谷立言処長は空中・水上・水中の無人システムの「蜂の巣」に勝る抑止はないと述べ、CNASのペティジョン氏は産業基盤より部隊の訓練と編成の転換を難点に挙げた。",
+      "brief_text_en": "A Wall Street Journal analysis relayed by CNA on 4 December describes Taiwan's 'Hellscape' concept in four stages: long-range reconnaissance at the median line, harassment by USVs and UUVs in the 24-nautical-mile contiguous zone, saturation attacks by strike drones at the 12-mile territorial line, and small autonomous drones plus anti-ship fires near the shore. The defence ministry plans to procure over 200,000 drones and 1,300 USVs, backed by NT$240 billion over six years under the unmanned-vehicle industry act passed in August. AIT Director Raymond Greene said nothing deters conflict better than a 'hornet's nest' of unmanned systems in the air, on and under the water; CNAS's Stacie Pettyjohn sees training and force restructuring, more than industry, as the hard part.",
+      "japan_relevance": false,
+      "date": "2026-12-04",
+      "stage": "",
+      "publisher": "Wall Street Journal（中央社経由）",
+      "publisher_en": "Wall Street Journal (via CNA)",
+      "sources": [
+        {
+          "title": "無人機居核心 華爾街日報揭台灣「地獄景象」防禦構想阻共軍登陸",
+          "url": "https://www.cna.com.tw/news/aipl/202612040307.aspx",
+          "publisher": "中央通訊社",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "TW",
+        "US",
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage",
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261205-12",
+      "rank": 12,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "珠海航空ショー、解放軍の展示は33種60点超に拡大　人型の戦闘支援ロボット試作機がCCTVに登場、J-35Aは初の地上展示",
+      "title_en": "PLA Display at Zhuhai Grows to Over 60 Items of 33 Types; Humanoid Combat-Support Robot Prototype Shown on CCTV, J-35A in First Static Display",
+      "brief_text_ja": "新華社によれば、12月7〜13日の第16回中国国際航空航天博覧会で解放軍は33種60点超の装備を展示し、陸軍は無人・「智能化」装備を、CCTVは3日に人型の戦闘支援ロボット試作機を映した。J-35Aの地上展示は初めてで、空母搭載型やJ-15Tも予想される。台湾・国防安全研究院の黄宗鼎氏は、陸海軍の参加拡大により単一兵器の展示から「戦争機械」全体の国防産業展へ性格が変わりつつあるとし、有人・無人プラットフォームと情報システムの統合が注目点だと述べた。",
+      "brief_text_en": "According to Xinhua, the PLA will show more than 60 items of 33 types at the 16th Airshow China on 7–13 December, with the army displaying unmanned and 'intelligent' equipment and CCTV showing a prototype humanoid combat-support robot on the 3rd. The J-35A's static display is a first, and carrier-borne variants and the J-15T are expected. Huang Chung-ting of Taiwan's INDSR says expanded army and navy participation is turning the show from single-weapon displays into an exhibition of the whole 'war machine', with the integration of crewed and uncrewed platforms with information systems the point to watch.",
+      "japan_relevance": false,
+      "date": "2026-12-04",
+      "stage": "",
+      "publisher": "新華社／CCTV",
+      "publisher_en": "Xinhua / CCTV",
+      "sources": [
+        {
+          "title": "The PLA super-sizes its weapons displays it at China's biennial air show",
+          "url": "https://www.defensenews.com/global/asia-pacific/2026/12/04/the-pla-super-sizes-its-weapons-displays-it-at-chinas-biennial-air-show/",
+          "publisher": "Defense News",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "CN",
+        "TW"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261202-12"
+    },
+    {
+      "id": "cl-20261205-13",
+      "rank": 13,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "米空軍「Cloud One」侵入、専門家が説明責任を要求　侵入者は「コントロールプレーン」に到達、空軍は言及を避ける",
+      "title_en": "Experts Call for Accountability Over the Air Force 'Cloud One' Intrusion; Attackers Reached the 'Control Plane', Air Force Declines to Discuss Specific Systems",
+      "brief_text_ja": "DefenseScoopは12月4日、Reutersが11月27日に報じた米空軍の基幹クラウド「Cloud One」への侵入について、侵入者が複数アプリケーションに広くアクセスできる「コントロールプレーン」に達し、年内の早い時期の侵入が最近の基盤更新で見つかった経緯を伝えた。空軍は「特定システムのセキュリティ態勢や脆弱性には言及しない」とし、5月に4億5,490万ドルで主契約者となったLeidosは質問を空軍に委ねた。元空軍最高ソフトウェア責任者のシャイヤン氏は継続的監視の要件が満たされていなかったと批判し、CSISのラジッチ氏は多数ベンダーのリスクが「連鎖」するとして法整備を求め、両氏とも今回の攻撃にAIは要らなかっただろうと見る一方、AIエージェントによる多数のゼロデイ悪用への備えを課題に挙げた。",
+      "brief_text_en": "DefenseScoop reported on 4 December that in the intrusion into the Air Force's 'Cloud One' platform first reported by Reuters on 27 November, attackers reached the 'control plane' that gives broad access to the applications on it, and that an intrusion earlier this year was found during a recent platform upgrade. The Air Force said it 'does not comment on the security posture, vulnerabilities, or operational status' of specific systems; Leidos, prime since May under a $454.9 million contract, deferred to the Air Force. Former Air Force chief software officer Nicolas Chaillan said continuous-monitoring requirements had gone unmet, and CSIS's Taylar Rajic said multi-vendor risks can 'cascade' and called for legislation. Both judged that this attack likely needed no AI, while flagging AI agents exploiting many zero-days as the coming problem.",
+      "japan_relevance": false,
+      "date": "2026-12-04",
+      "stage": "",
+      "publisher": "DefenseScoop",
+      "publisher_en": "DefenseScoop",
+      "sources": [
+        {
+          "title": "Cyber experts call for accountability following Cloud One breach",
+          "url": "https://defensescoop.com/2026/12/04/cyber-experts-call-for-accountability-following-cloud-one-breach/",
+          "publisher": "DefenseScoop",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261128-03"
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-05",
+      "text_ja": "レーガン国防フォーラム（シミバレー。トランプ大統領が現職として初めて登壇）。イスラエル軍の無人システム・AI軍種の発足予告時期（ハヌカ期間中）。",
+      "text_en": "Reagan National Defense Forum (Simi Valley; first sitting president to speak). Expected period for the IDF's unmanned/AI branch to stand up (during Hanukkah)."
+    },
+    {
+      "date": "2026-12-07",
+      "text_ja": "日本：「総合的な国力から安全保障を考える有識者会議」の最終会合と報告（7日前後）。米FAAのPart 108（視程外飛行）最終規則の法定期限。中国国際航空航天博覧会（珠海、7〜13日）。",
+      "text_en": "Japan: final meeting and report of the expert panel on security from the perspective of comprehensive national power (around the 7th). Statutory deadline for the FAA's Part 108 (BVLOS) final rule. Airshow China (Zhuhai, 7–13 December)."
+    },
+    {
+      "date": "2026-12-09",
+      "text_ja": "英国：国家サイバー行動計画の公表。",
+      "text_en": "UK: publication of the national cyber action plan."
+    },
+    {
+      "date": "2026-12-10",
+      "text_ja": "Nvidiaに対する上院銀行委員会の文書保全命令の遵守確認期限。下院国土安全保障委員会サイバーセキュリティ小委員会の公聴会（AI脅威・暗号リスク・大規模IT障害への備え）。",
+      "text_en": "Deadline for Nvidia to confirm compliance with the Senate Banking Committee's preservation order. House Homeland Security cybersecurity subcommittee hearing on AI threats, encryption risks and major IT failures."
+    },
+    {
+      "date": "2026-12-11",
+      "text_ja": "日本：首相の防衛費5年総額の表明目標日。米継続予算決議の期限。NDAA協議文書と輸出管理3法案（AI Overwatch・Chip Security・MATCH）の扱い。ゴールデンドーム50億ドルの例外措置要請の行方。",
+      "text_en": "Japan: target date for the prime minister's statement on the five-year defence total. Expiry of the U.S. continuing resolution; NDAA conference text and the three chip-export bills; the $5 billion Golden Dome anomaly."
+    },
+    {
+      "date": "2026-12-14",
+      "text_ja": "米G20首脳会合（マイアミ・ドラル、14〜15日。高市首相が出席予定）。英AISIは会合前に国際標準の詳細を公表予定。",
+      "text_en": "G20 summit (Miami-Doral, 14–15 December; Prime Minister Takaichi to attend). The UK AISI plans to publish details of international standards beforehand."
+    },
+    {
+      "date": "2026-12-15",
+      "text_ja": "ChromeのP-256不信頼化の期日（3月15日）まで90日。この日以降に発行される90日証明書はP-256以外の連鎖が必要。12月中：米国防総省のレーザー兵器比較試験（ダグウェイ）、米空軍Emerald Flag演習（CCA2機種）。",
+      "text_en": "Ninety days before Chrome's P-256 distrust date: 90-day certificates issued from today must chain through non-P-256 CAs. Within December: Pentagon laser-weapon comparative test at Dugway and the USAF Emerald Flag exercise (both CCA types)."
+    },
+    {
+      "date": "2026-12-17",
+      "text_ja": "ラトニック商務長官の上院銀行委員会公開公聴会。",
+      "text_en": "Commerce Secretary Lutnick's public hearing before the Senate Banking Committee."
+    },
+    {
+      "date": "2026-12-18",
+      "text_ja": "日本：安保3文書改定の閣議決定目標日と新たな防衛力整備計画の公表。米上下両院の休会予定日。",
+      "text_en": "Japan: target date for the cabinet decision on the revised three security documents and publication of the new defence build-up programme. Planned recess of both U.S. chambers."
+    },
+    {
+      "date": "2026-12-23",
+      "text_ja": "Megaspeed系7社のエンティティリスト追加に伴う経過措置の期限。",
+      "text_en": "Expiry of the savings clause for the seven Megaspeed-linked Entity List additions."
+    },
+    {
+      "date": "2026-12-31",
+      "text_ja": "自律戦コマンドの権限に関する国防総省と議会の協議期限。グテーレス国連事務総長の任期満了。EU「欧州無人機防衛イニシアチブ」の初期能力の目標時期。現行NDAAの授権期限。",
+      "text_en": "Deadline for Pentagon–Congress consultation on AutoWarCom authorities. End of UN Secretary-General Guterres's term. Target for initial capability of the EU's European Drone Defence Initiative. Expiry of current NDAA authorisations."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "自律戦コマンドの初代司令官候補の大統領への提案期限。",
+      "text_en": "Deadline for proposing the first AutoWarCom commander to the President."
+    },
+    {
+      "date": "2027-01-10",
+      "text_ja": "米中貿易休戦の期限。日米防衛相会談の再設定（年明け、日程未定）。",
+      "text_en": "Expiry of the U.S.–China trade truce. Rescheduled Japan–U.S. defence ministers' meeting (early in the year, date TBD)."
+    },
+    {
+      "date": "2027-01-18",
+      "text_ja": "米陸軍の9基地データセンター・発電設備リース公募の提案期限。米BIS遠隔アクセス暫定最終規則の意見募集締切。",
+      "text_en": "Proposal deadline for the U.S. Army's nine-installation data centre and power lease solicitation. Comment deadline for the BIS remote-access interim final rule."
+    },
+    {
+      "date": "2027-01-31",
+      "text_ja": "ホワイトハウス超知能タスクフォースの政策文書（1月末までの見通し）。Anthropicの次期モデル事前学習の再開判断（1月）。",
+      "text_en": "White House superintelligence task force policy document (expected by end-January). Anthropic's decision on resuming pre-training of its next model (January)."
+    },
+    {
+      "date": "2027-02-01",
+      "text_ja": "Let's EncryptのMerkle Tree Certificates一般提供目標（2月初め）。",
+      "text_en": "Let's Encrypt target for general availability of Merkle Tree Certificates (early February)."
+    },
+    {
+      "date": "2027-02-17",
+      "text_ja": "11月19日発効の米商務省規則に基づく、中国企業に計算資源を貸し出すデータセンターの90日許可取得期限（目安）。",
+      "text_en": "Indicative 90-day licence deadline for data centres renting compute to Chinese firms under the Commerce rule effective 19 November."
+    },
+    {
+      "date": "2027-03-01",
+      "text_ja": "FBI「Countershift」作戦の終了。",
+      "text_en": "End of the FBI's Operation Countershift."
+    },
+    {
+      "date": "2027-03-15",
+      "text_ja": "ChromeがECDSA P-256の認証局鍵を信頼対象から外す期日（前倒しの可能性あり）。",
+      "text_en": "Date on which Chrome stops trusting ECDSA P-256 CA keys (may move earlier)."
+    },
+    {
+      "date": "2027-04-07",
+      "text_ja": "第4回REAIMサミット（ナイロビ、4月7〜8日）。",
+      "text_en": "Fourth REAIM Summit (Nairobi, 7–8 April)."
+    },
+    {
+      "date": "2027-10-01",
+      "text_ja": "自律戦コマンドの初期運用能力（IOC）の目標日。",
+      "text_en": "Target date for AutoWarCom initial operational capability."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（NIST・NSA・CISA、Google/Mozilla/Let's Encryptの公表、国防総省の自律戦コマンド発表、陸軍・欧州アフリカ陸軍、中央軍、上院銀行委員会、ホワイトハウス、議会のNDAA協議、DefenseScoop・Breaking Defense・Defense News・CyberScoop・The Record）、中国（外交部4日会見、Reutersの実践33号報道、珠海航空ショー事前報道）、台湾（中央社経由のWSJ分析）、韓国（2027年度国防予算の成立、聯合・韓国経済・ワイド経済）、日本、欧州・NATO（LANDEURO、EFDI）、ロシア・ウクライナ（空軍発表）、イスラエル・中東（CENTCOM、IDF軍種発足は未確認）、インド（CDSの3日の発言は具体的発表を伴わず不採用）、豪州（該当なし）、国連・規範（第一委員会決議の総会本会議採択は中国外交部の言及で確認できたが、LAWS決議の採決結果はUN Pressの本文を開けず未確認）。Reagan国防フォーラムの本会議は5日（米時間）で対象期間外。CNBC、Axios、NBC、Yahoo、The Maritime Executive、war.gov、media.defense.gov、press.un.orgは本文を開けなかった。",
+      "japan": "共同通信（デイリースポーツ配信）、時事通信（nippon.com配信）、防衛省報道発表・大臣会見録（12月4日分は検索で見つからず）、防衛装備庁、首相官邸、内閣官房、外務省、経産省、国会、主要報道（NHK、産経、東京、Reuters日本語）。防衛省の4日の大臣会見録は未確認のため、総額をめぐる大臣発言は扱っていない。"
+    },
+    "dropped": [
+      {
+        "title": "Breaking Defense: Leonardo DRS–Raft merger targets growing demand for integrated military systems",
+        "url": "https://breakingdefense.com/2026/12/leonardo-drs-raft-merger-targets-growing-demand-for-integrated-military-systems/",
+        "reason": "買収完了は11月30日、記事は12月1日で対象期間外。"
+      },
+      {
+        "title": "Breaking Defense: Israeli defense giants announce partnerships with Morocco's Al Nasr Industries",
+        "url": "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/",
+        "reason": "12月2日の報道で対象期間外。AI・無人の要素も薄い。"
+      },
+      {
+        "title": "Indian Masterminds: CDS Raja Subramani on future warfare (India Defence Conclave, 3 Dec)",
+        "url": "https://indianmasterminds.com/news/defence/india-future-warfare-strategy-cds-raja-subramani-255614/",
+        "reason": "AI・自律を優先技術に挙げた一般論で、直接引用も具体的な決定もない。"
+      },
+      {
+        "title": "Defense News: Russia expands military sites near Finland as tensions with Europe mount",
+        "url": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/",
+        "reason": "AI・無人システムとの関わりが薄い。"
+      },
+      {
+        "title": "UNGA plenary adoption of First Committee texts (incl. LAWS resolution)",
+        "url": "https://press.un.org/en/2026/ga12813.doc.htm",
+        "reason": "UN Pressの本文を開けず、LAWS決議の採決日と票数を確認できなかった。確認でき次第扱う。"
+      },
+      {
+        "title": "The Intercept: Decoding the NSA's Cryptic Cryptography Press Release",
+        "url": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/",
+        "reason": "論評で新事実が少ない。Cloudflare CEOのRSA・楕円曲線発言は主要動向1の文脈に吸収。"
+      }
+    ],
+    "notes_for_editor": [
+      "主要動向1：弱点の所在がP-256（楕円曲線）側にあるという整理は、Mozillaの「古典的暗号解析の実質的進展」という説明と、Google・Mozilla・Let's Encryptが同日にP-256回避を推奨した事実からの推論であり、NSA・Anthropicの公式確認はない。本文では「業界が共有した読み」として記述した。シュナイアー氏の「信頼できる情報源」はThe Record・Implicatorの伝聞で、同氏のブログ原文は未確認。",
+      "主要動向2：Reutersの報道は関係者3人の匿名情報で、成否・発射地点は未確認。国防総省は試験の事実のみ確認。battlefield_claimは試験のため付けていないが、情報の確度は報道段階である。",
+      "主要動向3：前日の原稿でラトニック長官の17日の聴取を「非公開」としたが、同長官のSNS投稿と各紙により公開公聴会に変わった。The Primaryの記事は集約サイトで、フアン氏の辞任・復帰の経緯はWashington Examinerの記述と一致したものを採用した。",
+      "主要動向5：韓国の予算は12月2日成立で、対象期間より前の公表を遅れて確認した。国防部の報道資料の本文は開けず、聯合（Supple配信）・ワイド経済・韓国経済に依拠した。国防AI3,363億ウォン（110.2%増）は大信証券の集計である。",
+      "短信（自律戦コマンド）：war.govの報道発表とmedia.defense.govのPDFは本文を開けず、二次報道の要約に基づく。「大統領へ司令官候補を提案」の表現はWisevoterによる。",
+      "短信（CENTCOM）：The Maritime Executiveは本文を開けていない。Stars and Stripesで内容を確認した。",
+      "韓国の項目を主要動向に置いたが、公表日（2日）が対象期間外のため、同じ重要度の中で最後に配置した。"
+    ]
+  }
+}
