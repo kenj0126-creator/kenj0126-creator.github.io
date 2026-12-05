@@ -1,0 +1,985 @@
+{
+  "edition_date": "2026-12-06",
+  "generated_at": "2026-12-06T06:50:00+09:00",
+  "window_from": "2026-12-05T06:55:00+09:00",
+  "edition_title_ja": "AI企業の暗号開示と、軌道上と海峡で露わになった実戦の形",
+  "edition_title_en": "The AI Labs' Cryptography Disclosure, and the Shape of Combat Revealed in Orbit and in the Strait",
+  "edition_dek_ja": "名指しを避けた共同声明、宇宙配備迎撃の公式確認、無人艇が拾い上げた撃墜機の操縦士。",
+  "edition_dek_en": "A joint statement that names nothing, an official confirmation of space-based intercept, and a downed pilot picked up by a drone boat.",
+  "lead_points_ja": [
+    "NSAの勧告から3日、AnthropicとOpenAIは未公開モデルの試験で「別々に」インターネット暗号の弱点を見つけたと共同声明で認めた。対象の方式、手法、発見時期は伏せたまま、自社の耐量子移行を2027年前半へ前倒しし、モデルが新たな暗号攻撃の開発を助けないよう安全策を強めるとした。Reutersは専門家の見立てとしてP-256を含む楕円曲線の一群が「部分的に弱められた」可能性を伝えた。",
+    "パパロ太平洋軍司令官はレーガン国防フォーラムで、中国が10月に宇宙配備の迎撃体を使ったことを「史上初」と公式に確認し、同時の地対空発射は試験を隠す偽装だったと述べた。マインク空軍長官は、米国と同盟国が自制してきた宇宙兵器の開発を「やらないことが無責任になる」と語り、政策の転換を言葉にした。",
+    "ホルムズ海峡付近で米空軍のF-16が4日に墜落し、操縦士は無人水上艇Corsairに1時間以内で救助された。無人艇による救助は6月のアパッチに続き2度目である。原因は国防総省の当初見立てがイランの地対空ミサイル、米誌の予備調査報道が味方機の誤射、イラン軍も「同士討ち」と主張し、三つの説明が並ぶ。",
+    "英MI6のメトレウェリ長官はドーハ・フォーラムで、AI開発者に「公開前の独立評価」「防御側の優先」「人間を決定点に置くこと」を求め、「公開されたモデルは回収できない。一方通行の扉だ」と述べた。中国とは危機ホットラインと事故報告、試験評価で合意できると呼びかけた。",
+    "トランプ大統領は現職として初めて同フォーラムで演説し、「超知能に勝たねばならない」として1.5兆ドルの国防投資の年内可決を求めた。ロシアの夜間攻撃は無人機123機のうち105機がジェット型で構成比は85%に達し、巡航ミサイル25発は全て迎撃されたが36か所に着弾した。"
+  ],
+  "lead_points_en": [
+    "Three days after the NSA advisory, Anthropic and OpenAI said in a joint statement that they had separately found weaknesses in internet cryptography while testing unreleased models. They withheld the affected schemes, their methods and the discovery dates, moved their own post-quantum migration to the first half of 2027, and said they are adding safeguards so their models cannot help build new attacks. Reuters relayed experts' view that a family of elliptic curves including P-256 may have been 'partially weakened'.",
+    "At the Reagan National Defense Forum, Adm. Paparo officially confirmed that China employed a space-based interceptor in October, 'the first time ever', and said a simultaneous surface-to-air launch was an attempt to obscure it. Air Force Secretary Meink said it would be 'irresponsible' for the United States not to develop space weapons it and its allies had long restrained.",
+    "A U.S. Air Force F-16 went down near the Strait of Hormuz on 4 December; the pilot was recovered within an hour by a Corsair unmanned surface vessel, the second such rescue after an Apache crew in June. Three explanations compete: the Pentagon's initial assessment of an Iranian surface-to-air missile, a trade press report of a preliminary review pointing to another U.S. fighter, and Iran's own claim of friendly fire.",
+    "MI6 chief Blaise Metreweli told the Doha Forum that AI developers should give independent evaluators access before release, put defenders first and keep a human at the decision point: 'Released models cannot be recalled. It is a one-way door.' She proposed crisis hotlines, incident reporting and testing and evaluation as areas of agreement with China.",
+    "President Trump, the first sitting president to address the forum, said 'we have to win superintelligence' and demanded passage of a $1.5 trillion defence investment before year-end. Russia's overnight attack used 123 drones, 105 of them jet-powered, an 85 per cent share; all 25 cruise missiles were intercepted but hits were recorded at 36 locations."
+  ],
+  "items": [
+    {
+      "id": "cl-20261206-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 3,
+      "title_ja": "AnthropicとOpenAI、暗号の弱点を「別々に」発見と共同声明　対象は非公表、耐量子移行を2027年前半に前倒し",
+      "title_en": "Anthropic and OpenAI Say in a Joint Statement They 'Separately' Found Cryptographic Weaknesses; Targets Withheld, Their Own Post-Quantum Migration Moved to the First Half of 2027",
+      "lead_ja": "AnthropicとOpenAIは12月5日、未公開モデルの試験の過程でインターネットを守る暗号の一部に弱点を「別々に」見つけ、米政府へ速やかに報告したと共同声明で明らかにした。弱点は「数学的な基盤にあり、以前から存在していた」もので、NISTの耐量子標準には影響せず「公衆への即時の脅威ではない」とする。両社は手法と発見の時期を公表せず、知見への接触を制限し、自社システムの耐量子移行を2027年前半に前倒しするとした。",
+      "lead_en": "On 5 December Anthropic and OpenAI said in a joint statement that, while testing unreleased models, they had separately found weaknesses in some of the cryptography that protects the internet and had promptly reported them to the U.S. government. The weaknesses 'are in the underlying mathematics and have always existed', do not affect NIST's post-quantum standards and 'aren't an immediate threat to the public'. The companies are withholding their methods and discovery timelines, restricting access to the findings, and moving their own post-quantum migration to the first half of 2027.",
+      "sections": [
+        {
+          "heading_ja": "声明が認めたことと伏せたこと",
+          "heading_en": "What the Statement Concedes and What It Withholds",
+          "paragraphs_ja": [
+            "声明は、NSAが12月2日の勧告で「フロンティアSI企業」とだけ呼んだ主体が両社であることを初めて公式に認めた。Financial Timesが先に両社の関与を報じたが、両社は5日まで確認を避けていた。声明によれば、発見は最近数か月の未公開モデルの試験中に生じ、両社は政府と「何をいつ開示するか」を協議してきた。発見は11月30日にAnthropicが公開した格子暗号の論文とは無関係であるとし、量子計算機の進展とも結びつけていない。",
+            "伏せられた点も多い。影響を受ける方式の名前、攻撃の計算量、手法、発見の正確な時期は示されず、量子計算機が必要かどうかにも触れていない。代わりに両社は、商用モデルと内部モデルに「広く使われる暗号への新たな攻撃の開発を助けない」ための安全策を加え、知見への接触を絞り、最も高性能なモデルの保全を強めたと述べた。公開前にモデルの暗号解析能力を試験することは「最良の慣行」であり、「システムは繰り返しの破壊の試みに耐えて信頼を得る」という言い回しで、今回の経緯を防御側の時間稼ぎとして位置づけた。",
+            "したがって声明の実務上の中身は二つに絞られる。第一に、両社自身の耐量子移行を2027年前半に前倒しし、重要システムはそれより早く終える。第二に、CISAの共同声明を通じた政府の移行加速の呼びかけを支持する。Gizmodoは声明を「曖昧な投稿」と呼び、SNS上でも同様の反応が広がったが、ブラウザと認証局が前日までに期日を切った事実と合わせれば、業界の対応は声明の曖昧さに先行して進んでいる。"
+          ],
+          "paragraphs_en": [
+            "The statement is the first official acknowledgement that the 'frontier SI companies' named only generically in the NSA's 2 December advisory are these two firms. The Financial Times had reported their involvement earlier, but neither confirmed it until the 5th. According to the statement the discoveries came in recent months during tests of unreleased models, and the companies have consulted the government 'on what to disclose and when'. They say the findings are unrelated to Anthropic's lattice-cryptography papers of 30 November, and they draw no link to progress in quantum computing.",
+            "Much is withheld. The statement names no affected scheme, gives no attack cost, no method and no exact date, and does not say whether a quantum computer is required. Instead the companies say they have added safeguards to commercial and internal models so they cannot help develop new attacks on widely used cryptography, restricted access to the findings and tightened security around their most capable models. Testing models' cryptanalytic capabilities before release is called best practice, and 'systems earn trust by surviving repeated attempts to break them', a framing that presents the episode as time bought for defenders.",
+            "The operational content therefore comes down to two points: the companies' own migration to post-quantum cryptography moves to the first half of 2027, with critical systems finishing earlier, and they back the government's call, via the CISA joint statement, to accelerate migration. Gizmodo called the statement a 'vaguepost' and social media echoed that, but set against the deadlines browsers and certificate authorities had already fixed the day before, industry action is running ahead of the statement's vagueness."
+          ]
+        },
+        {
+          "heading_ja": "Reutersが伝えたP-256への見方の幅",
+          "heading_en": "The Range of Expert Views on P-256 Reported by Reuters",
+          "paragraphs_ja": [
+            "Reutersは同日、ウォータールー大学のアルフレッド・メネゼス名誉教授とGeomysのフィリッポ・ヴァルソルダ氏がP-256を懸念の対象に挙げたと伝えた。Symbolic Softwareのナディム・コベイシ氏は、P-256は今回の発見で「部分的に弱められた」より大きな曲線の一群の一部である可能性が高いとしつつ、「今日P-256の実用的な破綻があると彼らが考えている兆候はどこにもない」と述べた。NSAは楕円曲線暗号一般やP-256が危険かどうかを明言せず、取材にも応じていない。",
+            "影響の規模については、Netwrixのアヴェスタ・ホジャティCTOがCTLogs.devの集計を引き、先月発行された数億件の証明書の半分強がP-256由来の鍵を含み、60超の認証局がP-256を使うと説明した。「認証局が顧客の証明書にP-256で署名すると、一つの鍵が何百万ものサイトに影響する」という指摘は、Chromeが不信頼化の対象を認証局の署名鍵に限った理由と重なる。Mozillaは期日を設けず、認証局と代替策を協議中で、AIの発見について内部情報は持たないとした。"
+          ],
+          "paragraphs_en": [
+            "Reuters reported the same day that Alfred Menezes, professor emeritus at Waterloo, and Filippo Valsorda of Geomys both pointed to P-256 as a possible concern. Nadim Kobeissi of Symbolic Software said P-256 was likely part of a larger curve family 'partially weakened' by the discoveries, adding that 'none of this indicates that they believe there's a practical break of P-256 today'. The NSA has not said whether elliptic-curve cryptography in general or P-256 in particular is at risk and did not respond to requests for comment.",
+            "On scale, Avesta Hojjati, CTO of Netwrix, cited CTLogs.dev figures showing that a little over half of the hundreds of millions of certificates issued last month contained a P-256-derived key and that more than 60 certificate authorities use P-256. His point that 'when a certificate authority uses P-256 to sign certificates for its customers, one key can affect millions of sites' matches Chrome's decision to limit distrust to CA signing keys. Mozilla has set no cutoff, is working with CAs on alternatives and says it has no inside information on the AI discoveries."
+          ]
+        },
+        {
+          "heading_ja": "一週間で固まった移行日程",
+          "heading_en": "A Migration Calendar Fixed in One Week",
+          "paragraphs_ja": [
+            "11月30日の格子暗号論文、12月2日のNSA勧告と8社の業界声明、3日のChrome・Mozilla・Let's Encrypt・Cloudflareの期日設定、5日の両社の共同声明という流れで、インターネット暗号の移行日程は一週間で書き換わった。Cloudflareは完全な耐量子化の目標を2029年から2027年へ、Let's Encryptは耐量子証明書を2027年2月初めから、Chromeは2027年3月15日にP-256の認証局鍵を不信頼化し、両ブラウザはサーバー側にハイブリッド鍵交換X25519MLKEM768の有効化を勧めている。",
+            "残る論点は、政府がどこまで情報を出すかと、AI企業の発見を誰が検証するかである。NISTは「より積極的な廃止期限」の公表を予告したまま日付を示しておらず、下院国土安全保障委員会の小委員会は10日に公聴会を開く。独立の暗号学者による「暗号事故検討グループ」は格子暗号論文については初期評価を出したが、今回の発見については検証対象となる情報そのものが公開されていない。両社が安全策の内容を「分類器」などの具体的な語で説明していない点も、評価機関や議会の問いになりうる。"
+          ],
+          "paragraphs_en": [
+            "The sequence of the lattice papers on 30 November, the NSA advisory and eight-company industry statement on 2 December, the deadlines set by Chrome, Mozilla, Let's Encrypt and Cloudflare on the 3rd, and the two labs' joint statement on the 5th rewrote the internet's cryptographic calendar in a week. Cloudflare moved its full post-quantum target from 2029 to 2027, Let's Encrypt will issue quantum-resistant certificates from early February 2027, Chrome distrusts P-256 CA keys on 15 March 2027, and both browsers recommend that servers enable hybrid X25519MLKEM768 key agreement.",
+            "What remains open is how much the government will disclose and who verifies the labs' findings. NIST has promised 'a more aggressive deprecation timeline' without a date, and a House Homeland Security subcommittee holds a hearing on 10 December. The independent Cryptography Incident Review Group has issued an initial assessment of the lattice papers, but for the new discoveries the information that would be reviewed has not been released. That the companies describe their safeguards without naming concrete mechanisms such as classifiers is another question evaluators and Congress may put to them."
+          ]
+        }
+      ],
+      "watch_next_ja": "NISTの改定廃止期限の公表。12月10日：下院国土安全保障小委員会の公聴会（AI脅威・暗号リスク）。両社の安全策とモデル評価の詳細の開示の有無。2027年前半：両社の耐量子移行の完了時期。2027年2月初め：Let's Encryptの耐量子証明書。2027年3月15日：ChromeのP-256 CA鍵不信頼化。",
+      "watch_next_en": "Publication of NIST's revised deprecation timeline. 10 December: House Homeland Security subcommittee hearing on AI threats and encryption risks. Whether the two companies disclose details of their safeguards and model evaluations. First half of 2027: completion of their post-quantum migration. Early February 2027: Let's Encrypt quantum-resistant certificates. 15 March 2027: Chrome's distrust of P-256 CA keys.",
+      "japan_relevance": false,
+      "date": "2026-12-05",
+      "stage": "announced",
+      "publisher": "Anthropic／OpenAI",
+      "publisher_en": "Anthropic / OpenAI",
+      "sources": [
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "publisher": "Anthropic",
+          "date": "2026-12-05",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "publisher": "OpenAI",
+          "date": "2026-12-05",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "publisher": "The Hacker News",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+          "url": "https://gvwire.com/2026/12/05/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning/",
+          "publisher": "Reuters (via GV Wire)",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "OpenAI and Anthropic Are Vagueposting About Cryptography Again",
+          "url": "https://gizmodo.com/openai-and-anthropic-are-vagueposting-about-cryptography-again-2000849464",
+          "publisher": "Gizmodo",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "cyber-ci"
+      ],
+      "actors": [
+        "US",
+        "GB"
+      ],
+      "doc_type": "declaration",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261205-01"
+    },
+    {
+      "id": "cl-20261206-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "パパロ司令官、中国の軌道上迎撃を「史上初」と公式確認　地対空発射で偽装と指摘、空軍長官は宇宙兵器開発を「やらねばならない」",
+      "title_en": "Adm. Paparo Officially Confirms China's Orbital Intercept as 'the First Time Ever'; Says a Surface-to-Air Launch Was Used to Mask It, Air Force Secretary Says 'We Have to' Build Space Weapons",
+      "lead_ja": "米太平洋軍のサミュエル・パパロ司令官は12月5日、レーガン国防フォーラムで、中国が「統合防空ミサイル防衛のための宇宙配備ペイロード」を使ったのを「史上初めて」目にしたと述べ、国防総省が「宇宙兵器の試験」とだけ認めてきた事案の性格を初めて公式に語った。司令官は中国が同時に地対空ミサイルを発射して試験を隠そうとしたとし、「ベールは剥がれた」と繰り返した。トロイ・マインク空軍長官は同じ場で、米国と同盟国は宇宙兵器の開発を「本当に制限してきた」が「やらないことが無責任になる」と語った。",
+      "lead_en": "On 5 December at the Reagan National Defense Forum, Adm. Samuel Paparo, commander of U.S. Pacific Command, said he had seen 'the employment of a space-based payload for integrated air and missile defense' for 'the first time ever', the first official account of the nature of an event the Pentagon had described only as a space weapon test. He said China fired a surface-to-air missile at the same time 'in order to obscure its launch' and repeated that 'the veil has been taken off'. Air Force Secretary Troy Meink said the United States and its allies 'have really restricted our development of space weapons' but that 'it just becomes irresponsible for us not to do what we need to do'.",
+      "sections": [
+        {
+          "heading_ja": "「ベールは剥がれた」と語った司令官",
+          "heading_en": "The Commander Who Said 'the Veil Has Been Taken Off'",
+          "paragraphs_ja": [
+            "パパロ司令官は「能力そのものに驚いたわけでは必ずしもない。驚いたのはその大胆さだ」と述べ、中国が宇宙から兵器を用いたのは「史上初」であり「我々が応えねばならない挑戦」だとした。地対空発射で発射を覆い隠そうとしたという説明は、Reutersが4日に報じた「地上発射ミサイルを標的にした」という構図を揺らす。The War Zoneは、地上のミサイルが本当の標的だったのか、軌道上の試験を隠す道具だったのかは判然としないと整理し、追跡データが示す10月31日の太原衛星発射センターからの発射との結びつきも未確認とした。",
+            "成否は依然として明らかでない。司令官は結果に触れず、国防総省の報道官も「試験を認識している」と述べるにとどまる。公式に言えるようになったのは、発射母体が実践33号であること、ペイロードがミサイル防衛用の迎撃体として運用されたこと、中国側が隠蔽を試みたことの三点である。司令官は「宇宙とサイバーはあらゆる紛争の最初の戦い」「高地を押さえなければ死ぬ」と語り、太平洋軍の「第一の態勢要件は軌道上にある」とした。"
+          ],
+          "paragraphs_en": [
+            "Paparo said 'while I wasn't necessarily surprised by the capability, I was surprised by the brazenness of it', calling China's employment of a weapon from space 'the first time ever' and 'a challenge we must answer'. His account that a surface-to-air launch was meant to mask the event unsettles the picture Reuters reported on the 4th of an interceptor aimed at a ground-launched missile. The War Zone notes that it is now unclear whether the ground missile was a real target or a cover for the on-orbit test, and that the link to a 31 October launch from the Taiyuan Satellite Launch Center suggested by tracking data remains unconfirmed.",
+            "Whether the intercept succeeded is still unknown. Paparo said nothing about the outcome and the Pentagon spokesperson has gone no further than being 'aware' of the test. What can now be said officially is that the platform was Shiyan-33, that the payload was employed as a missile-defence interceptor, and that China tried to conceal it. Paparo added that 'space and cyber are the first battle in any conflict', that 'if you don't hold the high ground, you're dead', and that 'the number one posture requirement for U.S. Pacific Command is on orbit'."
+          ]
+        },
+        {
+          "heading_ja": "米の自制の終わりを言葉にした空軍長官",
+          "heading_en": "The Air Force Secretary Who Put the End of U.S. Restraint into Words",
+          "paragraphs_ja": [
+            "マインク長官は、中国がこれらの能力に取り組んでいること自体は驚きでなく「届けてくる速さが驚きだ」とした上で、米国と同盟国は「世界がそうするのを防ごうとして」宇宙兵器の開発を制限してきたと振り返った。その上で「我々がこれをやるという事実を認めねばならない」と述べ、200基超の衛星を打ち上げていると付け加えた。宇宙配備迎撃体を含むゴールデンドーム計画を進める政権の中で、軍種の長が自制の終わりを明言した意味は大きい。",
+            "この発言は、宇宙の兵器化に関する国際規範の議論に直接響く。中国外交部は「宇宙の兵器化に反対する」との立場を繰り返し、国連総会では中国提出の平和利用決議が採択されたばかりである。したがって米中双方が、相手の行動を理由に自らの宇宙兵器を正当化する構図が公式発言として揃ったことになる。True Anomalyのイーブン・ロジャーズCEOは中国が「米国がまだしていないことをした」と述べ、産業側は追随を促す側に回っている。"
+          ],
+          "paragraphs_en": [
+            "Meink said it was not surprising that China is working on these capabilities but that 'the pace at which they're delivering them is the surprising part', and recalled that the United States and its allies had restricted their own development of space weapons 'because we were really trying to keep the world from doing so'. He went on: 'we have to acknowledge the fact that we're going to do this', adding that the service is launching more than 200 satellites. Coming from a service secretary in an administration pursuing space-based interceptors under Golden Dome, the statement marks the end of declared restraint.",
+            "The remarks bear directly on the debate over norms against the weaponisation of space. China's foreign ministry repeats that it 'opposes the weaponization of space', and the General Assembly has just adopted a Chinese resolution on peaceful uses. Both sides now have on record a justification of their own space weapons by reference to the other's conduct. Even Rogers, chief executive of True Anomaly, said China appears to have done 'something the U.S. has not', and industry is positioned to urge the United States to follow."
+          ]
+        }
+      ],
+      "watch_next_ja": "中国国防部・外交部の公式反応。国防総省が試験の結果や標的について追加説明をするか。宇宙軍の宇宙配備迎撃体の2028年初試験に向けた契約。12月11日の暫定予算期限とゴールデンドーム50億ドルの例外措置。国連第一委員会決議の後続の軍縮会議での宇宙兵器論議。",
+      "watch_next_en": "Any official reaction from China's defence or foreign ministry. Whether the Pentagon says more about the outcome or target. Contracts toward the Space Force's 2028 space-based interceptor test. The 11 December funding deadline and the $5 billion Golden Dome anomaly. Space-weapons debate in disarmament forums following the First Committee resolutions.",
+      "japan_relevance": false,
+      "date": "2026-12-05",
+      "stage": "",
+      "publisher": "米太平洋軍司令官・米空軍長官（レーガン国防フォーラム）",
+      "publisher_en": "Commander, U.S. Pacific Command / Secretary of the Air Force (Reagan National Defense Forum)",
+      "sources": [
+        {
+          "title": "New Details On China's Orbital Missile Interceptor Test From America's Top General In The Pacific",
+          "url": "https://www.twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
+          "publisher": "The War Zone",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "China's military conducted the 'first ever' test of a new kind of space weapon",
+          "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+          "publisher": "Ars Technica",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": false
+        },
+        {
+          "title": "China tested space-based missile interceptor, US admiral says",
+          "url": "https://piqmarkets.com/story/china-tested-space-based-missile-interceptor-us-admiral-says",
+          "publisher": "Piq Markets (citing Ars Technica, Reuters)",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "nuclear-nc3",
+        "governance-norms"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261205-02"
+    },
+    {
+      "id": "cl-20261206-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "ホルムズ海峡付近で米F-16が墜落、操縦士を無人艇Corsairが救助　米誌は味方機の誤射と報道、イランも同士討ちと主張",
+      "title_en": "U.S. F-16 Goes Down Near the Strait of Hormuz, Pilot Rescued by a Corsair Drone Boat; Trade Press Reports Friendly Fire, Iran's Military Also Claims 'Friendly Fire'",
+      "lead_ja": "米空軍のF-16が12月4日、オマーン沖のホルムズ海峡付近で墜落し、脱出した操縦士は米海軍の無人水上艇Saronic Corsairに救助された。中央軍は緊急脱出後に操縦士を救助し「良好な状態」で、原因は調査中と発表した。国防総省の当初の見立てはイランの地対空ミサイルによる撃墜であったが、Air & Space Forces Magazineは5日、予備調査に詳しい関係者の話として別の米戦闘機に撃たれた可能性が高いと報じ、イラン軍司令部も米軍の「重大な運用上の誤りと誤認」と主張した。",
+      "lead_en": "A U.S. Air Force F-16 went down near the Strait of Hormuz off Oman on 4 December, and the pilot, who ejected, was recovered by a U.S. Navy Saronic Corsair unmanned surface vessel. Central Command said its forces rescued the pilot after an emergency ejection, that he 'remains in good condition' and that the cause is under investigation. The Pentagon's initial assessment was an Iranian surface-to-air missile, but Air & Space Forces Magazine reported on the 5th, citing people familiar with a preliminary review, that the jet was likely struck by another American fighter, and Iran's military headquarters likewise alleged a 'gross operational error and misidentification' by U.S. forces.",
+      "sections": [
+        {
+          "heading_ja": "2度目となった無人艇による搭乗員救助",
+          "heading_en": "A Second Aircrew Rescue by an Unmanned Surface Vessel",
+          "paragraphs_ja": [
+            "救助に当たったCorsairは全長24フィートの自律水上艇で、メーカーは航続1,000海里、最高速力35ノット、搭載量1,000ポンドとする。運用は第5艦隊の第59任務部隊で、2021年に無人プラットフォームとAI活用の拡大を目的に設けられた部隊である。New York Timesによれば操縦士が海上にいた時間は1時間未満で、その後ヘリコプターで陸上へ搬送された。6月にはオマーン沖で撃墜された陸軍AH-64の乗員2人を同型艇が救助しており、無人艇による搭乗員救助は公知の範囲で2例目となる。",
+            "Corsairは7月にバンダルアッバース海軍基地の港湾施設を3隻で攻撃し、米軍初の海上無人機による戦闘使用も記録している。したがって同じ機体系列が、打撃と戦闘捜索救難の両方で実戦の実績を重ねたことになる。有人の救難ヘリや艦艇を危険海域へ出さずに回収できる点は、イランの無人機を1日十数機迎撃しているとされる現在の海峡の状況で、作戦上の意味を持つ。"
+          ],
+          "paragraphs_en": [
+            "The Corsair is a 24-foot autonomous surface vessel whose maker lists a 1,000-nautical-mile range, a 35-knot top speed and a 1,000-pound payload. It is operated by Fifth Fleet's Task Force 59, set up in 2021 to expand the Navy's use of unmanned platforms and AI. According to the New York Times the pilot was in the water for less than an hour before being airlifted ashore. In June a Corsair recovered the two crew of an Army AH-64 shot down off Oman, making this the second publicly known aircrew rescue by an unmanned surface vessel.",
+            "In July three Corsairs struck port facilities at Bandar Abbas naval base, the first U.S. combat use of sea drones. The same vessel family has therefore now accumulated an operational record in both strike and combat search and rescue. Recovering a pilot without sending a crewed helicopter or ship into contested waters matters in a strait where U.S. forces are said to intercept about a dozen Iranian drones a day."
+          ]
+        },
+        {
+          "heading_ja": "撃墜原因をめぐる三つの説明",
+          "heading_en": "Three Competing Explanations for the Loss",
+          "paragraphs_ja": [
+            "原因の説明は三つに分かれる。Washington Postは国防総省がイランの地対空ミサイルによる「撃墜の可能性が高い」として扱っていると伝え、CBSも当局者1人の見方として同じ内容を報じた。Air & Space Forces Magazineは5日、予備調査に詳しい関係者の話として別の米戦闘機に撃たれた可能性が高いと報じた。イラン側は、国営Mehr通信が国産「ホルダード15」で撃墜したと伝えた後に撤回し、ハタム・アル・アンビヤ中央司令部のゾルファガリ報道官が、防空データは別のF-16が誤って発射したことを示すと主張した。",
+            "確定した事実は、機体が失われたこと、操縦士が無事なこと、中央軍が原因を調査中とすることに限られる（米誌報道とイラン側主張は未確認、信頼度B3）。トランプ大統領は4日に「正確には分からない。撃たれたのかもしれないし、機体の問題かもしれない」と述べ、5日には「合意があるなら持続的なものでなければならない。さもなければ再び攻撃する」と語った。4月のF-15E喪失と6月のアパッチ撃墜に続く有人機の損失であり、味方の誤射であれば識別と交戦統制の問題として、イランの撃墜であれば部分停戦下の防空再活性化として、異なる含意を持つ。"
+          ],
+          "paragraphs_en": [
+            "Three accounts compete. The Washington Post reported that the Pentagon was treating the incident as a likely shoot-down by an Iranian surface-to-air missile, and CBS cited one official to the same effect. Air & Space Forces Magazine reported on the 5th, citing people familiar with a preliminary review, that the jet was likely struck by another American fighter. On the Iranian side, state-run Mehr first reported a kill by the domestic '15 Khordad' system and then withdrew it, and Ebrahim Zolfaghari, spokesman for the Khatam al-Anbiya Central Headquarters, said air-defence data showed another F-16 had fired by mistake.",
+            "What is established is limited to the loss of the aircraft, the pilot's safety and CENTCOM's statement that the cause is under investigation (the trade-press report and the Iranian claim are unverified; reliability B3). President Trump said on the 4th, 'We don't know exactly yet. Could have been hit, or it could have been some kind of a problem with the plane itself', and on the 5th, 'If there's going to be a deal, it has to be lasting. Otherwise, we'll hit them again.' After the F-15E lost in April and the Apache in June, this is another crewed loss in a tenth-month war that has damaged more than 80 aircraft and cost more than 50 MQ-9s. Friendly fire would raise questions of identification and engagement control; an Iranian kill would mean reactivated air defences under a partial ceasefire."
+          ]
+        }
+      ],
+      "watch_next_ja": "中央軍・空軍の調査結果の公表（誤射か被撃墜か、関与した機体・兵器）。第59任務部隊のCorsair運用隻数と救難任務への正式な位置づけ。イラン側の追加の主張と防空活動の変化。レーガン国防フォーラム「Epic Furyの教訓」パネルでの言及。",
+      "watch_next_en": "Publication of the CENTCOM and Air Force findings (friendly fire or shoot-down; aircraft and weapon involved). The number of Corsairs operated by Task Force 59 and whether rescue becomes a formal mission. Further Iranian claims and changes in air-defence activity. References at the Reagan forum panel on lessons from Epic Fury.",
+      "japan_relevance": false,
+      "date": "2026-12-04",
+      "stage": "",
+      "publisher": "米中央軍／Air & Space Forces Magazine／イラン軍司令部",
+      "publisher_en": "U.S. Central Command / Air & Space Forces Magazine / Iranian military headquarters",
+      "sources": [
+        {
+          "title": "Friendly Fire Believed Responsible for Downed F-16 Near Iran",
+          "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+          "publisher": "Air & Space Forces Magazine",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
+          "url": "https://www.militarytimes.com/news/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
+          "publisher": "Military Times",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)",
+          "url": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
+          "publisher": "The War Zone",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Pilot rescued after F-16 fighter jet goes down near Strait of Hormuz",
+          "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+          "publisher": "CBS News",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "US F-16 likely downed by friendly fire near Iran - report",
+          "url": "https://www.iranintl.com/en/202612056014",
+          "publisher": "Iran International",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "c2-decision"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "sustain",
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261206-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "英MI6長官、AI開発者に「公開前の独立評価」と「人間を決定点に」を要求　中国とは危機ホットラインを提案",
+      "title_en": "MI6 Chief Asks AI Developers for Independent Evaluation Before Release and a Human at the Decision Point; 'Released Models Cannot Be Recalled', Proposes Crisis Hotlines with China",
+      "lead_ja": "英秘密情報部（MI6）のブレイズ・メトレウェリ長官は12月5日、カタールの第24回ドーハ・フォーラムで演説し、2027年を「複雑で、争われ、エスカレーションの経路にある不和の平和（unpeace）の世界」と描いた。長官は「シリコンバレーから上海まで」のAI開発者に、公開前に独立評価者へアクセスを与えること、防御側を優先すること、人間を決定点に置くことの三つを求め、「公開されたモデルは回収できない。一方通行の扉だ」と述べた。中国に対しては、危機ホットライン、事故報告、試験・評価で合意できると呼びかけた。",
+      "lead_en": "Blaise Metreweli, Chief of the Secret Intelligence Service, told the 24th Doha Forum in Qatar on 5 December that 2027 would be 'a world of unpeace that is complex, contested and on an escalatory path'. She asked AI developers 'from Silicon Valley to Shanghai' to give independent evaluators access before release, to put defenders first and to keep a human at the decision point, warning that 'released models cannot be recalled. It is a one-way door.' To China she proposed agreement on crisis hotlines, incident reporting, and testing and evaluation.",
+      "sections": [
+        {
+          "heading_ja": "「公開されたモデルは回収できない」",
+          "heading_en": "'Released Models Cannot Be Recalled'",
+          "paragraphs_ja": [
+            "演説はAIを「紛争を加速させ、不信を駆り立てる」ために使われるものとして扱い、「技術的な能力の増大が、意味のある人間の統制と責任の減少を意味しないようにするにはどうするか」と問うた。長官は「AIの能力が我々の監督や統制の能力を超えて急増しないための仕組みが必要だ」とし、人間による統制を「技術標準、透明性、独立の検証」で担保すべきだと述べた。防御側が「AIが発見した脆弱性を、露出し悪用される前に修正する競争」を強いられる現状と、AIが「化学・生物・自律兵器へのアクセスや開発を加速しうる」可能性を具体的な懸念として挙げた。",
+            "開発者への三つの要求は、英国のAI安全研究所（AISI）の年間予算が8,000万ポンドであるという数字と併せて示された。公開前の独立評価、防御側の優先、人間の決定点の維持という要求は、同じ週にAI企業が暗号の弱点を政府へ先に報告し、公開範囲を協議した経緯と重なる。長官はMI6自身がAIの「早期採用者」であり、脅威を「より速く、より遠くまで」発見し妨害するためにいまAIを使っていると述べ、「道具がどう使われ、濫用されるかを間近で見ている」立場から要求していると位置づけた。"
+          ],
+          "paragraphs_en": [
+            "The speech treated AI as something 'being used to accelerate conflict, and drive mistrust', and asked 'how do we ensure that greater technological capability does not mean less meaningful human control and responsibility?' Metreweli said 'we must have the mechanisms in place to ensure AI capabilities don't surge beyond our ability to oversee or control them', with human control secured by 'technical standards, transparency and independent verification'. She cited defenders racing 'to patch vulnerabilities discovered by AI, before they are exposed and exploited', and the risk that AI 'might accelerate access to or the development of chemical, biological or autonomous weapons'.",
+            "The three requests to developers came alongside the figure that the UK's AI Security Institute is funded at £80 million a year. Independent evaluation before release, priority for defenders and a human at the decision point mirror the week's events, in which AI companies reported cryptographic weaknesses to government first and negotiated what to disclose. Metreweli said MI6 'has been an early adopter of AI' and is using it now 'to spot and disrupt threats faster and further', presenting the demands as coming from an agency that sees 'up close how the tools are being used and abused'."
+          ]
+        },
+        {
+          "heading_ja": "中国への対話提案とロシアへの警告",
+          "heading_en": "An Offer of Dialogue to China and a Warning on Russia",
+          "paragraphs_ja": [
+            "中国については「中国の研究所はオープンウェイト開発の最先端にいる」と認め、「中国政府は我々全員が機会とリスクを管理する上で価値ある声を持つ」とした上で、「英国は中国が我々の安全保障に突きつける挑戦を過小評価しない」が「我々は話し合うことができるし、話し合わねばならない」と述べた。合意可能な領域として危機ホットライン、事故報告、試験と評価を挙げた点は、米中の軍事AI対話が停滞する中で、英国が情報機関の長の言葉で枠組みを示したものといえる。",
+            "ロシアに関しては、ウクライナでの死傷者が160万人を超え、今年の占領地は国土の0.3%にとどまるとし、「ロシアは明日にも戦争を終わらせることができる」と述べた。「ロシアが偽情報予算を劇的に増やす中、今後は認知戦の増大を予期すべきだ」「広範で複雑なサイバー攪乱の時期を予期すべきだ」という予告は、「ハイブリッド」や「閾値以下」という語の背後で人々が感じるのは「恐怖と不確実性」だという表現とともに、欧州の抑止を社会の強靱性の問題として組み立て直す趣旨である。イランについては、海峡を「人質」に取り続ける限り「戦争を再開させかねない」とし、外交的解決を「航行の自由を回復する唯一の道」とした。"
+          ],
+          "paragraphs_en": [
+            "On China she acknowledged that 'Chinese labs are at the cutting edge of open-weight development' and that 'the Chinese government has a valuable voice in how we all manage the opportunities and risks', adding that 'Britain does not underestimate the challenge China poses to our security' but 'we can and we must talk to each other about how to navigate this'. Naming crisis hotlines, incident reporting, and testing and evaluation as areas of possible agreement amounts to a British framework, voiced by an intelligence chief, at a time when U.S.–China military AI dialogue is stalled.",
+            "On Russia she said Moscow had suffered more than 1.6 million casualties in Ukraine while taking 0.3 per cent of the country this year, and that 'Russia could choose to end it tomorrow'. Her forecasts that 'we should expect increased cognitive warfare ahead, as Russia dramatically increases its misinformation budget' and 'a period of broad, complex cyber disruption', together with the remark that behind words like 'hybrid' or 'sub-threshold' what people feel 'is terror and uncertainty', recast European deterrence as a question of societal resilience. On Iran she said that holding the Strait hostage 'could restart the war' and that a diplomatic settlement is 'the only way to restore freedom of navigation'."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月9日：英国家サイバー行動計画の公表。英AISIがG20前に公表するとした国際標準の詳細。米中・英中のAI安全対話で危機ホットラインや事故報告が議題になるか。英国のフロンティアAI企業への公開前評価の制度化の動き。",
+      "watch_next_en": "9 December: publication of the UK national cyber action plan. Details of the international standards the UK AISI said it would publish before the G20. Whether crisis hotlines and incident reporting enter U.S.–China or UK–China AI safety talks. Steps toward formalising pre-release evaluation of frontier models in the UK.",
+      "japan_relevance": false,
+      "date": "2026-12-05",
+      "stage": "",
+      "publisher": "英秘密情報部（MI6）長官",
+      "publisher_en": "Chief of the UK Secret Intelligence Service (MI6)",
+      "sources": [
+        {
+          "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
+          "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+          "publisher": "GOV.UK",
+          "date": "2026-12-05",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "UK spy chief describes a new era of 'unpeace', in rare speech at Doha Forum",
+          "url": "https://www.euronews.com/2026/12/05/uk-spy-chief-describes-a-new-era-of-unpeace-in-rare-speech-at-doha-forum",
+          "publisher": "Euronews",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "governance-norms",
+        "cognitive"
+      ],
+      "actors": [
+        "GB",
+        "CN",
+        "RU"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [
+        "cognitive-domain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261206-05",
+      "rank": 5,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "トランプ大統領「超知能に勝たねばならない」　1.5兆ドル国防投資の年内可決を要求、台湾向け武器売却は「判断する」",
+      "title_en": "Trump Tells the Reagan National Defense Forum 'We Have to Win Superintelligence', Demands a $1.5 Trillion Defence Investment Before Year-End, Says 'We'll Make a Decision' on Taiwan Arms",
+      "lead_ja": "トランプ大統領は12月4日夕、現職大統領として初めてレーガン国防フォーラムで基調演説を行い、「超知能を見れば我々は大差で先行している」「我々はSI、超知能に勝たねばならない」と述べた。中国は「現代で最大かつ最も重大な国防増強」を進めており「山火事のように建設している」として、「年内にこの議会は史上初の1.5兆ドルの国防投資を可決せねばならない」と求めた。同日、記者団に140億ドル規模の台湾向け武器売却の判断時期を問われ、「判断を下す」とだけ答えた。",
+      "lead_en": "On the evening of 4 December President Trump became the first sitting president to give the keynote at the Reagan National Defense Forum, saying 'if you look at superintelligence, we're leading by a lot' and 'we have to win SI. We have to win superintelligence.' He said China 'is engaged in the largest and most consequential defense buildup in modern times' and is 'building like wildfire', and that 'before the year is done, this Congress must pass the first-ever $1.5 trillion defense investment'. Asked the same day when he would decide on a roughly $14 billion arms package for Taiwan, he said only, 'We'll make a decision.'",
+      "sections": [
+        {
+          "heading_ja": "超知能と半導体を国防の中心に据えた演説",
+          "heading_en": "A Speech That Put Superintelligence and Chips at the Centre of Defence",
+          "paragraphs_ja": [
+            "約45分の演説は「力による平和」を軸に、イラン戦争を「圧倒的に成功」と呼び、「いつでも仕留められるが、我々は待っている」と語るなど、外交・軍事の実績擁護に多くを割いた。その中で技術に関する部分は、政権が11月に国防総省のAI組織を「超知能室」へ改称した流れに沿い、「人工知能」の語を使わず「超知能」で統一された。前政権下で「米国はチップ競争と超知能競争に負ける軌道にあった」とし、アリゾナのTSMC投資を3,650億ドルと紹介して半導体を安全保障の中核に置いた。",
+            "無人機、自律システム、ゴールデンドームへの言及は演説にはない。前日に下院委員長らが求めたチップの位置追跡や、上院銀行委員会が承認した商務長官への召喚状にも触れず、Nvidiaの名も出なかった。したがって演説の技術面の内容は、競争の勝利を目標として掲げる宣言にとどまり、輸出管理や自律兵器の統制といった制度の論点は会場の各パネルと議会に残された形である。"
+          ],
+          "paragraphs_en": [
+            "The roughly 45-minute speech was built around 'peace through strength' and devoted most of its time to defending the record, calling the Iran war 'overwhelmingly successful' and saying 'we can finish them off anytime we want, but we're waiting for them'. The technology passages followed the administration's November renaming of the Pentagon's AI office as the 'Super Intelligence Office', avoiding the words 'artificial intelligence' in favour of 'superintelligence'. He said that under the previous administration 'the United States was on track to lose the chip race and lose the superintelligence race', and cited TSMC's Arizona investment, which he put at $365 billion, placing semiconductors at the core of security.",
+            "There was no mention of drones, autonomous systems or Golden Dome. He did not refer to the chip-tracking demands made by House committee leaders the day before, to the Senate Banking Committee's authorised subpoena for the commerce secretary, or to Nvidia by name. The technology content was therefore a declaration of the goal of winning the competition, leaving the institutional questions of export controls and the control of autonomous weapons to the forum's panels and to Congress."
+          ]
+        },
+        {
+          "heading_ja": "1.5兆ドルの要求と歳出委員会の現実",
+          "heading_en": "The $1.5 Trillion Ask and the Appropriators' Reality",
+          "paragraphs_ja": [
+            "大統領は昨年署名した1兆ドルの国防予算を引き合いに、軍事費の対GDP比が1940年以来の低水準に近いと述べ、中国の増強への対応として1.5兆ドルを正当化した。Breaking Defenseによれば、この数字のうち約3,500億ドルは上院のフィリバスターを避けられる財政調整法に依存し、議員らは年明けに民主党が両院の多数を握る前の成立を険しいと見ている。歳出委員会はホワイトハウスの1.1兆ドルの基礎要求に近い水準で作業を進めている。",
+            "11日の暫定予算期限と、NDAAとの抱き合わせ審議が重なる中で、1.5兆ドルの「年内可決」は政治的な要求として機能している。上院では多数党院内総務が3日に、政府資金と場合によってはNDAAを載せる受け皿法案の手続きを始めた。国防授権の現行期限は12月31日、第119議会の終了は2027年1月3日であり、それまでに成立しなければ両院の法案は失効する。"
+          ],
+          "paragraphs_en": [
+            "Citing the $1 trillion defence budget he signed last year, Trump said military spending as a share of the economy had been near its lowest since 1940 and justified $1.5 trillion as a response to China's buildup. According to Breaking Defense, about $350 billion of that figure depends on reconciliation, which avoids a Senate filibuster, and lawmakers see passage as a steep climb before Democrats take control of both chambers in the new year. Appropriators are working toward a figure closer to the White House's $1.1 trillion base request.",
+            "With the 11 December funding deadline and the pairing of the NDAA with a year-end spending measure, 'before the year is done' functions as a political demand. The Senate majority leader began procedural steps on the 3rd on a shell bill that could carry government funding and possibly the NDAA. Current defence authorisations expire on 31 December and the 119th Congress ends on 3 January 2027; if nothing is enacted by then, both chambers' bills lapse."
+          ]
+        },
+        {
+          "heading_ja": "台湾への140億ドルと立法院の予算凍結",
+          "heading_en": "The $14 Billion for Taiwan and the Legislature's Freeze",
+          "paragraphs_ja": [
+            "大統領は4日、レーガン図書館で記者団に140億ドル規模の台湾向け武器売却の判断時期を問われ「判断を下す」と述べ、時期は示さなかった。5月の北京での米中首脳会談後に「間もなく判断する」としてから半年以上が経ち、習近平主席は12月中旬のG20首脳会合でフロリダを訪れる見通しで、売却の判断はその前後の対中関係と不可分になっている。国務省は6月に、売却の進行は中国との協議に依存せず「六つの保証」が政策を導くと議会に説明している。",
+            "台湾側では、立法院の外交国防委員会が3日に2027年度国防予算の初審を終え、215億台湾ドルを凍結し、7,600万台湾ドルを削減、59項目を保留とした。頼清徳総統は5日、国防費の増額は「船を揺らすことではない」と述べ、超党派の責務だと訴えた。11月末の地方選挙で与党が議席を伸ばした後も、無人機を含む調達の執行は立法院の審査日程に左右される。"
+          ],
+          "paragraphs_en": [
+            "Asked at the Reagan Library on the 4th when he would decide on the roughly $14 billion package for Taiwan, Trump said 'we'll make a decision' and gave no date. More than six months have passed since he said a decision would come soon after the May summit with Xi Jinping in Beijing; the two met again in Washington in September and in Shenzhen in November, and Xi is expected in Florida for the G20 in mid-December, so the decision is bound up with the state of relations around that visit. In June the State Department told Congress that the package did not depend on talks with China and that the Six Assurances still guide policy.",
+            "In Taiwan, the Legislative Yuan's Foreign Affairs and National Defense Committee concluded its preliminary review of the 2027 defence budget on the 3rd, freezing NT$21.5 billion, cutting NT$76 million and setting aside 59 items. President Lai said on the 5th that raising the defence budget 'is not rocking the boat' and is a duty across party lines. Even after the ruling party's gains in late-November local elections, execution of procurement including drones depends on the legislature's review calendar."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月11日：暫定予算の期限とNDAA協議文書。財政調整による3,500億ドルの扱い。台湾向け140億ドル武器売却の決定時期（G20での米中首脳会談の前後）。立法院での2027年度国防予算の本審議と凍結解除の条件。5日のフォーラム各パネル（太平洋の抑止と超知能、Epic Furyの教訓）の発言。",
+      "watch_next_en": "11 December: funding deadline and NDAA conference text. Fate of the $350 billion reconciliation component. Timing of the $14 billion Taiwan arms decision around the G20 meeting with Xi. Full review of Taiwan's 2027 defence budget and conditions for lifting the freeze. Remarks from the forum's 5 December panels on Pacific deterrence and superintelligence and on lessons from Epic Fury.",
+      "japan_relevance": false,
+      "date": "2026-12-04",
+      "stage": "",
+      "publisher": "米大統領（レーガン国防フォーラム）",
+      "publisher_en": "President of the United States (Reagan National Defense Forum)",
+      "sources": [
+        {
+          "title": "Trump uses Reagan forum speech to defend foreign policy record",
+          "url": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/",
+          "publisher": "Breaking Defense",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Transcript: President Trump Remarks at the Reagan National Defense Forum",
+          "url": "https://singjupost.com/transcript-president-trump-remarks-at-the-reagan-national-defense-forum/",
+          "publisher": "SingjuPost (transcript)",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Trump says decision will be made on US$14 billion Taiwan arms sale",
+          "url": "https://focustaiwan.tw/politics/202612050004",
+          "publisher": "Focus Taiwan (CNA)",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Boosting defense budget a responsibility, not provocation against China: Lai",
+          "url": "https://focustaiwan.tw/politics/202612050009",
+          "publisher": "Focus Taiwan (CNA)",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "NDAA 2027 Timeline: What Happens Next",
+          "url": "https://ndaa.ai/guides/fy2027-ndaa-status",
+          "publisher": "NDAA.AI",
+          "date": "2026-12-03",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "compute-export",
+        "governance-norms"
+      ],
+      "actors": [
+        "US",
+        "CN",
+        "TW"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261206-06",
+      "rank": 6,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "ロシアの夜間攻撃は無人機123機中105機がジェット型で85%に　Kh-101は25発全て迎撃も36か所に着弾、7人死亡",
+      "title_en": "Russia's Overnight Attack: 105 of 123 Drones Jet-Powered, an 85% Share; All 25 Kh-101s Intercepted but Hits at 36 Locations, Seven Killed",
+      "lead_ja": "ウクライナ空軍によれば、ロシアは12月4日18時30分から5日朝にかけて、シャヘド型攻撃無人機123機（うちジェット推進型105機）と囮無人機、Kh-101巡航ミサイル25発、イスカンデルM・S-400・ツィルコンの弾道・極超音速ミサイルを発射した。5日10時時点で無人機92機（ジェット型73機を含む）と巡航ミサイル25発全てを撃墜または抑止したとされる一方、36か所で着弾、8か所で残骸落下が記録された。キーウ・インディペンデントの集計では全国で7〜8人が死亡し、57〜59人が負傷した。",
+      "lead_en": "According to the Ukrainian Air Force, from 18:30 on 4 December Russia launched 123 Shahed-type strike drones, 105 of them jet-powered, plus decoys, 25 Kh-101 cruise missiles and Iskander-M, S-400 and Zircon ballistic and hypersonic missiles. As of 10:00 on the 5th, 92 drones including 73 jet types and all 25 cruise missiles had been downed or suppressed, while hits were recorded at 36 locations and debris at eight. By the Kyiv Independent's tally, seven to eight people were killed and 57 to 59 injured nationwide.",
+      "sections": [
+        {
+          "heading_ja": "ジェット型の比率は一週間で5割から85%へ",
+          "heading_en": "The Jet Share Rose from Half to 85 Per Cent in a Week",
+          "paragraphs_ja": [
+            "ジェット推進型の構成比は、12月1日夜の105機中86機（82%）、3日夜の77機中52機（68%）、4日夜の88機中36機（41%）、5日朝の71機中51機（72%）を経て、今回123機中105機（85%）に達した。発射地点はオリョール、シャタロヴォ、プリモルスコ・アフタルスク、ミレロヴォとクリミアのフヴァルディイスケで、前夜より2か所増えた。ジェット型の無力化率は105機中73機で70%、全体では123機中92機で75%であり、前夜の76%、80%から低下した（空軍発表、数字は未検証、B2）。",
+            "ジェット型の大量投入は、速度と高度でプロペラ型より迎撃を難しくし、迎撃手段をより高価なものへ押し上げる。前夜までの数十機規模では8割前後を保っていた無力化率が、100機超の集中では7割へ下がった事実は、構成比そのものより投入規模が防空の飽和点を左右することを示す。約5機が報告時点で飛行中とされ、最終的な数字は変わりうる。"
+          ],
+          "paragraphs_en": [
+            "The jet-powered share has moved from 86 of 105 (82%) on the night of 1 December, 52 of 77 (68%) on the 3rd, 36 of 88 (41%) on the 4th and 51 of 71 (72%) on the morning of the 5th to 105 of 123 (85%) in this attack. Launch sites were Oryol, Shatalovo, Primorsko-Akhtarsk and Millerovo in Russia and Hvardiiske in Crimea, two more than the previous night. The neutralisation rate for jet types was 73 of 105, or 70%, and 92 of 123, or 75%, overall, down from 76% and 80% the night before (Air Force figures, unverified, B2).",
+            "Mass use of jet types makes interception harder than for propeller drones by speed and altitude and pushes the defence toward costlier interceptors. That a rate of about 80% held at scales of several dozen but fell to 70% in a wave of more than 100 suggests that the size of a salvo, more than the jet share itself, determines where air defence saturates. About five drones were still airborne at the time of the report, so the final figures may change."
+          ]
+        },
+        {
+          "heading_ja": "弾道・極超音速ミサイルと36か所の着弾",
+          "heading_en": "Ballistic and Hypersonic Missiles and 36 Impact Sites",
+          "paragraphs_ja": [
+            "巡航ミサイル25発はヴォログダ州上空から発射され、全て撃墜または抑止されたとされる。一方、ブリャンスク州とクルスク州からの弾道・極超音速ミサイルについて空軍は機数も迎撃数も示しておらず、キーウのドニプロ地区とチェルカースィ州カニウへの弾道ミサイル着弾が報告されている。キーウでは4日夜から5日未明にかけて少なくとも2人が死亡し、22人が負傷した。ポルタヴァ州クレメンチュクでは無人機が道路を直撃して2人が死亡、16人が負傷し、ドニプロペトロウシク州とムィコラーイウ州ではエネルギー施設が標的となった。",
+            "巡航ミサイルの全弾迎撃と、弾道ミサイル・無人機による着弾の併存は、迎撃資源の配分を映す。ザカルパッチャ州でジェット型2機が撃墜されたことは、西部国境付近まで到達する機体が常態化していることを示し、NATOが東翼で進める対無人機初期能力の工程と直接つながる。ロシア国防省は5日、ウクライナの無人機332機をベルゴロド、ブリャンスク、クルスク、オリョール、モスクワ州など9地域で撃墜したと発表した（同省発表、未検証）。"
+          ],
+          "paragraphs_en": [
+            "The 25 cruise missiles were launched from airspace over Vologda region and are all said to have been downed or suppressed. For the ballistic and hypersonic missiles from Bryansk and Kursk the Air Force gave neither a count nor an intercept figure, and ballistic impacts were reported in Kyiv's Dniprovskyi district and in Kaniv, Cherkasy region. In Kyiv at least two people were killed and 22 injured between the evening of the 4th and the early hours of the 5th. In Kremenchuk, Poltava region, a drone struck a road, killing two and injuring 16, and energy facilities were targeted in Dnipropetrovsk and Mykolaiv regions.",
+            "The combination of a complete cruise-missile intercept with ballistic and drone impacts reflects how interceptor resources are allocated. Two jet-powered drones shot down over Zakarpattia show that drones reaching the western border have become routine, which ties directly to NATO's timeline for initial counter-drone capability on the eastern flank. Russia's defence ministry said on the 5th that it had downed 332 Ukrainian drones over nine regions including Belgorod, Bryansk, Kursk, Oryol and Moscow (ministry claim, unverified)."
+          ]
+        }
+      ],
+      "watch_next_ja": "弾道・極超音速ミサイルの発射数と迎撃数の公表。ジェット型の100機超の集中が続く場合の無力化率の推移。ポーランド・ルーマニア上空での迎撃をめぐるNATOの判断。エネルギー施設への被害とウクライナの電力供給状況。",
+      "watch_next_en": "Publication of ballistic and hypersonic missile counts and intercepts. The neutralisation rate if waves of more than 100 jet-powered drones continue. NATO decisions on interception over Polish and Romanian airspace. Damage to energy facilities and Ukraine's power supply.",
+      "japan_relevance": false,
+      "date": "2026-12-05",
+      "stage": "",
+      "publisher": "ウクライナ空軍／ロシア国防省",
+      "publisher_en": "Ukrainian Air Force / Russian Ministry of Defence",
+      "sources": [
+        {
+          "title": "Air defense downs all 25 cruise missiles, 73 jet-powered drones, hits recorded at 36 locations",
+          "url": "https://en.interfax.com.ua/news/general/1247594.html",
+          "publisher": "Interfax-Ukraine",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russian attacks kill 8, injure 59 across Ukraine over the past day as ballistic missiles target several oblasts",
+          "url": "https://kyivindependent.com/russian-attacks-kill-8-injure-59-across-ukraine-over-the-past-day-as-ballistic-missiles-target-several-oblasts/",
+          "publisher": "Kyiv Independent",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "332 Ukrainian drones downed in Russia over day",
+          "url": "https://tass.com/defense/2230183",
+          "publisher": "TASS",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261205-06"
+    },
+    {
+      "id": "cl-20261206-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ウクライナ参謀本部、ニジニ・ノヴゴロド州の火薬工場と第53砲兵廠への攻撃結果を公表　爆薬成分と弾薬組立の工場に損害と発表",
+      "title_en": "Ukrainian General Staff Reports Results of Strikes on an Explosives Plant and the 53rd Arsenal in Nizhny Novgorod Region: Damage Claimed to Explosive-Component and Munitions-Assembly Workshops",
+      "brief_text_ja": "ウクライナ軍参謀本部は12月5日、4日夜の攻撃の結果として、ジェルジンスクのスヴェルドロフ工場でオクトーゲンとヘキソーゲンの成分を製造する工房に損害と火災を、ユガネツ近郊の第53砲兵廠（GRAU）で弾薬の中間・最終組立工房に損害を確認したと発表した。参謀本部はロシアが対ウクライナで使える弾薬を減らす効果があるとする一方、州当局は被害を公表しておらず、損害の規模は独立に確認されていない（B3）。ロシア国防省は同日、無人機332機を迎撃したと発表した。",
+      "brief_text_en": "On 5 December the Ukrainian General Staff said that strikes on the night of the 4th damaged and set fire to workshops producing octogen and hexogen components at the Sverdlov plant in Dzerzhinsk, and damaged intermediate and final munitions-assembly workshops at the 53rd GRAU arsenal near Yuganets, Nizhny Novgorod region. It said the hits should reduce the ammunition available to Russia; regional authorities have not reported consequences and the scale of damage is unverified (B3). Russia's defence ministry said the same day it had intercepted 332 drones.",
+      "japan_relevance": false,
+      "date": "2026-12-05",
+      "stage": "",
+      "publisher": "ウクライナ軍参謀本部",
+      "publisher_en": "General Staff of the Armed Forces of Ukraine",
+      "sources": [
+        {
+          "title": "Ukraine Strikes Sverdlov Explosives Plant and 53rd GRAU Arsenal in Nizhny Novgorod Region",
+          "url": "https://en.h.ua/2026/12/05/ukraine-strikes-sverdlov-plant-53rd-arsenal-nizhny-novgorod",
+          "publisher": "h.ua",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "332 Ukrainian drones downed in Russia over day",
+          "url": "https://tass.com/defense/2230183",
+          "publisher": "TASS",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "UA",
+        "RU"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage",
+        "assess"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261206-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "政府、防衛費5年総額で最大70兆円を視野に検討と時事　当初の60兆円程度から積み増し、首相が近く判断",
+      "title_en": "Government Weighing a Five-Year Defence Total of Up to 70 Trillion Yen, Jiji Reports; Up from the Initial 60 Trillion, Prime Minister to Decide Soon",
+      "brief_text_ja": "時事通信は12月5日、政府が2027年度からの5年間の防衛費総額について、当初検討した60兆円程度から積み増し、与党と保守層の増額要求を受けて最大70兆円を視野に検討しており、高市首相が近く判断すると関係者の話として報じた。財源は歳出改革や税外収入といった大枠の提示にとどまる可能性があり、経済安全保障や海上保安庁の経費を防衛関連として総額に算入する案も出ているという。防衛省は円安と物価高、安全保障環境を理由に70〜80兆円を求めていた。",
+      "brief_text_en": "Jiji Press reported on 5 December, citing informed sources, that the government is considering a five-year defence total from FY2027 of up to 70 trillion yen, up from the roughly 60 trillion it first examined, in response to calls from the ruling parties and conservatives; Prime Minister Takaichi will decide soon. Funding may be presented only as broad frameworks such as expenditure reform and non-tax revenue, and some proposals would count economic-security and Japan Coast Guard spending toward the total. The Defence Ministry had sought 70 to 80 trillion yen, citing the weaker yen, inflation and the security environment.",
+      "japan_relevance": true,
+      "date": "2026-12-05",
+      "stage": "",
+      "publisher": "時事通信",
+      "publisher_en": "Jiji Press",
+      "sources": [
+        {
+          "title": "Takaichi Administration Eyes 5-Year Defense Budget of 70 T. Yen",
+          "url": "https://www.nippon.com/en/articles/-/58463",
+          "publisher": "Jiji Press (via nippon.com)",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "防衛費積み増し検討 最大７０兆円視野、近く高市首相判断―与党・保守層を意識",
+          "url": "https://www.jiji.com/jc/article?k=2026120500342&g=pol",
+          "publisher": "時事通信",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "governance-norms"
+      ],
+      "actors": [
+        "JP"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261205-04"
+    },
+    {
+      "id": "cl-20261206-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "DIUと宇宙軍、「プロジェクト・ハイドラ」で3社に試作契約　既存の地上局を置き換えずにデータを連接",
+      "title_en": "DIU and Space Force Award Prototypes to Anduril, DRS Raft and Snowflake under 'Project Hydra' to Link Ground Systems Without Replacing Them",
+      "brief_text_ja": "国防イノベーション・ユニット（DIU）は12月3日、宇宙システム司令部と進める「プロジェクト・ハイドラ」の試作契約をAnduril、DRS Raft、Snowflakeの3社に与えたと発表した。衛星コンステレーションごとに別々に造られ互換性のない地上システムを、「高価な全面的なハードウェア更新を要せずに」接続し、戦術データを迅速に共有することが目標で、AndurilはAI基盤のLattice、DRS RaftはRaft Data PlatformとRaft AI Mission Systemを提供する。契約額・期間は非公表で、長年続く「企業地上サービス（EGS）」との関係も説明されていない。",
+      "brief_text_en": "On 3 December the Defense Innovation Unit announced prototype awards to Anduril, DRS Raft and Snowflake under Project Hydra, run with Space Systems Command. The aim is to connect ground systems built separately for each satellite constellation 'without requiring costly wholesale hardware replacements' so tactical data can be shared quickly; Anduril offers its AI-driven Lattice layer and DRS Raft its Raft Data Platform and Raft AI Mission System. Values and durations were not disclosed, and the relationship to the long-running Enterprise Ground Services effort was not explained.",
+      "japan_relevance": false,
+      "date": "2026-12-03",
+      "stage": "awarded",
+      "publisher": "米国防イノベーション・ユニット（DIU）／宇宙システム司令部",
+      "publisher_en": "U.S. Defense Innovation Unit / Space Systems Command",
+      "sources": [
+        {
+          "title": "DIU, Space Force launch 'Project Hydra' to link 'siloed' space ground systems",
+          "url": "https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/",
+          "publisher": "Breaking Defense",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "DIU, Space Force tap 3 companies for tactical C2 prototyping effort",
+          "url": "https://defensescoop.com/2026/12/04/diu-space-force-tap-3-companies-tactical-c2-prototyping/",
+          "publisher": "DefenseScoop",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "c2-decision",
+        "industry-procurement"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "decide"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261206-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "上院銀行委スコット委員長、チップ輸出3法案のNDAA添付を了承とBloomberg　協議文書は未公表",
+      "title_en": "Senate Banking Chair Scott Signs Off on Attaching the AI Overwatch, Chip Security and MATCH Acts to the NDAA, Bloomberg Reports; Conference Text Still Unpublished, Deadline 31 December",
+      "brief_text_ja": "Bloombergは12月3日、上院銀行委員会のスコット委員長が、対中AIチップ輸出に議会の関与を加えるAI Overwatch法、海外のAIチップの所在追跡を義務づけるChip Security法、同盟国に製造装置の対中販売制限を促すMATCH法の3法案をNDAAに添付することを了承したと報じた。両院指導部が添付に合意した後、同委員長が「承認を要する最後の議員」であった。NDAA協議文書は3日時点で未公表で、現行の授権期限は12月31日、第119議会の終了は2027年1月3日であり、暫定予算の期限である11日に向けて一括審議が検討されている。",
+      "brief_text_en": "Bloomberg reported on 3 December that Senate Banking Committee Chairman Tim Scott had approved attaching three bills to the NDAA: the AI Overwatch Act, which inserts Congress into decisions on AI-chip exports to China; the Chip Security Act, which requires tracking of AI chips abroad; and the MATCH Act, which presses allies to restrict sales of chipmaking equipment to China. After House and Senate leaders agreed to the attachment, Scott was 'the final lawmaker who needed to give his blessing'. Conference text remained unpublished as of the 3rd; current authorisations expire on 31 December and the 119th Congress ends on 3 January 2027, with a combined vote under discussion around the 11 December funding deadline.",
+      "japan_relevance": false,
+      "date": "2026-12-03",
+      "stage": "",
+      "publisher": "Bloomberg（AI Weekly経由）／NDAA.AI",
+      "publisher_en": "Bloomberg (via AI Weekly) / NDAA.AI",
+      "sources": [
+        {
+          "title": "Scott Clears AI Overwatch, Chip Security, MATCH Acts for NDAA",
+          "url": "https://aiweekly.co/alerts/scott-clears-ai-overwatch-chip-security-match-acts-for-ndaa",
+          "publisher": "AI Weekly (citing Bloomberg)",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "NDAA 2027 Timeline: What Happens Next",
+          "url": "https://ndaa.ai/guides/fy2027-ndaa-status",
+          "publisher": "NDAA.AI",
+          "date": "2026-12-03",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export",
+        "governance-norms"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261205-03"
+    },
+    {
+      "id": "cl-20261206-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "AFWERX、基地への無人機侵入を分析するAI基盤に最大200万ドルを追加　北方軍司令官は「1日1〜2回の侵入」",
+      "title_en": "AFWERX Adds Up to $2 Million for Base Operations' AI Platform Analysing Drone Incursions at Installations; NORTHCOM Commander Cites 'One to Two a Day'",
+      "brief_text_ja": "DefenseScoopによれば、米空軍のAFWERXは12月4日までに、ワシントンの脅威情報企業Base Operationsが航空機動軍団と進めてきた対無人機分析基盤を実運用へ移すため、戦術的資金増額（TACFI）で既存契約を最大200万ドル、2028年初めまで拡張した。基盤は個別の探知システムの上に置かれ、テレメトリや飛行パターンの反復・類似をAIで突き合わせて侵入の要精査度を判定し、基地間で比較する。同社のシスキンドCEOは、北方軍司令官が軍事施設への侵入を「1日1〜2回」と述べたことを引き、今後24か月でデータ統合と政府主導の運用試験を行うとした。",
+      "brief_text_en": "According to DefenseScoop, by 4 December the Air Force's AFWERX had extended an existing contract with Base Operations, a Washington threat-intelligence firm, by up to $2 million through early 2028 under a Tactical Funding Increase, to operationalise the counter-drone analytics platform developed with Air Mobility Command. The platform sits above point detection systems, correlates telemetry and flight patterns with AI to flag which incursions need deeper review, and compares activity across installations. CEO Cory Siskind cited the NORTHCOM commander's statement that incursions occur 'one to two times a day' at military installations, with data integration and government-led operational testing planned over the next 24 months.",
+      "japan_relevance": false,
+      "date": "2026-12-04",
+      "stage": "awarded",
+      "publisher": "米空軍AFWERX／Base Operations",
+      "publisher_en": "U.S. Air Force AFWERX / Base Operations",
+      "sources": [
+        {
+          "title": "AFWERX moves to operationalize counter-drone analytics prototype as unauthorized incursions surge",
+          "url": "https://defensescoop.com/2026/12/04/afwerx-counter-drone-analytics-prototype-base-operations/",
+          "publisher": "DefenseScoop",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting",
+        "industry-procurement"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-07",
+      "text_ja": "日本：「総合的な国力から安全保障を考える有識者会議」の最終会合と報告（7日前後）。米FAAのPart 108（視程外飛行）最終規則の法定期限。中国国際航空航天博覧会（珠海、7〜13日。無人装備展示区は7〜10日、対無人機演示は毎日15時）。",
+      "text_en": "Japan: final meeting and report of the expert panel on security from the perspective of comprehensive national power (around the 7th). Statutory deadline for the FAA's Part 108 (BVLOS) final rule. Airshow China (Zhuhai, 7–13 December; unmanned-systems zone 7–10 December, counter-drone demonstrations daily at 15:00)."
+    },
+    {
+      "date": "2026-12-09",
+      "text_ja": "英国：国家サイバー行動計画の公表。",
+      "text_en": "UK: publication of the national cyber action plan."
+    },
+    {
+      "date": "2026-12-10",
+      "text_ja": "Nvidiaに対する上院銀行委員会の文書保全命令の遵守確認期限。下院国土安全保障委員会サイバーセキュリティ小委員会の公聴会（AI脅威・暗号リスク・大規模IT障害への備え）。",
+      "text_en": "Deadline for Nvidia to confirm compliance with the Senate Banking Committee's preservation order. House Homeland Security cybersecurity subcommittee hearing on AI threats, encryption risks and major IT failures."
+    },
+    {
+      "date": "2026-12-11",
+      "text_ja": "日本：首相の防衛費5年総額の表明目標日。米継続予算決議の期限。NDAA協議文書と輸出管理3法案（AI Overwatch・Chip Security・MATCH）の扱い。ゴールデンドーム50億ドルの例外措置要請の行方。",
+      "text_en": "Japan: target date for the prime minister's statement on the five-year defence total. Expiry of the U.S. continuing resolution; NDAA conference text and the three chip-export bills; the $5 billion Golden Dome anomaly."
+    },
+    {
+      "date": "2026-12-14",
+      "text_ja": "米G20首脳会合（マイアミ・ドラル、14〜15日。高市首相が出席予定、習近平主席も訪米の見通し）。英AISIは会合前に国際標準の詳細を公表予定。台湾向け140億ドル武器売却の判断時期の目安。",
+      "text_en": "G20 summit (Miami-Doral, 14–15 December; Prime Minister Takaichi to attend, President Xi expected). The UK AISI plans to publish details of international standards beforehand. Indicative window for the $14 billion Taiwan arms decision."
+    },
+    {
+      "date": "2026-12-15",
+      "text_ja": "ChromeのP-256不信頼化の期日（3月15日）まで90日。この日以降に発行される90日証明書はP-256以外の連鎖が必要。12月中：米国防総省のレーザー兵器比較試験（ダグウェイ）、米空軍Emerald Flag演習（CCA2機種）。",
+      "text_en": "Ninety days before Chrome's P-256 distrust date: 90-day certificates issued from today must chain through non-P-256 CAs. Within December: Pentagon laser-weapon comparative test at Dugway and the USAF Emerald Flag exercise (both CCA types)."
+    },
+    {
+      "date": "2026-12-17",
+      "text_ja": "ラトニック商務長官の上院銀行委員会公開公聴会。",
+      "text_en": "Commerce Secretary Lutnick's public hearing before the Senate Banking Committee."
+    },
+    {
+      "date": "2026-12-18",
+      "text_ja": "日本：安保3文書改定の閣議決定目標日と新たな防衛力整備計画の公表。米上下両院の休会予定日。",
+      "text_en": "Japan: target date for the cabinet decision on the revised three security documents and publication of the new defence build-up programme. Planned recess of both U.S. chambers."
+    },
+    {
+      "date": "2026-12-23",
+      "text_ja": "Megaspeed系7社のエンティティリスト追加に伴う経過措置の期限。",
+      "text_en": "Expiry of the savings clause for the seven Megaspeed-linked Entity List additions."
+    },
+    {
+      "date": "2026-12-31",
+      "text_ja": "自律戦コマンドの権限に関する国防総省と議会の協議期限。グテーレス国連事務総長の任期満了。EU「欧州無人機防衛イニシアチブ」の初期能力の目標時期。現行NDAAの授権期限。",
+      "text_en": "Deadline for Pentagon–Congress consultation on AutoWarCom authorities. End of UN Secretary-General Guterres's term. Target for initial capability of the EU's European Drone Defence Initiative. Expiry of current NDAA authorisations."
+    },
+    {
+      "date": "2027-01-03",
+      "text_ja": "第119議会の終了。NDAAが未成立なら両院の法案は失効。",
+      "text_en": "End of the 119th Congress; both NDAA bills lapse if nothing is enacted."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "自律戦コマンドの初代司令官候補の大統領への提案期限。",
+      "text_en": "Deadline for proposing the first AutoWarCom commander to the President."
+    },
+    {
+      "date": "2027-01-10",
+      "text_ja": "米中貿易休戦の期限。日米防衛相会談の再設定（年明け、日程未定）。",
+      "text_en": "Expiry of the U.S.–China trade truce. Rescheduled Japan–U.S. defence ministers' meeting (early in the year, date TBD)."
+    },
+    {
+      "date": "2027-01-18",
+      "text_ja": "米陸軍の9基地データセンター・発電設備リース公募の提案期限。米BIS遠隔アクセス暫定最終規則の意見募集締切。",
+      "text_en": "Proposal deadline for the U.S. Army's nine-installation data centre and power lease solicitation. Comment deadline for the BIS remote-access interim final rule."
+    },
+    {
+      "date": "2027-01-31",
+      "text_ja": "ホワイトハウス超知能タスクフォースの政策文書（1月末までの見通し）。Anthropicの次期モデル事前学習の再開判断（1月）。",
+      "text_en": "White House superintelligence task force policy document (expected by end-January). Anthropic's decision on resuming pre-training of its next model (January)."
+    },
+    {
+      "date": "2027-02-01",
+      "text_ja": "Let's EncryptのMerkle Tree Certificates一般提供目標（2月初め）。",
+      "text_en": "Let's Encrypt target for general availability of Merkle Tree Certificates (early February)."
+    },
+    {
+      "date": "2027-02-17",
+      "text_ja": "11月19日発効の米商務省規則に基づく、中国企業に計算資源を貸し出すデータセンターの90日許可取得期限（目安）。",
+      "text_en": "Indicative 90-day licence deadline for data centres renting compute to Chinese firms under the Commerce rule effective 19 November."
+    },
+    {
+      "date": "2027-03-01",
+      "text_ja": "FBI「Countershift」作戦の終了。",
+      "text_en": "End of the FBI's Operation Countershift."
+    },
+    {
+      "date": "2027-03-15",
+      "text_ja": "ChromeがECDSA P-256の認証局鍵を信頼対象から外す期日（前倒しの可能性あり）。",
+      "text_en": "Date on which Chrome stops trusting ECDSA P-256 CA keys (may move earlier)."
+    },
+    {
+      "date": "2027-04-07",
+      "text_ja": "第4回REAIMサミット（ナイロビ、4月7〜8日）。",
+      "text_en": "Fourth REAIM Summit (Nairobi, 7–8 April)."
+    },
+    {
+      "date": "2027-06-30",
+      "text_ja": "AnthropicとOpenAIが自社システムの耐量子移行を終えるとした時期（2027年前半、重要システムはそれより早く）。",
+      "text_en": "Target by which Anthropic and OpenAI say they will complete their own post-quantum migration (first half of 2027, critical systems earlier)."
+    },
+    {
+      "date": "2027-10-01",
+      "text_ja": "自律戦コマンドの初期運用能力（IOC）の目標日。",
+      "text_en": "Target date for AutoWarCom initial operational capability."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（レーガン国防フォーラムの4日夜の大統領演説と5日午前のパネル、中央軍のF-16関連発表、DIU・AFWERX・空軍、上院銀行委・NDAA、Anthropic・OpenAI・NSA関連、Breaking Defense・DefenseScoop・Defense News・Air & Space Forces・Military Times・TWZ）、中国（外交部は3日会見まで確認、4〜5日分の英文掲載は未確認。実践33号への中国側公式反応はなし。珠海航空ショーの事前報道は前号で扱い済み）、台湾（中央社英文：武器売却と立法院の予算凍結）、韓国（5日の国防・AI関連の新規発表は確認できず）、日本、欧州・NATO（EUのLATACC2は3日付でAI要素が薄く不採用）、英国（MI6長官演説）、ロシア・ウクライナ（空軍、参謀本部、ロシア国防省）、イスラエル・中東（IDFの無人・AI軍種の発足は未確認。ホルムズ海峡のF-16）、インド（具体的発表なし）、豪州（該当なし）、国連・規範（新規なし）。5日午後（米太平洋時間）のフォーラム各パネル（Epic Furyの教訓、Pacific deterrence）は本号の締切時点で報道が出ておらず次号で扱う。Ars Technica、CNN系列、Yahoo、NPR、The Hill、jiji.com本体、防衛省の会見一覧は本文を開けなかった。",
+      "japan": "時事通信（nippon.com英語配信で本文確認、jiji.com本体は閲覧不可）、共同通信、防衛省（更新情報・会見一覧は読み込めず、5日の大臣会見録は未確認）、防衛装備庁、首相官邸、内閣官房、外務省、経産省、国会。5日の政府発表で新規のAI・無人機関連は確認できなかった。"
+    },
+    "dropped": [
+      {
+        "title": "Breaking Defense: Air Force, DIU pick seven contenders to replace Reaper in MMA program",
+        "url": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/",
+        "reason": "12月5日付の記事だが、7社の選定は9月30日にAir & Space Forces Magazineが報じ10月に広く伝えられており、公式発表の日付と新規性を確認できなかった。"
+      },
+      {
+        "title": "Defense News: EU project to link battlefield sensors advances after 8-nation live test (LATACC2)",
+        "url": "https://www.defensenews.com/global/europe/2026/12/03/eu-project-to-link-battlefield-sensors-advances-after-8-nation-live-test/",
+        "reason": "12月3日付で対象期間外。AI要素の記述がない。"
+      },
+      {
+        "title": "21世紀経済報道：珠海航展 無人装備展示区の事前取材",
+        "url": "https://www.21jingji.com/article/20261205/herald/164e0b4614afea54e8a56bbd20ddbf82.html",
+        "reason": "前号で珠海航空ショーの事前報道を扱い済み。開幕後（7日以降）に実機展示を踏まえて扱う。"
+      },
+      {
+        "title": "CNN: 'The most disliked guy in the Cabinet': Senators prepare to grill Lutnick on Nvidia scandal",
+        "url": "https://kvia.com/politics/cnn-us-politics/2026/12/05/the-most-disliked-guy-in-the-cabinet-senators-prepare-to-grill-lutnick-on-nvidia-scandal/",
+        "reason": "17日公聴会の展望記事で、本文を開けず新規の事実を確認できなかった。"
+      },
+      {
+        "title": "Focus Taiwan: DPP's local election gains could give Lai more room on defense: Scholar",
+        "url": "https://focustaiwan.tw/politics/202612040007",
+        "reason": "識者の見方にとどまり、具体的な決定を伴わない。関連する予算凍結の事実は大統領演説の項目に含めた。"
+      }
+    ],
+    "notes_for_editor": [
+      "cl-20261206-02（パパロ司令官）：発言の直接引用はThe War Zoneの記事に依拠し、Ars Technicaの原記事は開けなかった（accessed: false）。公式のトランスクリプトや映像は確認できていない。",
+      "cl-20261206-03（F-16）：撃墜原因は未確定。国防総省の当初見立て（イランのSAM）、Air & Space Forces Magazineの予備調査報道（味方機）、イラン軍司令部の主張（同士討ち）を並記し、信頼度B3とした。Air & Space Forces Magazineの記事は見出しが「Friendly Fire Believed Responsible」に更新されているが、取得できた本文は更新前の版で、味方機の記述はIran International・Arab Timesの引用で補った。",
+      "cl-20261206-05（大統領演説）：引用はSingjuPostのトランスクリプトに基づく。ホワイトハウスの公式トランスクリプトは確認できていない。台湾の立法院予算凍結と頼総統発言を同じ項目の節に組み込んだ。",
+      "cl-20261206-08（防衛費）：jiji.com本体はrobots制限で開けず、nippon.comの英語配信で本文を確認した。",
+      "検証のWARNは残していない。各項目の見出しは45〜60字で目標より長めだが、事実の要素を落とさないため維持した。",
+      "本号の締切（06:50 JST）時点で、レーガン国防フォーラム5日午後のパネル（Epic Furyの教訓、自律とハイ・ロー・ミックス）とヘグセス長官の昼食会演説の報道は未確認。次号で扱う。"
+    ]
+  }
+}
