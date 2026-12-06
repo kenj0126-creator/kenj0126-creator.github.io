@@ -1,0 +1,612 @@
+{
+  "edition_date": "2026-12-07",
+  "generated_at": "2026-12-07T06:45:00+09:00",
+  "window_from": "2026-12-06T06:50:00+09:00",
+  "edition_title_ja": "予算の現実と同盟への請求書、そして無人艇の行方",
+  "edition_title_en": "Budget Realities, the Bill Sent to Allies, and the Whereabouts of a Drone Boat",
+  "edition_dek_ja": "1.5兆ドル要求の二層構造が崩れる中、日本への増額圧力、自動化攻撃の警報、無人システムの捕獲主張が並んだ。",
+  "edition_dek_en": "As the two-tier $1.5 trillion request comes apart, pressure on Japan, an alert on automated attacks and a claimed capture of an unmanned vessel arrived together.",
+  "lead_points_ja": [
+    "レーガン国防フォーラム2日目の論点は、1.5兆ドルの国防投資を支える二層構造の崩れ方にあった。ヘグセス長官は基本予算1.15兆ドルと調整法案3,500億ドルの全額を「絶対の要件」と呼び、ゴールデンドーム・無人機・複数年の弾薬調達を後者に委ねたが、下院歳出委のカルバート国防小委員長は調整法案を事実上断念し、3月までの暫定予算に弾薬約450億ドルを上乗せする案を語った。無人機とゴールデンドームの資金は年明け以降の「分割払い」に回る。",
+    "同じ壇上でヘグセス長官は「東京には、賭けている利害の水準に見合う負担を期待する」と述べ、韓国のGDP比3.5%の約束を称賛した。共同通信は、米国防総省のノー次官補のチームが11月下旬の非公開会合で日本側に「60兆円弱」案を「不十分」と伝えていたと報じ、国防総省は同次官補が今週訪日すると発表した。首相の5年総額の表明と18日の閣議決定案を前に、米側の圧力が日程に重なった。",
+    "イラン革命防衛隊は、F-16の操縦士を救助した無人水上艇Corsairを通信遮断の上で自領へ誘導し鹵獲したと主張し、浜辺の「323」の船体を映像で示した。中央軍の報道官はイランが艇を掌握したことを否定し、WSJは米側が艇の所在と機微技術の流出の有無を調べていると報じた。空軍は味方機の誤射の線で調査を進めており、ホルムズ海峡の空域は「極めて動的」だったとされる（信頼度B3）。",
+    "FBIは12月5日、「超知能に駆動された、大部分が自動化されたサイバー攻撃」への公共警報を出し、ARTEXを「より広い変化の一例」と位置づけた。偵察から持ち出しまでを自動化する基盤は10月から政府・法執行機関を含む重要インフラを標的にしており、FBIは封じ込めの自動化と、AIツールが機微な操作を行う前の人の承認を勧めた。",
+    "中国空軍は珠海で30か国超の空軍を集めて「無人智能」の研討会を開き、「国際社会が共同で統治の課題に対応すべきだ」と多国間の場を提唱した。モスクワ市長は5日午後から6日朝に484機の無人機が首都圏へ向かったと述べ、トベリ州の巡航ミサイル燃料関連工場では今年3度目の火災が起きた。ロシア側の夜間攻撃は127機のうち54機がジェット型で、117機が無力化された。"
+  ],
+  "lead_points_en": [
+    "Day two of the Reagan National Defense Forum turned on how the two-tier structure behind the $1.5 trillion defence investment is coming apart. Secretary Hegseth called the full amount, $1.15 trillion in the base budget plus $350 billion in reconciliation, an 'absolute requirement' and placed Golden Dome, drones and multi-year munitions in the latter, but House defence appropriations chair Ken Calvert all but wrote off reconciliation and described a continuing resolution through March with about $45 billion added for munitions. Money for drones and Golden Dome moves to 'piecemeal' instalments next year.",
+    "From the same stage Hegseth said 'we expect Tokyo to pull its weight commensurate with the level of interest it has at stake' and praised South Korea's 3.5 per cent of GDP pledge. Kyodo reported that the team of Assistant Secretary John Noh had told Japanese officials at a closed meeting in late November that the 'just under 60 trillion yen' plan was insufficient, and the Pentagon announced that Noh travels to Japan this week. The pressure lands as the prime minister prepares to state the five-year total and the cabinet aims for an 18 December decision.",
+    "Iran's Revolutionary Guards claimed to have cut the links of the Corsair unmanned surface vessel that rescued the F-16 pilot, steered it to their shore and captured it, showing a hull marked '323' on a beach. A CENTCOM spokesperson denied that Iran had taken control, and the Wall Street Journal reported that the United States is trying to establish the boat's whereabouts and whether sensitive technology was compromised. The Air Force is investigating friendly fire in what sources called a 'very kinetic' airspace (reliability B3).",
+    "On 5 December the FBI issued a public service announcement on 'SI-driven, largely automated cyberattacks', calling ARTEX 'one example of a broader shift'. Frameworks that automate intrusions from reconnaissance to exfiltration have targeted critical infrastructure including government and law enforcement since October; the FBI recommends automated containment and human approval before AI tools take sensitive actions.",
+    "China's air force gathered air forces from more than 30 countries in Zhuhai for a seminar on 'unmanned intelligence' and proposed a multilateral platform, saying 'the international community must jointly address governance and challenges'. Moscow's mayor said 484 drones headed for the capital region between the afternoon of 5 December and the morning of the 6th, and a plant in Tver tied to cruise-missile fuel burned for the third time this year. Russia's own overnight attack used 127 drones, 54 of them jet-powered, of which 117 were neutralised."
+  ],
+  "items": [
+    {
+      "id": "cl-20261207-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "ヘグセス長官、1.5兆ドルは「絶対の要件」　調整法案は頓挫し、無人機とゴールデンドームの資金は3月以降の「分割払い」に",
+      "title_en": "Hegseth Calls $1.5 Trillion an 'Absolute Requirement'; the $350 Billion Reconciliation Bill Stalls, Pushing Drone and Golden Dome Money into 'Piecemeal' Instalments after March",
+      "lead_ja": "ピート・ヘグセス国防長官は12月5日、レーガン国防フォーラムの基調講演で、2027会計年度の1.5兆ドルの国防投資を「絶対の要件」と呼び、「この予算がなければ生産ラインは拡張されない」と述べた。要求は基本予算1.15兆ドルと、ゴールデンドーム・無人機・複数年の弾薬調達を束ねた調整法案3,500億ドルの二層からなる。しかし同じ会場で下院歳出委員会のケン・カルバート国防小委員長は、調整法案を事実上断念し、3月までの暫定予算に弾薬中心の上乗せを行い、残りは2027年に「分割」で求める見通しを語った。",
+      "lead_en": "In his keynote to the Reagan National Defense Forum on 5 December, Secretary Pete Hegseth called the $1.5 trillion defence investment for fiscal 2027 an 'absolute requirement' and said that without it 'production lines will not expand'. The request has two tiers: $1.15 trillion in the base budget and a $350 billion reconciliation bill bundling Golden Dome, drones and multi-year munitions buys. At the same venue, however, House defence appropriations chair Ken Calvert all but wrote off reconciliation and described a continuing resolution through March with a munitions-heavy top-up, with the rest to be sought 'piecemeal' in 2027.",
+      "sections": [
+        {
+          "heading_ja": "基本予算と調整法案の二層構造",
+          "heading_en": "Two Tiers: a $1.15 Trillion Base and a $350 Billion Reconciliation Bill",
+          "paragraphs_ja": [
+            "長官は議会への要望を三つに絞った。第一に、副長官が交渉した弾薬の複数年契約に資金を付けること。第二に「宇宙での優位に投資し、先を走り続けること」。第三に「自律性、無人機の優位、AIに資源を充て、米企業が飛躍できるようにすること」である。ゴールデンドームについては「予定どおり」とし、「シールドの指揮統制の主要な側面を実証した」実弾射撃イベントを行ったと述べたが、場所や参加システムは示していない。ウクライナについても、満額に届かない予算は「交渉上の立場を強める能力を危うくする」とし、迎撃ミサイルの供給を例に挙げた。",
+            "二層構造の意味は、無人機・ゴールデンドーム・弾薬の増額分が、共和党単独で通せる調整法案の側に載っている点にある。したがって調整法案が動かなければ、長官が最優先に掲げた自律戦力と宇宙の資金は、民主党が両院を握る1月3日以降の通常の歳出交渉に委ねられる。OMBのボート局長は「1.5兆ドルは可能だ」としつつ、2027会計年度の決着は年明け以降になる見通しを認めた。"
+          ],
+          "paragraphs_en": [
+            "Hegseth narrowed his asks of Congress to three: fund the multi-year munitions deals negotiated by the deputy secretary, 'invest in our space advantage to stay ahead', and resource autonomy, drone dominance and AI so that American companies can leapfrog. He said Golden Dome remained 'on track' and had held a 'live fire event' that 'successfully demonstrated key aspects of shield command control', without naming the site or systems. On Ukraine he argued that anything short of the full request 'jeopardizes our ability' to strengthen Kyiv's negotiating position, citing interceptor supply.",
+            "The significance of the two-tier design is that the increases for drones, Golden Dome and munitions sit in a reconciliation bill that Republicans could pass alone, rather than in ordinary appropriations. If reconciliation does not move, the money for autonomy and space that the secretary ranked first passes to ordinary appropriations negotiations after 3 January, when Democrats control both chambers. OMB director Russ Vought said $1.5 trillion 'is possible' while conceding that fiscal 2027 is unlikely to be settled before the year turns."
+          ]
+        },
+        {
+          "heading_ja": "3月までの暫定予算と弾薬450億ドルという現実",
+          "heading_en": "The Reality: a CR through March and $45 Billion for Munitions",
+          "paragraphs_ja": [
+            "カルバート議員は「3,500億ドルより少ないと思う。その後は、他の資金の塊について順次議論していく」と述べ、2027年に「分割」で増額を求める構えを示した。下院は国防向け600億ドルを含む調整法案を可決したが上院は取り上げず、ロジャーズ下院軍事委員長も11月下旬に3,500億ドルは「実現しない」と語っていた。議会は3月までの暫定予算に移っており、上乗せの中心は弾薬である。ハースト国防総省会計監は、弾薬加速会議の対象品目について2026・2027両年度分を暫定予算で賄うと約450億ドルになると見積もった。",
+            "この構図では、ゴールデンドーム、無人機、F-35、防衛産業基盤、造船の増額が暫定予算から漏れる可能性がある。カルバート議員は、資金が付かなければ防衛スタートアップが最も打撃を受けると警告し、クーンズ上院議員（民主）は「調整法案の時間は尽きた」として最終的な規模は1兆ドル近くになるとの見方を示した。暫定予算にはイランへの攻撃作戦を制約する条項が入る可能性も報じられている。したがって、12月11日の暫定予算期限は、自律戦力の資金が「いつ、どの器で」付くかを決める最初の分岐点となる。"
+          ],
+          "paragraphs_en": [
+            "'I suspect it's less than $350 billion, and then we're going to make the arguments for other buckets of money down the road,' Calvert said, describing a 'piecemeal' approach in 2027. The House passed a reconciliation package with $60 billion for defence, but the Senate never took it up, and Armed Services chair Mike Rogers had said in late November that the $350 billion 'is not going to happen'. Congress has shifted to a continuing resolution through March, with munitions at the centre of any top-up: Pentagon comptroller Jules Hurst estimated that funding fiscal 2026 and 2027 munitions under the Munitions Acceleration Council through the CR would cost about $45 billion.",
+            "Under this arrangement, increases for Golden Dome, drones, F-35s, the industrial base and shipbuilding could be left out of the CR. Calvert warned that defence start-ups would be hit hardest if the money fails to arrive, and Senator Chris Coons said 'we're out of time for reconciliation', expecting a final figure closer to $1 trillion. The CR may also carry language limiting offensive operations against Iran. The 11 December funding deadline therefore becomes the first fork in deciding when, and through which vehicle, money for autonomous forces arrives."
+          ]
+        },
+        {
+          "heading_ja": "同盟国への「5%基準」と負担の再配分",
+          "heading_en": "The '5 Per Cent Standard' for Allies and the Redistribution of Burden",
+          "paragraphs_ja": [
+            "講演は国内の予算と同盟国の負担を一続きの論理で結んだ。長官は政権が「GDP比5%、うち中核的な軍事要件に3.5%」という「新たな世界標準」を設けたとし、「同盟国が米国人に不釣り合いな負担を期待するのは合理的でも賢明でもない」と述べた。韓国の3.5%の約束を「北朝鮮に対する自国防衛の主たる責任を引き受けている」と評価し、日本には利害に見合う負担を求めた。国内では調整法案が頓挫し、国外では同盟国に請求書を回すという組み合わせが、2027年の防衛費論議の出発点になる。"
+          ],
+          "paragraphs_en": [
+            "The speech tied domestic budgeting and allied burden-sharing into one argument. Hegseth said the administration had set 'a new global standard of spending 5 percent of GDP on defense, including 3.5 percent on core military requirements', adding that 'it is not reasonable or prudent for allies to expect Americans to carry a disproportionate share'. He credited South Korea's 3.5 per cent pledge as 'taking primary responsibility for its own defense against North Korea' and asked Japan for a contribution matching its stake. Reconciliation stalling at home while the bill is passed to allies abroad is the starting point for the 2027 defence spending debate."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月11日：継続予算決議の期限と、3月までの暫定予算に載る弾薬・その他の上乗せ額。ゴールデンドームの「実弾射撃イベント」の内容の公表。2027年1月3日：第120議会の開会と歳出交渉の再開。NDAA協議文書の公表時期。",
+      "watch_next_en": "11 December: expiry of the continuing resolution and the size of munitions and other top-ups in a CR through March. Disclosure of what the Golden Dome 'live fire event' involved. 3 January 2027: opening of the 120th Congress and resumption of appropriations talks. Timing of the NDAA conference text.",
+      "japan_relevance": false,
+      "date": "2026-12-05",
+      "stage": "",
+      "publisher": "米国防長官・下院歳出委員会国防小委員長（レーガン国防フォーラム）",
+      "publisher_en": "U.S. Secretary of Defense / Chair, House Appropriations Defense Subcommittee (Reagan National Defense Forum)",
+      "sources": [
+        {"title": "The Honorable Pete Hegseth, Secretary of War, Remarks to the Reagan National Defense Forum", "url": "https://www.war.gov/News/Speeches/Speech/Article/4669630/the-honorable-pete-hegseth-secretary-of-war-remarks-to-the-reagan-national-defe/", "publisher": "U.S. Department of War", "date": "2026-12-05", "kind": "primary", "accessed": false},
+        {"title": "Hegseth calls $1.5T ask an 'absolute requirement'", "url": "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement/", "publisher": "Breaking Defense", "date": "2026-12-05", "kind": "media", "accessed": true},
+        {"title": "GOP will have to take 'piecemeal' approach on scaling $1.5T budget mountain: Calvert", "url": "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert/", "publisher": "Breaking Defense", "date": "2026-12-05", "kind": "media", "accessed": true},
+        {"title": "Hegseth Calls $1.5 Trillion Defense Budget an 'Absolute Requirement,' Says Golden Dome Held Live-Fire Event", "url": "https://gsmglobalnews.com/article/d20261205-hegsethkeynote1.html", "publisher": "GSM Global News (citing Reuters)", "date": "2026-12-05", "kind": "media", "accessed": true},
+        {"title": "Hegseth asks for funding as he touts military actions around the world", "url": "https://www.washingtontimes.com/news/2026/dec/5/hegseth-asks-funding-touts-military-actions-around-world/", "publisher": "The Washington Times", "date": "2026-12-05", "kind": "media", "accessed": true}
+      ],
+      "themes": ["industry-procurement", "autonomy-laws"],
+      "actors": ["US"],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261206-05"
+    },
+    {
+      "id": "cl-20261207-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "米国防総省、日本の「60兆円弱」案に「不十分」と伝達と共同　ヘグセス長官は「利害に見合う負担を」、ノー次官補が今週訪日",
+      "title_en": "Pentagon Told Tokyo Its 'Just Under 60 Trillion Yen' Plan Was Insufficient, Kyodo Reports; Hegseth Asks Japan to 'Pull Its Weight', Assistant Secretary Noh Travels to Tokyo This Week",
+      "lead_ja": "共同通信は12月6日、米国防総省のジョン・ノー次官補（インド太平洋安全保障担当）のチームが11月下旬、国防総省で訪米中の防衛省幹部を含む日本政府関係者と非公開で会合し、2027年度からの5年間の防衛費総額「60兆円弱」案を「不十分」と伝えていたと複数の外交筋の話として報じた。ヘグセス国防長官は5日のレーガン国防フォーラムで「東京には、賭けている利害の水準に見合う負担を期待する」と述べ、国防総省は同日、ノー次官補が今週訪日して「主要な防衛課題」を協議すると発表した。高市首相は来週にも総額を表明し、安保3文書は18日の閣議決定が案となっている。",
+      "lead_en": "Kyodo reported on 6 December, citing multiple diplomatic sources, that the team of Assistant Secretary of War for Indo-Pacific Security Affairs John Noh had met Japanese officials, including Defense Ministry leaders visiting Washington, behind closed doors at the Pentagon in late November and told them that the plan of 'just under 60 trillion yen' for the five years from fiscal 2027 was insufficient. At the Reagan National Defense Forum on the 5th, Secretary Hegseth said 'we expect Tokyo to pull its weight commensurate with the level of interest it has at stake', and the same day the Pentagon announced that Noh will travel to Japan this week for talks on 'key defense issues'. Prime Minister Takaichi is expected to state the total as early as next week, with a cabinet decision on the three security documents pencilled in for the 18th.",
+      "sections": [
+        {
+          "heading_ja": "11月の非公開会合で示された「不十分」",
+          "heading_en": "'Insufficient': the Message at November's Closed Meeting",
+          "paragraphs_ja": [
+            "共同通信によれば、米側が念頭に置く水準はGDP比3.5%である。日本政府が11月上旬に内々に示した約56兆円案は自民・維新の批判を受けて積み増され、「60兆円弱」として調整が続いてきたが、米側はその段階で既に不足と見ていたことになる。会合の正確な日付、出席者、金額の根拠は報道からは判然とせず、日本政府の公式な説明もない。他方で、防衛省が当初70〜80兆円を要求し、維新が70兆円超を求め、自民国防部会長が「70兆円規模が必要」と述べてきた経緯を踏まえれば、米側の不満は与党内の増額論と同じ方向を向いている。",
+            "国防総省は5日、ノー次官補が「今週」訪日し、東京で「政府高官と主要な防衛課題について協議する」と発表した。発表は訪問を「日米同盟の防衛協議の一環」と位置づけ、協議相手や日程を明示していない。年明けに再設定されたヘグセス長官と小泉防衛相の会談に先立ち、総額の確定直前に次官補級が入る形であり、米側が数字そのものに関与しようとしていることを示す。"
+          ],
+          "paragraphs_en": [
+            "According to Kyodo, the level Washington has in mind is 3.5 per cent of GDP. The roughly 56 trillion yen figure the government floated privately in early November was raised after criticism from the LDP and Ishin and has since been discussed as 'just under 60 trillion', but the U.S. side had already judged that insufficient. The exact date and participants of the meeting and the basis of the figures are unclear from the reporting, and the Japanese government has offered no official account. Set against the Defense Ministry's original 70–80 trillion yen request, Ishin's demand for more than 70 trillion and the LDP defence division chair's call for 'something on the order of 70 trillion', the American complaint points in the same direction as the ruling camp's push for more.",
+            "On the 5th the Pentagon announced that Noh would travel to Japan 'this week' to 'engage with senior government officials in Tokyo on key defense issues'. The release framed the trip as 'part of U.S.–Japan alliance defense consultations' and named neither counterparts nor dates. Coming before the Hegseth–Koizumi meeting now rescheduled for the new year, and just as the total is being fixed, an assistant-secretary-level visit signals that Washington wants a hand in the number itself."
+          ]
+        },
+        {
+          "heading_ja": "「利害に見合う負担」と韓国3.5%の対比",
+          "heading_en": "'Commensurate with Its Stake' and the Contrast with Korea's 3.5 Per Cent",
+          "paragraphs_ja": [
+            "ヘグセス長官は、日本も「厳しい脅威環境を認識している」とした上で、「東京には、賭けている利害の水準に見合う負担を期待する」と述べた。対照として挙げたのが韓国で、GDP比3.5%の約束を「北朝鮮に対する自国防衛の主たる責任を引き受けている」と評価し、「ソウルの国防支出は米国の利益だが、それ以上に韓国自身の利益だ」と語った。政権が「GDP比5%、うち中核的な軍事要件に3.5%」を「新たな世界標準」と位置づけた以上、日本に向けられた言葉は数値目標を伴う要求として読まれる。",
+            "日本側は、安全保障関連経費の計上範囲を現行の4分類から宇宙・AI・情報・テロ対策などを含む12分類に広げる案を検討しており、産経新聞によれば広義の支出はGDP比3%程度に達しうる。しかし米側の3.5%は「中核的な軍事要件」に限った数字であり、計上範囲の拡大では埋まらない。高市首相は11月に「金額ありきでなく積み上げ」と述べて財政への配慮を強調しており、米側の要求と国内の財源論の間で、総額と算定方式の両方が交渉の対象になっている。"
+          ],
+          "paragraphs_en": [
+            "Hegseth said Japan 'also recognizes the difficult threat environment' before adding that 'we expect Tokyo to pull its weight commensurate with the level of interest it has at stake'. His counterexample was South Korea, whose 3.5 per cent pledge he described as 'taking primary responsibility for its own defense against North Korea', adding that 'Seoul's defense spending is in America's interest, but it is even more so in its own'. With the administration calling '5 percent of GDP, including 3.5 percent on core military requirements' a 'new global standard', the words aimed at Japan read as a demand with a numerical target.",
+            "Tokyo is considering widening the categories counted as security-related spending from the current four to twelve, including space, AI, intelligence and counter-terrorism; the Sankei Shimbun reports that the broader total could reach about 3 per cent of GDP. The American 3.5 per cent, however, refers to 'core military requirements', and a wider accounting does not close that gap. Prime Minister Takaichi said in November that the figure should be 'built up' rather than set in advance, stressing fiscal caution, so both the total and the method of counting are now in play between Washington's demand and the domestic debate on funding."
+          ]
+        },
+        {
+          "heading_ja": "表明は来週、閣議決定は18日案",
+          "heading_en": "A Statement Next Week, a Cabinet Decision Pencilled in for the 18th",
+          "paragraphs_ja": [
+            "共同通信は4日、首相が有識者会議の報告を受けた後、来週にも5年総額に関する考えを表明する方向で調整していると報じた。時事通信は5日、最大70兆円を視野に積み増しを検討し、首相が近く判断すると伝えている。したがって今週は、ノー次官補の東京での協議、有識者会議の報告、与党協議、首相の表明が重なる週となる。安保3文書の閣議決定は18日が案で、その前の11日には米国の暫定予算期限とG20を控えた日程が並ぶ。米側の「不十分」という評価が公になったことで、総額の決定は日米関係の文脈でも読まれることになる。"
+          ],
+          "paragraphs_en": [
+            "Kyodo reported on the 4th that the prime minister is arranging to state her view on the five-year total as early as next week, after receiving the expert panel's report; Jiji reported on the 5th that an increase to as much as 70 trillion yen is under consideration, with a decision soon. This week therefore brings together Noh's talks in Tokyo, the panel's report, ruling-party consultations and the prime minister's statement. The cabinet decision on the three documents is pencilled in for the 18th, preceded on the 11th by the U.S. funding deadline and, mid-month, by the G20. With the American judgement of 'insufficient' now public, the total will be read in the context of the alliance as well as domestic politics."
+          ]
+        }
+      ],
+      "watch_next_ja": "今週：ノー次官補の東京での協議相手と内容。有識者会議の報告と首相の5年総額の表明（来週にも）。12月18日：安保3文書改定の閣議決定案。算定範囲（4分類から12分類への拡大）の扱いと、米側の「中核的な軍事要件3.5%」との関係。年明け：日米防衛相会談。",
+      "watch_next_en": "This week: Noh's counterparts and agenda in Tokyo. The expert panel's report and the prime minister's statement of the five-year total (as early as next week). 18 December: planned cabinet decision on the revised security documents. Treatment of the accounting scope (four to twelve categories) against Washington's '3.5 per cent on core military requirements'. Early 2027: Japan–U.S. defence ministers' meeting.",
+      "japan_relevance": true,
+      "date": "2026-12-06",
+      "stage": "",
+      "publisher": "共同通信／米国防長官／米国防総省",
+      "publisher_en": "Kyodo News / U.S. Secretary of Defense / U.S. Department of War",
+      "sources": [
+        {"title": "【独自】米、日本の防衛費規模に不満伝達 11月非公開会合で", "url": "https://www.daily.co.jp/society/main/2026/12/06/0021110570.shtml", "publisher": "共同通信（デイリースポーツ配信）", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "【独自】米、日本の防衛費規模に不満伝達 １１月非公開会合で", "url": "https://ryukyushimpo.jp/kyodo/entry-5629347.html", "publisher": "共同通信（琉球新報配信）", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "Hegseth praises Korea's 3.5% defense pledge, urges Japan to spend more", "url": "https://www.koreajoongangdaily.com/korea/hegseth-praises-seouls-35-percent-defense-pledge-tells-tokyo-to-pull-its-weight/13008077", "publisher": "Korea JoongAng Daily", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "Hegseth urges Japan to boost defense spending, citing South Korea", "url": "https://www.ajupress.com/view/20261206133226404", "publisher": "Aju Press", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "Assistant Secretary of War John Noh to Travel to Japan This Week for Defense Talks in Tokyo", "url": "https://gsmglobalnews.com/article/d20261205-mail-nohjapan1.html", "publisher": "GSM Global News (citing the Department of War release)", "date": "2026-12-05", "kind": "media", "accessed": true},
+        {"title": "首相、来週にも防衛費総額表明へ 安保３文書、１８日閣議決定案", "url": "https://ryukyushimpo.jp/kyodo/entry-5627021.html", "publisher": "共同通信（琉球新報配信）", "date": "2026-12-04", "kind": "media", "accessed": true}
+      ],
+      "themes": ["industry-procurement", "governance-norms"],
+      "actors": ["JP", "US", "KR"],
+      "doc_type": "news-analysis",
+      "forums": ["bilateral"],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261206-08"
+    },
+    {
+      "id": "cl-20261207-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "イラン革命防衛隊、F-16救助の無人艇Corsairを「鹵獲」と主張　中央軍は否定、WSJは機微技術の流出の有無を米が調査中と報道",
+      "title_en": "Iran's Guards Claim to Have 'Captured' the Corsair Drone Boat That Rescued the F-16 Pilot; CENTCOM Denies It, WSJ Reports the U.S. Is Checking Whether Sensitive Technology Was Compromised",
+      "lead_ja": "イラン革命防衛隊海軍は12月5日、ホルムズ海峡付近で米空軍F-16の操縦士を救助した無人水上艇Saronic Corsairを、衛星・無線の通信を遮断した上で自国側へ誘導し、鹵獲したと主張した。革命防衛隊系の映像にはホルモズガーン州シーリク付近の浜辺に乗り上げた「323」の番号を持つ灰色の船体が映る。米中央軍の報道官はイランが艇を掌握したことを否定し、Wall Street Journalは米側が艇の所在を調べ、機微な技術がイランの手に渡ったかどうかを確認しようとしていると報じた。並行して空軍は、F-16が別の米戦闘機に撃たれた可能性を調査している。",
+      "lead_en": "On 5 December the Islamic Revolutionary Guard Corps Navy claimed to have cut the satellite and radio links of the Saronic Corsair unmanned surface vessel that rescued a U.S. Air Force F-16 pilot near the Strait of Hormuz, steered it toward Iranian territory and captured it. Guards-linked footage shows a grey hull numbered '323' beached near Sirik in Hormozgan province. A U.S. Central Command spokesperson denied that Iran had taken control of the vessel, and the Wall Street Journal reported that the United States is trying to establish the boat's whereabouts and whether sensitive technology has fallen into Iranian hands. In parallel, the Air Force is investigating whether the F-16 was hit by another American fighter.",
+      "sections": [
+        {
+          "heading_ja": "浜辺の「323」と中央軍の否定",
+          "heading_en": "The '323' on the Beach and CENTCOM's Denial",
+          "paragraphs_ja": [
+            "革命防衛隊の説明では、電子戦・無人機部門の要員が艇の通信を断って「米国の艇を制御下に置き」、第25カルバラー作戦師団の監視員が確保を支援した。艇の価値は150万ドル超としているが、これはイラン側の見積もりである。CBSによれば革命防衛隊は救助作戦中の4日夜に艇を捕らえたとし、米側から海上無人機の喪失への言及はない。中央軍は操縦士が「良好な状態」であること、F-16の喪失原因を調査中であることを公表する一方、救助に当たった艇の船体番号と損失の有無については公表を控えている。",
+            "WSJは、米側が艇の所在を調べるとともに、機微な技術が流出したかどうかの判定を急いでいると報じ、Fox Newsは同紙を引いて、操縦士の捜索に向かった2隻目の無人艇がイラン側の手に落ちたとみられると伝えた。映像の船体がCorsairの設計と整合することは複数の専門メディアが認めているが、救助に当たった艇との同一性と鹵獲の経緯は未確認である。したがって現時点で言えるのは、イランがCorsairと見られる船体を自国の浜辺で示し、米側がその主張を否定したことまでである（信頼度B3）。"
+          ],
+          "paragraphs_en": [
+            "In the Guards' account, personnel of its electronic warfare and drone command severed the boat's communications and 'took control of the American craft', with observers of the 25th Karbala Operational Division helping to secure it. The vessel's value is put above $1.5 million, an Iranian estimate. According to CBS the Guards said they seized the boat on the night of the 4th during the rescue operation, and the U.S. side has not mentioned losing a sea drone. CENTCOM has said the pilot 'remains in good condition' and that the cause of the F-16 loss is under investigation, but it has neither identified the rescue vessel by hull number nor confirmed any loss.",
+            "The WSJ reported that the United States is trying to locate the vessel and to determine whether sensitive technology was compromised, and Fox News, citing the paper, said a second drone boat sent to search for the pilot appears to have fallen into Iranian hands. Specialist outlets agree that the hull in the footage is consistent with the Corsair design, but neither its identity with the rescue craft nor the claimed sequence of capture has been verified. What can be said now is that Iran has displayed what appears to be a Corsair hull on its beach and that the U.S. side has denied the claim (reliability B3)."
+          ]
+        },
+        {
+          "heading_ja": "誤射調査が示す「極めて動的な」空域",
+          "heading_en": "A Friendly-Fire Inquiry in a 'Very Kinetic' Airspace",
+          "paragraphs_ja": [
+            "Fox Newsは6日、複数の関係者の話として、空軍がF-16を味方機の誤射で失った可能性を調査していると報じた。F-16はイランの無人機を迎撃するために飛行していた2機のうちの1機で、状況は「極めて動的」だったという。同じ頃、イランはケシュム島から巡航ミサイルを発射し、MQ-1無人機に向けてSA-17対空ミサイルを撃ったとされ、上層部には当初「イランが撃墜した」と報告が上がった。CNNは3人の当局者の話として地上に発射の閃光は観測されず、敵の射撃と機体の不具合のいずれも排除できない段階だと伝え、CBSは地対空ミサイルの線も残るとする当局者の見方を報じた。",
+            "イラン軍のハタム・アル・アンビヤ中央司令部は、防空データが別のF-16の誤射を示すと主張しているが、レーダー航跡の公開はない。トランプ大統領は「機体に何が起きたのか正確には誰も知らない」と述べた。確定している事実は、機体の喪失、操縦士の無事、中央軍が調査中であること、そして無人機迎撃の最中に有人機が失われたことである。もし誤射であれば、無人機が飛び交う空域での識別と交戦統制が問われ、無人艇の捕獲主張と合わせて、有人・無人の混在する作戦環境の脆さを示す事例となる。"
+          ],
+          "paragraphs_en": [
+            "Fox News reported on the 6th, citing multiple sources, that the Air Force is investigating whether the F-16 was lost to friendly fire. The jet was one of two flying to intercept Iranian drones in what was described as a 'very kinetic situation'. Around the same time Iran reportedly fired a cruise missile from Qeshm Island and an SA-17 surface-to-air missile at an MQ-1 drone, and senior officials were initially briefed that Iran had brought the jet down. CNN, citing three officials, reported that no launch flashes were observed on the ground and that neither hostile fire nor mechanical failure had been excluded; CBS cited an official saying a surface-to-air missile had not been ruled out.",
+            "Iran's Khatam al-Anbiya Central Headquarters maintains that its air-defence data show another F-16 fired by mistake, but it has released no radar tracks. President Trump said 'nobody knows exactly what happened with the plane'. What is established is the loss of the aircraft, the pilot's safety, CENTCOM's ongoing investigation, and the fact that a crewed jet was lost while intercepting drones. If friendly fire is confirmed, identification and engagement control in drone-saturated airspace come under scrutiny, and together with the claimed capture of the boat the episode illustrates the fragility of a mixed crewed–uncrewed operating environment."
+          ]
+        },
+        {
+          "heading_ja": "無人艇の損失が問う自律システムの運用条件",
+          "heading_en": "What a Lost Drone Boat Asks of Autonomous Operations",
+          "paragraphs_ja": [
+            "Corsairは全長約24フィート、35ノット超、航続1,000海里超で、WSJは単価を100万ドル未満と伝える。第59任務部隊が3月下旬から配備し、7月のバンダルアッバース攻撃と6月・12月の搭乗員救助で実績を重ねてきた。低価格で消耗を許容する設計は、通信を断たれた場合に敵の手に渡るリスクを内包し、センサー、衛星通信、自律航法ソフトウェアが解析されれば同型艇の運用全体に影響しうる。革命防衛隊は6日にも、ケシュム島南方で米軍のMQM-170偵察無人機を「無傷で」着陸させ、海峡周辺で無傷で捕獲した10機目の米無人機だと発表した。これも米側の確認はない。",
+            "レーガン国防フォーラムではラトクリフCIA長官が、イランの石油収入は封鎖の外にある最後の原油が売り切れる12月末ごろに尽きるとし、大統領は「戦略的忍耐」を行使していると語った。カタール首相は仲介が「多くの困難に直面している」と述べており、部分停戦下の海峡で、無人機を介した小規模な接触と捕獲の応酬が続く見通しである。"
+          ],
+          "paragraphs_en": [
+            "The Corsair is about 24 feet long, exceeds 35 knots and ranges more than 1,000 nautical miles; the WSJ puts its unit cost below $1 million. Task Force 59 has fielded it since late March, and it has built a record in the July strike on Bandar Abbas and the crew rescues in June and December. A design that accepts attrition at low cost also carries the risk of falling into enemy hands once its links are cut, and if sensors, satellite communications and autonomy software are examined the consequences extend to the whole class. On the 6th the Guards also announced that they had landed a U.S. MQM-170 reconnaissance drone 'completely intact' south of Qeshm Island, calling it the tenth American drone captured intact around the strait; this too is unconfirmed by the U.S. side.",
+            "At the Reagan forum CIA Director John Ratcliffe said Iran's oil revenue would run out around the end of December, when the last crude outside the blockade is sold, and that the president is exercising 'strategic patience'. Qatar's prime minister said mediation is 'facing a lot of challenges', so small-scale encounters and captures via unmanned systems look set to continue in the strait under the partial ceasefire."
+          ]
+        }
+      ],
+      "watch_next_ja": "中央軍・空軍の公式説明：Corsairの所在と船体番号、損失の有無、機微技術の評価。F-16喪失の調査結果（誤射か被撃墜か、関与した機体と兵器）。イラン側が公開する追加映像や「鹵獲」装備の展示。第59任務部隊のCorsair運用手順（通信途絶時の挙動）の見直しの有無。",
+      "watch_next_en": "Official CENTCOM and Air Force accounts: the Corsair's whereabouts and hull number, whether it was lost, and the assessment of compromised technology. Findings on the F-16 loss (friendly fire or shoot-down; aircraft and weapon). Further Iranian footage or display of 'captured' equipment. Any revision of Task Force 59's Corsair procedures for loss of communications.",
+      "japan_relevance": false,
+      "date": "2026-12-06",
+      "stage": "",
+      "publisher": "イラン革命防衛隊海軍／米中央軍／Wall Street Journal／Fox News",
+      "publisher_en": "IRGC Navy / U.S. Central Command / Wall Street Journal / Fox News",
+      "sources": [
+        {"title": "Iran says it seized a US drone boat; Washington disputes the claim", "url": "https://afreeque.com/en/news/iran-says-it-seized-corsair-drone-boat-as-washington-investigates", "publisher": "Afreeque (citing the Wall Street Journal via Vetogate)", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "Iran Says It Seized US Corsair Drone Boat After F-16 Rescue Near Hormuz", "url": "https://defencesecurityasia.com/en/iran-us-corsair-f-16-rescue-strait-of-hormuz/", "publisher": "Defence Security Asia", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "US Air Force investigating whether F16 pilot was shot down by friendly fire over Strait of Hormuz", "url": "https://www.wrganews.com/2026/12/06/us-air-force-investigating-whether-f16-pilot-was-shot-down-by-friendly-fire-over-strait-of-hormuz/", "publisher": "Fox News Digital (via WRGA)", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "Live Updates: Trump is exercising 'strategic patience,' Iran's oil revenue will run out by end of year, CIA says", "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/", "publisher": "CBS News", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?", "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire", "publisher": "Al Jazeera", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "IRGC Claims Capture of American MQM-170 Drone in the Strait of Hormuz", "url": "https://tafs.uz/en/2026/12/06/irgc-claims-capture-of-american-mqm-170-drone-in-the-strait-of-hormuz", "publisher": "TAFS (citing Tasnim)", "date": "2026-12-06", "kind": "media", "accessed": true}
+      ],
+      "themes": ["autonomy-laws", "c2-decision", "cyber-ci"],
+      "actors": ["US"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["sustain", "engage"],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": "cl-20261206-03"
+    },
+    {
+      "id": "cl-20261207-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "FBI、「超知能駆動の自動化攻撃」で公共警報　ARTEXは「一例」とし、封じ込めの自動化と機微な操作への人の承認を勧告",
+      "title_en": "FBI Issues a Public Service Announcement on 'SI-Driven, Largely Automated' Cyberattacks; ARTEX Is 'One Example', Automated Containment and Human Approval for Sensitive Actions Recommended",
+      "lead_ja": "FBIは12月5日、公共警報I-120526-PSAを公表し、偵察からデータの持ち出しまでを自動化するAI駆動の攻撃基盤が、少なくとも2026年10月以降、政府・法執行機関を含む世界の重要インフラ組織を標的にしていると警告した。警報はオープンソースの侵入試験ツールARTEXを「超知能（SI）に駆動された、大部分が自動化されたサイバー攻撃へのより広い変化の一例」と位置づけ、11月13日のFLASH警報で示した手口と指標を更新した。勧告の中心は、封じ込めの自動化と、AIツールが機微な操作を行う前に人の承認を挟むことにある。",
+      "lead_en": "On 5 December the FBI published public service announcement I-120526-PSA, warning that AI-driven attack frameworks automating intrusions from reconnaissance through data exfiltration have targeted critical-infrastructure organisations worldwide, including government and law enforcement, since at least October 2026. The notice describes the open-source penetration-testing tool ARTEX as 'one example of a broader shift toward SI-driven, largely automated cyberattacks' and updates the tactics and indicators in the 13 November FLASH alert. Its central recommendations are automated containment and human approval before AI tools take sensitive actions.",
+      "sections": [
+        {
+          "heading_ja": "偵察から持ち出しまでを自動化する基盤",
+          "heading_en": "Frameworks That Automate from Reconnaissance to Exfiltration",
+          "paragraphs_ja": [
+            "FBIが描く攻撃の形は、操作者が目標を与えると計画部が手順に分解し、ツールを実行して結果を読み、次の手を選ぶという反復を多数の標的に並列で回すものである。標的の選定と監督は依然として人が行うが、侵入の実務は自動化される。標的には重要インフラ各部門に加え、今回の警報で法執行機関が明示された。CISAは12月1日の警報で「2026年11月時点で、CISAは米国内で多数の攻撃的エージェント基盤（AOF）関連の事案を観測し対応した」とし、ARTEX、Cairn、PentAGI、HexStrike、Cyber Strike AIの5つを名指ししている。",
+            "規模を示す数字は民間からも出ている。Microsoftは中国系のStorm-0940がConnectWiseのサプライチェーン攻撃でARTEXを用い、2,250超のクラウドテナントへのサインインを試み、複数の事例で最初の標的から特権的なクラウドアクセスまで3時間未満で到達したと報告した。CrowdStrikeはVapor Pandaによる200超の組織への標的化と9組織へのマルウェア設置を結びつけ、スイスのNCSCは確認済みの攻撃5件、侵入4件、うち重要インフラ事業者2件を報告した。",
+            "ARTEXは7月に公開され10月8日にGitHubから削除されたが、6月1日から11月24日までに8,427のコンソールが外部に露出し、うち7,596は削除後に初めて観測されたとThe Hacker Newsは伝えている。公開停止後も拡散が続いたことを示す数字であり、FBIが警報の対象を特定ツールから攻撃の類型へ広げた背景にある。"
+          ],
+          "paragraphs_en": [
+            "The attack the FBI describes is a loop: an operator sets a goal, a planner breaks it into steps, tools are run, results are read and the next move chosen, repeated in parallel across many targets. Humans still pick targets and oversee runs, but the work of intrusion is automated. Targets span critical-infrastructure sectors, with law enforcement explicitly added in this notice. CISA's 1 December alert said that 'as of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States' and named five agentic offensive frameworks: ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI.",
+            "Figures on scale have come from industry. Microsoft reported that China-aligned Storm-0940 used ARTEX in the ConnectWise supply-chain attack, attempting sign-ins to more than 2,250 cloud tenants and in several cases moving from first target to privileged cloud access in under three hours. CrowdStrike tied Vapor Panda to the targeting of more than 200 organisations with malware planted at nine, and Switzerland's NCSC reported five confirmed attacks, four break-ins and two critical-infrastructure victims.",
+            "ARTEX was released in July and removed from GitHub on 8 October, yet The Hacker News reports 8,427 exposed consoles between 1 June and 24 November, 7,596 of them first seen after the removal. The figures show that spread continued after withdrawal, which is part of why the FBI has widened its notice from one tool to a class of attack."
+          ]
+        },
+        {
+          "heading_ja": "指標と「人の事後審査付き自動封じ込め」",
+          "heading_en": "Indicators, and 'Automated Containment with Human Review Afterward'",
+          "paragraphs_ja": [
+            "警報が挙げる指標は、偵察のバースト、高速のAPI照会、ADFSやAzure AD B2Cの認証経路とOracle HCMのAPIメタデータへの探索、Playwrightによるブラウザ操作、パスワードスプレー、Exchange/EWSの認証試行、取得した資格情報の即時利用とユーザーエージェントの偽装、そしてユーザーエージェントやファイル名、アカウント名に残る「artex」の文字列である。STIX形式の指標ファイルが添付されているが、クラウドのIPアドレスは再割り当てされるため、遮断前に自組織のテレメトリーと照合するよう求めている。",
+            "勧告は防御側にも自動化を求める。資格情報の失効とシステム隔離を自動で行い、人は事後に審査する。長寿命のマシン資格情報は短期トークンに置き換え、管理インターフェースは信頼できるネットワークに限る。さらに、信頼できないコンテンツを処理する社内のAIツールが、人の承認なしに支払いや設定変更を行えないようにすることを挙げた。攻撃側の自動化に対し、検知から封じ込めまでの時間を機械の速度に合わせつつ、意思決定の要所に人を残すという設計思想は、同じ週にMI6長官が開発者に求めた「人間を決定点に」と重なる。"
+          ],
+          "paragraphs_en": [
+            "The indicators listed include reconnaissance bursts, rapid API querying, probing of ADFS and Azure AD B2C authentication paths and Oracle HCM API metadata, Playwright browser scripts, password spraying, Exchange/EWS authentication tests, immediate use of newly obtained credentials with user-agent spoofing, and the string 'artex' in user agents, file names or account names. A STIX indicator file is attached, with the caution that cloud IP addresses are reassigned and should be checked against an organisation's own telemetry before blocking.",
+            "The recommendations ask defenders to automate too: revoke credentials and isolate systems automatically, with human review afterward; replace long-lived machine credentials with short-lived tokens; restrict administrative interfaces to trusted networks; and block internal AI tools that process untrusted content from making payments or changing settings without human approval. Matching detection-to-containment time to machine speed while keeping a human at the decisive points echoes what the MI6 chief asked of developers the same week: a human at the decision point."
+          ]
+        },
+        {
+          "heading_ja": "11月13日FLASHから続く警報の階段",
+          "heading_en": "A Staircase of Alerts since the 13 November FLASH",
+          "paragraphs_ja": [
+            "今回の警報は、11月13日のFLASH（ARTEXに限定）、12月1日のCISA警報と90日間の「Countershift」作戦、2日の下院公聴会に続く段階であり、対象を特定ツールから「SI駆動の自動化攻撃」という類型に、宛先を一般の組織に広げた点に特徴がある。警報は被害組織数や事案数を示さず、「SI」の定義も与えていない。自動化された攻撃の実態を公的機関がどこまで数字で示すかは、10日の下院国土安全保障小委員会の公聴会で問われることになる。"
+          ],
+          "paragraphs_en": [
+            "The notice is the next step after the 13 November FLASH (limited to ARTEX), CISA's 1 December alert and the 90-day Operation Countershift, and the House hearing on the 2nd. What is new is the widening of scope from one tool to a class, 'SI-driven automated attacks', and of audience to organisations in general. The notice gives no victim or incident counts and offers no definition of 'SI'. How far public agencies will quantify automated attacks is a question for the House Homeland Security subcommittee hearing on the 10th."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月10日：下院国土安全保障委員会サイバーセキュリティ小委員会の公聴会。FBI・CISAによる事案数や被害規模の公表の有無。ARTEX以外の4基盤に関する個別の警報。「Countershift」作戦（2027年3月1日まで）の中間報告。",
+      "watch_next_en": "10 December: House Homeland Security cybersecurity subcommittee hearing. Whether the FBI and CISA publish incident or victim counts. Framework-specific alerts on the four tools other than ARTEX. Interim reporting on Operation Countershift (through 1 March 2027).",
+      "japan_relevance": false,
+      "date": "2026-12-05",
+      "stage": "",
+      "publisher": "米連邦捜査局（FBI）",
+      "publisher_en": "Federal Bureau of Investigation",
+      "sources": [
+        {"title": "Public Service Announcement I-120526-PSA", "url": "https://www.ic3.gov/PSA/2026/PSA261205", "publisher": "FBI / IC3", "date": "2026-12-05", "kind": "primary", "accessed": false},
+        {"title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure", "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html", "publisher": "The Hacker News", "date": "2026-12-05", "kind": "media", "accessed": true},
+        {"title": "FBI Widens ARTEX Warning to AI-Automated Attacks on Government", "url": "https://protect.computer/news/2026-12-06-fbi-psa-super-intelligence-automated-attacks/", "publisher": "protect.computer", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "FBI urges automated defenses against AI-powered cyberattacks", "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/", "publisher": "BleepingComputer", "date": "2026-12-05", "kind": "media", "accessed": false}
+      ],
+      "themes": ["cyber-ci", "frontier-safety"],
+      "actors": ["US", "CN"],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": ["detect", "decide"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261202-06"
+    },
+    {
+      "id": "cl-20261207-05",
+      "rank": 5,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "中国空軍、珠海で30か国超の空軍と「無人智能」研討会　「国際社会が共同で統治に対応すべきだ」と多国間の場を提唱",
+      "title_en": "China's Air Force Holds an 'Unmanned Intelligence' Seminar with Air Forces from Over 30 Countries in Zhuhai, Proposing a Multilateral Platform: 'The International Community Must Jointly Address Governance'",
+      "lead_ja": "中国人民解放軍空軍は12月6日、珠海航空ショーの開幕前日に「無人智能、未来已来」を主題とする研討・交流会を開き、30か国超の空軍の指導者・代表と中国側の専門家が、無人智能システムと技術、国際協力、安全保障のガバナンスを議論した。空軍の指導者は「無人智能の発展には、国際社会が統治と課題に共同で対応することが必要だ」と述べ、政策対話、ルールの調整、経験の共有と、「開放的で包摂的、多国間で共有できる協力の場」の構築を呼びかけた。会場では群制御、知能センシング、モジュール設計、低コスト開発を掲げた製品の紹介も行われた。",
+      "lead_en": "On 6 December, the day before Airshow China opened, the PLA Air Force held a seminar under the theme 'Unmanned Intelligence: The Future Is Here', at which air force leaders and representatives from more than 30 countries and Chinese experts discussed unmanned intelligent systems and technologies, international cooperation and security governance. An air force leader said that 'the development of unmanned intelligence requires the international community to jointly address governance and challenges', calling for policy dialogue, coordination of rules, sharing of experience and 'an open, inclusive and multilateral platform' for cooperation. A product roadshow highlighted swarm control, intelligent sensing, modular design and low-cost development.",
+      "sections": [
+        {
+          "heading_ja": "「無人智能、未来已来」を掲げた研討会",
+          "heading_en": "A Seminar under the Banner 'Unmanned Intelligence: The Future Is Here'",
+          "paragraphs_ja": [
+            "新華社によれば、研討会は中国空軍が主催し、無人智能分野での相互信頼と協力を深め、連携と革新を強め、「持続的で健全かつ平和的な発展」を推進する意向を示した。主催側は「共に協議し、共に建設し、共に享受する」新しい国際エコシステムの構築を目標に掲げ、成果として技術の共有、相互信頼の増進、友好の促進を挙げた。発言者の氏名と役職、参加国名、紹介された製品の名称は報道に含まれておらず、議論の具体的な内容も中国側の発表に依拠している。",
+            "研討会は、12月5〜6日に同じ珠海で開かれた第9回「軍事飛行訓練国際交流会議」の一部として行われた。環球時報によれば会議は「智聯空天・互信共贏」を主題とし、2010年の創設時の十数か国から40か国105人の空軍関係者に拡大した。タイ空軍の副司令官はAIが訓練、装備、航空、指揮統制に入り込み意思決定を支えていると述べ、ジブチ空軍の副司令官は無人機や防空システム、宇宙技術への関心と中国との技術交流の強化を語った。中国空軍の幹部は平和的発展の理念、多国間の防衛協力、「グローバル・ガバナンス・イニシアチブ」の推進を表明した。"
+          ],
+          "paragraphs_en": [
+            "According to Xinhua, the PLA Air Force hosted the seminar and expressed its intention to deepen mutual trust and cooperation in unmanned intelligence, strengthen coordination and innovation, and promote 'sustained, sound and peaceful development'. The organisers set the goal of a new international ecosystem built on 'extensive consultation, joint contribution and shared benefits' and listed technology sharing, greater trust and friendship as outcomes. The reports give no speaker names or titles, no list of participating countries and no product names, and the substance of the discussion rests on the Chinese account.",
+            "The seminar formed part of the ninth International Military Flight Training Conference held in Zhuhai on 5–6 December. According to the Global Times, the conference ran under the theme 'Intelligent Connectivity in Air and Space, Mutual Trust and Win-Win', and has grown from a dozen or so countries at its founding in 2010 to 105 air force participants from 40 countries. Thailand's deputy air force commander said AI is entering training, equipment, aviation and command and control and supporting decision-making; Djibouti's deputy commander spoke of interest in drones, air defence and space technology and of expanding technical exchanges with China. A PLA Air Force official affirmed the concept of peaceful development, multilateral defence cooperation and the 'Global Governance Initiative'."
+          ]
+        },
+        {
+          "heading_ja": "航空ショーの前夜に置かれた規範の言葉",
+          "heading_en": "The Language of Norms, Placed on the Eve of the Airshow",
+          "paragraphs_ja": [
+            "研討会の翌7日に開幕する第16回中国国際航空航天博覧会（13日まで）では、空軍が33種60点超の装備を展示し、GJ-12無人機が初めて会場に登場する。Y-20B輸送機とJ-20Aが初展示となり、海軍は現役の055型駆逐艦を初めて一般公開する海上装備区を、陸軍は初の屋内展示区を設ける。環球時報の社説は中国を「平和を愛する大国」と呼び、展示を「軍事的威嚇の小道具」とする見方を「歪んだレンズ」として退けた。無人智能の「統治」を語る研討会と、無人・知能化装備の大規模な展示が同じ週に並ぶ構図である。",
+            "多国間の場の提唱は、中国が国連総会の自律型致死兵器システム決議（2025年12月、164対6、棄権7）で棄権し、11月のCCW検討会議では米露の反対で交渉入りが見送られた文脈に置かれる。中国は「宇宙の兵器化に反対する」とも繰り返しており、規範の言葉を保ちながら能力を示す姿勢は一貫している。今回の研討会が示すのは、西側の枠組みの外で、グローバル・サウスの空軍を相手に無人・知能化技術の「ルール調整」と「経験共有」の場を自ら設ける動きであり、装備輸出と訓練協力を通じた影響力の経路とも重なる。参加国の反応は中国側の報道を通じてしか伝わっておらず、独立した評価は今後の課題となる。"
+          ],
+          "paragraphs_en": [
+            "At the 16th China International Aviation and Aerospace Exhibition, which opens on the 7th and runs to the 13th, the Air Force displays more than 60 items across 33 types, with the GJ-12 drone appearing at the show for the first time. The Y-20B transport and J-20A make their show debuts, the Navy opens a maritime equipment zone with an in-service Type 055 destroyer open to the public for the first time, and the Army sets up its first indoor zone. A Global Times editorial calls China 'a peace-loving major country' and dismisses views of the displays as 'props for military intimidation' as seen 'through a distorted lens'. A seminar on the 'governance' of unmanned intelligence and a large display of unmanned and intelligent equipment thus sit side by side in the same week.",
+            "The proposal of a multilateral platform sits in the context of China's abstention on the General Assembly's resolution on lethal autonomous weapons systems (December 2025, 164 to 6 with 7 abstentions) and of November's CCW Review Conference, where U.S. and Russian opposition kept negotiations off the table. China also repeats that it 'opposes the weaponization of space', and the posture of holding the language of norms while demonstrating capability is consistent. What this seminar shows is a move to create, outside Western frameworks and with Global South air forces, a venue for 'coordination of rules' and 'sharing of experience' on unmanned and intelligent technology, overlapping with channels of influence through equipment exports and training cooperation. Participants' reactions are known only through Chinese reporting, and independent assessment remains to be done."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月7〜13日：珠海航空ショーでの無人・知能化装備の実機展示（GJ-12、人型支援ロボット、群制御）と輸出向け説明。研討会の参加国リストや成果文書の公表の有無。中国国防部・外交部が「無人智能のガバナンス」を国連や二国間対話で提起するか。",
+      "watch_next_en": "7–13 December: unmanned and intelligent systems on display at Zhuhai (GJ-12, humanoid support robots, swarm control) and export pitches. Whether a participant list or outcome document from the seminar is published. Whether China's defence or foreign ministry raises 'governance of unmanned intelligence' at the UN or in bilateral talks.",
+      "japan_relevance": false,
+      "date": "2026-12-06",
+      "stage": "",
+      "publisher": "中国人民解放軍空軍（新華社・環球時報報道）",
+      "publisher_en": "PLA Air Force (as reported by Xinhua and the Global Times)",
+      "sources": [
+        {"title": "Chinese Air Force calls for peaceful development of unmanned intelligence", "url": "https://english.news.cn/20261206/81ed590badd0449b8994b92c2c841511/c.html", "publisher": "Xinhua", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "中国空军致力于推动无人智能领域持续健康和平发展", "url": "https://www.news.cn/politics/20261206/abb17cae5bad43e39463e8d1b02caf13/c.html", "publisher": "新華網", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "中国空军汇聚各方智慧推动无人智能领域发展建设", "url": "http://www.mod.gov.cn/gfbw/wzll/kj/16351277.html", "publisher": "中華人民共和国国防部", "date": "2026-12-06", "kind": "primary", "accessed": false},
+        {"title": "40国空军齐聚珠海，外军代表举手机追拍中国大屏：这一幕说明了很多", "url": "https://news.ifeng.com/c/8ydvH2Lt9vh", "publisher": "環球時報（鳳凰網掲載）", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "What to expect from PLA at Airshow China", "url": "https://english.news.cn/20261206/4f68e20f21b947b98a272d98b3f8ab9d/c.html", "publisher": "Xinhua", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "Airshow China at 30: The soaring aspirations of a peace-loving major country", "url": "https://www.globaltimes.cn/page/202612/1375746.shtml", "publisher": "Global Times (editorial)", "date": "2026-12-06", "kind": "media", "accessed": true}
+      ],
+      "themes": ["governance-norms", "autonomy-laws", "industry-procurement"],
+      "actors": ["CN"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261205-12"
+    },
+    {
+      "id": "cl-20261207-06",
+      "rank": 6,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "モスクワ市長「18時間半で484機が首都圏へ」　国防省は417機撃墜と発表、トベリ州の巡航ミサイル燃料関連工場で今年3度目の火災",
+      "title_en": "Moscow's Mayor Says 484 Drones Headed for the Capital Region from Friday Afternoon to Saturday Morning; Russia's MoD Claims 417 Downed, and a Tver Plant Linked to Cruise-Missile Fuel Burns for the Third Time This Year",
+      "lead_ja": "モスクワのソビャーニン市長は12月6日、5日14時から6日8時30分（モスクワ時間）までに484機の無人機が首都圏へ向かい、大半は国防省の防空部隊が遠方で無力化し、91機を首都への接近中に破壊したと述べた。ロシア国防省は夜間に12州とクリミア上空で固定翼無人機417機を撃墜したと発表し、首都の3空港は5日夜から6日朝まで運用制限を受けた。同じ夜、モスクワの北約130kmにあるトベリ州レドキノ実験工場で火災が起き、州知事は作業場1棟の火災と負傷者なしを認めた。工場はウクライナ参謀本部がKh-55・Kh-101巡航ミサイルの燃料「デシリンM」の成分を製造すると説明してきた施設で、攻撃は今年3度目となる。",
+      "lead_en": "Moscow mayor Sergei Sobyanin said on 6 December that 484 drones had headed for the capital region between 14:00 on the 5th and 08:30 on the 6th Moscow time, that most were neutralised at long range by Defence Ministry air defences, and that 91 were destroyed on approach to the city. Russia's Defence Ministry said 417 fixed-wing drones were shot down overnight over twelve regions and Crimea, and Moscow's three main airports were restricted from the evening of the 5th to the morning of the 6th. The same night a fire broke out at the Redkino Experimental Plant in Tver region, about 130 km north of Moscow; the governor acknowledged a fire in one workshop and no injuries. Ukraine's General Staff has described the plant as producing components of Decilin-M fuel for Kh-55 and Kh-101 cruise missiles, and this is the third attack on it this year.",
+      "sections": [
+        {
+          "heading_ja": "18時間半で484機という数字",
+          "heading_en": "The Figure of 484 in Eighteen and a Half Hours",
+          "paragraphs_ja": [
+            "484機という数字はロシア側の発表であり、ウクライナの公式確認はない。国防省が挙げた迎撃地域はベルゴロド、ブリャンスク、カルーガ、オリョール、トゥーラ、スモレンスク、クルスク、リャザン、トベリ、ニジニ・ノヴゴロド、ウラジーミル、モスクワの12州とクリミアで、ロシア西部から中部にかけて広い帯を成す。ロシアの発表する撃墜数は、12月3日の「918機」と同様に検証の手段がなく、発射数そのものの推定にも使えない。ただし首都圏の空港が一晩にわたり閉じられ、ロシア航空当局が6日朝7時12分（キーウ時間）に制限を解いた事実は、攻撃の規模が首都の民間航空に影響する水準だったことを示す（信頼度B3）。"
+          ],
+          "paragraphs_en": [
+            "The figure of 484 is a Russian statement, without Ukrainian confirmation. The regions the ministry listed for interceptions, Belgorod, Bryansk, Kaluga, Oryol, Tula, Smolensk, Kursk, Ryazan, Tver, Nizhny Novgorod, Vladimir and Moscow, plus Crimea, form a broad band from western to central Russia. Russia's shoot-down counts, like the '918' of 3 December, cannot be verified and cannot be used to estimate the number launched. The fact that the capital's airports were closed through the night, with Rosaviatsia lifting restrictions at 07:12 Kyiv time on the 6th, does indicate an attack large enough to affect civil aviation in the capital (reliability B3)."
+          ]
+        },
+        {
+          "heading_ja": "レドキノ実験工場、今年3度目の攻撃",
+          "heading_en": "The Redkino Experimental Plant, Attacked for the Third Time This Year",
+          "paragraphs_ja": [
+            "レドキノ実験工場はトベリ州コナコヴォ地区にあり、ウクライナ国境から約500kmに位置する。1902年創業で、ウクライナ、EU、英国の制裁対象である。ウクライナの監視チャンネルExilenova+は6日1時20分（キーウ時間）に攻撃を報じ、2時ごろから10回超の爆発音があったとし、後に無人機とミサイルの複合攻撃と説明した。トベリ州のコロリョフ知事は施設名を伏せたまま「レドキノの工場」での火災を認め、無人機攻撃は撃退され、作業場1棟の火災は消し止められ、作業員に負傷はないと述べた。無人機の破片で住宅の窓が損傷し、暖房と電力の復旧が進められた。",
+            "工場の生産品について、ウクライナ参謀本部は10月の攻撃時にKh-55・Kh-101用の燃料デシリンMの成分と、ディーゼル・航空灯油の添加剤を挙げた。ロシアの独立系チャンネルAstraは40品目超の化学製品を製造し、固体燃料ロケットモーターの燃焼触媒となるフェロセン誘導体も含むとする。2月にSBUの無人機が、10月9日に参謀本部が攻撃を認めた施設への3度目の攻撃であり、Militarnyiは住民の映像を地図と照合して火災の位置を工場内と判定した。他方、参謀本部は6日午後の時点で今回の攻撃に言及しておらず、被害の程度と使用兵器は未確認である。"
+          ],
+          "paragraphs_en": [
+            "The Redkino Experimental Plant lies in Tver region's Konakovsky district, about 500 km from the Ukrainian border. Founded in 1902, it is under Ukrainian, EU and UK sanctions. The Ukrainian monitoring channel Exilenova+ reported the attack at 01:20 Kyiv time on the 6th, counted more than ten explosions from around 02:00, and later described a combined drone and missile strike. Tver governor Vitaly Korolev acknowledged a fire at 'a plant in Redkino' without naming it, said the drone attack had been repelled, that a fire in one workshop had been put out and that no workers were hurt. Drone debris damaged windows in several homes, and heat and power were being restored.",
+            "On the plant's output, Ukraine's General Staff said after the October strike that it makes components of Decilin-M fuel for the Kh-55 and Kh-101 and additives for diesel and aviation kerosene. The independent Russian channel Astra says it produces more than 40 chemical products, including ferrocene derivatives used as combustion catalysts in solid-fuel rocket motors. This is the third attack on a site hit by SBU drones in February and, as the General Staff acknowledged, on 9 October; Militarnyi matched residents' footage against maps and placed the fire inside the plant. The General Staff, however, had not commented on this attack by the afternoon of the 6th, and the extent of damage and the weapons used remain unconfirmed."
+          ]
+        },
+        {
+          "heading_ja": "相互の長距離攻撃が示す消耗の形",
+          "heading_en": "The Shape of Attrition in Mutual Long-Range Strikes",
+          "paragraphs_ja": [
+            "同じ夜、ロシアはウクライナに無人機127機を発射し、54機がジェット型で、117機が無力化された。ゼレンスキー大統領は6日、過去1週間にロシアが約1,750機の攻撃無人機、1,600発超の誘導爆弾、82発のミサイルを使ったと述べ、ロシアが聖ニコラウスの日とクリスマスに停電を狙う新たな攻撃を準備していると警告した。",
+            "Kyiv Postはウクライナのパトリオット用PAC-3の在庫が枯渇に近く、欧州が代金を支払った約60発が米側で止まっていると伝えているが、米政府の確認はない。したがって双方が相手のエネルギーと軍需の基盤を遠距離から削り合う一方、防空の弾薬は互いに制約を受けており、無人機の数と迎撃率が日々の損耗を規定する局面が続いている。"
+          ],
+          "paragraphs_en": [
+            "The same night Russia launched 127 drones at Ukraine, 54 of them jet-powered, of which 117 were neutralised. President Zelensky said on the 6th that Russia had used about 1,750 strike drones, more than 1,600 guided bombs and 82 missiles in the past week, and warned that it was preparing new strikes to cause blackouts around St Nicholas Day and Christmas.",
+            "The Kyiv Post reports that Ukraine's PAC-3 stocks for Patriot are nearly exhausted and that about 60 interceptors paid for by European allies are being held up on the U.S. side, a claim without U.S. government confirmation. Both sides are thus grinding at each other's energy and munitions base from long range while their air-defence stocks are constrained, and drone numbers and interception rates continue to set the daily rate of attrition."
+          ]
+        }
+      ],
+      "watch_next_ja": "ウクライナ参謀本部・無人システム軍によるレドキノ攻撃の公式発表と被害評価（衛星画像）。ロシア側の首都圏防空の追加措置と空港閉鎖の頻度。聖ニコラウスの日（12月19日）前後のロシアの大規模攻撃。PAC-3供給をめぐる米欧の公式説明。",
+      "watch_next_en": "An official statement and damage assessment (satellite imagery) on Redkino from Ukraine's General Staff or Unmanned Systems Forces. Additional Russian air-defence measures around the capital and the frequency of airport closures. A large Russian attack around St Nicholas Day (19 December). Official U.S. and European accounts of PAC-3 deliveries.",
+      "japan_relevance": false,
+      "date": "2026-12-06",
+      "stage": "",
+      "publisher": "モスクワ市長／ロシア国防省／トベリ州知事／ウクライナ大統領",
+      "publisher_en": "Mayor of Moscow / Russian Ministry of Defence / Governor of Tver Region / President of Ukraine",
+      "sources": [
+        {"title": "Over 480 drones head toward Moscow region from December 5 to 6", "url": "https://tass.com/defense/2230261", "publisher": "TASS", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "The Russian plant that fuels missiles fired at Ukraine just got hit for the third time this year", "url": "https://euromaidanpress.com/2026/12/06/the-russian-plant-that-fuels-missiles-fired-at-ukraine-just-got-hit-for-the-third-time-this-year/", "publisher": "Euromaidan Press", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "Ukraine Strikes Russian Plant Producing Fuel for Kh-55 and Kh-101 Missiles", "url": "https://militarnyi.com/en/news/ukraine-strikes-russian-plant-producing-fuel-for-kh-55-and-kh-101-missiles/", "publisher": "Militarnyi", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "Ukraine Targets the Industry Behind Russia's Kh-55 and Kh-101 Cruise Missiles in Overnight Drone Attack", "url": "https://united24media.com/war-in-ukraine/ukraine-targets-the-industry-behind-russias-kh-55-and-kh-101-cruise-missiles-in-overnight-drone-attack-24985", "publisher": "UNITED24 Media", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "Russia Launched Over 1,750 Drones, 82 Missiles in Past Week, Volodymyr Zelensky Says", "url": "https://www.kyivpost.com/post/92202", "publisher": "Kyiv Post", "date": "2026-12-06", "kind": "media", "accessed": true}
+      ],
+      "themes": ["isr-targeting", "autonomy-laws"],
+      "actors": ["UA", "RU"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["engage", "assess"],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": "cl-20261206-07"
+    },
+    {
+      "id": "cl-20261207-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシアの夜間攻撃は無人機127機中54機がジェット型で43%　117機を無力化、ザポリージャではクリスマスツリー前の群衆に無人機",
+      "title_en": "Russia's Overnight Attack: 54 of 127 Drones Jet-Powered (43%), 117 Neutralised, Hits at Six Locations; a Drone Struck a Crowd by a Christmas Tree in Zaporizhzhia",
+      "brief_text_ja": "ウクライナ空軍によれば、ロシアは12月5日18時から127機のシャヘド型・ゲルベラ・パロディヤ型無人機を発射し、うち54機がジェット型で、6日7時30分までに117機が撃墜または制圧され、6か所に着弾、5か所に破片が落下した。発射地点はオリョール、ミレロヴォ、プリモルスコ・アフタルスク、クリミアのフヴァルディイスケで、ジェット型の構成比は前夜の85%から43%に下がった。5日にはザポリージャ中心部のクリスマスツリー前に集まった人々を無人機が直撃し、2歳の女児と1歳未満の弟を含む5人が負傷した。",
+      "brief_text_en": "According to Ukraine's Air Force, Russia launched 127 Shahed-type, Gerbera and Parodiya drones from 18:00 on 5 December, 54 of them jet-powered; by 07:30 on the 6th, 117 had been shot down or suppressed, with hits at six locations and debris at five. Launch sites were Oryol, Millerovo, Primorsko-Akhtarsk and Hvardiiske in Crimea, and the jet-powered share fell from 85 per cent the night before to 43 per cent. On the 5th a drone struck people gathered by the Christmas tree in central Zaporizhzhia, injuring five including a two-year-old girl and her brother under one.",
+      "japan_relevance": false,
+      "date": "2026-12-06",
+      "stage": "",
+      "publisher": "ウクライナ空軍",
+      "publisher_en": "Air Force of Ukraine",
+      "sources": [
+        {"title": "Air defense intercepts 117 of 127 drones launched by Russia against Ukraine", "url": "https://www.ukrinform.net/rubric-ato/4192153-air-defense-intercepts-117-of-127-drones-launched-by-russia-against-ukraine.html", "publisher": "Ukrinform", "date": "2026-12-06", "kind": "media", "accessed": true},
+        {"title": "Russian attacks kill 13 and injure 62 over past day as drones target crowd near Christmas tree", "url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/", "publisher": "The Kyiv Independent", "date": "2026-12-06", "kind": "media", "accessed": true}
+      ],
+      "themes": ["autonomy-laws", "isr-targeting"],
+      "actors": ["RU", "UA"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["engage"],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261206-06"
+    },
+    {
+      "id": "cl-20261207-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ケネディ上院議員、商務省の輸出管理権限の剥奪を示唆　ティリス氏は「辞めるべきだ」、17日にラトニック長官の公聴会",
+      "title_en": "Sen. Kennedy Floats Stripping Commerce of Export-Control Authority; Tillis Says Lutnick 'Needs to Go', Van Hollen Raises Withholding Funds Ahead of the 17 December Hearing",
+      "brief_text_ja": "ジョン・ケネディ上院議員（共和）は12月6日のCNNで、ラトニック商務長官が17日の上院銀行委員会の公開公聴会で「十分に説明できなければ」、議会が商務省の輸出管理権限を剥奪しベセント財務長官やルビオ国務長官に移す投票をしうると述べ、商務省は「ざるのように漏れていた」と語った。トム・ティリス上院議員（共和）は長官の対応を「弁護できない」として辞任を求め、クリス・バンホーレン上院議員（民主）はNBCで調査中の予算留保に「絶対に」応じる用意があるとした。Nvidia製先端チップの対中流出をめぐる責任論は、輸出管理の所管官庁そのものに及び始めている。",
+      "brief_text_en": "On CNN on 6 December, Sen. John Kennedy (R-La.) said that if Commerce Secretary Lutnick fails to 'explain it adequately' at the Senate Banking Committee's public hearing on the 17th, Congress could vote to strip Commerce of export-control authority and hand it to Treasury Secretary Bessent or Secretary of State Rubio, adding that Commerce 'was leaking like a sieve'. Sen. Thom Tillis (R-N.C.) called Lutnick's conduct 'indefensible' and said he 'needs to go', and Sen. Chris Van Hollen (D-Md.) told NBC he was 'absolutely' ready to withhold funding during the investigation. Accountability for the leakage of advanced Nvidia chips to China is reaching the export-control agency itself.",
+      "japan_relevance": false,
+      "date": "2026-12-06",
+      "stage": "",
+      "publisher": "米上院議員（CNN・NBC出演）",
+      "publisher_en": "U.S. Senators (on CNN and NBC)",
+      "sources": [
+        {"title": "Senators Blast Lutnick Over Restricted Nvidia Chips Reaching China", "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/sen-john-kennedy-says-congress-could-axe-lutnicks-authority-over-export-controls-after-nvidia-scandal/", "publisher": "Forbes", "date": "2026-12-06", "kind": "media", "accessed": true}
+      ],
+      "themes": ["compute-export"],
+      "actors": ["US", "CN"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261205-03"
+    },
+    {
+      "id": "cl-20261207-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "暗号声明の余波：Cloudflare CEO「RSAと楕円曲線を使うもの全てに影響を想定せよ」　NSA等は「即時かつ広範な脅威」を否定",
+      "title_en": "After the Cryptography Statement: Cloudflare's CEO Posts 'Assume Anything Using RSA or Elliptic Curve' Could Be Affected, Then Deletes a Follow-up; NSA and Agencies Say 'Not an Immediate and Widespread Threat'",
+      "brief_text_ja": "TechCrunchによれば、Cloudflareのマシュー・プリンスCEOはXで「RSAまたは楕円曲線暗号を使うものは全て」影響を受けうると想定すべきだと投稿し、RSA-2048が破られたのかという問いに「それより悪いことがある」と答えた投稿は後に削除された。NSAなどの機関は週内の声明で「超知能の最近の進展」は既存の暗号に「即時かつ広範な脅威をもたらすものではない」とし、Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracleの9社が耐量子移行の加速を支持した。社会学者のゼイネップ・トゥフェックチー氏は反応を「仮定の仮定の仮定の二乗」と評しつつ、業界には「説明責任、標準、監視、責任」が必要だと述べた。",
+      "brief_text_en": "According to TechCrunch, Cloudflare CEO Matthew Prince posted on X that people should assume 'anything that uses RSA or Elliptic Curve cryptography' could be affected, and a later post answering 'there are things worse than that' when asked whether RSA-2048 had been broken was deleted. The NSA and other agencies said in a statement during the week that 'recent advancements in Super Intelligence' do 'not present an immediate and widespread threat' to existing cryptography, and nine companies, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle, backed accelerating the post-quantum transition. Sociologist Zeynep Tufekci called the reaction 'a maybe of a maybe of a maybe squared' while saying the industry still needs 'accountability, standards, monitoring and liability'.",
+      "japan_relevance": false,
+      "date": "2026-12-05",
+      "stage": "",
+      "publisher": "TechCrunch",
+      "publisher_en": "TechCrunch",
+      "sources": [
+        {"title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'", "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/", "publisher": "TechCrunch", "date": "2026-12-05", "kind": "media", "accessed": true}
+      ],
+      "themes": ["frontier-safety", "cyber-ci"],
+      "actors": ["US"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261206-01"
+    },
+    {
+      "id": "cl-20261207-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "珠海航空ショー7日開幕：出展1,100社超、空軍はGJ-12無人機を初出展　海軍は現役055型を初公開、陸軍は初の屋内展示区",
+      "title_en": "Airshow China Opens on the 7th: Over 1,100 Exhibitors, the Air Force Shows the GJ-12 Drone for the First Time; the Navy Opens an In-Service Type 055, the Army Its First Indoor Zone",
+      "brief_text_ja": "新華社の6日の解説によれば、第16回中国国際航空航天博覧会（12月7〜13日、珠海）には1,100社超が出展し、3,000点超の装備と170機超の航空機が並ぶ。空軍は33種60点超を展示してY-20B輸送機とJ-20Aを初展示しGJ-12無人機が初めて会場に登場するほか、海軍は初の海上装備区で現役の055型駆逐艦を一般公開し、陸軍は初の屋内展示区でZ-20Tを初公開する。Military Timesは、有人・無人装備と情報システムの統合の度合いが「さらなる観察に値する」とする台湾の分析者の見方と、輸出市場を意識した展示という専門家の指摘を伝えている。",
+      "brief_text_en": "According to a Xinhua explainer on the 6th, the 16th China International Aviation and Aerospace Exhibition (Zhuhai, 7–13 December) brings more than 1,100 exhibitors, over 3,000 pieces of equipment and more than 170 aircraft. The Air Force shows more than 60 items across 33 types, with the Y-20B transport and J-20A making their debuts and the GJ-12 drone appearing for the first time. The Navy opens its first maritime zone with an in-service Type 055 destroyer open to the public alongside the Type 054A, Type 075 and carrier aircraft, and the Army sets up its first indoor zone with the Z-20T debut. Military Times quotes a Taiwanese analyst saying the integration of crewed and uncrewed equipment with information systems 'deserves further observation', and experts pointing to the export audience.",
+      "japan_relevance": false,
+      "date": "2026-12-06",
+      "stage": "",
+      "publisher": "新華社／Military Times",
+      "publisher_en": "Xinhua / Military Times",
+      "sources": [
+        {"title": "What to expect from PLA at Airshow China", "url": "http://en.people.cn/n3/2026/1206/c90000-20526422.html", "publisher": "People's Daily Online (Xinhua)", "date": "2026-12-06", "kind": "media", "accessed": false},
+        {"title": "The PLA super-sizes its weapons displays it at China's biennial air show", "url": "https://www.militarytimes.com/pentagon/2026/12/04/the-pla-super-sizes-its-weapons-displays-it-at-chinas-biennial-air-show/", "publisher": "Military Times", "date": "2026-12-04", "kind": "media", "accessed": true}
+      ],
+      "themes": ["industry-procurement", "autonomy-laws"],
+      "actors": ["CN"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261205-12"
+    },
+    {
+      "id": "cl-20261207-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "インドのIndrajaal、AIによる防空「指揮官」INDRAを発表　模擬演習で17機超の無人機に対応、実地試験はこれから",
+      "title_en": "India's Indrajaal Unveils INDRA, an AI Air-Defence 'Commander'; Handled 17-Plus Drones in a Simulation, with Field Trials Promised within Two Weeks",
+      "brief_text_ja": "ハイデラバードの民間企業Indrajaal Drone Defenceは12月5日、自社の年次展示ASTRA 2026で、SkyOS C5ISRT基盤上で動く「インド初のAI防空指揮官」INDRAを発表し、センサーNetraと自律迎撃無人機Zombeeと組み合わせ、T-Hubでの模擬演習で17機超の無人機による攻撃に対応したとする。同社は1,000超の空中脅威の同時追跡、数百機の迎撃機の指揮、区域ごとの交戦規則を設定する地理的な境界線「ラクシュマン・レーカ」、外周での電子的な乗っ取りによる強制着陸と内周での迎撃機の投入を掲げ、キラン・ラジュCEOは「致死的な武力行使の最終権限は人間の指揮官が保持する」と述べた。性能は同社の主張で、実地試験は「2週間以内」に始まる予定とされる。",
+      "brief_text_en": "On 5 December, at its annual showcase ASTRA 2026, the Hyderabad-based private firm Indrajaal Drone Defence unveiled INDRA, billed as 'India's first AI commander for autonomous air defence', running on its SkyOS C5ISRT platform and paired with the Netra sensor and the Zombee autonomous interceptor; in a simulation at T-Hub it responded to an attack by more than 17 drones. The company claims tracking of over 1,000 simultaneous aerial threats and command of hundreds of interceptors, with 'Lakshman Rekha' geo-fences setting rules of engagement per zone, non-kinetic takeover for forced landings on the outer perimeter and interceptors inside the red zone. CEO Kiran Raju said 'human commanders retain ultimate authority over the use of lethal force'. The figures are company claims, and field trials are said to begin 'in the next two weeks'.",
+      "japan_relevance": false,
+      "date": "2026-12-05",
+      "stage": "announced",
+      "publisher": "Indrajaal Drone Defence（Indian Aerospace & Defence Bulletin報道）",
+      "publisher_en": "Indrajaal Drone Defence (as reported by Indian Aerospace & Defence Bulletin)",
+      "sources": [
+        {"title": "An AI For An AI: Inside India's New AI Air Defence Commander", "url": "https://www.iadb.in/2026/12/05/an-ai-for-an-ai-inside-indias-new-ai-air-defence-commander/", "publisher": "Indian Aerospace & Defence Bulletin", "date": "2026-12-05", "kind": "media", "accessed": true}
+      ],
+      "themes": ["c2-decision", "autonomy-laws"],
+      "actors": ["IN"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["detect", "decide", "engage"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {"date": "2026-12-07", "text_ja": "中国国際航空航天博覧会（珠海、7〜13日）開幕。日本：「総合的な国力から安全保障を考える有識者会議」の報告（延期後の時期は未定）。米国防総省ノー次官補の訪日（今週）。", "text_en": "Airshow China opens (Zhuhai, 7–13 December). Japan: report of the expert panel on comprehensive national power and security (timing after postponement TBD). Assistant Secretary Noh's visit to Japan (this week)."},
+    {"date": "2026-12-09", "text_ja": "英国：国家サイバー行動計画の公表。", "text_en": "UK: publication of the national cyber action plan."},
+    {"date": "2026-12-10", "text_ja": "Nvidiaに対する上院銀行委員会の文書保全命令の遵守確認期限。下院国土安全保障委員会サイバーセキュリティ小委員会の公聴会（AI脅威・暗号リスク・大規模IT障害への備え）。", "text_en": "Compliance deadline for the Senate Banking Committee's preservation order to Nvidia. House Homeland Security cybersecurity subcommittee hearing on AI threats, encryption risks and preparedness for large IT outages."},
+    {"date": "2026-12-11", "text_ja": "日本：首相の防衛費5年総額の表明目標日（来週にも）。米継続予算決議の期限と3月までの暫定予算案（弾薬約450億ドルの上乗せ案）。NDAA協議文書と輸出管理3法案の扱い。ゴールデンドーム50億ドルの例外措置の行方。", "text_en": "Japan: target date for the prime minister's statement of the five-year defence total (as early as next week). Expiry of the U.S. continuing resolution and a CR through March (about $45 billion in munitions proposed). Treatment of the NDAA conference text and three export-control bills. The $5 billion Golden Dome anomaly."},
+    {"date": "2026-12-14", "text_ja": "米G20首脳会合（マイアミ・ドラル、14〜15日。高市首相が出席予定、習主席も出席見込み）。英AISIは会合前に国際標準の詳細を公表予定。", "text_en": "G20 summit (Miami–Doral, 14–15 December; Prime Minister Takaichi to attend, President Xi expected). The UK AISI plans to publish details of international standards before the meeting."},
+    {"date": "2026-12-15", "text_ja": "ChromeのP-256不信頼化の期日（3月15日）まで90日。12月中：米国防総省のレーザー兵器比較試験（ダグウェイ）、米空軍Emerald Flag演習（CCA2機種）。", "text_en": "Ninety days before Chrome's P-256 distrust date (15 March). During December: Pentagon laser-weapon comparison test (Dugway), U.S. Air Force Emerald Flag exercise (two CCA types)."},
+    {"date": "2026-12-17", "text_ja": "ラトニック商務長官の上院銀行委員会公開公聴会。", "text_en": "Commerce Secretary Lutnick's public hearing before the Senate Banking Committee."},
+    {"date": "2026-12-18", "text_ja": "日本：安保3文書改定の閣議決定目標日と新たな防衛力整備計画の公表。米上下両院の休会予定日。", "text_en": "Japan: target date for the cabinet decision on the revised security documents and publication of the new defence build-up programme. Scheduled recess of both U.S. chambers."},
+    {"date": "2026-12-19", "text_ja": "ウクライナの聖ニコラウスの日。ゼレンスキー大統領はロシアが祝日に合わせた停電攻撃を準備と警告。", "text_en": "St Nicholas Day in Ukraine; President Zelensky warns of Russian blackout strikes timed to the holidays."},
+    {"date": "2026-12-23", "text_ja": "Megaspeed系7社のエンティティリスト追加に伴う経過措置の期限。", "text_en": "End of the transition period for the Entity List additions of seven Megaspeed-linked firms."},
+    {"date": "2026-12-31", "text_ja": "自律戦コマンドの権限に関する国防総省と議会の協議期限。グテーレス国連事務総長の任期満了。EU「欧州無人機防衛イニシアチブ」の初期能力の目標時期。現行NDAAの授権期限。ラトクリフCIA長官が示したイランの石油収入が尽きる目安。", "text_en": "Deadline for Pentagon–Congress consultation on AutoWarCom authorities. End of UN Secretary-General Guterres's term. Target for initial capability of the EU's European Drone Defence Initiative. Expiry of current NDAA authorisations. The point at which CIA Director Ratcliffe says Iran's oil revenue runs out."},
+    {"date": "2027-01-03", "text_ja": "第120議会の開会。NDAAが未成立なら両院の法案は失効。調整法案による国防増額は選択肢から外れる。", "text_en": "Opening of the 120th Congress; both NDAA bills lapse if nothing is enacted, and reconciliation ceases to be an option for defence increases."},
+    {"date": "2027-01-07", "text_ja": "自律戦コマンドの初代司令官候補の大統領への提案期限。", "text_en": "Deadline for proposing the first AutoWarCom commander to the President."},
+    {"date": "2027-01-10", "text_ja": "米中貿易休戦の期限。日米防衛相会談の再設定（年明け、日程未定）。", "text_en": "Expiry of the U.S.–China trade truce. Rescheduled Japan–U.S. defence ministers' meeting (early in the year, date TBD)."},
+    {"date": "2027-01-18", "text_ja": "米陸軍の9基地データセンター・発電設備リース公募の提案期限。米BIS遠隔アクセス暫定最終規則の意見募集締切。", "text_en": "Proposal deadline for the U.S. Army's nine-installation data centre and power lease solicitation. Comment deadline for the BIS remote-access interim final rule."},
+    {"date": "2027-01-31", "text_ja": "ホワイトハウス超知能タスクフォースの政策文書（1月末までの見通し）。Anthropicの次期モデル事前学習の再開判断（1月）。", "text_en": "White House superintelligence task force policy document (expected by end-January). Anthropic's decision on resuming pre-training of its next model (January)."},
+    {"date": "2027-02-01", "text_ja": "Let's EncryptのMerkle Tree Certificates一般提供目標（2月初め）。", "text_en": "Let's Encrypt target for general availability of Merkle Tree Certificates (early February)."},
+    {"date": "2027-02-17", "text_ja": "11月19日発効の米商務省規則に基づく、中国企業に計算資源を貸し出すデータセンターの90日許可取得期限（目安）。", "text_en": "Indicative 90-day licence deadline for data centres renting compute to Chinese firms under the Commerce rule effective 19 November."},
+    {"date": "2027-03-01", "text_ja": "FBI「Countershift」作戦の終了。米暫定予算（3月まで）の期限の目安。", "text_en": "End of the FBI's Operation Countershift. Indicative end of a U.S. continuing resolution running through March."},
+    {"date": "2027-03-15", "text_ja": "ChromeがECDSA P-256の認証局鍵を信頼対象から外す期日（前倒しの可能性あり）。", "text_en": "Date on which Chrome stops trusting ECDSA P-256 CA keys (may move earlier)."},
+    {"date": "2027-04-07", "text_ja": "第4回REAIMサミット（ナイロビ、4月7〜8日）。", "text_en": "Fourth REAIM Summit (Nairobi, 7–8 April)."},
+    {"date": "2027-06-30", "text_ja": "AnthropicとOpenAIが自社システムの耐量子移行を終えるとした時期（2027年前半、重要システムはそれより早く）。", "text_en": "Target by which Anthropic and OpenAI say they will complete their own post-quantum migration (first half of 2027, critical systems earlier)."},
+    {"date": "2027-10-01", "text_ja": "自律戦コマンドの初期運用能力（IOC）の目標日。", "text_en": "Target date for AutoWarCom initial operational capability."}
+  ],
+  "internal": {
+    "scan": {
+      "regions": "対象期間：2026-12-06 06:50 JSTから12-07 06:45 JSTまで（月曜のため5日分の米国時間の動向も確認）。米国（レーガン国防フォーラム2日目：ヘグセス基調講演、カルバート、ラトクリフ、パパロ・マインク発言は前号で扱い済み。war.govの講演全文と報道記事は取得不可（client_error）で、Breaking Defense・Reuters系配信・Washington Timesで補った。FBI PSAはIC3本体を開けず、The Hacker News・protect.computerに依拠。上院議員の日曜討論番組はForbes）、中国（空軍の無人智能研討会と飛行訓練会議：新華社日英・環球時報を確認、国防部サイトはリダイレクトで未取得。珠海航空ショーは7日開幕のため実機展示は次号）、台湾（Taipei Times：トランプ氏の武器売却「期限なし」は前号で扱い済み）、韓国（5〜6日の新規公式発表は確認できず。民間のマイクロ波対無人機システムは出典が弱く不採用）、日本（下記）、欧州・NATO（5〜6日の新規の公式発表は確認できず）、英国（MI6長官演説は前号）、ロシア・ウクライナ（空軍、ゼレンスキー大統領、TASS、トベリ州知事、監視チャンネル。参謀本部のレドキノに関する発表は締切時点で未確認）、イスラエル・中東（Corsair鹵獲主張、F-16調査、MQM-170主張、ラトクリフ発言）、インド（Indrajaal INDRA）、豪州（該当なし）、国連・規範（総会本会議の第一委員会決議採択の報道発表GA/12813は引き続き本文を開けず、不採用を継続）。",
+      "japan": "共同通信（デイリースポーツ・琉球新報配信で本文確認、docomo・webun・山陰中央は閲覧不可）、読売（infoseek配信は閲覧不可、見出しのみ）、産経（Yahoo配信は閲覧不可、見出しで次官補訪日を確認）、日経（見出しのみ）、時事（5日の70兆円報道は前号で扱い済み）、防衛省・防衛装備庁・首相官邸・外務省・経産省（6日は日曜のため新規発表なし）。国防総省のノー次官補訪日発表はGSM Global Newsの転載で確認し、war.gov原文は未取得。"
+    },
+    "dropped": [
+      {"title": "UN Press: General Assembly Adopts 70 First Committee Texts, Many by Vote (GA/12813)", "url": "https://press.un.org/en/2026/ga12813.doc.htm", "reason": "本文をJavaScript制限で開けず、本会議の採決日と自律型致死兵器システム決議の票数を確認できなかった。確認でき次第扱う。"},
+      {"title": "Crypto Briefing: Anthropic, OpenAI and Google reportedly pause cryptography work under NSA pressure", "url": "https://cryptobriefing.com/ai-labs-pause-cryptography-work-nsa/", "reason": "Xの投稿と匿名情報源に基づく報道で、各社・NSAの確認がない。未検証のため不採用。"},
+      {"title": "Global Defense Corp: South Korean Firm Unveils Microwave Counter-Drone System Against Drone Swarms", "url": "https://www.globaldefensecorp.com/2026/12/05/south-korean-firm-unveils-microwave-counter-drone-system-against-drone-swarms/", "reason": "出典が単一の二次媒体で、企業名・公式発表を確認できなかった。"},
+      {"title": "KeepTrack Space Brief 2026-12-06（NROL-132打ち上げ、第5回の分散型アーキテクチャ打ち上げ）", "url": "https://keeptrack.space/space-brief/space-brief-2026-12-06", "reason": "定期的な偵察衛星打ち上げで、AIと安全保障の接点が薄い。"},
+      {"title": "Reuters（Manila Times配信）: US admiral: 'Brazen' China test lifts space warfare veil", "url": "https://www.manilatimes.net/2026/12/07/world/americas-emea/us-admiral-brazen-china-test-lifts-space-warfare-veil/2484442", "reason": "前号のパパロ司令官の項目と同内容。本文はレート制限で開けず、新規の事実を確認できなかった。"},
+      {"title": "TechRadar: Poland just handed Palantir a $300 million military contract", "url": "https://www.techradar.com/pro/palantir-signs-another-major-government-defense-deal-poland-picks-controversial-ai-firm-for-military-decision-making", "reason": "11月28日号で契約署名を扱い済み。新規の事実なし。"},
+      {"title": "Kyiv Independent: Ukrainian combat laser intercepts Russian jet-powered drone for first time", "url": "https://kyivindependent.com/ukrainian-combat-lasers-intercept-russian-jet-powered-drone-for-first-time/", "reason": "11月25日付で対象期間外。"}
+    ],
+    "notes_for_editor": [
+      "cl-20261207-01（ヘグセス講演）：war.govの講演全文と国防総省の記事はclient_errorで開けず（accessed: false）。引用はBreaking Defense、Reuters系配信（GSM Global News）、Washington Timesに依拠した。「実弾射撃イベント」の詳細は未公表。",
+      "cl-20261207-02（防衛費）：共同通信の独自記事は配信先2サイトで本文を確認した。米側高官の肩書は国防総省発表（インド太平洋安全保障担当次官補）に合わせた。読売・産経・日経の関連記事は本文を開けず見出しのみで、本文には用いていない。日本政府の公式な反応は確認できていない。",
+      "cl-20261207-03（Corsair）：鹵獲はイラン側の主張で、中央軍は否定。WSJの記事本文は開けず、Afreeque（Vetogate経由）とFox News（WRGA転載）の引用に依拠した。船体「323」が救助に当たった艇と同一かは未確認。信頼度B3。MQM-170の捕獲主張はTasnim発でTAFSの転載を確認し、Mehr・Anadoluは開けなかった。",
+      "cl-20261207-04（FBI PSA）：IC3のPSA本文は取得許可の都合で開けず（accessed: false）。番号I-120526-PSAと内容はprotect.computerとThe Hacker Newsの要約に基づく。BleepingComputerはサーバーエラーで未取得。",
+      "cl-20261207-05（中国空軍研討会）：発言者の氏名・役職と参加国名は中国側報道に含まれていない。国防部サイトの記事はリダイレクトで未取得（accessed: false）。国連総会決議の票数（164対6、棄権7、中国棄権）はA/RES/80/57の採決記録サイトで確認した。「グローバル・ガバナンス・イニシアチブ」への言及は環球時報の記事に基づく。",
+      "cl-20261207-06（モスクワ）：484機・417機はロシア側の数字で未検証。レドキノ攻撃はウクライナ参謀本部の公式発表が締切時点でなく、監視チャンネルと州知事の発表に基づく。信頼度B3。Kyiv PostのPAC-3「約60発が米側で止まっている」は同紙の記述で、米政府の確認はないと本文に明記した。",
+      "cl-20261207-10（珠海）：人民網の英文記事は開けず、同内容の新華社英文記事（cl-20261207-05の出典）で本文を確認した。",
+      "検証のWARNは、見出しの長さ（60字前後）と、cl-20261207-03・04の本文量（重要度2の目安1,000字を超過）に関するものを残した。前者は事実の要素を落とさないため、後者は主張と検証の区別、指標と勧告の列挙を省略しないために維持した。",
+      "本号の締切時点で、珠海航空ショー開幕日（7日）の実機展示、ノー次官補の訪日日程、ウクライナ参謀本部のレドキノに関する発表は未確認。次号で扱う。"
+    ]
+  }
+}
