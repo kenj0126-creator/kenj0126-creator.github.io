@@ -1,0 +1,909 @@
+{
+  "edition_date": "2026-12-08",
+  "generated_at": "2026-12-08T06:50:00+09:00",
+  "window_from": "2026-12-07T06:45:00+09:00",
+  "edition_title_ja": "AI暗号解析の国家管理と、軍需産業の地図に入ったAI企業",
+  "edition_title_en": "State Control over AI Cryptanalysis, and AI Firms on the Map of the Arms Industry",
+  "edition_dek_ja": "研究停止の要請、記録的な軍需売上、日本の10兆円超予算、誤った標的設定の公式確認が並んだ。",
+  "edition_dek_en": "A request to halt research, record arms revenues, Japan's budget above 10 trillion yen and an official admission of incorrect targeting arrived together.",
+  "lead_points_ja": [
+    "週末の動きを貫くのは、フロンティアAIの能力が国家の管理対象へ移る速度である。Reutersは12月6日、NSAがGoogle・OpenAI・Anthropicに暗号の弱点をAIで探す研究の停止を求め、3社が応じたと報じた。Anthropicは10月、Googleは11月から研究を止めており、NSAは機密取扱資格の義務化、商業利用者による解析の制限、重要な発見の「先行閲覧」を検討している。規則の法的形式と執行機関は定まっていない。",
+    "SIPRIは7日、世界の軍需上位100社の2025年売上が7.7%増の7,660億ドルで過去最高になったと発表した。AndurilとPalantirが初めて上位100社に入り、成長率は115%と67%で首位と2位である。日本の6社は23%増の177億ドルで、三菱重工業は37%増の72億ドルだった。米国38社の比率は46%と過去最低に下がり、欧州27社は13%増で24%を占めた。",
+    "共同通信は7日、政府が2027年度の防衛省予算案を過去最大の10兆円超とする調整に入ったと報じた。概算要求の約8.9兆円に、ミサイル誘導に使う「戦術AI衛星」の実証機試作などの事項要求を認めて積み増す。5年総額は官邸が63兆円案を自民党に示し、同党はさらなる増額を求めている。木原官房長官は7日、防衛力整備は「我が国の主体的な判断」で行うと述べ、米側の増額要求に距離を置いた。",
+    "中央軍は6日、F-16の墜落が「別の米軍機による誤った標的設定」によるものだったと予備評価を公表し、国防総省は「友軍誤射」の語を「誤った標的設定」に改めると発表した。射撃した機体と兵器は示されておらず、操縦士を救助した無人艇Corsairをイランが鹵獲したとする主張は、米当局者が否定したまま確認されていない（信頼度B2）。同日、中央軍は封鎖を破ろうとしたアンゴラ船籍のタンカーをオマーン湾で航行不能にした。",
+    "珠海航空ショーは7日に開幕し、Reutersは米空軍のタッド・クラーク准将ら制服組の参観を確認した。中国空軍の王剛司令官は「新たな能力の時代に入った」と述べ、CH-9の三仕様と、対無人機用の散弾銃を載せた四足ロボットが展示された。ロシアの夜間攻撃は無人機114機のうち78機がジェット型で、88機が無力化された。"
+  ],
+  "lead_points_en": [
+    "What runs through the weekend's developments is the speed at which frontier AI capabilities are moving under state control. Reuters reported on 6 December that the NSA had asked Google, OpenAI and Anthropic to stop using AI to hunt for weaknesses in encryption, and that all three complied. Anthropic has been on hold since October and Google since November, and the NSA is weighing mandatory security clearances, limits on how far commercial users may probe, and a 'first look' at major findings. The legal form of the rules and the enforcing agency remain undetermined.",
+    "SIPRI announced on the 7th that the arms revenues of the world's 100 largest arms companies rose 7.7 per cent in 2025 to a record US$766 billion. Anduril and Palantir entered the Top 100 for the first time, with growth of 115 and 67 per cent, the fastest and second fastest in the ranking. Japan's six companies grew 23 per cent to $17.7 billion, with Mitsubishi Heavy Industries up 37 per cent to $7.2 billion. The share of the 38 U.S. companies fell to a record low of 46 per cent, while 27 European companies grew 13 per cent to take 24 per cent.",
+    "Kyodo reported on the 7th that the government is moving to set the fiscal 2027 Defense Ministry budget above 10 trillion yen, a record, adding to the roughly 8.9 trillion yen request by approving unpriced 'item requests' such as a prototype 'tactical AI satellite' for missile guidance. On the five-year total, the Prime Minister's Office has shown the LDP a 63 trillion yen plan and the party is pressing for more. Chief Cabinet Secretary Kihara said on the 7th that the defence build-up will be carried out on 'our country's own independent judgment', keeping distance from U.S. demands.",
+    "CENTCOM published a preliminary assessment on the 6th that the F-16 was lost to 'incorrect targeting by another U.S. aircraft', and the Pentagon announced that it will retire the term 'friendly fire' in favour of 'incorrect targeting'. The firing aircraft and weapon have not been identified, and Iran's claim to have captured the Corsair unmanned vessel that rescued the pilot remains unconfirmed after U.S. officials denied it (reliability B2). The same day CENTCOM disabled an Angola-flagged tanker in the Gulf of Oman for trying to run the blockade.",
+    "Airshow China opened on the 7th, and Reuters confirmed that uniformed U.S. Air Force officers including Brig. Gen. Tad Clark attended. PLA Air Force commander Wang Gang said the force 'has entered a new era of capability', and three configurations of the CH-9 and a quadruped robot carrying a counter-drone shotgun were displayed. Russia's overnight attack used 114 drones, 78 of them jet-powered, of which 88 were neutralised."
+  ],
+  "items": [
+    {
+      "id": "cl-20261208-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "NSA、AI暗号解析の停止を3社に要請とReuters　機密資格と成果の先行閲覧を検討、研究は10〜11月から凍結",
+      "title_en": "NSA Asked Three Labs to Halt AI Cryptanalysis, Reuters Reports; Clearances and a 'First Look' at Findings Under Consideration as Research Has Been Frozen Since October–November",
+      "lead_ja": "Reutersは12月6日、米国家安全保障局（NSA）がGoogle・OpenAI・Anthropicに対し、AIを使って暗号の弱点を探す研究を止めるよう求め、3社が応じたと2人の関係者の話として報じた。NSAはさらに、AI業界で機微な暗号研究に携わる要員への政府発行の機密取扱資格、商業利用者が暗号アルゴリズムの弱点を探る範囲の制限、AIによる暗号解析の重要な発見をNSAが最初に確認する仕組みを検討し、案を各社に示している。規則が拘束力を持つか、どの機関が執行するかは判然としない。",
+      "lead_en": "Reuters reported on 6 December, citing two people familiar with the matter, that the National Security Agency had asked Google, OpenAI and Anthropic to stop using AI to look for weaknesses in encryption, and that all three complied. The NSA is further weighing government-issued security clearances for AI industry staff doing sensitive cryptographic work, limits on how far commercial users may probe cryptographic algorithms for weaknesses, and a requirement that the agency get a first look at significant AI-enabled code-breaking findings; it has shared the proposals with the companies. Whether the rules will be binding and which agency would enforce them remain unclear.",
+      "sections": [
+        {
+          "heading_ja": "3社の凍結時期と要請に至る経緯",
+          "heading_en": "When the Three Labs Froze Their Work, and How the Request Came About",
+          "paragraphs_ja": [
+            "Reutersによれば、Anthropicは10月からAIによる暗号研究を停止し、Googleは11月に研究を事実上止めた。Googleの停止はこれまで報じられておらず、OpenAIの停止は11月30日にThe Informationが伝えていた。Axiosは6日、Anthropic、OpenAI、そして程度は小さいがGoogleが、暗号の解読につながりうる数学で予想より速い進展を報告した後に、政権が停止を求めたと報じた。それ以前にNSAはOpenAIとAnthropicに、作業を少人数のチームに限りNSAと調整するよう求めていたという。",
+            "各社と政府の公式の説明は限られている。NSA、Anthropic、Googleは取材に即答せず、OpenAIはコメントを控え、商務省も応答していない。AnthropicとOpenAIは5日の共同声明で、未公開モデルの試験中に広く使われる暗号の弱点を見つけたとし、発見へのアクセスを制限し、モデルが新たな攻撃の開発を助けないよう安全策を加えていると述べた。両社も政府も、影響を受けるアルゴリズムの名称を公表していない。"
+          ],
+          "paragraphs_en": [
+            "According to Reuters, Anthropic has kept its AI cryptography work on hold since October, and Google effectively halted its research in November. Google's pause had not been reported before; OpenAI's was reported by The Information on 30 November. Axios reported on the 6th that the administration asked the labs to pause after Anthropic, OpenAI and, to a lesser extent, Google reported faster-than-expected progress on mathematics that could help unlock encryption. Before that, the NSA had asked OpenAI and Anthropic to confine the work to small teams coordinating with the agency.",
+            "Official explanations from the companies and the government remain thin. The NSA, Anthropic and Google did not immediately respond to Reuters, OpenAI declined to comment, and the Commerce Department did not respond either. In their joint statement on the 5th, Anthropic and OpenAI said their researchers had found weaknesses in widely used encryption while testing unreleased models, that they had restricted access to the findings and were adding safeguards to keep their models from helping develop new attacks. Neither the labs nor the government has named the affected algorithms."
+          ]
+        },
+        {
+          "heading_ja": "資格・制限・先行閲覧の三本柱と未定の法的根拠",
+          "heading_en": "Three Pillars — Clearances, Limits and a First Look — on an Undetermined Legal Basis",
+          "paragraphs_ja": [
+            "検討中の案は三つに整理できる。第一に、AI業界で機微な暗号研究に携わる要員に米政府発行の機密取扱資格を義務づけること。第二に、商業用AIの利用者が暗号アルゴリズムの弱点を探れる範囲を制限すること。第三に、AIを使った暗号解析で重要な発見があれば、公表に先立ってNSAが最初に確認することである。Reutersは、これらが正式な要件になるか、どのように課されるか、どの機関が執行するか、適用範囲がどこまで広がるかを確認できなかったとしている。",
+            "この構図は、12月2日にNSAが国家安全保障システムに耐量子暗号への「即時の」移行を求め、同日にNSA・国家サイバー長官室・CISAが「即時かつ広範な脅威ではない」と共同声明を出した二段構えの延長にある。したがって政府は、脅威の緊急性を抑えて説明しつつ、研究そのものの主体と手順を国家の側に引き寄せようとしている。輸出管理や大統領令といった既存の手段で課すのか、議会の立法を要するのかが、次の焦点になる。"
+          ],
+          "paragraphs_en": [
+            "The proposals can be grouped under three headings. First, mandatory U.S. government security clearances for AI industry staff doing sensitive cryptographic work. Second, limits on how far users of commercial AI may probe cryptographic algorithms for weaknesses. Third, a requirement that the NSA get a first look at any significant AI-enabled code-breaking discovery before disclosure. Reuters said it could not determine whether these would become formal requirements, how they would be imposed, which agency would enforce them or how widely they would apply.",
+            "The picture extends the two-track posture of 2 December, when the NSA told operators of National Security Systems to 'immediately' accelerate their move to post-quantum cryptography while the NSA, the Office of the National Cyber Director and CISA jointly said the advances 'do not present an immediate and widespread threat'. The government is therefore playing down the urgency of the threat while pulling the conduct and procedure of the research itself toward the state. Whether this is done through existing tools such as export controls or an executive order, or requires legislation, is the next question."
+          ]
+        },
+        {
+          "heading_ja": "研究者の反発と「裏口」をめぐる議員の主張",
+          "heading_en": "Researchers' Pushback and a Lawmaker's Claim about 'Backdoors'",
+          "paragraphs_ja": [
+            "暗号研究者の反応は否定的である。CloudflareのEthan HeilmanはXで「NSAはかつて暗号研究のすべてを管理しようとしたが、安全保障にも米国にも誰にも良い結果を生まなかった」と書き、Christopher Soghoianは、米国の研究所に圧力をかけても外国の研究所や情報機関は作業を止めず、インターネットは安全にならないと論じた。AnthropicとOpenAIの共同声明も「正当な研究を遅らせても、敵対者が同様の発見に至ることは防げない」と述べており、停止に応じた当事者自身が要請の限界を認めている。",
+            "トーマス・マッシー下院議員（共和）は6日、Xで、高度なAIが政府による暗号やOSへの「裏口」を見つけたとし、「開示を止めても無駄で、時間を稼いでいるだけだ」と主張した。この主張を裏づける公開情報はなく、推測の域を出ない。他方で、Cloudflareのプリンス最高経営責任者が「RSAや楕円曲線暗号を使うものは全て影響を受けると想定せよ」と投稿した後、ビットコインは5日に約40,000ドルまで下落した。管理の強化と情報の空白が市場の不安を増幅する構図である。"
+          ],
+          "paragraphs_en": [
+            "Cryptographers have reacted negatively. Ethan Heilman of Cloudflare wrote on X that 'the NSA tried to control all cryptography research in the past and that was not good for security, the US or anyone', and Christopher Soghoian argued that pressuring American labs will not make the internet more secure because foreign labs and intelligence services will not pause. The Anthropic–OpenAI joint statement itself said that 'slowing legitimate research will not prevent adversaries from making similar discoveries', so the parties that complied have acknowledged the request's limits.",
+            "Rep. Thomas Massie (R-Ky.) claimed on X on the 6th that advanced AI had found government 'backdoors' into encryption and operating systems, writing that 'stopping disclosure is futile' and that 'they're just buying time'. No public information supports the claim, which remains speculation. Separately, after Cloudflare CEO Matthew Prince told followers to assume that 'anything that uses RSA or Elliptic Curve cryptography' is affected, Bitcoin fell to about $40,000 on the 5th. Tighter control and an information vacuum are amplifying market anxiety together."
+          ]
+        }
+      ],
+      "watch_next_ja": "NSA・ODNIの公式見解の有無と、規則の形式（大統領令、商務省の輸出管理、NDAA条項）。3社の次回モデル公開時のシステムカードにおける暗号解析能力の記述。2027年3月15日：ChromeによるP-256認証局鍵の不信頼化。",
+      "watch_next_en": "Whether the NSA or ODNI issues an official position, and the form the rules take (executive order, Commerce export controls, NDAA provisions). How the three labs describe cryptanalytic capability in the system cards of their next model releases. 15 March 2027: Chrome's distrust of P-256 certificate authority keys.",
+      "japan_relevance": false,
+      "date": "2026-12-06",
+      "stage": "",
+      "publisher": "Reuters（関係者2人の話）",
+      "publisher_en": "Reuters (citing two people familiar with the matter)",
+      "sources": [
+        {
+          "title": "US NSA weighs curbs on AI cryptography work, seeks first look at findings (Reuters)",
+          "url": "https://www.business-standard.com/amp/world-news/us-nsa-weighs-curbs-on-ai-cryptography-work-seeks-first-look-at-findings-126120700058_1.html",
+          "publisher": "Business Standard / Reuters",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+          "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+          "publisher": "CoinDesk",
+          "date": "2026-12-06",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "The NSA Reportedly Wants a First Look at Any Encryption Flaws That AI Finds",
+          "url": "https://gizmodo.com/the-nsa-reportedly-wants-a-first-look-at-any-encryption-flaws-ai-finds-2000849717",
+          "publisher": "Gizmodo",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "cyber-ci",
+        "governance-norms"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261206-01"
+    },
+    {
+      "id": "cl-20261208-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "SIPRI、軍需上位100社の売上7,660億ドルで過去最高　AndurilとPalantirが初登場、日本6社は23%増",
+      "title_en": "SIPRI: Top 100 Arms Companies' Revenues Hit a Record $766 Billion; Anduril and Palantir Enter the List with the Fastest Growth, Japan's Six Firms Up 23 Per Cent",
+      "lead_ja": "ストックホルム国際平和研究所（SIPRI）は12月7日、世界の軍需上位100社の2025年の武器売上が前年比7.7%増の7,660億ドルとなり、85社が増収だったと発表した。AI企業のAndurilとPalantirが初めて上位100社に入り、それぞれ115%増の20億ドル（80位）、67%増の14億ドル（93位）で成長率の1位と2位を占めた。米国38社の売上は3.6%増の3,520億ドルにとどまり、比率は過去最低の46%に下がった。日本の6社は23%増の177億ドルで、三菱重工業は37%増の72億ドルだった。",
+      "lead_en": "The Stockholm International Peace Research Institute announced on 7 December that the arms revenues of the world's 100 largest arms-producing and military services companies rose 7.7 per cent in 2025 to US$766 billion, with 85 companies reporting growth. The AI firms Anduril and Palantir entered the Top 100 for the first time, at $2.0 billion (rank 80, up 115 per cent) and $1.4 billion (rank 93, up 67 per cent), the two fastest growth rates in the ranking. The 38 U.S. companies grew only 3.6 per cent to $352 billion, and their share fell to a record low of 46 per cent. Japan's six companies grew 23 per cent to $17.7 billion, with Mitsubishi Heavy Industries up 37 per cent to $7.2 billion.",
+      "sections": [
+        {
+          "heading_ja": "欧州が牽引し、米国の比率は46%に低下",
+          "heading_en": "Europe Leads the Rise as the U.S. Share Falls to 46 Per Cent",
+          "paragraphs_ja": [
+            "増収への寄与が最も大きかったのは欧州である。ロシアを除く欧州27社は全社が増収で、合計は13%増の1,820億ドル、上位100社全体の24%を占め、2015年以降で最も高い比率となった。チェコスロバキア・グループは54%増で欧州最速、ウクライナ国防産業は31%増の43億ドル、北欧各社は26%増の123億ドルだった。SIPRIのナン・ティエン局長は「世界の軍需産業は大幅かつ広範な増収を経験した」と述べ、ジェイド・ギベルトー・リカール研究員は欧州企業の「ほぼ3分の2が二桁の増収」だったと指摘した。",
+            "米国38社は3.6%増の3,520億ドルで、比率は2020年の51%から46%へ下がり続けている。ロッキード・マーティンは2.8%増の683億ドルで首位を保ち、ロシアのRostecは24%増の403億ドルで3位に入り、ロシア2社の合計は21%増の455億ドルだった。中国8社は3.2%増の980億ドルで、2024年の汚職調査に伴う遅れから回復した。中東9社は12%増の390億ドルで、トルコのBaykarは売上の88%を輸出が占め、その大半が武装無人機である。"
+          ],
+          "paragraphs_en": [
+            "Europe contributed most to the increase. All 27 European companies outside Russia grew, their combined revenues rising 13 per cent to $182 billion, or 24 per cent of the Top 100 total, the highest share since at least 2015. Czechoslovak Group grew fastest in Europe at 54 per cent, JSC Ukrainian Defense Industry rose 31 per cent to $4.3 billion, and the Nordic companies combined grew 26 per cent to $12.3 billion. SIPRI's programme director Nan Tian said 'the global arms industry saw substantial and widespread revenue growth', and researcher Jade Guiberteau Ricard noted that 'almost two thirds' of the European companies in the ranking saw double-digit growth.",
+            "The 38 U.S. companies grew 3.6 per cent to $352 billion, and their share has continued to decline from 51 per cent in 2020 to 46 per cent. Lockheed Martin kept first place at $68.3 billion (up 2.8 per cent), and Russia's Rostec took third at $40.3 billion (up 24 per cent). The two Russian companies combined grew 21 per cent to $45.5 billion, which SIPRI attributes to 'high and growing demand'. China's eight companies grew 3.2 per cent to $98.0 billion, recovering from the 2024 delays linked to corruption investigations. Nine Middle Eastern companies reached $39.0 billion, up 12 per cent; Türkiye's Baykar drew 88 per cent of its revenue from exports, mostly armed drones."
+          ]
+        },
+        {
+          "heading_ja": "AI企業の初登場と、契約配分の現実",
+          "heading_en": "The AI Firms' Debut and the Reality of Contract Allocation",
+          "paragraphs_ja": [
+            "AndurilとPalantirの初登場は、SIPRIが「AIが国家間の技術的優位をめぐる競争の最前線として浮上した」と位置づける変化の指標である。ディエゴ・ロペス・ダ・シルバ上級研究員は、BAE SystemsやRTXなど既存企業も製品へのAI統合を進めており、LeidosによるKudu Dynamicsの買収はAIを用いたサイバー能力の拡張を狙ったものだと説明した。ただし両社の売上は合計で34億ドルにすぎず、上位100社全体の0.4%である。成長率の高さと規模の小ささが同居している。",
+            "Reutersが7日に配信した分析は、この規模の壁を数字で示す。PitchBookによれば2026年1〜9月の防衛・両用技術への世界のベンチャー投資は674億ドルで2025年通年の566億ドルを上回ったが、10億ドル以上の大型ラウンドが投資額の43%を占め、初期段階の案件は減少に転じた。新興企業の国防総省契約に占める比率は2026会計年度の第3四半期までで2.4%と倍増したものの、伝統的大手が約92%を保ち、陸軍が9月に出した対無人機契約は上限41.5億ドルに対し当初の支出約束が約5,000万ドルだった。投資家のジョーダン・ブラシェクは「今後2年でM&Aと統合が多数起きる」と語り、少数の「ネオプライム」への集約を予測している。"
+          ],
+          "paragraphs_en": [
+            "The debut of Anduril and Palantir is an indicator of the change SIPRI describes when it says that 'AI has emerged as a frontier in the competition between states for technological superiority'. Senior researcher Diego Lopes da Silva pointed to 'a broader trend towards arms producers integrating AI into their products', including BAE Systems and RTX, and to Leidos's purchase of Kudu Dynamics to expand AI-enabled cyber capabilities. Yet the two companies' combined revenue is only $3.4 billion, 0.4 per cent of the Top 100 total: high growth rates and small scale coexist.",
+            "A Reuters analysis published on the 7th puts numbers on that wall of scale. Global venture investment in defence and dual-use technology reached $67.4 billion in the first nine months of 2026, above the $56.6 billion raised in all of 2025, according to PitchBook, but rounds of $1 billion or more accounted for 43 per cent of the value and early-stage deals fell 11 per cent from the second to the third quarter. Newer defence firms' share of Pentagon contract awards roughly doubled to 2.4 per cent in the first three quarters of fiscal 2026, while traditional contractors kept about 92 per cent. The Army's counter-drone awards in September carried a ceiling of $4.15 billion but an initial commitment of about $50 million. Investor Jordan Blashek expects 'a lot of M&A, a lot of consolidation' over the next two years, toward a handful of 'neoprimes'."
+          ]
+        },
+        {
+          "heading_ja": "日本6社の23%増と韓国の三年連続二桁成長",
+          "heading_en": "Japan's Six Firms Up 23 Per Cent and Korea's Third Year of Double-Digit Growth",
+          "paragraphs_ja": [
+            "日本の6社は合計177億ドルで23%増となり、全社が増収、5社が二桁の増収だった。三菱重工業は37%増の72億ドルで28位、IHIは38%増の14億ドルで89位である。防衛費が2027年度に10兆円超へ向かう中で、売上の増加は防衛力整備計画の執行段階に入った契約が企業の決算に反映され始めたことを示す。韓国4社は18%増の163億ドルで3年連続の二桁成長となり、Hanwhaグループは18%増の92億ドルで20位、LIG Nex1は29%増、現代ロテムは34%増だった。韓国航空宇宙産業だけが6.6%減となった。",
+            "アジア・オセアニア全体では23社が7.0%増の1,460億ドルで、減収は3社にとどまる。中国のAVICは4.6%増の213億ドル、CSSCは5.8%増の131億ドルである。日本と韓国の伸び率が中国を大きく上回る構図は、2025年の契約執行と輸出の段階差を反映しており、SIPRIの数値が企業の自己申告に基づく推計である点に留保がある。2026年の数値でこの差が持続するかが、東アジアの防衛産業の構造変化を測る指標になる。"
+          ],
+          "paragraphs_en": [
+            "Japan's six companies totalled $17.7 billion, up 23 per cent, with all six growing and five posting double-digit increases. Mitsubishi Heavy Industries rose 37 per cent to $7.2 billion (rank 28) and IHI 38 per cent to $1.4 billion (rank 89). With the defence budget heading above 10 trillion yen in fiscal 2027, the growth shows contracts from the execution phase of the Defense Buildup Program beginning to flow through to company accounts. South Korea's four companies grew 18 per cent to $16.3 billion, a third straight year of double-digit growth: Hanwha Group rose 18 per cent to $9.2 billion (rank 20), LIG Nex1 29 per cent and Hyundai Rotem 34 per cent, while Korea Aerospace Industries alone declined, by 6.6 per cent.",
+            "Across Asia and Oceania, 23 companies grew 7.0 per cent to $146 billion, with only three declining. China's AVIC reached $21.3 billion (up 4.6 per cent) and CSSC $13.1 billion (up 5.8 per cent). Japanese and Korean growth far outpacing China reflects differences in the timing of contract execution and exports in 2025, with the caveat that SIPRI's figures rest on estimates of self-reported arms revenues. Whether the gap persists in the 2026 data will therefore be a measure of structural change in East Asia's defence industry."
+          ]
+        }
+      ],
+      "watch_next_ja": "2027年4月：SIPRIの世界軍事支出データの公表。日本の2027年度予算案（12月下旬の閣議決定）と三菱重工業・IHIの受注残。Shield AIによるEchodyne買収（最大53億ドル）の完了と、2027年前半の防衛テック企業の統合の動き。",
+      "watch_next_en": "April 2027: SIPRI's world military expenditure data. Japan's fiscal 2027 budget (cabinet decision in late December) and the order backlogs of Mitsubishi Heavy Industries and IHI. Completion of Shield AI's purchase of Echodyne (up to $5.3 billion) and consolidation among defence-tech firms in the first half of 2027.",
+      "japan_relevance": true,
+      "date": "2026-12-07",
+      "stage": "",
+      "publisher": "ストックホルム国際平和研究所（SIPRI）",
+      "publisher_en": "Stockholm International Peace Research Institute (SIPRI)",
+      "sources": [
+        {
+          "title": "Global arms industry revenues reach record high, as 85 of the Top 100 arms companies report growth",
+          "url": "https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth",
+          "publisher": "SIPRI",
+          "date": "2026-12-07",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "The SIPRI Top 100 Arms-producing and Military Services Companies, 2025",
+          "url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/sipri-top-100-arms-producing-and-military-services-companies-2025",
+          "publisher": "SIPRI",
+          "date": "2026-12-07",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Global arms-industry revenue climbs to record in 2025, SIPRI reports",
+          "url": "https://www.militarytimes.com/industry/techwatch/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/",
+          "publisher": "Military Times",
+          "date": "2026-12-06",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Analysis: US defense tech boom heads for shakeout as startups fight for Pentagon dollars (Reuters)",
+          "url": "https://investing.com/news/stock-market-news/analysisus-defense-tech-boom-heads-for-shakeout-as-startups-fight-for-pentagon-dollars-5071682",
+          "publisher": "Investing.com / Reuters",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement"
+      ],
+      "actors": [
+        "US",
+        "EU",
+        "JP",
+        "KR",
+        "CN",
+        "RU"
+      ],
+      "doc_type": "dataset",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261208-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "27年度防衛費は10兆円超で調整と共同　AI衛星実証機を事項要求から採択、5年総額は63兆円案を自民がなお増額要求",
+      "title_en": "Fiscal 2027 Defence Budget Heading Above 10 Trillion Yen, Kyodo Reports; a Tactical AI Satellite Prototype Picked from Unpriced Requests, While the LDP Presses Beyond the 63 Trillion Yen Five-Year Plan",
+      "lead_ja": "共同通信は12月7日、政府が2027年度の防衛省予算案を過去最大の10兆円超とする調整に入ったと関係者の話として報じた。8月末の概算要求約8.9兆円に、金額を示さない「事項要求」の事業を認めて積み増すもので、ミサイル誘導に使う「戦術AI衛星」の実証機試作が例に挙がる。5年総額については官邸が先週、60兆円弱から約63兆円へ上積みする案を自民党に示し、同党はさらなる増額を求めており、高市首相は11日にも結論を出す見通しである。首相は7日の参院特別委員会で「現時点で規模は決まっていない」と述べた。",
+      "lead_en": "Kyodo reported on 7 December, citing people familiar with the matter, that the government has begun adjusting the fiscal 2027 Defense Ministry budget to exceed 10 trillion yen, a record. The figure adds to the roughly 8.9 trillion yen requested at the end of August by approving unpriced 'item requests', with a prototype 'tactical AI satellite' for missile guidance cited as an example. On the five-year total, the Prime Minister's Office last week showed the LDP a plan raising the figure from just under 60 trillion yen to about 63 trillion, the party is pressing for more, and Prime Minister Takaichi is expected to decide as early as the 11th. She told a House of Councillors special committee on the 7th that 'the scale has not been decided at this point'.",
+      "sections": [
+        {
+          "heading_ja": "概算要求8.9兆円からの上積みの中身",
+          "heading_en": "What Is Added on Top of the 8.9 Trillion Yen Request",
+          "paragraphs_ja": [
+            "報道によれば、増額は事項要求の採択によるものである。例に挙がった「戦術AI衛星」は、宇宙で集めた大量の情報を解析して目標の識別や進路予測を行い、ミサイルの誘導に使う構想で、2027年度は実証機の試作段階にある。予算案の柱は、迎撃用無人機の配備と、自衛隊の指揮統制を支援するAIの導入といった「新しい戦い方」への対応であり、無人機・AI・衛星の三つが一つの目標追尾の系として予算化されつつある。",
+            "組織面では、他国との防衛協力を担う「国際政策局（仮称）」を新設し、各国との安全保障協力や部隊交流を統括する。8月の概算要求では最大3局の増設と退職隊員支援庁の構想が示されており、今回はその一部が予算案に残る形である。事項要求のどの事業が採択され、どれが見送られたかは、12月下旬の予算案の閣議決定で確定する。"
+          ],
+          "paragraphs_en": [
+            "According to the report, the increase comes from approving item requests. The 'tactical AI satellite' cited as an example is a concept for analysing large volumes of data collected in space to identify targets and predict their tracks for missile guidance, and fiscal 2027 covers the prototyping of a demonstrator. The budget's pillars are responses to 'new ways of fighting', including the deployment of interceptor drones and the introduction of AI to support the Self-Defense Forces' command and control, so drones, AI and satellites are being budgeted as one target-tracking chain.",
+            "Organisationally, a new International Policy Bureau (provisional name) would handle defence cooperation with other countries, overseeing security cooperation and unit exchanges. The August request had envisaged up to three new bureaus and an agency to support retired personnel, and part of that survives into the draft budget. Which item requests were adopted and which deferred will be settled by the cabinet decision on the draft budget in late December."
+          ]
+        },
+        {
+          "heading_ja": "60兆円弱から63兆円へ、11日にも首相が結論",
+          "heading_en": "From Just Under 60 Trillion to 63 Trillion Yen, with a Decision as Early as the 11th",
+          "paragraphs_ja": [
+            "5年総額の交渉は、官邸が先週、60兆円弱から約63兆円への上積み案を自民党に示した段階にある。自民党はさらなる増額を求めており、防衛省が当初70〜80兆円を要求し、維新が70兆円超を求め、自民国防部会長が「70兆円規模が必要」と述べてきた経緯と重なる。高市首相は7日の参院特別委員会で、安保3文書の改定方針を説明し、5年間の総額は必要な能力や事業を積み上げて算出するとし、「現時点で規模は決まっていない」と答弁した。政府・与党は近く最終調整に入り、年内の3文書改定に向けた作業を加速させる。",
+            "米側の圧力は日程に重なっている。共同通信は6日、国防総省のノー次官補のチームが11月下旬に「60兆円弱」案を「不十分」と伝えていたと報じ、ヘグセス長官は5日に「東京には、賭けている利害の水準に見合う負担を期待する」と述べた。ノー次官補は今週訪日する。したがって11日前後の首相の結論は、国内の積み上げ論と米側の数値要求のどちらに重心を置くかを示す最初の数字になる。"
+          ],
+          "paragraphs_en": [
+            "Negotiations over the five-year total have reached the point where the Prime Minister's Office last week showed the LDP a plan raising the figure from just under 60 trillion yen to about 63 trillion. The party is pressing for more, in line with the Defense Ministry's original request of 70–80 trillion, Ishin's call for more than 70 trillion and the LDP defence division chair's statement that 'something on the order of 70 trillion is needed'. Explaining the revision of the three security documents to a House of Councillors special committee on the 7th, Takaichi said the five-year total would be calculated by building up necessary capabilities and programmes and that 'the scale has not been decided at this point'. The government and ruling parties are to enter final adjustments shortly and accelerate work toward revising the documents within the year.",
+            "American pressure overlaps the calendar. Kyodo reported on the 6th that Assistant Secretary John Noh's team had told Japanese officials in late November that the 'just under 60 trillion yen' plan was insufficient, and Secretary Hegseth said on the 5th that 'we expect Tokyo to pull its weight commensurate with the level of interest it has at stake'. Noh visits Japan this week. The prime minister's decision around the 11th will therefore be the first number to show whether the centre of gravity lies with the domestic build-up approach or with Washington's numerical demand."
+          ]
+        },
+        {
+          "heading_ja": "「主体的な判断」で応じた官房長官",
+          "heading_en": "The Chief Cabinet Secretary's Reply: 'Independent Judgment' and 'Content over Amount'",
+          "paragraphs_ja": [
+            "木原稔官房長官は7日の記者会見で、ヘグセス長官の発言を踏まえた質問に対し、防衛力の整備は「我が国の主体的な判断に基づいて行われるべきもの」であり、最も重要なのは金額よりも防衛力の中身だと述べ、政府として「具体的かつ現実的な議論」を続けるとした。発言は、米側のGDP比3.5%という水準に数字で応じることを避け、積み上げ方式を維持する姿勢を示している。",
+            "この姿勢は、安全保障関連経費の計上範囲を4分類から12分類に広げる案の検討と並行している。計上範囲の拡大で広義の支出をGDP比3%程度まで示しうる一方、米側の3.5%は「中核的な軍事要件」に限った数字であり、両者の差は算定方式の議論に持ち込まれる。したがって、総額と計上範囲の両方が、ノー次官補の訪日と18日の閣議決定案までの間に交渉の対象となる。"
+          ],
+          "paragraphs_en": [
+            "Asked about Hegseth's remarks at his press conference on the 7th, Chief Cabinet Secretary Minoru Kihara said that the defence build-up 'should be carried out based on our country's own independent judgment' and that 'the content of defence capabilities is most important, not the amount of money', adding that the government would continue 'concrete and realistic discussions'. The remarks avoid answering the American 3.5 per cent of GDP level with a number of Japan's own and keep to the build-up method.",
+            "That posture runs alongside consideration of widening the categories counted as security-related spending from four to twelve. The wider scope could present broadly defined spending at around 3 per cent of GDP, whereas the American 3.5 per cent is confined to 'core military requirements', so the gap moves into a debate over counting methods. Both the total and the scope of what is counted will therefore be on the table between Noh's visit and the cabinet decision pencilled in for the 18th."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月11日：首相による5年総額の表明の有無と数字。今週：ノー次官補の訪日と協議内容の公表。12月18日：安保3文書の閣議決定案。12月下旬：2027年度予算案の閣議決定と、戦術AI衛星・迎撃用無人機・指揮統制AIの計上額。",
+      "watch_next_en": "11 December: whether the prime minister states the five-year total, and the figure. This week: Assistant Secretary Noh's visit and any readout. 18 December: the planned cabinet decision on the three security documents. Late December: the cabinet decision on the fiscal 2027 budget and the amounts for the tactical AI satellite, interceptor drones and command-and-control AI.",
+      "japan_relevance": true,
+      "date": "2026-12-07",
+      "stage": "announced",
+      "publisher": "共同通信（関係者への取材）・内閣官房長官記者会見",
+      "publisher_en": "Kyodo News (citing people familiar with the matter); Chief Cabinet Secretary's press conference",
+      "sources": [
+        {
+          "title": "【独自】２７年度防衛費、１０兆円超　政府、国際政策局新設へ（共同通信）",
+          "url": "https://www.daily.co.jp/society/main/2026/12/07/0021113840.shtml",
+          "publisher": "デイリースポーツ／共同通信",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Japan Vows to Make Its Own Decision on Defense Spending (Jiji Press)",
+          "url": "https://www.nippon.com/en/articles/-/58497",
+          "publisher": "nippon.com / 時事通信",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "高市首相が防衛費総額の方針説明　関文科相の罷免の可能性否定（産経新聞）",
+          "url": "https://jp.headtopics.com/news/396402406639318792155-90518375",
+          "publisher": "Head Topics／産経新聞",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "isr-targeting",
+        "c2-decision"
+      ],
+      "actors": [
+        "JP",
+        "US"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [
+        "bilateral"
+      ],
+      "kill_chain": [
+        "detect",
+        "decide"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261207-02"
+    },
+    {
+      "id": "cl-20261208-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "中央軍、F-16墜落は米軍機の「誤った標的設定」と確認　国防総省は「友軍誤射」の語を廃止、無人艇の所在は未確定",
+      "title_en": "CENTCOM Confirms the F-16 Was Lost to 'Incorrect Targeting' by a U.S. Aircraft; the Pentagon Retires 'Friendly Fire' as the Drone Boat's Whereabouts Stay Unresolved",
+      "lead_ja": "米中央軍は12月6日、4日にホルムズ海峡付近で起きたF-16の緊急脱出が「別の米軍機による誤った標的設定」によるものだったとする予備評価を公表した。当初はイランのミサイルによるものとされていたが、イラン側は当初から自国の防空データを根拠に米軍機同士の撃墜を主張していた。国防総省のパーネル報道官は「いわゆる友軍誤射に『友軍』らしいところはない」として、今後は「誤った標的設定」または「誤認」の語を使うと発表した。射撃した機体と兵器は示されておらず、操縦士を救助した無人水上艇Corsairの所在は、イランの鹵獲主張を米当局者が否定したまま確認されていない（信頼度B2）。",
+      "lead_en": "U.S. Central Command published a preliminary assessment on 6 December that the emergency ejection from an F-16 near the Strait of Hormuz on the 4th was caused by 'incorrect targeting by another U.S. aircraft'. The loss had initially been attributed to an Iranian missile, while Iran had claimed from the outset, citing its air defence data, that an American aircraft had shot the jet down. Pentagon spokesman Sean Parnell said 'there is nothing \"friendly\" about so-called friendly fire' and announced that the department will use 'incorrect targeting' or 'misidentification' from now on. The firing aircraft and weapon have not been identified, and the whereabouts of the Corsair unmanned surface vessel that rescued the pilot remain unconfirmed after U.S. officials denied Iran's claim to have captured it (reliability B2).",
+      "sections": [
+        {
+          "heading_ja": "予備評価の中身と、公表までの2日間",
+          "heading_en": "What the Preliminary Assessment Says, and the Two Days Before It",
+          "paragraphs_ja": [
+            "中央軍の声明は、事案が「極めて動的な作戦環境」で起き、その直前に革命防衛隊が始めた無人機とミサイルの脅威があったと説明し、操縦士は「良好な状態」にあるとした。予備評価は終わったが、「状況の全面的な調査は継続中」である。Air & Space Forces Magazineは、射撃したのは別のF-16と見られるとの関係者の話を伝えたが、公式には機種も、F-16が兵器に命中されたのかどうかも未公表である。イランのハータム・アル・アンビヤ中央司令部は撃墜直後から米軍機同士の交戦を主張し、米側は当初これを退けていた。",
+            "5日夕方には複数の情報源が友軍の射撃の線を伝え、6日午後に中央軍が確認した。このタイムラインは、交戦記録の照合で結論に至ったことを示唆する一方、誤認がどの段階で生じたか、すなわち敵味方識別、データリンクの表示、イラン側の無人機との混在のいずれに起因するかは未解明のままである。AIを用いた目標認識の是非を論じる前提となる事実は、全面調査の結果を待つ必要がある。"
+          ],
+          "paragraphs_en": [
+            "CENTCOM's statement said the incident occurred in 'a highly dynamic operating environment' following IRGC-initiated drone and missile threats, and that the pilot is in 'good condition'. The preliminary review is complete, but 'a full investigation into the circumstances of the incident is ongoing'. Air & Space Forces Magazine reported, citing people familiar with the matter, that the shooter is believed to have been another F-16, but officially neither the aircraft type nor whether the F-16 was struck by a weapon has been disclosed. Iran's Khatam al-Anbiya Central Headquarters had claimed an American-on-American engagement from the start, which U.S. spokespeople initially dismissed.",
+            "Multiple sources pointed to friendly fire on the evening of the 5th, and CENTCOM confirmed it on the afternoon of the 6th. The timeline suggests that the conclusion came from reconciling engagement records, but it does not say at which stage the misidentification arose: identification friend-or-foe, the data-link picture, or the mixing of Iranian drones into the airspace. The facts needed to argue about AI-assisted target recognition will have to wait for the full investigation."
+          ]
+        },
+        {
+          "heading_ja": "用語の変更が示す説明の姿勢",
+          "heading_en": "What the Change of Terminology Says about Accountability",
+          "paragraphs_ja": [
+            "パーネル報道官は「我々は戦う者に最も正確な用語を負っている」として、友軍部隊による米軍・同盟軍への交戦を「誤った標的設定」と呼ぶと発表した。用語の統一は、責任の所在を交戦判断の誤りに置く姿勢と読める。他方で、射撃機と兵器、交戦の経緯が示されないまま用語だけが先行しており、議会と報道の関心は、ホルムズ海峡の空域で過密化する無人機と有人機の識別手順そのものに向かう。3月にはイラクでKC-135が空中衝突で墜落しており、作戦のテンポと事故の関係が改めて問われる。"
+          ],
+          "paragraphs_en": [
+            "Parnell said that 'we owe our warfighters the most accurate terminology' and announced that engagements of U.S. or allied forces by friendly units will be called 'incorrect targeting'. The standardised wording reads as placing responsibility on an error in the engagement decision. Yet the term has moved ahead of the facts, with the firing aircraft, the weapon and the sequence of the engagement undisclosed, so congressional and press attention turns to the identification procedures themselves in airspace over the Strait of Hormuz crowded with drones and manned aircraft. With a KC-135 lost in a mid-air collision over Iraq in March, the relationship between operational tempo and accidents is again in question."
+          ]
+        },
+        {
+          "heading_ja": "無人艇の所在と、同日のタンカー航行不能化",
+          "heading_en": "The Drone Boat's Whereabouts and the Same-Day Disabling of a Tanker",
+          "paragraphs_ja": [
+            "操縦士はSaronic社の無人水上艇Corsairに拾い上げられ、その後に空軍の戦闘捜索救難ヘリがオマーン沖で収容した。革命防衛隊海軍は5日、救助に関わったCorsairを「150万ドル相当」として鹵獲したと国営メディアで主張し、浜辺の「323」番の船体を映像で示した。WSJによれば米当局者はイランが救助艇を捕獲したことを否定しているが、艇の所在は公表されておらず、救助の際にどの程度まで自律で運航していたかも未公表で、双方の主張は独立の検証を欠いている。",
+            "中央軍は6日、イランの港を出て封鎖を破ろうと回避行動を取ったアンゴラ船籍のタンカーM/T Fogasを、乗組員への警告の後に「精密誘導弾」でオマーン湾で航行不能にしたと発表した。中央軍は7月以降に商船166隻を転針させ、7隻を航行不能にしたとしている。UKMTOは金曜以降にタンカー関連の事案を6件記録し、うち5件を攻撃と分類した。有人機の誤認、無人艇の所在不明、商船への実力行使が同じ週末に重なり、海峡の作戦は識別と帰属の難しさを露わにしている。"
+          ],
+          "paragraphs_en": [
+            "The pilot was picked up by a Saronic Corsair unmanned surface vessel and later recovered off Oman by Air Force combat search-and-rescue helicopters. The IRGC Navy claimed on state media on the 5th to have seized a Corsair involved in the rescue, 'worth $1.5 million', showing footage of a hull numbered 323 on a beach. U.S. officials have denied that Iran captured the rescue boat, according to the Wall Street Journal, but the vessel's location has not been made public and the extent of its autonomous operation during the rescue has not been disclosed. Neither side's claim has been independently verified.",
+            "On the 6th CENTCOM said it had disabled the Angola-flagged tanker M/T Fogas in the Gulf of Oman with 'precision munitions' after warning the crew; the ship had left an Iranian port and tried to evade forces attempting to enforce the blockade. CENTCOM says it has redirected 166 commercial vessels and disabled seven since July. UKMTO has logged six tanker incidents since Friday, five of them classified as attacks. A manned-aircraft misidentification, an unmanned vessel of unknown whereabouts and the use of force against a merchant ship fell in the same weekend, exposing the difficulty of identification and attribution in operations around the strait."
+          ]
+        }
+      ],
+      "watch_next_ja": "全面調査の結果と、射撃機・兵器・識別手順の公表。Corsairの回収または所在の確認。上院のダックワース議員によるイランでの攻撃作戦を制約する条項が暫定予算に入るかどうか（12月11日期限）。UKMTOの事案件数の推移。",
+      "watch_next_en": "The outcome of the full investigation and disclosure of the firing aircraft, weapon and identification procedures. Recovery or confirmation of the Corsair's whereabouts. Whether Sen. Duckworth's provision restricting offensive operations against Iran is attached to the stopgap (11 December deadline). The trend in UKMTO incident counts.",
+      "japan_relevance": false,
+      "date": "2026-12-06",
+      "stage": "",
+      "publisher": "米中央軍・国防総省報道官",
+      "publisher_en": "U.S. Central Command; Pentagon Press Secretary",
+      "sources": [
+        {
+          "title": "US Fighter Accidentally Shot Down F-16 Near Iran, Pentagon Says",
+          "url": "https://www.airandspaceforces.com/us-fighter-jet-accidentally-shot-down-f-16-iran-pentagon/",
+          "publisher": "Air & Space Forces Magazine",
+          "date": "2026-12-06",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Wrong Target: US Downed F-16 by 'Friendly Fire' Near Iran",
+          "url": "https://www.kyivpost.com/post/92253",
+          "publisher": "Kyiv Post",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "US F-16 goes down after 'incorrect targeting' incident",
+          "url": "https://aerospaceglobalnews.com/news/us-f16-downed-incorrect-targeting-pentagon-retires-friendly-fire/",
+          "publisher": "Aerospace Global News",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Iran live updates: CENTCOM says it disabled commercial tanker 'trying to violate the naval blockade against Iran'",
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+          "publisher": "ABC News",
+          "date": "2026-12-06",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting",
+        "autonomy-laws",
+        "c2-decision"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "engage",
+        "assess"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261207-03"
+    },
+    {
+      "id": "cl-20261208-05",
+      "rank": 5,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "珠海航空ショー開幕、米空軍准将ら制服組が参観　空軍司令官は「新たな能力の時代」、CH-9三仕様と武装四足ロボットを展示",
+      "title_en": "Airshow China Opens with Uniformed U.S. Air Force Officers Watching; the PLAAF Commander Declares 'a New Era of Capability' as Three CH-9 Configurations and Armed Quadruped Robots Go on Display",
+      "lead_ja": "第16回中国国際航空宇宙博覧会（珠海航空ショー）は12月7日に開幕し、13日まで続く。Reutersは、国防総省に勤務し地域問題を担当するタッド・クラーク准将を含む米空軍の制服組の参観を会場で確認したが、インド太平洋軍はコメントしていない。中国空軍の王剛司令官は「中国空軍は新たな能力の時代に入った」と述べ、無人技術の統治をめぐる国際協力を呼びかけた。展示では航天科技集団のCH-9が海上作戦・対空防御・スタンドオフ地上攻撃の三仕様で示され、対無人機用の弾帯給弾式散弾銃を載せた四足ロボットが登場した。",
+      "lead_en": "The 16th China International Aviation and Aerospace Exhibition opened in Zhuhai on 7 December and runs until the 13th. Reuters confirmed at the venue the presence of uniformed U.S. Air Force officers including Brig. Gen. Tad Clark, a Pentagon-based officer responsible for regional affairs, while Indo-Pacific Command did not comment. PLA Air Force commander Wang Gang said that 'China's air force has entered a new era of capability' and called for international cooperation on the governance of unmanned technology. On display were CASC's CH-9 in three configurations — maritime operations, air-to-air defence and standoff ground strike — and a quadruped robot carrying a belt-fed counter-drone shotgun.",
+      "sections": [
+        {
+          "heading_ja": "米空軍将官の参観が示す実務レベルの接触",
+          "heading_en": "What a U.S. General's Attendance Says about Working-Level Contact",
+          "paragraphs_ja": [
+            "Reutersによれば、米空軍の制服組の参観は実務レベルの関係改善の兆しと受け止められている。中国側はロシア、イラン、トルコ、インドネシア、ペルー、セネガル、ガーナの軍代表団の出席を公表し、6日には30か国超の空軍を集めた「無人智能」研討会を開いていた。米側の参加は、Reutersが4日に伝えた衛星からの迎撃体発射試験の報道と、それをパパロ司令官が公式に確認した直後に重なる。したがって、軍事交流の窓口を維持する姿勢と、宇宙・無人分野での競争の激化が同時に進んでいる。",
+            "米国防総省と太平洋空軍は参観の目的を説明しておらず、同盟国の目には、米中の軍当局が「相違の管理」のために接触を保っていることと、中国側が展示を戦略的な発信の場として使うことの両面が映る。日本の防衛省や自衛隊の参観の有無は公表されていない。"
+          ],
+          "paragraphs_en": [
+            "According to Reuters, the presence of uniformed U.S. Air Force officers is being read as a sign of improving working-level relations. The Chinese side publicised military delegations from Russia, Iran, Türkiye, Indonesia, Peru, Senegal and Ghana, and on the 6th had convened a seminar on 'unmanned intelligence' with air forces from more than 30 countries. The American attendance comes right after Reuters' 4 December report of an interceptor fired from an orbiting satellite and Adm. Paparo's official confirmation of that test, so the maintenance of a channel for military exchange and intensifying competition in space and unmanned systems are advancing at the same time.",
+            "Neither the Pentagon nor Pacific Air Forces has explained the purpose of the visit. To allies, the picture is twofold: U.S. and Chinese military authorities keeping contact to 'manage their differences', and China using the show as a platform for strategic signalling. Whether Japan's Defense Ministry or Self-Defense Forces attended has not been disclosed."
+          ]
+        },
+        {
+          "heading_ja": "王剛司令官の「新時代」と無人統治の呼びかけ",
+          "heading_en": "Wang Gang's 'New Era' and the Call on Unmanned Governance",
+          "paragraphs_ja": [
+            "王剛司令官は、空軍が「より完全な兵器・装備体系」と「国家の主権と発展利益を守るより強い能力」を持つに至ったとし、世界の空軍との交流は「開放、相互信頼、協力」に基づくと述べた。空軍当局者は別に、無人技術の統治、政策の意思疎通、共通規則をめぐる国際協力を呼びかけており、6日の研討会で示した「国際社会が共同で統治の課題に対応すべきだ」という主張を、開幕の場で繰り返した形である。",
+            "展示の規模は空軍だけで33種60点超、全体で1,100社超・装備3,000点超・航空機170機超とされる。J-35Aの初の地上展示、国産高推力エンジンを積むJ-20AとY-20B、海軍の055型駆逐艦の初公開、陸軍初の屋内展示区が並び、COMACのC919・C909は200機超の受注を集めた。能力の誇示と統治の呼びかけを同じ会場で行う構図は、無人分野の規範形成で中国が主導的な発言者の位置を取ろうとしていることを示す。"
+          ],
+          "paragraphs_en": [
+            "Wang Gang said the air force now has 'more complete weapons and equipment systems' and 'a stronger ability to protect the country's sovereignty and development interests', and that its exchanges with air forces worldwide rest on 'openness, mutual trust and cooperation'. A separate air force official called for international cooperation on unmanned-technology governance, policy communication and shared rules, repeating at the opening the line from the 6th that 'the international community should jointly address the challenges of governance'.",
+            "The scale of the display is put at more than 60 items across 33 types for the air force alone, and more than 1,100 exhibitors, 3,000 pieces of equipment and 170 aircraft overall. The J-35A's first static display, the J-20A and Y-20B with domestic high-thrust engines, the navy's first public showing of a Type 055 destroyer and the army's first indoor exhibition area appeared together, and COMAC collected orders for more than 200 C919 and C909 airliners. Showing capability and calling for governance in the same venue indicates that China is seeking the position of a leading voice in rule-making for unmanned systems."
+          ]
+        },
+        {
+          "heading_ja": "CH-9の三仕様と武装四足ロボットの配備段階",
+          "heading_en": "Three CH-9 Configurations and the Fielding Status of the Armed Quadrupeds",
+          "paragraphs_ja": [
+            "航天科技集団のCH-9は、CH-5を発展させた中高高度・長時間滞空のターボプロップ機で、海上作戦、対空防御、スタンドオフ地上攻撃の三仕様が示された。同社は大量生産を前提とする低コスト機CH-1B（滞空重視）とCH-1C（速度重視）、無人輸送機YH-1000、ティルトローター型YH-500V、太陽光発電のCHT-7とCHT-80も並べ、後者を「独立運用も、相互接続された空中情報ネットワークの一部としての運用も可能」と説明した。",
+            "地上では、CCTVが「世界初」とする弾帯給弾式の散弾銃を載せた小型の四足ロボットが、最大100発を携行し接近する無人機を約100mで迎撃するとされ、爆薬を運ぶ変種も示された。大型の「虎」型は93mmロケット弾と25mm自動擲弾銃を備える。重量、速度、航続は公表されておらず、製造者も明らかにされていない。軍事評論家の宋忠平は、遠隔操作への依存を減らす自律性と、敵味方を識別する確実な目標認識が今後の要件だと述べており、人民解放軍での運用段階は確認できない。11〜13日の一般公開で動態展示が予定されている。"
+          ],
+          "paragraphs_en": [
+            "CASC's CH-9, a medium/high-altitude long-endurance turboprop developed from the CH-5, was shown in three configurations: maritime operations, air-to-air defence and standoff ground strike. The company also displayed the low-cost CH-1B (endurance) and CH-1C (speed) designed for mass production, the YH-1000 unmanned transport, the YH-500V tiltrotor and the solar-powered CHT-7 and CHT-80, describing the latter as able to 'operate independently or as part of an interconnected aerial information network'.",
+            "On the ground, a small quadruped carrying a belt-fed shotgun that CCTV called 'the world's first' is said to carry up to 100 rounds and engage approaching drones at about 100 metres, with a variant carrying explosive charges; the larger 'tiger' mounts 93 mm rockets and a 25 mm automatic grenade launcher. Weight, speed and endurance were not disclosed, nor was the manufacturer. Military commentator Song Zhongping said the requirements ahead are autonomy that reduces dependence on continuous remote control and reliable target recognition that tells friend from foe, and the platforms' operational status with the PLA cannot be confirmed. Dynamic demonstrations are scheduled for the public days from the 11th to the 13th."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月11〜13日：一般公開日の地上装備の動態展示。米国防総省・太平洋空軍が参観の目的を説明するかどうか。会期中に公表される輸出契約（CH系列、FH系列）とJ-35A・J-20Aの仕様の公開範囲。",
+      "watch_next_en": "11–13 December: dynamic demonstrations of ground equipment on the public days. Whether the Pentagon or Pacific Air Forces explains the purpose of the visit. Export deals announced during the show (CH and FH series) and how much of the J-35A and J-20A specifications is disclosed.",
+      "japan_relevance": false,
+      "date": "2026-12-07",
+      "stage": "",
+      "publisher": "中国空軍・珠海航空ショー主催者（Reuters、新華社、環球時報の報道）",
+      "publisher_en": "PLA Air Force and Airshow China organisers (via Reuters, Xinhua and Global Times)",
+      "sources": [
+        {
+          "title": "China touts military advances as US officers attend Zhuhai air show (Reuters)",
+          "url": "https://www.nationthailand.com/news/world/40074369",
+          "publisher": "The Nation Thailand / Reuters",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Airshow China opens in south China's Zhuhai (Xinhua)",
+          "url": "https://en.people.cn/n3/2026/1207/c90000-20526707.html",
+          "publisher": "People's Daily Online / Xinhua",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "China's CH drone family showcases new frontiers at Airshow China 2026",
+          "url": "https://www.globaltimes.cn/page/202612/1375731.shtml",
+          "publisher": "Global Times",
+          "date": "2026-12-06",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "China Unveils Armed 'Robotic Wolf' and 'Robotic Tiger' at Airshow China 2026",
+          "url": "https://www.thedefensenews.com/China-Unveils-Armed-Robotic-Wolf-and-Robotic-Tiger-at-Airshow-China-2026/",
+          "publisher": "The Defense News",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "China Opens Zhuhai Airshow With New Military Aircraft, Robots and More Than 200 Jet Orders",
+          "url": "https://asiadaily.org/news/22360/",
+          "publisher": "Asia Daily",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement",
+        "governance-norms"
+      ],
+      "actors": [
+        "CN",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261207-10"
+    },
+    {
+      "id": "cl-20261208-06",
+      "rank": 6,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシアの夜間攻撃は無人機114機中78機がジェット型で68%　88機を無力化、19か所に着弾しクリヴィー・リフで1人死亡",
+      "title_en": "Russia's Overnight Attack: 78 of 114 Drones Jet-Powered (68%); 88 Neutralised, Hits at 19 Locations and One Killed in Kryvyi Rih",
+      "brief_text_ja": "ウクライナ空軍によれば、ロシアは12月6日18時から7日朝にかけてオリョール、プリモルスコ・アフタルスク、クリミアのフヴァルディイスケ、占領下ドネツクからシャヘド型114機を発射し、うち78機がジェット型だった。8時時点で88機（ジェット型56機を含む）を撃墜または電子戦で無力化したが、19か所に着弾があり、6か所に残骸が落ち、クリヴィー・リフでは5階建て住宅が火災となり1人が死亡した。ジェット型の比率は5日の85%、6日の43%に続いて68%で、ジェット型の無力化率は72%だった（信頼度B2）。",
+      "brief_text_en": "According to the Ukrainian Air Force, Russia launched 114 Shahed-type drones from Oryol, Primorsko-Akhtarsk, Hvardiiske in Crimea and occupied Donetsk between 18:00 on 6 December and the morning of the 7th, 78 of them jet-powered. By 08:00, 88 had been shot down or suppressed by electronic warfare, including 56 jet-powered, but strikes were recorded at 19 locations, debris fell at six more, and a five-storey residential building in Kryvyi Rih caught fire, killing one person. The jet-powered share was 68 per cent after 85 per cent on the 5th and 43 per cent on the 6th, and 72 per cent of the jet-powered drones were neutralised (reliability B2).",
+      "japan_relevance": false,
+      "date": "2026-12-07",
+      "stage": "",
+      "publisher": "ウクライナ空軍",
+      "publisher_en": "Ukrainian Air Force",
+      "sources": [
+        {
+          "title": "Russia launches 114 drones at Ukraine, strikes recorded at 19 sites",
+          "url": "https://en.lb.ua/news/2026/12/07/53228_overnight_strikes_recorded_19.html",
+          "publisher": "LB.ua",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Ukrainian air defenses neutralize 88 Russian drones, including 56 jet-powered Shaheds",
+          "url": "https://glavnoe.in.ua/en/news-en/ukrainian-air-defenses-neutralize-88-russian-drones-including-56-jet-powered-shaheds",
+          "publisher": "Glavnoe",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage",
+        "assess"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261207-07"
+    },
+    {
+      "id": "cl-20261208-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "下院共和党、3月19日までの最小限の暫定予算を準備とPolitico　NDAAと弾薬上乗せの器は未定",
+      "title_en": "House Republicans Prepare a Bare-Bones Stopgap to 19 March, Politico Reports; Senate Holds a Procedural Vote on the 7th as the Vehicle for the NDAA and Munitions Add-Ons Stays Unsettled",
+      "brief_text_ja": "Politicoによれば、ジョンソン下院議長は政府資金を3月19日まで維持する最小限の暫定予算を準備しており、コール歳出委員長は早ければ水曜に規則委員会にかける見通しを示し、スカリース院内総務ら指導部は、上院が検討する国防授権法（NDAA）や農業法を束ねた包括案は下院で否決されうると警告している。上院は7日15時に再開してH.R.2913を器とする暫定予算への審議入りの討論終結動議（60票が必要）を採決する予定だったが、合意文書は同日朝の時点で未公表で、民主党はイランでの攻撃作戦への資金を制約する条項を求め、弾薬補充の資金を暫定予算に付ける案が並行して議論されている。資金の期限は11日23時59分である。",
+      "brief_text_en": "According to Politico, Speaker Mike Johnson is preparing a bare-bones stopgap funding the government through 19 March, and Appropriations Chair Tom Cole said it could reach the Rules Committee as early as Wednesday. House leaders including Majority Leader Steve Scalise warned that the broader Senate package bundling the NDAA and the farm bill could fail in the House. The Senate reconvened at 3 p.m. on the 7th to vote on cloture (requiring 60 votes) on the motion to proceed to H.R. 2913, the vehicle for the stopgap, with the deal text still unreleased as of that morning. Democrats are seeking a provision restricting funds for offensive operations against Iran, while attaching munitions replenishment money to the stopgap is under parallel discussion. Funding expires at 11:59 p.m. on the 11th.",
+      "japan_relevance": false,
+      "date": "2026-12-07",
+      "stage": "",
+      "publisher": "米下院・上院指導部（Politico等の報道）",
+      "publisher_en": "U.S. House and Senate leadership (via Politico and others)",
+      "sources": [
+        {
+          "title": "House GOP to advance bare-bones funding bill as Senate debates Iran war provisions",
+          "url": "https://tldrdailynews.com/news/nation/politics/house-gop-to-advance-bare-bones-funding-bill-as-senate-debates-iran-war-provisions-9wdbonegi",
+          "publisher": "tl;dr daily news / Politico",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Senate to Vote Tonight on Funding-Bill Vehicle as Dec. 11 Shutdown Deadline Nears; Deal Text Still Unreleased",
+          "url": "https://gsmglobalnews.com/article/d20261207-sub10766-senatefund1.html",
+          "publisher": "GSM Global News",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Government Shutdown Vote: Senate Sets Up H.R. 2913",
+          "url": "https://approps.ai/analysis/senate-shutdown-vote-hr-2913-ndaa-farm-bill",
+          "publisher": "Approps",
+          "date": "2026-12-04",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261207-01"
+    },
+    {
+      "id": "cl-20261208-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "コットン上院情報委員長「商務省で何かがひどく間違った」　CBSはNvidiaとMellanox買収時の対中秘密条項を報道",
+      "title_en": "Senate Intelligence Chair Cotton: 'Something Went Badly Wrong' at Commerce; CBS Reports Nvidia Agreed Secret Conditions with Chinese Regulators in the Mellanox Deal",
+      "brief_text_ja": "トム・コットン上院情報委員長（共和）は12月6日のCBS「60 Minutes」で、ラトニック商務長官の下で商務省がシンガポールのMegaspeedにNvidia製先端チップの購入を続けさせたことについて「何かがひどく間違った」と述べ、Nvidiaが2025年夏に同社を社内の販売禁止リストに載せていた事実を挙げて、商務省が11月までブラックリスト指定を遅らせた理由を問うた。CBSは7日、Nvidiaが2020年のMellanox買収（69億ドル）の承認条件として中国国家市場監督管理総局と7条件に合意し、うち2条件が非公開で、その一つに「重要技術を米国へ移さない」趣旨の約束が含まれていたと報じ、モラナー下院中国特別委員長はNvidiaの法務責任者ティーターが先週の議会聴取でこの合意を認めたと公表している。ラトニック長官の上院銀行委員会での証言は17日である。",
+      "brief_text_en": "On CBS's '60 Minutes' on 6 December, Senate Intelligence Committee chair Tom Cotton (R-Ark.) said that 'something went badly wrong' at the Commerce Department under Secretary Lutnick in allowing Singapore-based Megaspeed to keep buying advanced Nvidia chips, noting that Nvidia had put the company on an internal do-not-sell list in summer 2025 and questioning why Commerce waited until November to blacklist it. CBS reported on the 7th that Nvidia, to win approval for its $6.9 billion purchase of Mellanox in 2020, agreed to seven conditions set by China's State Administration for Market Regulation, two of them confidential, including a pledge not to 'onshore critical technology to the United States'. House Select Committee chair John Moolenaar said Nvidia's chief counsel Tim Teter acknowledged the agreement under congressional questioning last week. Lutnick testifies before the Senate Banking Committee on the 17th.",
+      "japan_relevance": false,
+      "date": "2026-12-07",
+      "stage": "",
+      "publisher": "米上院情報委員長（CBS出演）・CBS News",
+      "publisher_en": "Senate Intelligence Committee chair (on CBS); CBS News",
+      "sources": [
+        {
+          "title": "Senate Republican: 'Something went badly wrong' inside Lutnick's Commerce Department with Nvidia (The Hill)",
+          "url": "https://www.yahoo.com/news/politics/articles/senate-republican-something-went-badly-132316812.html",
+          "publisher": "Yahoo News / The Hill",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Inside Nvidia's 'secret agreement' with Beijing, hidden from the U.S. until last week",
+          "url": "https://cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang",
+          "publisher": "CBS News",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261207-08"
+    },
+    {
+      "id": "cl-20261208-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ウクライナの無人機が国境から2,000kmのチュメニ製油所を攻撃　州知事は「産業施設への攻撃を撃退中」、損害は未確認",
+      "title_en": "Ukrainian Drones Attack the Tyumen Refinery 2,000 km from the Border; the Governor Says an Attack on Industrial Facilities Is Being Repelled, Damage Unconfirmed",
+      "brief_text_ja": "Meduzaによれば、12月7日午後、ウクライナの無人機がロシア・チュメニ州を攻撃し、ウラル連邦管区で最大の製油所であるチュメニ製油所（旧アンチピノ）が標的となり、目撃者はAstraに対し、少なくとも1機が製油所の柵に激突し、別の1機が数km手前で撃墜されたと語った。従業員は避難したが火災や損害の報道はなく、モール州知事は防空部隊と機動射撃班が産業施設への攻撃を撃退していると述べるにとどめた。同製油所は国境から約2,000kmにあり7月の攻撃後に操業を停止した経緯があるが、ウクライナ参謀本部の声明は確認されておらず、使用機種も不明である（信頼度C3）。",
+      "brief_text_en": "According to Meduza, Ukrainian drones attacked Russia's Tyumen region on the afternoon of 7 December, targeting the Tyumen refinery (formerly Antipino), the largest refinery in the Urals Federal District. Witnesses told Astra that at least one drone crashed into the refinery's fence and another was shot down several kilometres short; employees were evacuated, and no fire or damage has been reported. Governor Alexander Moor said air defence and mobile fire units were repelling an attack on industrial facilities, without details. The plant is about 2,000 km from the border and halted operations after an attack in July. No Ukrainian General Staff statement has been confirmed and the drone type is unknown (reliability C3).",
+      "japan_relevance": false,
+      "date": "2026-12-07",
+      "stage": "",
+      "publisher": "Meduza（Astra・チュメニ州知事の情報）",
+      "publisher_en": "Meduza (citing Astra and the Tyumen governor)",
+      "sources": [
+        {
+          "title": "Ukrainian drones attack oil refinery in Russia's Tyumen",
+          "url": "https://meduza.io/en/news/2026/12/07/ukrainian-drones-attack-oil-refinery-in-russia-s-tyumen",
+          "publisher": "Meduza",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "UA",
+        "RU"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "C3",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261208-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "仏海軍、初の無人機部隊「大西洋海上無人機隊」を発足　機雷対処に無人艇と自律水中機、Thalesが運用センターを引き渡し",
+      "title_en": "French Navy Stands Up Its First Drone Unit, the Atlantic Naval Drone Flotilla, at Brest; C-Sweep USVs and A18-M AUVs for Mine Countermeasures, with Thales Handing Over a Shore Operation Centre",
+      "brief_text_ja": "フランス海軍は12月2日、ブレスト海軍基地で初の無人機を主体とする部隊「大西洋海上無人機隊（FADN）」を発足させ、欧州では11月9日発足の英海軍第1自律戦隊に続く2例目で、将来機雷戦計画SLAM-Fの下で2021年に設けられた機雷掃討部隊を母体とする。装備はThalesのC-Sweep無人艇、遠隔操縦の水中機、A18-M自律水中機で、英仏共同のMMCM計画のSAMDISソナー、AI解析ツールMiMap、任務管理システムM-Cubeを用い、Thalesは同日に部隊の「神経中枢」となる陸上運用センターを引き渡した。クリュゼル海軍参謀長は無人機と艦艇を組み合わせる「理に適った混成」を掲げ、Thalesは掃海を最大4倍速め、脅威の識別精度99%を主張している。",
+      "brief_text_en": "On 2 December the French Navy stood up the Atlantic Naval Drone Flotilla (FADN), its first drone-based unit, at the Brest naval base. It is the second such unit in Europe after the Royal Navy's 1st Autonomous Squadron on 9 November, and grew out of a minehunting unit set up in 2021 under the SLAM-F future mine warfare programme. Equipment comprises Thales C-Sweep drone boats, remotely operated underwater vehicles and A18-M autonomous underwater vehicles, using the Franco-British MMCM programme's SAMDIS sonars, the MiMap AI analysis tool and the M-Cube mission management system; Thales handed over the Shore Operation Centre, the unit's 'nerve centre', the same day. Chief of the Naval Staff Adm. Christophe Cluzel framed it as 'reasoned hybridisation' of drones and warships, and Thales claims clearance up to four times faster with 99 per cent threat-identification accuracy.",
+      "japan_relevance": false,
+      "date": "2026-12-02",
+      "stage": "fielded",
+      "publisher": "フランス海軍・Thales（Defence Industry Europeの報道）",
+      "publisher_en": "French Navy and Thales (via Defence Industry Europe)",
+      "sources": [
+        {
+          "title": "French Navy creates its first naval drone flotilla to strengthen mine countermeasures capabilities",
+          "url": "https://defence-industry.eu/french-navy-creates-its-first-naval-drone-flotilla-to-strengthen-mine-countermeasures-capabilities/",
+          "publisher": "Defence Industry Europe",
+          "date": "2026-12-06",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "EU",
+        "GB"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "sustain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261208-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "韓国K-DEX 2026が8日開幕　KAIは自社開発のAIパイロット「K-AILOT」と無人機4機種の実大実証機を出展",
+      "title_en": "South Korea's K-DEX 2026 Opens on the 8th; KAI to Show Its Self-Developed 'K-AILOT' AI Pilot and Full-Scale Demonstrators of Four Unmanned Aircraft",
+      "brief_text_ja": "韓国航空宇宙産業（KAI）は12月7日、8〜11日に京畿道高陽市のKINTEXで開かれる防衛展示会K-DEX 2026に、多様な機体に搭載する自社開発のAIパイロット「K-AILOT」と、固定翼機・回転翼機・無人機・衛星を連接するシステムNACSを出展すると発表した。無人機ではAAP-150、空中発射エフェクト、小型多任務モジュール機、韓国型低コスト無人戦闘航空システムの4機種の実大実証機を並べる。SIPRIの上位100社で2025年に唯一減収となった韓国企業であり、有人無人複合を2027年度予算で45%増とする政府方針に沿った出展である。",
+      "brief_text_en": "Korea Aerospace Industries announced on 7 December that at K-DEX 2026, held 8–11 December at KINTEX in Goyang, Gyeonggi Province, it will exhibit its self-developed 'K-AILOT' AI pilot for a range of aircraft and NACS, a system integrating fixed-wing aircraft, rotary-wing aircraft, unmanned aircraft and satellites. Its unmanned line-up comprises full-scale demonstrators of four aircraft: the AAP-150, an Air-Launched Effect, a Compact Multi-Mission Modular Aerial Vehicle and the Korean Low-Cost Unmanned Combat Air System. KAI was the only Korean company in SIPRI's Top 100 to see revenue fall in 2025, and the display tracks the government's plan to raise manned-unmanned teaming funding by 45 per cent in the 2027 budget.",
+      "japan_relevance": false,
+      "date": "2026-12-07",
+      "stage": "announced",
+      "publisher": "韓国航空宇宙産業（KAI）",
+      "publisher_en": "Korea Aerospace Industries (KAI)",
+      "sources": [
+        {
+          "title": "KAI to unveil attack helicopter configuration, AI pilot and UAV demonstrators at K-DEX 2026",
+          "url": "https://www.seoulz.com/news/kai-unveil-attack-helicopter-configuration-ai-pilot-uav-demonstrators-k",
+          "publisher": "Seoulz",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "KR"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "decide",
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-08",
+      "text_ja": "韓国K-DEX 2026開幕（11日まで、高陽KINTEX）。米上院の暫定予算審議入りの討論終結採決が成立要件を満たす日、下院は再開。",
+      "text_en": "K-DEX 2026 opens in Goyang (to the 11th). Cloture on the Senate's motion to proceed to the stopgap ripens; the House returns."
+    },
+    {
+      "date": "2026-12-11",
+      "text_ja": "米政府資金の期限（23時59分）。高市首相による防衛費5年総額の結論の目安。珠海航空ショーの一般公開日（13日まで）。",
+      "text_en": "U.S. government funding expires at 11:59 p.m. Prime Minister Takaichi's expected decision on the five-year defence total. Public days at Airshow China (to the 13th)."
+    },
+    {
+      "date": "2026-12-17",
+      "text_ja": "ラトニック商務長官の上院銀行委員会での公開証言。",
+      "text_en": "Commerce Secretary Lutnick testifies publicly before the Senate Banking Committee."
+    },
+    {
+      "date": "2026-12-18",
+      "text_ja": "安保3文書の閣議決定案。",
+      "text_en": "Planned cabinet decision on Japan's three security documents."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "自律戦コマンド司令官候補の大統領への提案期限。",
+      "text_en": "Deadline to propose a commander for the U.S. Autonomous Warfare Command to the President."
+    },
+    {
+      "date": "2027-03-15",
+      "text_ja": "ChromeによるP-256認証局鍵の不信頼化。",
+      "text_en": "Chrome's distrust of P-256 certificate authority keys."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（NSA・暗号、議会の暫定予算、中央軍、Nvidia）、中国（珠海）、日本（防衛費）、韓国（K-DEX）、台湾（新規該当なし。10月以前の無人機報道のみ）、欧州（仏海軍FADN、EU SAFE仏向け初回支払いは12/4で採用せず）、NATO（新規該当なし）、英国（NCSCは12/3で既報）、ロシア・ウクライナ（夜間攻撃、チュメニ）、イスラエル・中東（ホルムズ）、インド（海軍VTOL無人機RFIは11/30で古い）、豪州（新規該当なし。Kongsberg NSMはAI非関連）、ASEAN（該当なし）。国際規範：UNGA本会議の第一委員会決議採択の日付を確認できず不採用。",
+      "japan": "共同通信（27年度予算10兆円超）、時事通信（官房長官会見）、産経新聞（参院特別委の首相答弁）、NHK（官房長官会見の見出しのみ閲覧可）。防衛省・防衛装備庁・経産省・外務省の12/6-7の新規発表は確認できず。"
+    },
+    "dropped": [
+      {
+        "title": "UNIDIR director Geiss: AI is crowding out human military judgement (Military Africa, 12/7)",
+        "url": "https://www.military.africa/2026/12/unidir-geiss-ai-human-military-decision-making/",
+        "reason": "記事は12/7付だが、内容は10月20日の国連本部での記者会見の再録で新規性がない。"
+      },
+      {
+        "title": "Defence Ministry invites manufacturers for Indian Navy AI-enabled VTOL drones",
+        "url": "https://www.newsbytesapp.com/news/india/defence-ministry-invites-manufacturers-for-indian-navy-ai-enabled-vtol-drones/tldr",
+        "reason": "11月30日付で対象期間外。RFI/RFPの区別と原典を確認できなかった。"
+      },
+      {
+        "title": "Anthropic offered Pentagon the ability to use AI systems for missile defense (NBC)",
+        "url": "https://www.nbcnews.com/tech/security/anthropic-pentagon-us-military-can-use-ai-missile-defense-hegseth-rcna260534",
+        "reason": "検索結果に出たが2026年2月の記事で対象期間外。"
+      },
+      {
+        "title": "General Assembly Adopts 70 First Committee Texts, Many by Vote (UN press, GA/12813)",
+        "url": "https://press.un.org/en/2026/ga12813.doc.htm",
+        "reason": "本会議でのLAWS決議採択の日付と票数を本文で確認できなかった（ページがJS検証で開けず）。確認でき次第、続報として扱う。"
+      },
+      {
+        "title": "Air Force, DIU pick seven contenders to replace Reaper in MMA program",
+        "url": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/",
+        "reason": "12/6の原稿で既に不採用（7社選定は9〜10月に既報）。"
+      },
+      {
+        "title": "UK NCSC: AI threat real but familiar (Cryptobriefing, 12/3)",
+        "url": "https://cryptonews.net/news/security/33843932/",
+        "reason": "12月3日付で既報の範囲。"
+      },
+      {
+        "title": "Eisenkot announces formation of new Israeli government",
+        "url": "https://dropsitenews.com/p/eisenkot-israeli-government-gaza-storms-united-states-f16-hormuz",
+        "reason": "重要な政治動向だがAIと安全保障の接点が本号の範囲で確認できない。"
+      },
+      {
+        "title": "Rep. Massie claims AI found government backdoors in encryption",
+        "url": "https://gizmodo.com/the-nsa-reportedly-wants-a-first-look-at-any-encryption-flaws-ai-finds-2000849717",
+        "reason": "独立項目とせず、裏づけのない主張として主要動向1の本文に推測と明記して組み込んだ。"
+      }
+    ],
+    "notes_for_editor": [
+      "主要動向1（NSA）はReutersの匿名2人の情報に基づく報道で、NSA・各社の公式確認はない。Reutersの原文はreuters.comを開けず、Business Standardの転載で本文を確認した。",
+      "主要動向3（日本）は共同通信の独自報道で、一次資料はない。共同の本文はデイリースポーツ配信版で確認し、産経の首相答弁はHead Topics転載版で確認した（産経本紙・Yahoo版はrobotsで開けず）。「現時点で規模は決まっていない」は共同配信の記述に基づく。",
+      "主要動向4（中央軍）はCENTCOMの声明文を報道経由で確認した。CENTCOMの原文ページには到達していない。Corsairの所在に関する双方の主張は未検証で、信頼度B2は中央軍の公式声明部分に対するもの。",
+      "主要動向5（珠海）の米空軍将官参観はReutersの現地確認に基づき、米側の公式確認はない。Asia Dailyの記事はAI生成の注記があるため、数字の出典として補助的に使い、Reuters・新華社・環球時報を主とした。",
+      "短信9（チュメニ）は信頼度C3。ウクライナ参謀本部の確認がなく、損害も未確認。",
+      "短信10（仏海軍）は12月2日の発足で遅れて確認した資料。Marine nationaleの原典には到達せず、Defence Industry Europeに依拠した。",
+      "検証のWARN 4件を残した：主要動向1・2・5の本文が目安の1,000字を超える（それぞれ要請の経緯と反応、SIPRI統計とReutersの資金分析と日韓の内訳、珠海の参観・発言・展示を一つの項目に束ねたため）。主要動向2の第2節第2段落は317字で、ベンチャー投資と契約配分の数字を分割せずに置いた。"
+    ]
+  }
+}
