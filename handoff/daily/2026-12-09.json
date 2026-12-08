@@ -1,0 +1,1003 @@
+{
+  "edition_date": "2026-12-09",
+  "generated_at": "2026-12-09T05:55:00+09:00",
+  "window_from": "2026-12-08T06:50:00+09:00",
+  "edition_title_ja": "暫定予算の中のAI特例と、正面迎撃に達した自律防空",
+  "edition_title_en": "AI Carve-Outs in a Stopgap Budget, and Autonomous Air Defence That Reached Head-On Interception",
+  "edition_dek_ja": "議会の器、輸出管理の起訴、企業からの規制要請が、軍事と安全保障のAI利用をめぐる制度を同じ日に動かした。",
+  "edition_dek_en": "A congressional vehicle, an export-control indictment and a corporate call for regulation moved the institutions of military and security AI on the same day.",
+  "lead_points_ja": [
+    "8日の動きを貫くのは、AIの軍事・安全保障利用が「例外」から「制度」へ移る速度である。米下院歳出委員会は3月19日までの暫定予算案を公表し、国防総省のサイバーとAIに20億ドルの特例を設け、Maven Smart Systemや長距離対艦ミサイルには契約再交渉を避けるための支出率の特例を認めた。上院は農業法案とNDAAを束ねた包括案を追求し、両院の器は11日の期限を前にそろっていない。",
+    "ウクライナ国防省は、AIで終末誘導する迎撃無人機がジェット推進型Geran-5を正面から初めて撃墜したと発表した。開発は米・ウクライナ企業Perennial Autonomyで、交戦の日時と場所は非公表である（信頼度B3）。同夜のロシアの攻撃は無人機129機のうち76機がジェット型で、96機が無力化された。",
+    "ニューヨーク南部地区連邦検察は、Nvidia搭載サーバーを中国へ転売する25億ドル規模の共謀でMegaspeed側の資金提供者とされる中国人経営者を追起訴した。同じ日にMicrosoftは、暗号を破るために設計されたAIの法的禁止、公開前の政府評価と差し止め権限、計算資源のKYCを柱とする連邦AI安全法を2027年前半に成立させるよう議会に求めた。",
+    "珠海ではCETCが3両で144機を運用する輸出型の群制御システムAtlas-A180を公開し、成飛集成はジェット無人機を自動車式の生産ラインで最大年10万機造ると主張した。日本では米ノー次官補が来日して9日に小泉防衛相と会談し、自民党有志は5年86兆円の提言をまとめ、成長戦略実行計画の原案はフィジカルAIと国産ドローンを重点に置いた。"
+  ],
+  "lead_points_en": [
+    "What runs through the 8th is the speed at which military and security uses of AI move from exception to institution. The House Appropriations Committee unveiled a stopgap to 19 March with a $2 billion anomaly for Pentagon cyber and AI, and operations-rate exceptions for the Maven Smart System and long-range anti-ship missiles to avoid contract renegotiation. The Senate is pursuing a megabill bundling the farm bill and the NDAA, and the two chambers' vehicles have yet to align before the 11 December deadline.",
+    "Ukraine's Defence Ministry said an interceptor drone with AI terminal guidance downed a jet-powered Geran-5 head-on for the first time. The developer is the U.S.–Ukrainian firm Perennial Autonomy; the date and place of the engagement were not disclosed (reliability B3). That night's Russian attack used 129 drones, 76 of them jet-powered, and 96 were neutralised.",
+    "Federal prosecutors in Manhattan added a Chinese executive, alleged to have financed purchases for Megaspeed, to the $2.5 billion conspiracy to divert Nvidia-equipped servers to China. The same day Microsoft asked Congress to pass a federal AI safety law in the first half of 2027, built on legal limits on AI designed to break encryption, pre-release government evaluations with authority to halt releases, and KYC for compute.",
+    "At Zhuhai, CETC unveiled an export version of the Atlas-A180 swarm system that runs 144 drones from three vehicles, and Chengfei claimed its jet-powered drones could be built on an automotive-style line at up to 100,000 a year. In Japan, U.S. Assistant Secretary Noh arrived to meet Defence Minister Koizumi on the 9th, LDP members proposed ¥86 trillion over five years, and the draft growth-strategy action plan put physical AI and domestic drones at its centre."
+  ],
+  "items": [
+    {
+      "id": "cl-20261209-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "下院、3月19日までの暫定予算案を公表　国防サイバー・AIに20億ドルの特例、上院はNDAA込みの包括案を模索",
+      "title_en": "House Unveils Stopgap to 19 March with a $2 Billion Anomaly for Pentagon Cyber and AI; Senate Pursues a Megabill Carrying the NDAA",
+      "lead_ja": "米下院歳出委員会は12月8日、政府資金を2027年3月19日まで延長する暫定予算案（継続決議）を公表した。国防総省のサイバーとAIに20億ドルの特例を設け、陸軍のMaven Smart Systemや長距離対艦ミサイルには契約の再交渉を避けるための支出率の特例を認める。上院の共和党指導部は農業法案とNDAAを束ねた包括法案を追求しており、11日の期限までに両院の器をそろえられるかが焦点である。",
+      "lead_en": "On 8 December the House Appropriations Committee released a continuing resolution that would fund the government to 19 March 2027. It carries a $2 billion anomaly for Pentagon cybersecurity and AI, and lets the Army's Maven Smart System and long-range anti-ship missiles be funded at the operations rate to avoid contract renegotiation. Senate Republican leaders are pursuing a megabill bundling the farm bill and the NDAA, and the question is whether the two chambers can align their vehicles before the 11 December deadline.",
+      "sections": [
+        {
+          "heading_ja": "20億ドルの特例とMavenの支出率",
+          "heading_en": "The $2 Billion Anomaly and Maven's Spending Rate",
+          "paragraphs_ja": [
+            "Breaking Defenseによれば、下院案の特例（anomaly）は国防総省のサイバーセキュリティとAIに20億ドルを上積みし、空軍の機密計画に3億ドルを加える。LRASM、JASSM-ER、陸軍のMaven Smart Systemについては、契約の再交渉と生産の中断を避けるために「運用レート」での配分を認め、それぞれ約11億ドル、9億6,700万ドル、5億6,800万ドルに相当する。THAADには迎撃体・発射機・センサーの調達と旧式化対策の権限を加え、造船には約220億ドルを充ててバージニア級・コロンビア級・フォード級の工程を維持する。",
+            "暫定予算は原則として前年度水準の継続であり、新規事業の開始を認めない。したがってAIやMavenのように契約額が年度内に積み上がる事業は、特例を欠けば支払いの遅れや再交渉に直面する。今回の特例は、AI関連の支出が「継続」の枠に収まらない段階に入ったことを議会の文書として示した点に意味がある。国防生産法の権限は2027年9月30日まで延長され、「トランプ級」戦艦を前倒しする海軍の要望は見送られた。"
+          ],
+          "paragraphs_en": [
+            "According to Breaking Defense, the House bill's anomalies add $2 billion for Pentagon cybersecurity and AI and $300 million for Air Force classified programmes. LRASM, JASSM-ER and the Army's Maven Smart System may be apportioned at the operations rate to avoid contract renegotiation and production breaks, worth roughly $1.1 billion, $967 million and $568 million respectively. THAAD gains authority to buy interceptors, launchers and sensors and to address obsolescence, and about $22 billion goes to shipbuilding to keep the Virginia-, Columbia- and Ford-class programmes on schedule.",
+            "A continuing resolution in principle carries forward the prior year's levels and bars new starts. Programmes such as AI and Maven, whose contract values build up within the year, therefore face payment delays or renegotiation without an exception. The significance of these anomalies is that a congressional document records AI spending as having outgrown the 'continuation' frame. Defense Production Act authorities are extended to 30 September 2027, while the Navy's request to accelerate the 'Trump-class' battleship was left out."
+          ]
+        },
+        {
+          "heading_ja": "上院の包括案と2,350億ドルの補正",
+          "heading_en": "The Senate Megabill and the $235 Billion Supplemental",
+          "paragraphs_ja": [
+            "上院のスーン院内総務は、3か月の継続決議に農業法案とNDAAを束ね、FISAの再授権も加えうる包括案を追求している。7日に予定した手続き採決は取り下げられ、民主党のダックワース、ケイン、マークリー各議員が提案した、議会の授権なしにイラン攻撃へ資金を使うことを禁じる条項と、弾薬の補充を含む国防費の上積みを交換する案が交渉の軸になっている。ダックワース議員は8日、ホワイトハウスが修正案を返し、残る争点は継続決議の「器」であって、ホルムズ封鎖に関する文言は合意に近いと述べた。",
+            "下院歳出委のデラウロ筆頭委員は、共和党が2,350億ドル超の国防補正を継続決議に添付しようとしたのを民主党が阻んだと声明で述べ、1月の多数派移行後にイラン戦争の資金を断つ方針を示した。コール委員長は下院案が「他の重要な交渉を予断するものではない」とし、単独の継続決議を先に通して他の優先事項を別途扱う構えである。上院が包括案を通し、下院が単独案を通した場合、両院の調整は期限の11日深夜までに収まらない可能性がある。"
+          ],
+          "paragraphs_en": [
+            "Majority Leader Thune is pursuing a megabill that bundles a three-month continuing resolution with the farm bill and the NDAA, and could add FISA reauthorisation. The procedural vote scheduled for the 7th was pulled, and the axis of negotiation is a proposal by Democratic Senators Duckworth, Kaine and Merkley to bar funds for attacks on Iran without congressional authorisation in exchange for added defence money, including munitions replenishment. Duckworth said on the 8th that the White House had returned edits, that the remaining dispute was the vehicle for the CR, and that the Hormuz blockade language was close to agreement.",
+            "Rosa DeLauro, the top House appropriations Democrat, said in a statement that Democrats had defeated a Republican effort to attach a defence supplemental of more than $235 billion to the CR, and signalled a plan to cut off Iran war funding once Democrats take the majority in January. Chairman Cole said the House bill does not 'prejudge or supplant other important negotiations', and intends to pass a standalone CR first and take up other priorities separately. If the Senate passes a megabill and the House a standalone bill, reconciling the two may not fit before midnight on the 11th."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月11日23時59分：政府資金の期限。上院の包括案の条文公表と手続き採決、下院の単独継続決議の本会議採決。2027年1月3日：民主党多数の新議会。NDAAの器が確定するか。",
+      "watch_next_en": "11 December, 11:59 p.m.: funding expires. Release of the Senate megabill text and its procedural vote; the House floor vote on the standalone CR. 3 January 2027: the Democratic-majority Congress convenes. Whether the NDAA's vehicle is settled.",
+      "japan_relevance": false,
+      "date": "2026-12-08",
+      "stage": "",
+      "publisher": "米下院歳出委員会",
+      "publisher_en": "U.S. House Appropriations Committee",
+      "sources": [
+        {
+          "title": "House Releases Government Funding Package",
+          "url": "https://democrats-appropriations.house.gov/news/press-releases/house-releases-government-funding-package",
+          "publisher": "House Appropriations Committee (Democrats)",
+          "date": "2026-12-08",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "House appropriators propose funding stopgap with $2B boost for DoD cyber, AI",
+          "url": "https://breakingdefense.com/2026/12/house-appropriators-propose-funding-stopgap-with-2b-boost-for-dod-cyber-ai/",
+          "publisher": "Breaking Defense",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Senators Unveil Stopgap Agreements as Friday Shutdown Deadline Nears, but House Conservatives Push Back",
+          "url": "https://political.org/2026/12/08/senators-unveil-stopgap-agreements-as-friday-shutdown-deadline-nears-but-house-conservatives-push-back/",
+          "publisher": "Political.org",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "c2-decision",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261208-07"
+    },
+    {
+      "id": "cl-20261209-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "ウクライナ、AI誘導の迎撃無人機がジェット型Geran-5を正面から初撃墜と発表　米・ウクライナ企業が開発",
+      "title_en": "Ukraine's Defence Ministry Says an AI-Guided Interceptor Downed a Jet-Powered Geran-5 Head-On for the First Time; Built by a U.S.–Ukrainian Firm, Date and Place Undisclosed",
+      "lead_ja": "ウクライナ国防省は12月8日、AIで終末誘導する迎撃無人機がロシアのジェット推進型無人機Geran-5を正面からの接近で撃墜したと発表し、国家支援の防衛技術クラスターBrave1が映像を公開した。開発は米・ウクライナ企業Perennial Autonomyで、機体名、交戦日時、場所、運用部隊は明らかにされていない。ジェット型が夜間攻撃の過半を占める局面で、追尾に頼らない迎撃が実戦で成立したとする主張である（信頼度B3）。",
+      "lead_en": "On 8 December Ukraine's Ministry of Defence said an interceptor drone with AI terminal guidance had downed a Russian jet-powered Geran-5 in a head-on approach, and the state-backed defence-tech cluster Brave1 released footage. The developer is Perennial Autonomy, a U.S.–Ukrainian company; the airframe, the date and place of the engagement and the operating unit were not disclosed. At a moment when jet-powered drones make up more than half of night attacks, this is a claim that interception without tail-chasing has worked in combat (reliability B3).",
+      "sections": [
+        {
+          "heading_ja": "追尾から正面迎撃への転換",
+          "heading_en": "From Tail-Chase to Head-On Interception",
+          "paragraphs_ja": [
+            "Brave1によれば、従来の迎撃は目標の後方から追う方式で、少なくとも20%の速度優位を必要とした。ジェット型のGeran-5はプロペラ型を前提に設計された迎撃機では追いつけない速度で飛ぶ。正面からの接近は迎撃機に必要な速度を下げる一方、相対速度が増すため照準に残る時間がほとんどなく、「ジェット型シャヘドを追い越せないなら、計算で上回る」という発想に行き着いた。",
+            "公開された説明では、AIが目標を検出・追尾し、会合点を予測して軌道を計算し、最終数秒で進路を補正する。終末段階は熱画像を使い、遠隔操縦者を介さず自律的に飛行する。Brave1は、正面迎撃のAIに2つの開発チームが取り組み、時速400kmを超える目標に対する終末誘導モジュールを7社が開発中だとしている。"
+          ],
+          "paragraphs_en": [
+            "According to Brave1, conventional interception approached the target from behind and required at least a 20 per cent speed advantage. The jet-powered Geran-5 flies faster than interceptors designed against propeller-driven drones can catch. A head-on approach lowers the speed the interceptor needs, but the closing speed leaves almost no time to aim, which led to the formulation: 'When you can't outrun a jet-powered Shahed, you outcompute it.'",
+            "In the published account, the AI detects and tracks the target, predicts the meeting point, computes a trajectory and corrects course in the final seconds. The terminal phase uses thermal imaging, and the interceptor flies autonomously without a remote pilot. Brave1 says two development teams are working on AI for head-on interception and seven manufacturers are developing terminal-guidance modules for targets faster than 400 km/h."
+          ]
+        },
+        {
+          "heading_ja": "主張の範囲と検証の限界",
+          "heading_en": "The Scope of the Claim and the Limits of Verification",
+          "paragraphs_ja": [
+            "発表は国防省とBrave1によるもので、映像は開発企業が提供した。交戦の日時、場所、使用した機体の仕様、誘導システムの詳細はいずれも非公表であり、独立した確認はこれからである。1回の成功は量産や広範な配備の準備が整ったことを意味せず、電子戦環境での信頼性、量産体制、コストが次の論点になる。",
+            "それでも、この発表は数字の文脈で読む必要がある。ウクライナ空軍の集計では、12月5日から8日の夜間攻撃でジェット型の比率は85%、43%、68%、59%と推移し、ジェット型の無力化率は7割前後にとどまる。迎撃無人機は電子戦と並ぶ低コスト防空の柱であり、ジェット型への対応は防空の消耗を左右する。"
+          ],
+          "paragraphs_en": [
+            "The announcement comes from the ministry and Brave1, and the footage was supplied by the developer. The date and place of the engagement, the airframe's specifications and the details of the guidance system are all undisclosed, and independent confirmation is still to come. One success does not mean readiness for mass production or wide fielding; reliability under electronic warfare, production capacity and cost are the next questions.",
+            "The announcement still needs to be read against the numbers. In the Ukrainian Air Force's tallies, the jet-powered share of night attacks from 5 to 8 December ran 85, 43, 68 and 59 per cent, and the neutralisation rate for jet-powered drones has stayed around 70 per cent. Interceptor drones are, with electronic warfare, a pillar of low-cost air defence, and the answer to jet-powered drones will shape how fast that defence is worn down."
+          ]
+        },
+        {
+          "heading_ja": "西側の対無人機市場への含意",
+          "heading_en": "Implications for Western Counter-Drone Markets",
+          "paragraphs_ja": [
+            "開発企業が米・ウクライナ合弁である点は、ウクライナの戦場データを使ったAI誘導が米国側の製品に直結する経路を示す。米国では国防革新ユニットが長距離攻撃無人機の公募を進め、Helsingが米国内でHX-2の量産を始めるなど、欧米企業がウクライナの実戦を参照して製品化を急いでいる。正面迎撃のAIが再現性を持つかどうかは、各国の対無人機調達における自律誘導の位置づけを変える。"
+          ],
+          "paragraphs_en": [
+            "That the developer is a U.S.–Ukrainian venture shows a route by which AI guidance trained on Ukrainian battlefield data feeds directly into American products. In the United States the Defense Innovation Unit is running a solicitation for long-range strike drones and Helsing has begun producing the HX-2 domestically, as Western firms race to productise lessons from Ukraine's fighting. Whether head-on interception AI proves repeatable will change where autonomous guidance sits in national counter-drone procurement."
+          ]
+        }
+      ],
+      "watch_next_ja": "Brave1と国防省による追加の交戦事例と映像の公開。ジェット型比率と無力化率の推移（ウクライナ空軍の日次集計）。Perennial Autonomyの機体仕様と量産計画の公表。",
+      "watch_next_en": "Further engagements and footage from Brave1 and the ministry. The trend in the jet-powered share and neutralisation rate (Ukrainian Air Force daily tallies). Publication of Perennial Autonomy's airframe specifications and production plans.",
+      "japan_relevance": false,
+      "date": "2026-12-08",
+      "stage": "",
+      "publisher": "ウクライナ国防省／Brave1",
+      "publisher_en": "Ukrainian Ministry of Defence / Brave1",
+      "sources": [
+        {
+          "title": "AI-guided drone takes down Geran-5 head-on, Ukraine says",
+          "url": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says/",
+          "publisher": "Kyiv Independent",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Ukraine achieves first AI-powered head-on interception of jet-powered Geran-5",
+          "url": "https://www.dronewatch.eu/ukraine-uses-ai-powered-interceptor-drone-to-intercept-jet-powered-geran-5/",
+          "publisher": "Dronewatch Europe",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Ukrainian AI drone downs Geran-5 jet drone for first time during head-on interception",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066648/",
+          "publisher": "Ukrainska Pravda",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting",
+        "industry-procurement"
+      ],
+      "actors": [
+        "UA",
+        "RU",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261209-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "米司法省、Nvidia搭載サーバーの対中転売でMegaspeed側の中国人CEOを追起訴　25億ドル規模の事件で3人目",
+      "title_en": "U.S. Charges a Chinese CEO Tied to Megaspeed in the $2.5 Billion Nvidia Server Diversion Case; Third Defendant Faces Up to 20 Years for Export-Control Conspiracy",
+      "lead_ja": "ニューヨーク南部地区連邦検察は12月8日、Nvidia製GPUを搭載したサーバーを中国へ転売する共謀に関与したとして、中国籍の企業経営者Shuwei \"Sam\" Shao被告（52）を追起訴したと発表した。3月に起訴された米サーバー大手の共同創業者らと同じ事件で、起訴状はShao被告がシンガポールのMegaspeedとその顧客のために購入資金を出し、中国への輸送を調整したと主張する。輸出管理改革法違反の共謀は最長20年の刑で、同被告は中国に所在するとみられ身柄は拘束されていない。",
+      "lead_en": "On 8 December the U.S. Attorney's Office for the Southern District of New York announced a superseding indictment charging Shuwei 'Sam' Shao, 52, a Chinese citizen and company owner, with joining a conspiracy to divert servers containing Nvidia GPUs to China. The case is the one filed in March against a co-founder of a major U.S. server maker and others; the indictment alleges Shao financed purchases for Singapore-based Megaspeed and its customers and coordinated shipment to China. Conspiracy to violate the Export Control Reform Act carries up to 20 years, and Shao is believed to be in China and remains at large.",
+      "sections": [
+        {
+          "heading_ja": "資金提供者としてのShao被告と軍事関連企業",
+          "heading_en": "Shao as Financier, and the Military-Linked Customer",
+          "paragraphs_ja": [
+            "発表によれば、Shao被告は複数の企業を所有し、うち1社は中国のミサイルとレーダーの部品を開発している。同被告はNvidia搭載サーバーの購入をMegaspeedとその顧客のために資金面で支え、自社を隠れ蓑にして中国への出荷を調整したとされる。顧客には中国軍と関係を持つ技術複合企業「Conglomerate-1」が含まれ、Liaw被告は日本企業を通じて1,000台超のサーバーを発注させ、東南アジアの会社にShao被告の代理で注文させたと起訴状は述べる。",
+            "先行する共謀では、Liaw被告とChang被告が米メーカー在籍中に約25億ドル相当のサーバーを中国へ転売し、通過会社で仕向地を隠し、実機を出荷した後に動作しない「ダミー」サーバーを検査用に並べたとされる。Liaw被告は2025年2月ごろに同社がMegaspeedに対する遵守上の保留を置いた後もShao被告との取引を続け、同年にアジアで面会したと起訴状は主張する。被告はいずれも有罪が確定するまで無罪と推定される。"
+          ],
+          "paragraphs_en": [
+            "According to the release, Shao owns several companies, one of which develops components for Chinese missile and radar systems. He allegedly financed purchases of Nvidia-equipped servers for Megaspeed and its customers and used his companies as fronts to coordinate shipment to China. His customers allegedly included 'Conglomerate-1', a technology conglomerate with ties to the Chinese military, and the indictment says Liaw had more than 1,000 servers ordered through a Japanese company and had a Southeast Asian firm place orders on Shao's behalf.",
+            "In the earlier conspiracy, Liaw and Chang, while at the U.S. manufacturer, allegedly diverted about $2.5 billion in servers to China, concealed the destination through a pass-through company, and staged non-working 'dummy' servers for inspections after the real ones had shipped. The indictment alleges Liaw kept dealing with Shao after the company placed a compliance hold on Megaspeed around February 2025, and that the two met in Asia that year. All defendants are presumed innocent unless and until proven guilty."
+          ]
+        },
+        {
+          "heading_ja": "Megaspeedをめぐる捜査と議会の圧力",
+          "heading_en": "The Megaspeed Investigation and Pressure from Congress",
+          "paragraphs_ja": [
+            "Megaspeedは「正当で合法な事業」を営むとし、内部調査を行っていると述べている。商務省は2024年に調査を開始し、Nvidiaは2025年6月に同社を販売停止リストに載せた。起訴状は同社の元経営者を名指しせず「Owner-1」と記すが、AP通信は記述がアリス・ファン氏に合致すると報じている。ブランチ司法長官は捜査が1年以上に及んだとし、ラトニック商務長官は産業安全保障局のMegaspeed調査が起訴につながったと述べた。",
+            "事件はNvidiaのジェンスン・フアンCEOをめぐる議会の追及と重なる。同氏は議員に対し、Megaspeedが自社チップを転売した証拠は得ていないと述べ、「真相を究明する」と約束した。ブランチ長官は日曜のテレビ出演で同氏が法に触れた証拠はないと述べている。今週は商務省の輸出管理をめぐる上院の追及が続き、17日にはラトニック長官の公開証言が予定される。起訴は、半導体輸出管理の執行が流通経路の末端にいる資金提供者にまで及ぶことを示した。"
+          ],
+          "paragraphs_en": [
+            "Megaspeed says it runs a 'legitimate and lawful business' and is conducting an internal inquiry. Commerce opened an investigation in 2024 and Nvidia put the company on its no-sell list in June 2025. The indictment does not name the company's former head, referring to an 'Owner-1', whom the AP reports matches the description of Alice Huang. Attorney General Todd Blanche said the investigation spanned more than a year, and Commerce Secretary Lutnick credited the Bureau of Industry and Security's Megaspeed probe for the charges.",
+            "The case overlaps with congressional scrutiny of Nvidia's Jensen Huang, who told lawmakers the company had not developed evidence that Megaspeed diverted its chips and pledged to 'get to the bottom' of it. Blanche said in Sunday television interviews that there was no evidence Huang broke the law. Senate pressure on Commerce's export controls continues this week, with Lutnick's public testimony set for the 17th. The indictment shows export-control enforcement reaching the financiers at the far end of the distribution chain."
+          ]
+        }
+      ],
+      "watch_next_ja": "Liaw被告の公判日程（ラモス判事）。Shao・Chang両被告の身柄の行方。12月17日：ラトニック商務長官の上院銀行委員会証言。NDAAに添付される予定のチップ輸出3法案の条文。",
+      "watch_next_en": "Liaw's trial schedule before Judge Ramos. Whether Shao and Chang are ever taken into custody. 17 December: Lutnick's testimony before Senate Banking. Text of the three chip-export bills slated for the NDAA.",
+      "japan_relevance": false,
+      "date": "2026-12-08",
+      "stage": "",
+      "publisher": "米ニューヨーク南部地区連邦検察",
+      "publisher_en": "U.S. Attorney's Office, Southern District of New York",
+      "sources": [
+        {
+          "title": "Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China",
+          "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          "publisher": "U.S. Department of Justice (SDNY)",
+          "date": "2026-12-08",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
+          "url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges",
+          "publisher": "AP / PBS NewsHour",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export",
+        "cyber-ci"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261209-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "Microsoft、連邦AI安全法の2027年前半成立を要請　暗号解読AIの禁止、公開差し止め権限、計算資源のKYCを提案",
+      "title_en": "Microsoft Asks Congress for a Federal AI Safety Law in the First Half of 2027: Legal Limits on Encryption-Breaking AI, Authority to Halt Releases, and KYC for Compute",
+      "lead_ja": "Microsoftのブラッド・スミス社長は12月8日、ワシントンでの講演とブログ、白書で、超党派の包括的なAI安全法を2027年前半に成立させるよう議会に求めた。「AIは制御を離れつつある」との認識のもと、最も危険な能力への法的制限、フロンティアモデルの公開前の政府評価と差し止め権限、クラウド計算資源の顧客確認（KYC）など5項目を掲げる。暗号を破るために設計されたAIを禁止対象の筆頭に挙げた点で、先週来の暗号解析をめぐる政府と企業の動きと接続する。",
+      "lead_en": "On 8 December Microsoft President Brad Smith, in a Washington speech, a blog post and a white paper, asked Congress to pass comprehensive bipartisan AI safety legislation in the first half of 2027. Premised on the view that AI 'is slipping beyond our control', the five-point programme calls for legal limits on the most dangerous capabilities, pre-release government evaluation of frontier models with authority to halt them, and know-your-customer rules for cloud compute. By placing AI designed to break encryption at the head of the list, it connects to the past week's government and industry moves on cryptanalysis.",
+      "sections": [
+        {
+          "heading_ja": "禁止対象の筆頭に置かれた暗号解読AI",
+          "heading_en": "Encryption-Breaking AI at the Head of the Prohibited List",
+          "paragraphs_ja": [
+            "第1の柱は、どのAIのリスクを民間に許さないかを企業任せにせず政府が決めるべきだという主張である。具体例として暗号を破るために設計されたAIを挙げ、銀行、送電網、水道への影響を理由とする。核施設や生物学研究所の規制を類比に使い、意味のある人間の監督を欠いた再帰的自己改善も対象外とすべきだと述べ、フロンティア計算資源の上限が必要かという論点も提示した。",
+            "第2の柱は、フロンティアモデルの公開前に政府の評価と自主規制の統制を組み合わせ、危険と判断したモデルの公開を止めるか遅らせ、安全対策を先に求める明示的な法的権限を置くことである。安全評価の公開が過度に黒塗りされている現状を問題とし、英国AIセキュリティ研究所を評価の例に挙げた。ブログはMythosとFableの公開が2026年前半に非公式に遅らされた事例に触れ、法的根拠を欠いたまま遅延が続く状態を改めるべきだとしている。"
+          ],
+          "paragraphs_en": [
+            "The first pillar argues that governments, rather than companies alone, should decide which AI risks are off limits to private parties. Its concrete example is AI designed to break encryption, citing the consequences for banking, power grids and water supplies. It uses the regulation of nuclear facilities and biological laboratories as analogies, says recursive self-improvement without meaningful human oversight should also be off limits, and raises the question of whether limits on frontier compute are needed.",
+            "The second pillar combines government evaluation with self-regulatory controls before frontier models are released, with explicit legal authority to halt or delay a model judged too dangerous and to require safety fixes first. It criticises the heavy redaction of published safety evaluations and cites the UK AI Security Institute as a model. The blog notes that the Mythos and Fable releases were informally delayed in the first half of 2026, and argues that delays without a legal basis should give way to a statutory process."
+          ]
+        },
+        {
+          "heading_ja": "計算資源KYCと「内部脅威」の統治",
+          "heading_en": "KYC for Compute and Agents as 'Insider Risks'",
+          "paragraphs_ja": [
+            "第3の柱はクラウド事業者に対するリスクベースの顧客確認の拡大で、フロンティア規模の計算資源と高リスク機能へのアクセスを対象に、仲介者や所有関係の偽装を監視し、アクセス付与後も確認を続けるよう求める。AIエージェントは「潜在的な内部脅威」として統治すべきだとし、固有の識別子、明示的な権限、外部からの執行、独立した「安全ブレーキ」を挙げた。第4の柱は脆弱性修正の迅速化、重要インフラとオープンソースの強化、重大インシデントの報告義務である。",
+            "第5の柱では、1944年のシカゴ条約が国際民間航空機関を生んだ例を引き、フロンティアモデルの共通基準と相互承認を提案した。顧客確認については9・11後のFATF基準を手本とし、米中の二国間協議、6月のジュネーブでのAIサミット、2027年のマンチェスターG20を舞台として挙げる。講演後の討論では元CIA副長官のデービッド・コーエン氏が「この政権が業界を規制すると考えるのは全く非現実的だ」と述べ、議会が立法すべきだと語った。"
+          ],
+          "paragraphs_en": [
+            "The third pillar expands risk-based know-your-customer rules for cloud providers, covering access to frontier-scale compute and high-risk capabilities, watching for intermediaries and ownership tricks, and continuing checks after access is granted. AI agents should be governed as 'potential insider risks', with distinct identities, explicit permissions, external enforcement and independent 'safety brakes'. The fourth pillar covers faster vulnerability patching, hardening critical infrastructure and open-source software, and mandatory reporting of defined critical incidents.",
+            "The fifth pillar cites the 1944 Chicago Convention that created ICAO as a model for common frontier-model standards with mutual recognition, and the post-9/11 FATF standards as a model for customer verification, naming U.S.–China bilateral talks, the Geneva AI summit in June and the 2027 G20 in Manchester as venues. In the panel after the speech, former CIA deputy director David Cohen called it 'completely unrealistic to think that this administration is going to regulate this industry' and said Congress ought to legislate."
+          ]
+        },
+        {
+          "heading_ja": "NSAの暗号解析停止要請との位置関係",
+          "heading_en": "Where It Sits Relative to the NSA's Cryptanalysis Pause",
+          "paragraphs_ja": [
+            "Reutersは6日、NSAがGoogle・OpenAI・Anthropicに暗号の弱点をAIで探す研究の停止を求め、機密取扱資格の義務化や成果の先行閲覧を検討していると報じた。Microsoftの提案は、この行政上の要請を法律に置き換え、禁止の判断主体を政府に移す構想として読める。白書は暗号解析をめぐる自社の経験にも触れており、ホワイトハウスの2025年7月のAI行動計画と2026年3月の政策枠組みが規制緩和と州法の先取りを掲げる中で、主要企業から連邦規制を求める声が公式に出た意味は大きい。"
+          ],
+          "paragraphs_en": [
+            "Reuters reported on the 6th that the NSA had asked Google, OpenAI and Anthropic to halt AI research into cryptographic weaknesses and was weighing mandatory clearances and a 'first look' at findings. Microsoft's proposal reads as a plan to replace that administrative request with statute and to move the decision on prohibitions to government. The white paper also refers to Microsoft's own encryption-related experience, and with the White House's July 2025 AI Action Plan and March 2026 policy framework emphasising deregulation and preemption of state laws, a formal call for federal regulation from a leading company carries weight."
+          ]
+        }
+      ],
+      "watch_next_ja": "Microsoft幹部による議会説明への反応と、2027年1月以降の新議会での法案提出。NSA・ODNIによる暗号解析規則の形式。6月：ジュネーブのAIサミット。",
+      "watch_next_en": "Reactions to Microsoft's Capitol Hill briefings and bill introductions in the new Congress from January 2027. The form of any NSA/ODNI rules on cryptanalysis. June: the Geneva AI summit.",
+      "japan_relevance": false,
+      "date": "2026-12-08",
+      "stage": "",
+      "publisher": "Microsoft",
+      "publisher_en": "Microsoft",
+      "sources": [
+        {
+          "title": "AI safety can't wait—We need bold action now to protect the public",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "publisher": "Microsoft (Official Microsoft Blog)",
+          "date": "2026-12-08",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Microsoft president calls for AI regulation: 'We should not wait'",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417634/",
+          "publisher": "Nextgov/FCW",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+          "publisher": "CNBC",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "governance-norms",
+        "compute-export"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "think-tank",
+      "forums": [
+        "ai-summits"
+      ],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261208-01"
+    },
+    {
+      "id": "cl-20261209-05",
+      "rank": 5,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "珠海でCETCが輸出型の群制御システムAtlas-A180を展示　3両で144機、成飛はジェット無人機「年10万機」を主張",
+      "title_en": "CETC Shows an Export Version of the Atlas-A180 Swarm System at Zhuhai: 144 Drones from Three Vehicles, While Chengfei Claims Jet-Powered Drone Output Could Reach 100,000 a Year",
+      "lead_ja": "中国電子科技集団（CETC）は12月8日、珠海航空ショーでAIによる群制御システム「Atlas-A180」の輸出型を公開した。発射車両・指揮車両・支援車両の3両で144機を運用し、1人の操作員が最大96機を制御するとされる。前日には中国航空工業集団傘下の成飛集成がジェット推進のCS-200とCS-500を出展し、自動車式の自動生産ラインで年1万機から始め最大10万機の生産能力を掲げたと環球時報などが伝えた。",
+      "lead_en": "On 8 December China Electronics Technology Group Corporation unveiled an export version of its AI-enabled swarm system, the Atlas-A180, at Airshow China in Zhuhai. It runs 144 drones from a launch vehicle, a command vehicle and a support vehicle, with one operator said to control up to 96. The day before, AVIC subsidiary Chengfei Integration showed its jet-powered CS-200 and CS-500 and, according to Global Times and others, set out an automotive-style automated line starting at 10,000 a year with a claimed maximum of 100,000.",
+      "sections": [
+        {
+          "heading_ja": "3両で144機、操作員1人で96機",
+          "heading_en": "144 Drones on Three Vehicles, 96 per Operator",
+          "paragraphs_ja": [
+            "Dunya NewsやSCMPによれば、Atlas-A180は2024年の珠海で公開されたA140の改良型で、発射車両に48機、支援車両の2つのコンテナに96機を搭載し、個別に装填せずに再装填できる。XT型の無人戦闘機を含む2種類の機体を運用し、60分以内の展開、単一目標への集中、複数目標の同時攻撃、面制圧の3つの攻撃モードを備えるという。2時間超の滞空、300km超の行動半径、5kg超のモジュール式ペイロード、2kmの電気光学探知が宣伝資料に記される。",
+            "中国中央テレビは2026年3月、操作員1人で最大96機の高速無人機を制御し、100機近い編隊が気流の乱れを補正して隊形を維持する様子を放映していた。2025年8月に中国西部で偵察・攻撃試験を行ったとする映像もある。いずれもメーカーと国営メディアの発表であり、独立した性能確認はこれからである。CETCは成約や国際合意を発表しておらず、輸出型の展示は販売の意思表示の段階にとどまる。"
+          ],
+          "paragraphs_en": [
+            "According to Dunya News and the SCMP, the Atlas-A180 is an upgrade of the A140 shown at Zhuhai in 2024: the launch vehicle holds 48 drones and the support vehicle 96 more in two containers, and the launcher can be reloaded without loading drones one by one. It operates two airframe types including the XT unmanned combat aircraft, with deployment inside 60 minutes and three strike modes: concentration on one target, simultaneous strikes on several, and area coverage. Promotional material lists more than two hours' endurance, a range above 300 km, a modular payload above 5 kg and electro-optical detection out to 2 km.",
+            "In March 2026 China Central Television showed one operator controlling up to 96 high-speed drones and formations of nearly 100 aircraft holding pattern while compensating for turbulence, and footage shows a reconnaissance-and-strike test in western China in August 2025. All of this comes from the manufacturer and state media, and independent performance confirmation is still to come. CETC has announced no sales or international agreements; the export display marks a statement of intent to sell."
+          ]
+        },
+        {
+          "heading_ja": "「車のように造る」無人機と年10万機の主張",
+          "heading_en": "Drones 'Built Like Cars' and the 100,000-a-Year Claim",
+          "paragraphs_ja": [
+            "成飛集成のCS-200とCS-500は小型ターボジェットを積み、巡航速度はマッハ0.5級、ペイロードはそれぞれ50kgと100kgで、消耗を前提に自律飛行と連携機能を備えるとされる。同社の何軍総経理は自動化された生産ラインを建設中と述べ、2026年末までの量産開始を見込む。年1万機の当初目標と最大10万機という数字は同社と環球時報の発表に基づき、単価、確定受注、現在の生産数、最大能力への到達時期は公表されていない。",
+            "ウクライナが年1,000万機規模の小型無人機を生産し、ロシアが長距離無人機の量産を続ける中で、中国はジェット推進の中型機に自動車産業の生産方式を持ち込もうとしている。前日の原稿で扱った米空軍将官の参観とCH-9の三仕様に続き、今年の珠海は無人機の「量」と群制御の「輸出」を前面に出す展示となった。日本周辺で想定される飽和攻撃の規模を考える上で、年産能力の主張は検証を要する数字として記録に値する。"
+          ],
+          "paragraphs_en": [
+            "Chengfei's CS-200 and CS-500 carry compact turbojets, cruise at around Mach 0.5, and lift 50 kg and 100 kg respectively; they are designed to be expendable and to include autonomous flight and coordination. General manager He Jun said an automated production line is under construction, with mass production expected by the end of 2026. The initial target of 10,000 a year and the claimed maximum of 100,000 rest on the company's and Global Times' statements; unit cost, firm orders, current output and a timeline to maximum capacity are undisclosed.",
+            "With Ukraine producing small drones at a rate of around ten million a year and Russia continuing mass production of long-range drones, China is trying to bring automotive production methods to mid-sized jet-powered aircraft. Following the U.S. Air Force general's visit and the three CH-9 variants covered yesterday, this year's Zhuhai has put the 'quantity' of drones and the 'export' of swarm control in front. For thinking about the scale of saturation attacks envisaged around Japan, the annual-capacity claim is a figure worth recording as one that requires verification."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月13日まで：珠海航空ショー（一般公開日）。成飛集成の量産開始の発表と最初の顧客。Atlas系の輸出契約の有無。",
+      "watch_next_en": "To 13 December: Airshow China public days. Chengfei's announcement of the start of mass production and its first customer. Whether any Atlas export contract is signed.",
+      "japan_relevance": false,
+      "date": "2026-12-08",
+      "stage": "",
+      "publisher": "中国電子科技集団（CETC）／成飛集成",
+      "publisher_en": "CETC / Chengfei Integration (AVIC)",
+      "sources": [
+        {
+          "title": "China unveils 144-drone Atlas AI swarm system with single-operator control at Zhuhai air show",
+          "url": "https://dunyanews.tv/en/World/987218-china-unveils-144drone-atlas-ai-swarm-system-with-singleoperator-con",
+          "publisher": "Dunya News",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "China eyes 100,000 jet-powered drones a year at Zhuhai Airshow",
+          "url": "https://aerospaceglobalnews.com/news/china-100000-jet-powered-drones-zhuhai-airshow/",
+          "publisher": "Aerospace Global News",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "China showcases export version of Atlas AI drone swarm at Zhuhai air show",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377308/china-showcases-export-version-atlas-ai-drone-swarm-zhuhai-air-show",
+          "publisher": "South China Morning Post",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement",
+        "c2-decision"
+      ],
+      "actors": [
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage",
+        "sustain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261208-05"
+    },
+    {
+      "id": "cl-20261209-06",
+      "rank": 6,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "米ノー次官補が来日、9日に小泉防衛相と会談へ　自民有志は5年86兆円を提言、成長戦略原案はフィジカルAIを重点に",
+      "title_en": "U.S. Assistant Secretary Noh Arrives in Tokyo to Meet Defence Minister Koizumi on the 9th; LDP Members Propose ¥86 Trillion over Five Years, Komeito Urges Stable Funding, and the Growth-Strategy Draft Prioritises Physical AI",
+      "lead_ja": "米国防総省でインド太平洋安全保障を担当するジョン・ノー次官補が12月8日夕に羽田に到着し、9日に小泉防衛相らと会談する。安保3文書の年内改定を前に、与党からは防衛費5年総額をめぐる提言が相次ぎ、自民党有志は約86兆円、公明党は安定財源の確保を求めた。同日の日本成長戦略会議では2027〜31年度の実行計画原案が示され、AIで自律的に動くロボットの導入目標などが掲げられた。",
+      "lead_en": "John Noh, the U.S. assistant secretary of defence for Indo-Pacific security affairs, landed at Haneda on the evening of 8 December and will meet Defence Minister Koizumi and others on the 9th. Ahead of the year-end revision of the three security documents, proposals on the five-year defence total came from the ruling parties: LDP members called for about ¥86 trillion and Komeito for stable funding. The same day, the Council for Japan's Growth Strategy received a draft action plan for fiscal 2027–31 with targets such as the introduction of AI-controlled robots.",
+      "sections": [
+        {
+          "heading_ja": "ヘグセス訪日見送り後の次官補協議",
+          "heading_en": "Talks at Assistant-Secretary Level after Hegseth's Visit Slipped",
+          "paragraphs_ja": [
+            "ノー次官補の来日は、12月8日に調整されていたヘグセス国防長官の訪日と日米防衛相会談の延期を受けたものである。国防総省は「主要な防衛問題を協議する」としており、ヘグセス長官が5日にカリフォルニアで日本に「利害に見合う責任」を期待すると述べた直後の訪問となる。米側は同盟国に国防費GDP比3.5%を求めており、木原官房長官は7日、防衛力整備は「我が国の主体的な判断」で行い、重要なのは金額よりも防衛力の内容だと述べて距離を置いた。",
+            "時事通信は8日、小泉防衛相が米側の増額への期待について「同盟国として当然」と理解を示したと報じた。9日の会談では、政府が自民党に示した63兆円案と米側が「不十分」とした「60兆円弱」案の差、2027年度予算案の10兆円超への積み増し、無人機とAIを含む防衛力の中身が議題になるとみられる。高市首相の5年総額の判断は今週中が目安とされる。"
+          ],
+          "paragraphs_en": [
+            "Noh's visit follows the postponement of Secretary Hegseth's trip and the defence ministers' meeting that had been arranged for 8 December. The Pentagon says he will 'discuss key defence issues', and the visit comes days after Hegseth said in California on the 5th that he expected Japan to take on responsibility commensurate with its interests. Washington is asking allies for defence spending of 3.5 per cent of GDP; Chief Cabinet Secretary Kihara said on the 7th that the build-up would proceed on 'our country's own independent judgement' and that content mattered more than the amount.",
+            "Jiji Press reported on the 8th that Koizumi described U.S. expectations of higher spending as 'natural for an ally'. The 9th's meeting is expected to cover the gap between the ¥63 trillion plan the government showed the LDP and the 'just under ¥60 trillion' plan the U.S. side called insufficient, the increase in the FY2027 budget to above ¥10 trillion, and the content of the build-up including drones and AI. Prime Minister Takaichi's decision on the five-year total is expected this week."
+          ]
+        },
+        {
+          "heading_ja": "86兆円提言と「公平な負担」",
+          "heading_en": "The ¥86 Trillion Proposal and 'Fair Burden-Sharing'",
+          "paragraphs_ja": [
+            "自民党の国防族有志は8日、長島昭久衆院議員を呼びかけ人として、5年間の防衛費総額を86兆1,000億円とする緊急提言をまとめた。提言は、無人機とAIが戦場を変え、サイバー攻撃が激化していることを根拠に、戦闘機やミサイルなど装備品ごとに物価上昇と円安を織り込んで積算したとする。財源は歳出の見直し、財政投融資、国債に加え、「国民全体で公平に負担する在り方も含め検討を避けてはならない」と明記し、財政事情を優先して整備を抑制すれば3文書改定を1年前倒しした意義が失われると警告した。",
+            "公明党の外交安全保障調査会は同日、必要な経費を精査して積み上げ、安定財源を確保するよう政府に提言した。政府内では50兆円台から70兆円まで幅のある案が報じられており、与党内の86兆円、政府の63兆円、米側の期待という3つの水準が18日の閣議決定案に向けて収斂するかが焦点である。"
+          ],
+          "paragraphs_en": [
+            "On the 8th, LDP defence-policy lawmakers led by Akihisa Nagashima compiled an urgent proposal putting the five-year total at ¥86.1 trillion. The proposal cites drones and AI transforming the battlefield and intensifying cyberattacks, and says the figure was built up item by item, from fighters to missiles, with inflation and the weak yen factored in. For funding it lists spending reviews, fiscal investment and loans and government bonds, states that 'a fair burden shared by the whole nation' must also be considered, and warns that holding back the build-up for fiscal reasons would void the point of bringing the revision forward by a year.",
+            "Komeito's foreign and security affairs research council recommended the same day that the government scrutinise and build up the necessary costs and secure stable funding. Plans reported inside government range from the ¥50 trillions to ¥70 trillion, and the question is whether the three levels — ¥86 trillion within the ruling party, the government's ¥63 trillion and U.S. expectations — converge before the cabinet decision planned for the 18th."
+          ]
+        },
+        {
+          "heading_ja": "成長戦略実行計画原案とフィジカルAI",
+          "heading_en": "The Draft Growth-Strategy Action Plan and Physical AI",
+          "paragraphs_ja": [
+            "高市首相は8日の日本成長戦略会議で、17の戦略分野にわたる「日本成長戦略実行計画」の原案を示し、閣僚に官民連携の仕組みを打ち出すよう指示した。時事通信によれば、原案は2030年までに国内に35万台のAI制御ロボットを導入する目標を掲げ、55の製品・技術のうち半導体やAIなど28を波及効果の大きい重点項目とした。共同通信は、AIで自律的にロボットを動かす「フィジカルAI」で2030年に世界市場の約3割にあたる2兆円超の獲得を目指し、半導体や防衛も重点支援の対象とすると伝えた。",
+            "先に報じられた原案では、国産ドローンについて防衛と災害対応の需要を見込んで2030年に年間8万機の機体と重要部品の供給を目標とし、AI需要に備えたデータセンターの整備目標も置く。計画は2027〜31年度を集中投資期間とし、投資額と政府支出の規模は年末までに固め、年内の閣議決定を予定する。防衛費の総額と成長戦略の防衛産業支援が同じ月に決まる構図である。"
+          ],
+          "paragraphs_en": [
+            "At the 8 December meeting of the Council for Japan's Growth Strategy, Prime Minister Takaichi presented the draft 'Japan Growth Strategy Action Plan' across 17 strategic fields and told ministers to set out mechanisms for public–private collaboration. According to Jiji, the draft targets 350,000 AI-controlled robots in Japan by 2030 and designates 28 of 55 products and technologies, including semiconductors and AI, as priorities with large spillover effects. Kyodo reported a goal of capturing more than ¥2 trillion, about 30 per cent of the world market, in 'physical AI' by 2030, with semiconductors and defence also among the priority sectors.",
+            "Earlier reporting on the draft put a target of 80,000 domestically produced drones and critical components a year by 2030, anticipating defence and disaster-response demand, alongside data-centre targets for AI demand. The plan treats fiscal 2027–31 as a concentrated investment period, with the investment total and government outlays to be fixed by year-end and cabinet adoption planned within the year. The defence total and the growth strategy's support for the defence industry will be decided in the same month."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月9日：ノー次官補と小泉防衛相の会談。今週：高市首相の5年総額の判断。12月18日：安保3文書の閣議決定案。年内：成長戦略実行計画の閣議決定と投資規模。",
+      "watch_next_en": "9 December: Noh–Koizumi meeting. This week: Takaichi's decision on the five-year total. 18 December: planned cabinet decision on the three security documents. By year-end: cabinet adoption of the growth-strategy action plan and its investment scale.",
+      "japan_relevance": true,
+      "date": "2026-12-08",
+      "stage": "",
+      "publisher": "日本政府・自民党・公明党／米国防総省",
+      "publisher_en": "Government of Japan, LDP, Komeito / U.S. Department of Defense",
+      "sources": [
+        {
+          "title": "米国防次官補が来日 安保3文書改定を前に防衛費増額めぐり小泉防衛大臣と意見交換へ",
+          "url": "https://news.ksb.co.jp/ann/article/17116541",
+          "publisher": "KSB／ANN",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "自民有志が防衛費5年間で「86兆円」提言 政府に近く申し入れ",
+          "url": "https://news.ksb.co.jp/ann/article/17116463",
+          "publisher": "KSB／ANN",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "防衛費、５年間で８６兆円を提言",
+          "url": "https://www.daily.co.jp/society/politics/2026/12/08/0021116843.shtml",
+          "publisher": "デイリースポーツ／共同通信",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "公明 安保3文書改定“防衛費 安定財源の確保を”政府へ提言",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261208de88575",
+          "publisher": "NHK",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Japan Eyes Deploying 350,000 AI Robots by 2030",
+          "url": "https://www.nippon.com/en/articles/-/58586",
+          "publisher": "nippon.com／時事通信",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "ＡＩロボ、世界シェア３割目指す 政府、半導体や防衛も重点支援",
+          "url": "https://ryukyushimpo.jp/kyodo/entry-5631485.html",
+          "publisher": "琉球新報／共同通信",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "防衛費増額、米の期待に理解 小泉氏「同盟国として当然」",
+          "url": "https://www.jiji.com/jc/article?k=2026120800406&g=pol",
+          "publisher": "時事通信",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": false
+        },
+        {
+          "title": "日本成長戦略会議（令和8年12月8日）",
+          "url": "https://www.kantei.go.jp/jp/105/actions/202612/08seichyou.html",
+          "publisher": "首相官邸",
+          "date": "2026-12-08",
+          "kind": "primary",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "governance-norms"
+      ],
+      "actors": [
+        "JP",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [
+        "bilateral"
+      ],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261208-03"
+    },
+    {
+      "id": "cl-20261209-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシアの夜間攻撃は無人機129機中76機がジェット型で59%　96機を無力化、15か所に着弾しヴィンニツァで3人死亡",
+      "title_en": "Russia's Overnight Attack: 76 of 129 Drones Jet-Powered (59%); 96 Neutralised, Hits at 15 Locations and Three Killed in Vinnytsia",
+      "brief_text_ja": "ウクライナ空軍によれば、ロシアは12月7日18時から8日朝にかけてオリョール、プリモルスコ・アフタルスク、ドネツク、クリミアの4方向からシャヘド型とおとり型を合わせて129機を発射し、うち76機がジェット型だった。8時時点で96機（ジェット型54機を含む）を撃墜または電子戦で無力化したが、15か所に着弾し、8か所に残骸が落ち、ヴィンニツァ郊外の民間インフラ施設で3人が死亡して13人が負傷し、ポルタヴァの集合住宅では子どもを含む8人が負傷した。ジェット型の比率は5日以降85%、43%、68%、59%と推移し、ジェット型の無力化率は71%だった（信頼度B2）。",
+      "brief_text_en": "According to the Ukrainian Air Force, Russia launched 129 Shahed-type and decoy drones from four directions — Oryol, Primorsko-Akhtarsk, Donetsk and Crimea — between 18:00 on 7 December and the morning of the 8th, 76 of them jet-powered. By 08:00, 96 had been shot down or suppressed by electronic warfare, including 54 jet-powered, but strikes were recorded at 15 locations and debris fell at eight more; three people were killed and 13 injured at a civilian infrastructure facility on the outskirts of Vinnytsia, and eight including a child were injured in an apartment block in Poltava. The jet-powered share has run 85, 43, 68 and 59 per cent since the 5th, and 71 per cent of the jet-powered drones were neutralised (reliability B2).",
+      "japan_relevance": false,
+      "date": "2026-12-08",
+      "stage": "",
+      "publisher": "ウクライナ空軍",
+      "publisher_en": "Ukrainian Air Force",
+      "sources": [
+        {
+          "title": "Russia launches 129 drones at Ukraine overnight, 96 neutralised",
+          "url": "https://en.lb.ua/news/2026/12/08/53404_russia_attacks_ukraine_overnight.html",
+          "publisher": "LB.ua",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russian Attacks Kill 3 Near Vinnytsia, Injure 8 in Poltava as 129 Drones Target Ukraine Overnight",
+          "url": "https://www.kyivpost.com/post/92394",
+          "publisher": "Kyiv Post",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage",
+        "assess"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261208-06"
+    },
+    {
+      "id": "cl-20261209-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "Reuters、ロシアの製油能力の半分近くが11月以降停止と報道　ウクライナの無人機攻撃で精製量は20年超ぶりの低水準",
+      "title_en": "Reuters: Nearly Half of Russia's Refining Capacity Idle Since November after Ukrainian Drone Strikes; Throughput at a 20-Year Low, Seaborne Crude Exports Set to Rise",
+      "brief_text_ja": "Militarnyiが12月8日に伝えたReutersの報道によれば、ウクライナの無人機による製油所への組織的な攻撃により、ロシアの原油精製能力（日量約93万トン）のうち10月下旬以降に被弾した施設が約半分を占め、11月以降その多くが停止している。Rystad Energyは11月23日時点の精製量を日量260万〜270万バレルと20年超ぶりの低水準と推計し、11月のガソリン生産は前月比24%減となった。精製の減少分は12月に日量約50万バレルの原油の海上輸出増として現れる見込みだが、港湾の制約や天候、安全上のリスクが制約になるという（石油取引筋に基づく推計で信頼度B3）。",
+      "brief_text_en": "According to Reuters reporting relayed by Militarnyi on 8 December, facilities struck since late October account for about half of Russia's crude refining capacity of roughly 930,000 tonnes a day, and much of it has been idle since November because of systematic Ukrainian drone strikes on refineries. Rystad Energy estimated throughput at 2.6–2.7 million barrels a day as of 23 November, the lowest in more than 20 years, and November gasoline output fell 24 per cent from October. The lost refining is expected to show up as roughly 500,000 barrels a day more in seaborne crude exports in December, subject to port limits, weather and security risks (estimates from oil-trade sources; reliability B3).",
+      "japan_relevance": false,
+      "date": "2026-12-08",
+      "stage": "",
+      "publisher": "Reuters（石油取引筋）／Militarnyi",
+      "publisher_en": "Reuters (oil-trade sources) / Militarnyi",
+      "sources": [
+        {
+          "title": "Nearly Half of Russia's Oil Refining Capacity Idle Due to Ukrainian Strikes — Reuters",
+          "url": "https://militarnyi.com/en/news/half-russias-oil-refining-capacity-idle-ukrainian-strikes-reuters/",
+          "publisher": "Militarnyi",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "UA",
+        "RU"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "assess",
+        "sustain"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": "cl-20261208-09"
+    },
+    {
+      "id": "cl-20261209-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "Helsing、米ウェストバージニア工場で初週にHX-2を115機生産　月2,000機を目指すが米軍の発注はこれから",
+      "title_en": "Helsing's West Virginia Plant Builds 115 HX-2 Strike Drones in Its First Week, Replicating the Munich Line toward 2,000 a Month; No U.S. Order Yet",
+      "brief_text_ja": "Axiosが12月8日に報じたHelsing米国法人のマッカードル総支配人の説明によれば、同社はマーティンズバーグの建設中の工場でAI搭載攻撃無人機HX-2を1週間で115機生産し、11月を目標としていた初期運用能力を達成した。生産線はミュンヘンの月1,000機超の線を「持ち上げて移す」方式で複製し、完成時に月約2,000機を見込む。HX-2は陸軍のProject Convergenceやリトアニアでの対無人機演習Flytrapで使われ、17機で15回の交戦成功と2回のニアミスを記録したと同氏は述べたが、米軍の確定発注は公表されておらず、国防革新ユニットの長距離攻撃無人機公募（最大5億ドル、提出締切12月7日）への参加の有無も明らかにされていない。",
+      "brief_text_en": "According to Helsing U.S. general manager Jennifer McArdle, as reported by Axios on 8 December, the company built 115 AI-enabled HX-2 strike drones in one week at its still-under-construction plant in Martinsburg, meeting the initial operating capability it had set for November. The line replicates Munich's, which builds more than 1,000 a month, by 'lifting and shifting', and is expected to reach about 2,000 a month when complete. McArdle said the HX-2 has been flown at the Army's Project Convergence and at the Flytrap counter-drone exercise in Lithuania, where 17 aircraft logged 15 successful engagements and two near misses; no firm U.S. order has been announced, and whether Helsing entered the Defense Innovation Unit's long-range strike drone solicitation (up to $500 million, submissions closed 7 December) is undisclosed.",
+      "japan_relevance": false,
+      "date": "2026-12-08",
+      "stage": "",
+      "publisher": "Helsing（Axios取材）",
+      "publisher_en": "Helsing (via Axios)",
+      "sources": [
+        {
+          "title": "Helsing's West Virginia Plant Builds 115 HX-2 Strike Drones In A Week",
+          "url": "https://dronexl.co/2026/12/08/helsing-west-virginia-factory-115-hx-2-strike-drones-first-week",
+          "publisher": "DroneXL",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "US",
+        "EU"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage",
+        "sustain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261209-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "台湾空軍、MQ-9B初号機2機の引き渡し式を花蓮で実施　陸軍の東部実弾演習「正義演習」には初めて攻撃無人機を組み込む",
+      "title_en": "Taiwan's Air Force Takes Formal Delivery of Its First Two MQ-9Bs at Hualien; the Army's Eastern Live-Fire 'Justice Exercise' Adds Attack Drones for the First Time",
+      "brief_text_ja": "台湾空軍は12月8日、2020年に約6億ドルで承認された4機のMQ-9Bのうち初号機2機の引き渡し式を花蓮基地で行い、鄭栄豊司令が主宰し米国在台協会の代表者が出席した。2機は2026年前半に到着して9月14日に初飛行しており今後の評価を経て運用に入る見込みで、国防安全研究院は高度2万5,000フィートで最大194海里の視程を持ち「1機の滞空で台湾海峡全域を監視できる」と評価する。同日、陸軍花東防衛指揮部は台東で年次の「正義演習」を行い、偵察無人機で戦場を監視し攻撃無人機で精密打撃を行う想定を初めて加えた。",
+      "brief_text_en": "On 8 December Taiwan's Air Force held a handover ceremony at Hualien Air Base for the first two of four MQ-9Bs approved in 2020 for about US$600 million; Air Force Commander Gen. Cheng Jung-feng presided and representatives of the American Institute in Taiwan attended. The two aircraft arrived in the first half of 2026 and first flew on 14 September, and will enter service after further evaluation. The Institute for National Defense and Security Research puts their line-of-sight range at 25,000 feet at up to 194 nautical miles and says 'a single drone hovering at high altitude is enough to monitor the entire Taiwan Strait'. The same day the Army's Huadong Defense Command held its annual 'Justice Exercise' in Taitung, adding for the first time scenarios in which reconnaissance drones monitored the battlefield and attack drones carried out precision strikes.",
+      "japan_relevance": false,
+      "date": "2026-12-08",
+      "stage": "fielded",
+      "publisher": "台湾空軍司令部／陸軍第2作戦区",
+      "publisher_en": "ROC Air Force Command / Army 2nd Theater of Operations",
+      "sources": [
+        {
+          "title": "First 2 MQ-9B drones formally handed over to Air Force",
+          "url": "https://focustaiwan.tw/politics/202612080024",
+          "publisher": "Focus Taiwan (CNA)",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Tanks, drones deployed in annual eastern Taiwan live-fire drill",
+          "url": "https://focustaiwan.tw/politics/202612080006",
+          "publisher": "Focus Taiwan (CNA)",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "TW",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261209-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "マイケル次官「AI利用は前年比20倍」　調整法案のAI基盤460億ドルと自律戦536億ドルは「おそらく死んだ」と米誌",
+      "title_en": "Pentagon Technology Chief Says AI Use Is Growing '20 Times Year over Year'; Breaking Defense Calls the $46 Billion AI Infrastructure and $55 Billion Autonomy Reconciliation Money 'Likely Dead'",
+      "brief_text_ja": "国防総省の研究・技術担当のエミル・マイケル次官は12月5日、レーガン国防フォーラムで記者団に、2027年度の調整法案に含めたい「本当に重要な2点」はAI計算基盤と自律能力だと述べ、優先する自律分野として無人機、対無人機、水上・水中の無人機を挙げた。3,500億ドルの調整法案には「主権AI基盤」460億ドル（AI Arsenal 295億ドルを含む）と国防自律戦グループの536億ドル、戦略資本局の融資2,000億ドルが載るが、Breaking Defenseは1月の民主党多数を前に現在の形では「おそらく死んだ」と評価し、同次官の「20倍」の数字には基準値が示されていない。",
+      "brief_text_en": "Speaking to reporters at the Reagan National Defense Forum on 5 December, Under Secretary for Research and Engineering Emil Michael said the 'two things that are really important to me that we include in reconciliation' for FY2027 were AI compute infrastructure and autonomous capability, and named drones, counter-drone and unmanned vehicles for the water as autonomy priorities. The $350 billion reconciliation request carries $46 billion for 'Sovereign AI Infrastructure' (including $29.5 billion for AI Arsenal), $53.6 billion for the Defense Autonomous Warfare Group and $20 billion for the Office of Strategic Capital's loan programme; Breaking Defense assesses the package as currently structured to be 'likely dead' ahead of the Democratic majority in January, and Michael gave no baseline for his '20 times' figure.",
+      "japan_relevance": false,
+      "date": "2026-12-05",
+      "stage": "",
+      "publisher": "米国防総省研究・技術担当次官",
+      "publisher_en": "U.S. Under Secretary of Defense for Research and Engineering",
+      "sources": [
+        {
+          "title": "Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will 'be bummed'",
+          "url": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
+          "publisher": "Breaking Defense",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261207-01"
+    },
+    {
+      "id": "cl-20261209-12",
+      "rank": 12,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "国防総省、全職員向けの「基礎AI研修」の義務化を検討中　情報訓練教育委員会の作業部会が策定、海兵隊は年内に45分の必修講座",
+      "title_en": "Pentagon Working Group Drafting a Baseline AI Training Mandate for All Personnel; Marines Already Require a 45-Minute Course by Year-End",
+      "brief_text_ja": "国防対情報・保全局（DCSA）アカデミーを率いるレベッカ・モーガン氏は12月7日、情報・国家安全保障同盟（INSA）の会合で、国防情報訓練教育委員会の作業部会が国防総省全体を対象とする基礎的なAI研修の要件を策定中で、まだ公表の段階にはないと述べた。要件は「非常に基本的」な内容で、AIとは何か、批判的思考、各種AI機能の仕組みを既存教材から構成し、年次の必修研修と併せて示される見込みという。国防総省の職員は審査済みのGenAI.mil基盤を無償研修付きで利用でき、海兵隊は5月に全隊員へ45分の基礎AI講座を年内に修了するよう命じている。",
+      "brief_text_en": "Rebecca Morgan, who leads the Defense Counterintelligence and Security Agency Academy, said on 7 December at an Intelligence and National Security Alliance event that a working group of the Defense Intelligence Training and Education Board is developing a baseline AI training requirement for the whole Department and that it 'hasn't come out yet'. The requirements are 'very basic' — what AI is, critical thinking and how different AI capabilities work — drawn from existing material and likely to accompany annual training assessments. Department personnel already have access to the vetted GenAI.mil platform with free training, and in May the Marine Corps ordered all Marines to complete a 45-minute basic AI course by year-end.",
+      "japan_relevance": false,
+      "date": "2026-12-07",
+      "stage": "",
+      "publisher": "米国防対情報・保全局アカデミー",
+      "publisher_en": "DCSA Academy, U.S. Department of Defense",
+      "sources": [
+        {
+          "title": "Pentagon is developing baseline AI training for personnel",
+          "url": "https://www.defenseone.com/policy/2026/12/pentagon-developing-baseline-ai-training/417618/",
+          "publisher": "Defense One / Nextgov",
+          "date": "2026-12-07",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "c2-decision",
+        "industry-procurement"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261209-13",
+      "rank": 13,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "K-DEX開幕：現代ロテムが無人地上車両を初公開、KAIは1億ウォン未満の無人機、LIGは対無人機車両L-BEAM+",
+      "title_en": "K-DEX 2026 Opens: Hyundai Rotem Unveils a Tracked UGV, KAI Shows a Sub-₩100 Million Low-Cost Drone, and LIG Fields a Vehicle Combining Laser, Jammer and Gun against Drones",
+      "brief_text_ja": "12月8日に高陽のKINTEXで開幕した大韓民国国際地上軍防衛産業展（K-DEX 2026）では、現代ロテムが中小型の追尾式無人地上車両を初公開し、AIでK2戦車と無人ロボットを組み合わせる構想を示した。KAIは1機1億ウォン未満を目標とする実物大の低コスト無人機を展示し、一部の試作機が飛行試験を終えたとしたが配備はこれからで、自社開発のAIパイロット「K-AILOT」も前面に出した。LIGネクスワンはレーザー、遠隔操作銃塔、妨害装置を車載で一体化した「L-BEAM+」と群無人機向けの高出力マイクロ波装置を、ハンファは地上部隊と衛星をつなぐ構想を展示した。",
+      "brief_text_en": "At K-DEX 2026, which opened on 8 December at KINTEX in Goyang, Hyundai Rotem unveiled a small-to-medium tracked unmanned ground vehicle for the first time and set out a concept of pairing unmanned robots with K2 tanks through AI. KAI showed a full-size low-cost drone with a target price under ₩100 million, said some prototypes had completed flight tests, with fielding still ahead, and highlighted its in-house AI pilot 'K-AILOT'. LIG Nex1 displayed the vehicle-mounted 'L-BEAM+', which combines a laser, a remote weapon station and a jammer, and a high-power microwave system aimed at drone swarms, while Hanwha presented concepts linking ground forces with satellites.",
+      "japan_relevance": false,
+      "date": "2026-12-08",
+      "stage": "",
+      "publisher": "韓国防衛産業各社（K-DEX 2026）",
+      "publisher_en": "Korean defence firms (K-DEX 2026)",
+      "sources": [
+        {
+          "title": "[르포] 전차 옆엔 무인로봇, 하늘엔 AI 조종사…K-방산이 그리는 미래 전장 [K-DEX 가보니]",
+          "url": "https://www.etoday.co.kr/news/view/2658231",
+          "publisher": "이투데이",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "KR"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261208-11"
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-09",
+      "text_ja": "ノー米国防次官補と小泉防衛相の会談（東京）。",
+      "text_en": "U.S. Assistant Secretary Noh meets Defence Minister Koizumi in Tokyo."
+    },
+    {
+      "date": "2026-12-11",
+      "text_ja": "米政府資金の期限（23時59分）。高市首相による防衛費5年総額の結論の目安。珠海航空ショーの一般公開日（13日まで）。K-DEX 2026の最終日。",
+      "text_en": "U.S. government funding expires at 11:59 p.m. Prime Minister Takaichi's expected decision on the five-year defence total. Public days at Airshow China (to the 13th). Last day of K-DEX 2026."
+    },
+    {
+      "date": "2026-12-14",
+      "text_ja": "G20首脳会議（フロリダ、15日まで）。豪アルバニージー首相はAIの国際協調と「技術安定理事会」構想を提起する方針。",
+      "text_en": "G20 leaders' summit in Florida (to the 15th); Australia's Albanese plans to press for AI cooperation and a 'technology stability board'."
+    },
+    {
+      "date": "2026-12-17",
+      "text_ja": "ラトニック商務長官の上院銀行委員会での公開証言。",
+      "text_en": "Commerce Secretary Lutnick testifies publicly before the Senate Banking Committee."
+    },
+    {
+      "date": "2026-12-18",
+      "text_ja": "安保3文書の閣議決定案。",
+      "text_en": "Planned cabinet decision on Japan's three security documents."
+    },
+    {
+      "date": "2027-01-03",
+      "text_ja": "米連邦議会の新会期。民主党が両院の多数派に。",
+      "text_en": "The new U.S. Congress convenes with Democratic majorities in both chambers."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "自律戦コマンド司令官候補の大統領への提案期限。",
+      "text_en": "Deadline to propose a commander for the U.S. Autonomous Warfare Command to the President."
+    },
+    {
+      "date": "2027-03-19",
+      "text_ja": "下院案の継続決議が成立した場合の政府資金の期限。",
+      "text_en": "Funding expiry under the House continuing resolution, if enacted."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（下院CR・上院包括案、司法省SDNY、Microsoft、マイケル次官、DCSA）、中国（珠海：CETC Atlas-A180、成飛CS-200/500）、日本（ノー次官補、自民有志86兆円、公明提言、成長戦略実行計画原案）、韓国（K-DEX）、台湾（MQ-9B引き渡し、正義演習）、欧州（Helsing米工場。NATO NCIAの10B tokens/日は12/2の発言で既報範囲）、英国（新規該当なし）、ロシア・ウクライナ（AI正面迎撃、夜間攻撃129機、製油能力）、イスラエル・中東（Corsairの座礁写真はFars 12/7で前号の範囲。IDFのAI部門記事は3月付で古い）、インド（新規該当なし）、豪州（アルバニージー首相のPolitico取材はG20の予定として記録）、ASEAN（該当なし）。国際規範：Arms Control Today 12月号のCCW再検討会議分析は11月16〜20日の会議の総括で新規性が限定的。",
+      "japan": "防衛省（記者会見ページ 12/8 09:42〜 は取得できず）、首相官邸（12/8 日本成長戦略会議ページは取得できず）、時事通信（小泉防衛相「同盟国として当然」は見出しのみ確認）、KSB/ANN、TBS、NHK（公明・自民有志の記事は冒頭のみ閲覧可）、共同通信（デイリースポーツ・琉球新報配信版）、日テレNEWS（12/5の原案報道）。防衛装備庁・経産省・外務省の12/8の新規発表は確認できず。"
+    },
+    "dropped": [
+      {
+        "title": "NATO cyberdefense spending rises tenfold as AI threats grow, official says (Nextgov, 12/2)",
+        "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nato-cyberdefense-spending-rises-tenfold-ai-threats-grow-official-says/417510/",
+        "reason": "12月2日のre:Inventでの発言で対象期間外。12/7のDefense Post記事はその再録。"
+      },
+      {
+        "title": "Department of War Awards NODA AI $100 Million (PR Newswire)",
+        "url": "https://www.prnewswire.com/news-releases/department-of-war-awards-noda-ai-100-million-to-scale-mission-command-for-autonomous-forces-across-the-joint-force-302851900.html",
+        "reason": "2026年8月17日付の発表で対象期間外。"
+      },
+      {
+        "title": "CISA: Defending Against Malicious Use of Agentic Offensive Frameworks",
+        "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434989d",
+        "reason": "11月30日〜12月1日付の警報で既報の範囲。FBIのARTEX警報は12/7号で扱った。"
+      },
+      {
+        "title": "Iran Releases Photo of Beached U.S. Corsair (SOFX, 12/7)",
+        "url": "https://www.sofx.com/iran-releases-photo-of-beached-u-s-corsair-claims-irgc-hijacked-f-16-rescue-drone/",
+        "reason": "Farsの写真は12/6〜7の公開で、12/7・12/8号で扱った主張の範囲に収まり新事実がない。米側の確認はなお出ていない。"
+      },
+      {
+        "title": "Autonomous Weapons Deliberations Reach a Turning Point (Arms Control Today, December 2026)",
+        "url": "https://www.armscontrol.org/act/2026-12/news/autonomous-weapons-deliberations-reach-turning-point",
+        "reason": "11月16〜20日のCCW再検討会議の総括で、会議の帰結自体は既報。UNGA本会議の採択日は本文でも確認できず。"
+      },
+      {
+        "title": "Trump announces AI, defence initiatives with Australia (AAP)",
+        "url": "https://www.canberratimes.com.au/story/9393364/trump-announces-ai-defence-initiatives-with-australia/",
+        "reason": "本文を開けず、掲載日と内容を確認できなかった。"
+      },
+      {
+        "title": "How Russia Is Reshaping Command and Control for AI-Enabled Warfare (CSIS)",
+        "url": "https://www.csis.org/analysis/how-russia-reshaping-command-and-control-ai-enabled-warfare",
+        "reason": "公表日を確認できず、内容は2025年後半までの事象に基づく。"
+      },
+      {
+        "title": "China Unveils Humanoid Robot Soldiers (Vision Times, 12/8)",
+        "url": "https://www.visiontimes.com/2026/12/08/china-unveils-humanoid-robot-soldiers-as-military-technology-race-intensifies.html",
+        "reason": "一次情報と機種・メーカーの特定が弱く、珠海の項目に含めるには裏付けが足りない。"
+      },
+      {
+        "title": "Albanese says Australia will set its own AI rules, whatever Washington does (Politico via Yahoo, 12/8)",
+        "url": "https://www.yahoo.com/news/world/articles/albanese-says-australia-set-own-120000829.html",
+        "reason": "AI規制一般とG20の予定が中心で安全保障との接点が薄い。G20の予定欄に記録した。"
+      }
+    ],
+    "notes_for_editor": [
+      "主要動向1（下院CR）は下院歳出委民主党の発表文（一次）とBreaking Defenseに基づく。法案本文（Rules Committee Print）は未確認で、特例の金額はBreaking Defenseの報道値。上院の包括案は条文未公表で、ダックワース・ケイン両議員の発言はBreaking Defense経由。",
+      "主要動向2（AI正面迎撃）はウクライナ国防省とBrave1の発表で、映像は開発企業提供。交戦の日時・場所・機体は非公表のため信頼度B3とした。ウクライナ国防省・Brave1の原文ページには到達せず、Kyiv IndependentとDronewatchに依拠した。",
+      "主要動向3（SDNY追起訴）は司法省の発表文を直接確認した。「25億ドル」は先行する共謀の規模で、Shao被告の関与分の金額は発表文にない。",
+      "主要動向4（Microsoft）はブログ原文を確認した。白書本体は未読で、ブログの記述に基づく。CNBCは開けず accessed=false。",
+      "主要動向5（珠海）はSCMPを開けずDunya Newsの転載記事で確認した。Atlas-A180とCS-200/500の性能・生産能力はいずれもメーカー・国営メディアの主張で未検証。",
+      "主要動向6（日本）は一次資料に到達していない。防衛省の12/8大臣会見ページと首相官邸の成長戦略会議ページは取得できず、時事の小泉発言は見出しのみ確認（accessed=false）。NHKの公明・自民有志記事は冒頭のみ閲覧可。「60兆円弱」「63兆円」「10兆円超」は12/7・12/8号で扱った報道値。",
+      "短信8（製油能力）はReutersの原文に到達せず、Militarnyiの要約に依拠した。石油取引筋の推計であり信頼度B3。",
+      "短信9（Helsing）はAxiosの原文に到達せず、DroneXLの引用に依拠した。Flytrapの交戦数字は同社幹部の発言で独立確認はない。",
+      "検証（check-handoff.js）はERROR 0・WARN 0。主要動向の見出しは45字の目安を超えるものが多いが、既存号と同じ構成（主見出し＋全角空白＋補足）を踏襲した。"
+    ]
+  }
+}
