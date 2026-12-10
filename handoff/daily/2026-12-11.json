@@ -1,0 +1,1052 @@
+{
+  "edition_date": "2026-12-11",
+  "generated_at": "2026-12-11T06:15:00+09:00",
+  "window_from": "2026-12-10T06:10:00+09:00",
+  "edition_title_ja": "チップの所有権と研究所の警備に移る安全保障の前線",
+  "edition_title_en": "Chip Ownership and Lab Security as the New Front Line",
+  "edition_dek_ja": "輸出管理の執行、フロンティアAIの物理的防護、AI支援攻撃への国際対応が同じ日に問われた。",
+  "edition_dek_en": "Export-control enforcement, the physical security of frontier labs and a global answer to AI-assisted hacking were all tested on the same day.",
+  "lead_points_ja": [
+    "9日から10日の動きを貫くのは、AIと安全保障の管理点が法文や利用規約から、半導体の所有権、研究所の建物、企業のサイバー防御へと物理的な層に降りてきたことである。NvidiaのフアンCEOは下院情報委員会の秘密聴聞で、同社がシステムの所有権を保持し利用者の開示を義務づける転売防止の枠組みを示し、Axiosは米当局者がフロンティアAI研究所の警備を「無謀」と見ていると報じた。",
+    "米上院は9日夜、NDAAと国防補正を束ねた包括案の手続き採決を45対50で否決し、下院が可決した3月19日までの暫定予算を11日に採決する。NDAA、FISA、補正は別建てとなり、スーン院内総務は補正の年内成立に悲観的である。中国商務省は10日、NDAAの対中条項に「断固たる反制」を予告した。",
+    "豪州のアルバニージー首相は、Woolworths、豪州郵便、NABを含む少なくとも11社に及ぶAI支援のサイバー攻撃の波に「世界的な対応」を求め、来週のG20で提起する方針を示した。韓国は大統領室主導でAIによる国家サイバー防御モデルを進める。",
+    "日本では安全保障関連費を2031年度にGDP比3%、27〜31年度の5年で80兆円超とする調整が共同通信と時事通信により報じられ、防衛費本体は60兆円台後半とされる。高市首相は11日に有識者会議の報告書を受け取り、財源確保を指示する。珠海では兵器工業集団が「無人自主排」と人型ロボット兵を展示し、専門家は実戦配備まで5〜10年と見積もる。"
+  ],
+  "lead_points_en": [
+    "The thread running through 9–10 December is that the control points for AI and security moved from statute and terms of service down to the physical layer: who owns the chips, how lab buildings are guarded, and how companies defend their networks. Nvidia's Jensen Huang told a closed House Intelligence Committee session that the company will retain ownership of its systems and require end-user disclosure, while Axios reported that US officials regard frontier-lab security as \"reckless\".",
+    "The Senate rejected cloture on a year-end package bundling the NDAA and a defense supplemental 45–50 on the night of 9 December and will vote on the House-passed stopgap to 19 March on the 11th. The NDAA, FISA and the supplemental now travel separately, and Majority Leader Thune is pessimistic about the supplemental before Christmas. China's Commerce Ministry on the 10th promised \"resolute countermeasures\" against the NDAA's China provisions.",
+    "Australia's Prime Minister Albanese called for a \"global response\" to a wave of AI-assisted cyberattacks on at least 11 companies including Woolworths, Australia Post and NAB, and said he would raise it at next week's G20. South Korea's presidential office is pursuing an AI-based national cyber-defense model.",
+    "In Japan, Kyodo and Jiji reported that security-related spending is being set at 3% of GDP in FY2031 and above ¥80 trillion over FY2027–31, with defense proper in the upper ¥60 trillions; Prime Minister Takaichi receives the expert panel's report on the 11th and will order funding arrangements. In Zhuhai, Norinco displayed an \"unmanned autonomous platoon\" and a humanoid robot soldier that experts put five to ten years from fielding."
+  ],
+  "items": [
+    {
+      "id": "cl-20261211-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "フアン氏、秘密聴聞で「Nvidiaがシステムの所有権を保持」する転売防止枠組みを提示　ルビオ長官は「政策は商務省」と距離",
+      "title_en": "Huang tells closed hearing Nvidia will retain ownership of its systems to stop diversion; Rubio says export policy \"is made by Commerce\"",
+      "lead_ja": "NvidiaのジェンスンCEOは12月10日、下院情報委員会の機密指定の秘密聴聞会に出席し、冒頭陳述で「遺憾ながらNvidiaのチップは中国へ転用されてきた」と認めたうえで、同社が完全な統合システムを供給して耐用期間を通じて所有権を保持し、クラウド事業者に最終利用者の開示を義務づける枠組みを示した。前日の9日にはルビオ国務長官が年末会見で、省庁ごとに考慮要素が異なると認めつつ「輸出管理と執行の政策は最終的に商務省が作る」と述べた。2週間で3度目の議会出席は、執行の空白を企業の契約条件で埋める試みと、政権内の責任の所在をめぐる問いを同時に浮かび上がらせた。",
+      "lead_en": "Nvidia CEO Jensen Huang appeared on 10 December before a classified, closed session of the House Intelligence Committee. His opening statement conceded that \"regrettably, NVIDIA chips have been diverted to China\" and set out a framework under which the company supplies complete integrated systems, retains ownership for their useful life and requires cloud providers to disclose end users. A day earlier Secretary of State Rubio told his year-end press conference that agencies weigh different factors but that \"policy is made by the Commerce Department on export controls and enforcement.\" The third appearance in two weeks exposed both an attempt to fill an enforcement gap with contract terms and an unresolved question of accountability inside the administration.",
+      "sections": [
+        {
+          "heading_ja": "所有権の保持と最終利用者の開示",
+          "heading_en": "Retained ownership and end-user disclosure",
+          "paragraphs_ja": [
+            "報道各社が入手した3ページの冒頭陳述によれば、Nvidiaは今後「完全な統合コンピュータシステムを供給し、その耐用期間を通じて所有権を保持する」。各システムの所在と利用者を把握するため、定期的な物理検査と、GPUの識別と位置を検証する「Fleet Intelligence」を組み合わせる。クラウド事業者はNvidiaに最終利用者を開示し、アクセスを許す前に商務省の必要な許可を取得する義務を負い、同社の情報部門は関連情報を米政府と共有する。",
+            "フアン氏はMegaspeedの事案について「クラウド事業者は所有していないシステムを転売できない」と述べ、この枠組みがあれば転用の懸念に対処できたと主張した。次世代のVera Rubinは、米政府と調整のうえ地域クラウド事業者にはこの枠組みの下でのみ提供する。陳述は「サプライチェーンの複雑さは転用がどう起きるかを説明するが、それを免責しない」と書いた。所有権を保持する販売形態は、第103編として審議中のチップ追跡義務を契約で先取りする構図となる。"
+          ],
+          "paragraphs_en": [
+            "According to the three-page opening statement obtained by several outlets, Nvidia \"will supply complete, integrated computer systems and retain ownership of them for their entire useful life.\" Periodic physical inspections and a \"Fleet Intelligence\" capability that verifies GPU identity and location are meant to show where each system is and who is using it. Cloud providers must disclose end users to Nvidia and obtain any required Commerce Department licences before granting access, and the company's intelligence team will share relevant information with the US government.",
+            "On Megaspeed, Huang wrote that \"a cloud provider cannot resell systems it does not own\" and argued that the model would have addressed the diversion concerns. Vera Rubin, now in volume production, will be offered to regional cloud providers only under this framework, in coordination with the US government. The statement acknowledged the complexity of the supply chain and added that \"that complexity explains how diversion happens. It does not excuse it.\" A retained-ownership sales model effectively pre-empts, by contract, the chip-tracking mandate now before Congress as Title CIII of the NDAA."
+          ]
+        },
+        {
+          "heading_ja": "機密指定の5分間質疑と残る疑問",
+          "heading_en": "Five-minute rounds behind closed doors, and the questions that remain",
+          "paragraphs_ja": [
+            "聴聞会は保全区画で行われ、各委員の質疑は5分ずつで、委員会の共和党報道官は記録や要旨を公表する予定はないとした。フアン氏は現在セキュリティクリアランスを保持しておらず、委員会は国家情報長官室と調整して1回限りの承認を得た。前週の非公開聴取で「知らない」「覚えていない」と260回答えたことは引き続き争点で、クリシュナモルティ議員は同じ答えを続ければ「偽証の責任を招きかねない」と警告した。",
+            "民主党筆頭のハイムズ議員は、米情報機関がアリス・フアン氏の関係を把握した後にNvidia側へ防御的ブリーフィングが行われなかった点を「語られていない話」と呼び、十分な防諜捜査が行われたかについて「良い回答を得ていない」と述べた。クロフォード委員長は「国民は透明性に値する」としつつ、監督は機密の場で続けるとした。"
+          ],
+          "paragraphs_en": [
+            "The session took place in a secure space with five minutes of questions per member, and a Republican committee spokesperson said no transcript or readout would be released. Huang no longer holds a security clearance, so the committee coordinated with the Office of the Director of National Intelligence on a one-time authorisation. His 260 answers of \"I don't know\" or \"I don't recall\" in the previous week's closed interviews remained a flashpoint; Rep. Raja Krishnamoorthi warned that repeating them would be \"inviting a potential perjury charge.\"",
+            "Ranking member Jim Himes called the absence of a defensive briefing to Nvidia after US intelligence learned of the relationship with Alice Huang \"the under-told story\" and said he had not received \"a very good response\" on whether a first-rate counter-intelligence investigation was launched. Chairman Rick Crawford said Americans \"deserve transparency\" while promising to continue oversight in classified settings. President Trump had said the previous week that he would \"like to see the hearings end so he can get back to work.\""
+          ]
+        },
+        {
+          "heading_ja": "省庁間の食い違いを認めたルビオ長官",
+          "heading_en": "Rubio concedes the agencies disagree",
+          "paragraphs_ja": [
+            "ルビオ氏は9日の国務省での年末会見で、国務長官と国家安全保障担当補佐官の両方の立場で安全保障上の危険を提起してきたとしつつ、「最終的に、輸出管理と執行の政策は商務省が作る」と述べ、Megaspeedの排除を見送ったとされるラトニック商務長官との距離を示した。他方で「誰かを責めているのではない」と付け加え、密輸について「完全で徹底した捜査」を支持した。CBSは商務省の捜査官が長官側の干渉への不満からFBIに案件を送ったと報じ、長官の報道官は干渉を「完全に虚偽」と否定している。",
+            "ラトニック氏は17日に上院銀行委員会で公開証言する。ブランシュ司法長官はフアン氏が進行中の輸出捜査の対象ではないと述べ、Nvidiaは基本給を1ドルに引き下げ、2028年まで賞与を辞退し、1億8,900万ドルの株式報酬を放棄する処遇を公表した。企業の自主的な所有権枠組み、議会の法定義務、政権内の権限配分という三つの線が17日の証言で交わる。"
+          ],
+          "paragraphs_en": [
+            "At his year-end press conference at the State Department on 9 December, Rubio said he had raised national-security risks in both of his roles but that \"in the end, policy is made by the Commerce Department on export controls and enforcement,\" marking distance from Commerce Secretary Lutnick, who reportedly resisted blacklisting Megaspeed. He added that he was not \"blaming anyone else\" and backed a \"full and fulsome investigation\" of the smuggling. CBS reported that Commerce investigators had referred export cases to the FBI out of frustration with alleged interference from Lutnick, whose spokesman called the claims \"completely false.\"",
+            "Lutnick testifies publicly before the Senate Banking Committee on 17 December. Attorney General Todd Blanche has said Huang is not a target of ongoing export investigations, and Nvidia disclosed that Huang's base salary is cut to $1, that he forgoes bonuses until 2028 and forfeits $189 million in share awards. The company's voluntary ownership framework, Congress's statutory mandate and the division of authority inside the administration will converge at that hearing."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月17日のラトニック商務長官の上院銀行委員会証言。所有権保持枠組みに関する商務省との調整の公表と、Vera Rubinの地域クラウド向け提供条件。下院情報委が要旨や勧告を出すか。NDAA第103編のチップ追跡義務との整合。",
+      "watch_next_en": "Lutnick's Senate Banking testimony on 17 December; any public Commerce position on the retained-ownership framework and the terms for Vera Rubin to regional clouds; whether House Intelligence issues a summary or recommendations; how the framework maps onto the NDAA Title CIII chip-tracking mandate.",
+      "japan_relevance": false,
+      "date": "2026-12-10",
+      "stage": "",
+      "publisher": "米下院情報委員会／Nvidia／米国務省",
+      "publisher_en": "US House Intelligence Committee / Nvidia / US Department of State",
+      "sources": [
+        {
+          "title": "Full Text of Huang's Statement to the House Intelligence Committee: Nvidia Chips 'Have Been Diverted to China'",
+          "url": "https://gsmglobalnews.com/article/d20261210-huangintel2.html",
+          "publisher": "GSM Global News",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Jensen Huang will tell House committee of steps taken to prevent chip smuggling",
+          "url": "https://www.aol.com/articles/nvidia-ceo-jensen-huang-returning-221013000.html",
+          "publisher": "AOL (wire report)",
+          "date": "2026-12-09",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Nvidia CEO Huang Admits Security Lapses in House Testimony, Proposes New Framework to Curb Chip Diversion",
+          "url": "https://www.roic.ai/news/nvidia-ceo-huang-admits-security-lapses-in-house-testimony-proposes-new-framework-to-curb-chip-diversion-12-10-2026",
+          "publisher": "ROIC AI",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Nvidia CEO Jensen Huang Returns for Classified House Intelligence Hearing: 5 outlets compared",
+          "url": "https://newscord.org/article/nvidia-ceo-jensen-huang-returns-for-classified-house-intelligence-hearing--Story_20261210_Trumpkeepingclosetab8622dc2e",
+          "publisher": "Newscord",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Rubio distances himself from Lutnick on Megaspeed, Nvidia chips",
+          "url": "https://www.yahoo.com/news/politics/articles/rubio-distances-himself-lutnick-megaspeed-211742095.html",
+          "publisher": "The Hill (via Yahoo News)",
+          "date": "2026-12-09",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Early Edition: December 10, 2026",
+          "url": "https://justsecurity.org/178053/early-edition-december-10-2026",
+          "publisher": "Just Security",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export",
+        "industry-procurement"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261204-01"
+    },
+    {
+      "id": "cl-20261211-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "上院、包括案の手続き採決を45対50で否決　下院可決の暫定予算を11日に採決へ、NDAAと国防補正は別建てに",
+      "title_en": "Senate rejects cloture on year-end package 45–50; vote on House stopgap set for the 11th as NDAA and defense supplemental go their separate ways",
+      "lead_ja": "米上院は12月9日夜、暫定予算にNDAA、農業法、FISA再授権、国防補正を束ねた包括案の審議入りを問う手続き採決を45対50で否決した。スーン院内総務は再考の余地を残すため反対に回ったうえで、下院が344対74で可決した3月19日までの暫定予算に討論終結を申し立て、10日に「明日仕上げる」と述べた。11日23時59分の期限を前に政府閉鎖は回避の見通しとなった一方、NDAAと補正、イラン作戦の制限条項は単独で扱われることになり、中国商務省は10日、NDAAの対中条項に「断固たる反制」を予告した。",
+      "lead_en": "On the night of 9 December the Senate voted 45–50 against cloture on a motion to proceed to a package bundling the stopgap with the NDAA, the farm bill, FISA reauthorisation and a defense supplemental. Majority Leader Thune switched to no to preserve a motion to reconsider, filed cloture on the House-passed stopgap to 19 March and said on the 10th that the Senate would \"get that done tomorrow.\" A shutdown at 11:59 p.m. on the 11th now looks avoidable, but the NDAA, the supplemental and the Iran restriction will have to move on their own, and China's Commerce Ministry promised \"resolute countermeasures\" against the NDAA's China provisions.",
+      "sections": [
+        {
+          "heading_ja": "60票に届かなかった包括案",
+          "heading_en": "A package that fell short of 60",
+          "paragraphs_ja": [
+            "手続き採決は審議入りに必要な60票に15票足りず、民主党は条文の全体を見るまで前へ進まないとした。シューマー院内総務は、スーン氏が「範囲、中身、道筋について超党派の合意がないまま」採決を強行したと批判した。包括案は、国防関連の特例を含む上院版の継続決議にNDAA、農業法、外国情報監視法の延長を一体で運ぶ構想で、共和党からも複数の反対が出た。",
+            "スーン氏は10日午前、「試してみたし、良い方向に向かっていた」と振り返りつつ、下院案を大統領の署名に送ると明言した。全会一致の同意がなければ最終採決は土曜になり、短時間の閉鎖が生じる。トランプ大統領は「回避できると思う。誰も閉鎖を望んでいない」と述べた。国防総省のAIとサイバーに20億ドル、Maven Smart Systemに5億6,800万ドルの特例は両院版に共通しており、下院案の成立でも確保される。"
+          ],
+          "paragraphs_en": [
+            "The cloture vote fell 15 short of the 60 needed to proceed, with Democrats insisting on seeing the full text first. Minority Leader Schumer accused Thune of forcing a vote \"without bipartisan agreement on its scope, substance, or path forward.\" The package was designed to carry a Senate continuing resolution with defense anomalies, the NDAA, the farm bill and a FISA extension in one vehicle, and several Republicans also voted no.",
+            "On the morning of the 10th Thune said \"we gave it a shot, and it was trending in the right direction\" and committed to sending the House bill to the president. With unanimous consent the Senate could have voted the same day; without it a final vote slips to Saturday and a brief lapse follows. President Trump said \"I think we'll avert it. Nobody wants it,\" calling the House bill \"very simple. It's an extension.\" Because the $2 billion anomaly for Pentagon AI and cyber and the $568 million for Maven Smart System appear in both chambers' texts, they survive under the House bill."
+          ]
+        },
+        {
+          "heading_ja": "別建てになったNDAAと補正、イラン条項の行方",
+          "heading_en": "NDAA, supplemental and the Iran clause now travel alone",
+          "paragraphs_ja": [
+            "スーン氏は、国防授権、FISA、森林法、医療の延長措置は「別々に扱わなければならない、できるとしても」と述べ、軍事補正のクリスマス前の処理については「取り上げられるか分からない」と語った。イラン条項をめぐってはダックワース議員がホワイトハウスと「暫定的」合意に達したとする一方、共和党側の最終回答を待っており、ルビオ長官はイランに関する大統領権限の制限を支持しないと明言した。",
+            "下院では規則委員会が9日、H.R. 11244とFISA延長法案H.R. 11245を一括して閉鎖規則・討論1時間とするH.Res. 1691を7対5で報告し、本会議は10日に規則の採決と法案審議に入った。マッシー議員のイラン撤退を求める戦争権限決議H.Con.Res. 126も同日の審議対象に挙がった。スミス民主党筆頭はイラン戦争に関する「意味のある文言」がなければ賛成しないとしており、現行の授権は12月31日に、両院の法案は1月3日の新議会で失効する。"
+          ],
+          "paragraphs_en": [
+            "Thune said defense authorisation, FISA, the forestry bill and health extenders \"are now going to have to be handled separately, if at all,\" and on the military supplemental before Christmas: \"I don't know if we can get on it.\" On the Iran clause, Sen. Duckworth said she had reached a \"provisional\" agreement with the White House overnight but was awaiting Republican negotiators, while Rubio said the White House would not back limits on presidential authority over Iran. Sen. Rounds said it \"depends on how crucial it is to get additional defense funding right now.\"",
+            "In the House, the Rules Committee on 9 December reported H.Res. 1691, a closed rule with one hour of debate covering both H.R. 11244 and the FISA bill H.R. 11245, by 7–5, and the floor took up the rule and the bills on the 10th. Rep. Massie's war-powers resolution H.Con.Res. 126 directing withdrawal from hostilities with Iran was also listed for the day. Ranking member Adam Smith has said he will not vote for the bill without \"meaningful\" Iran language; current authorities expire on 31 December and both bills die when the new Congress convenes on 3 January."
+          ]
+        },
+        {
+          "heading_ja": "中国商務省の反制予告と同盟国の装置規制",
+          "heading_en": "Beijing's countermeasure warning and allied tool controls",
+          "paragraphs_ja": [
+            "中国商務省の報道官は10日、議会がMATCH法、AI監督法、遠隔アクセス安全法、チップ安全法、大規模蒸留阻止法を27年度NDAAの審議文書に取り込んだことに「強い不満と断固たる反対」を表明した。声明は、法案が「チップと計算能力の対中輸出管理をさらに厳しくし」「第三者に対中規制への協力を強いる」とし、「モデル抽出攻撃」と称する行為への制裁の威嚇を批判した。米側が強行するなら「必ず断固たる措置で反制する」と述べ、前日の外交部・毛寧報道官の発言に続く二つ目の公式反応となった。",
+            "MATCH法に相当する条項は150日以内に同盟国の整合を証明するよう商務省に求め、DUV液浸露光装置を名指しする。報道によれば草案は日本と欧州の同盟国に製造装置の対中販売抑制を求めており、オランダ政府は域外適用を受け入れられないとしている。日本では外為法上の措置との整合が問われ、年内成立なら2027年前半の規則期限が日本の装置メーカーの中国向け事業計画に重なる。"
+          ],
+          "paragraphs_en": [
+            "China's Ministry of Commerce spokesperson said on the 10th that the ministry had \"strong dissatisfaction and firm opposition\" to Congress folding the MATCH Act, the AI Overwatch Act, the Remote Access Security Act, the Chip Security Act and the anti-distillation bill into the FY2027 NDAA text. The statement said the bills \"further tighten export controls on chips and computing power toward China\" and \"coerce third parties into cooperating with US restrictions,\" and criticised threatened sanctions over what Washington calls \"model extraction attacks.\" If the US \"insists on going its own way,\" China \"will resolutely take measures to counter it,\" the second official reaction after Foreign Ministry spokesperson Mao Ning's remarks a day earlier.",
+            "The MATCH-equivalent provision requires Commerce to certify allied alignment within 150 days and names DUV immersion lithography. Reporting indicates the draft asks allies in Japan and Europe to restrain sales of manufacturing equipment to China, and the Dutch government has said it cannot accept extraterritorial application. For Japan the question becomes consistency with METI's Foreign Exchange Act measures; if the bill passes this year, the rule deadlines in the first half of 2027 would coincide with Japanese toolmakers' planning for the China market."
+          ]
+        }
+      ],
+      "watch_next_ja": "11日の上院での下院CR採決と大統領署名（期限23時59分）。下院本会議でのH.R. 11244とH.R. 11245の採決結果。イラン条項と国防補正の単独処理の日程。中国商務省が示唆する反制の具体策。12月31日の授権失効。",
+      "watch_next_en": "The Senate vote on the House CR and presidential signature on the 11th (deadline 11:59 p.m.); the outcome of House floor votes on H.R. 11244 and H.R. 11245; a timetable for the Iran clause and the supplemental as stand-alone measures; the shape of any Chinese countermeasures; the 31 December lapse of authorities.",
+      "japan_relevance": true,
+      "date": "2026-12-10",
+      "stage": "",
+      "publisher": "米上院／米下院／中国商務部",
+      "publisher_en": "US Senate / US House of Representatives / China Ministry of Commerce",
+      "sources": [
+        {
+          "title": "THURSDAY, DECEMBER 10TH, 2026 – Leader's Daily Schedule",
+          "url": "https://repcloakroom.house.gov/leader_daily/thursday-december-10th-2026/",
+          "publisher": "House Republican Cloakroom",
+          "date": "2026-12-10",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Vote Series II – December 10th, 2026",
+          "url": "https://repcloakroom.house.gov/vote_sheet/vote-series-ii-december-10th-2026/",
+          "publisher": "House Republican Cloakroom",
+          "date": "2026-12-10",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问",
+          "url": "https://www.news.cn/world/20261210/bff32d63e0b244e6a151cd8abcc24ff4/c.html",
+          "publisher": "中国商務部（新華網掲載）",
+          "date": "2026-12-10",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Senate Majority Leader John Thune signals government shutdown is all but averted",
+          "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147",
+          "publisher": "ABC News",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "House passes short-term funding bill to avoid shutdown as broader Senate deal stalls",
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/",
+          "publisher": "CBS News",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Senate to Vote on House Passed CR Without Iran War Restrictions",
+          "url": "https://legis1.com/news/stopgap-funding-bill-house-passes-senate-remains",
+          "publisher": "Legis1",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Senate's Thune Advances House Stopgap After Package Vote Falls Short",
+          "url": "https://www.archyde.com/senates-thune-advances-house-stopgap-after-package-vote-falls-short/",
+          "publisher": "Archyde",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "NDAA 2027 Timeline: What Happens Next",
+          "url": "https://ndaa.ai/guides/fy2027-ndaa-status",
+          "publisher": "NDAA.AI",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "China threatens countermeasures over chip curbs in the US defense bill",
+          "url": "https://startupfortune.com/china-threatens-countermeasures-over-chip-curbs-in-the-us-defense-bill/",
+          "publisher": "Startup Fortune",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "米国防法案に対中半導体規制案、同盟国にも装置輸出抑制を要求",
+          "url": "https://www.alertchina.com/post-861409/",
+          "publisher": "AlertChina",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "compute-export"
+      ],
+      "actors": [
+        "US",
+        "CN",
+        "JP",
+        "EU"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261210-02"
+    },
+    {
+      "id": "cl-20261211-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "豪州、AI支援のサイバー攻撃の波に「世界的な対応」を要請　Woolworths・豪州郵便・NABなど11社に被害、G20で提起へ",
+      "title_en": "Australia calls for a \"global response\" to a wave of AI-assisted cyberattacks hitting Woolworths, Australia Post, NAB and others; Albanese to raise it at the G20",
+      "lead_ja": "豪州のアルバニージー首相は12月10日、少なくとも11社に及ぶAI支援とされるサイバー攻撃の波を受けて「世界的な対応」を呼びかけ、来週米国で開かれるG20首脳会議で提起する方針を示した。最大手スーパーWoolworthsはオンライン注文を3日間停止し、豪州郵便は顧客500万人と現旧職員33万5,000人の情報流出を公表し、NABは9日にオンラインバンキングを一時停止させた侵入の試みを撃退した。バーク内務相は「確実で絶え間ない」攻撃の「新時代」に入ったと述べ、信号局が攻撃者の身元について「相当な情報」を持つとしつつ公表を控えている。",
+      "lead_en": "Prime Minister Anthony Albanese on 10 December called for a \"global response\" to a wave of cyberattacks on at least 11 Australian companies that the government and experts believe were AI-assisted, and said he would raise the issue at next week's G20 summit in the United States. Woolworths, the largest grocer, was unable to fulfil online orders for a third day; Australia Post disclosed that data on five million customers and 335,000 current and former employees was compromised; and NAB said on the 9th it had repelled an intrusion that briefly took online banking offline. Home Affairs Minister Tony Burke said the country had entered a \"new era\" of \"certain and constant\" attacks and that the Australian Signals Directorate holds \"significant information\" on the attackers' identity that it is withholding.",
+      "sections": [
+        {
+          "heading_ja": "11社に広がった被害と「新時代」の宣言",
+          "heading_en": "Damage across 11 companies and a declared \"new era\"",
+          "paragraphs_ja": [
+            "Woolworthsへの最初の攻撃は前週に約1,400万人の顧客に影響し、1週間足らずで2度目の攻撃が続いた。ウェブサイトとアプリは3日目も停止し、オンライン注文を処理できない状態が続いた。豪州郵便は今週、流出が顧客500万人分の個人情報と現旧職員33万5,000人分の詳細に及んだと明らかにし、政府と顧客への通知が数日遅れたことをアルバニージー氏は「容認できない」と批判した。同社は全容を把握してから通知したかったと説明している。",
+            "NABは9日、オンラインバンキングを短時間停止させた侵入の試みを撃退したと発表した。これに先立ち、不妊治療のMonash IVFを含む医療機関のデータ流出が相次いでいた。バーク内務相はABCに対し、企業は今後も「猛烈な速さで」攻撃を受け続けると述べ、少なくとも11社が被害を受けたとした。証券投資委員会（ASIC）は10日、金融システム全体の数百の団体を集めた円卓会議を開き、2027年は危機への備えを優先すると表明した。"
+          ],
+          "paragraphs_en": [
+            "The first attack on Woolworths the previous week affected some 14 million customers, and a second followed in less than a week; the website and app were offline for a third day, leaving online orders unfulfilled. Australia Post said this week that the breach reached personal information on five million customers and details of 335,000 current and former employees, and Albanese called the several-day delay before government and customers were informed \"unacceptable.\" The company said it wanted to understand the full scale before notifying customers.",
+            "NAB said on the 9th that it had repelled an attempted intrusion that briefly took its online banking offline. Healthcare providers including Monash IVF had suffered data breaches in the preceding weeks. Burke told ABC that businesses would keep being attacked \"at a rate of knots\" and put the count of affected companies at no fewer than 11. The Australian Securities and Investments Commission convened a roundtable of hundreds of financial-sector bodies on the 10th and said crisis preparedness would be a priority in 2027."
+          ]
+        },
+        {
+          "heading_ja": "AI関与の根拠と伏せられた攻撃者",
+          "heading_en": "The basis for the AI claim and an unnamed attacker",
+          "paragraphs_ja": [
+            "バーク氏は、攻撃者がAIツールを使ってソフトウェアの脆弱性を「これまでをはるかに超える」水準で発見し悪用していると述べ、信号局は身元について相当な情報を持つが戦略上の理由で公表しないとした。Reutersは政府と専門家がAIによる増幅を信じていると伝えるが、どの段階でどのモデルがどう使われたかを示す技術的な公表はまだ出ていない。したがって現時点のAI関与は、政府の評価と専門家の見立てとして扱うのが妥当である。",
+            "英国でも11月末の労働年金省への攻撃についてバーナム首相がAIによるものと述べて省庁横断の点検を命じており、豪英の政府が同じ月にAI支援攻撃を公式に語った形になる。帰属の公表を控えつつ対応を国際化する姿勢は、攻撃者の能力評価を共有しながら報復の選択肢を残す判断とも読める。"
+          ],
+          "paragraphs_en": [
+            "Burke said attackers were using AI tools to find and exploit software vulnerabilities \"way beyond what they previously had,\" and that the Signals Directorate had significant information on their identity but was withholding it for strategic reasons. Reuters reported that the government and experts believe AI is fuelling the breaches, but no technical disclosure has yet shown which models were used at which stage. The AI element should therefore be read, for now, as a government assessment and expert judgement.",
+            "In Britain, Prime Minister Burnham said late last month that an attack on the Department for Work and Pensions was AI-enabled and ordered a cross-government review, so two allied governments have now officially described AI-assisted attacks in the same month. Withholding attribution while internationalising the response keeps retaliation options open while sharing capability assessments."
+          ]
+        },
+        {
+          "heading_ja": "G20への提起と「国家より強い企業」への警戒",
+          "heading_en": "Taking it to the G20, and a warning about companies \"more powerful than nation states\"",
+          "paragraphs_ja": [
+            "アルバニージー氏は10日、G20で議題にすると述べ、豪州が主要技術企業の最先端モデルにアクセスできるようにしたいと語った。「人類の利益のために人間が制御を保つようにしなければならない」「これらの巨大技術企業が国家より大きな力を潜在的に持つことを許すわけにはいかない」と述べ、策定中の国内基準を地域と世界の取り組みで補う必要を説いた。攻撃への対応がフロンティアモデルへのアクセスと企業の力の統治に直結する構図は、防御側がモデルの能力を把握できなければ攻撃側との差が開くという認識を示している。",
+            "G20は14〜15日にフロリダで開かれる。豪州の提起が共同声明に反映されるか、あるいはAI安全性研究所の連携やサイバー事案の共有枠組みの形をとるかは未定である。国内では企業の通知遅延への批判が強まっており、報告義務の強化が次の論点になる。"
+          ],
+          "paragraphs_en": [
+            "Albanese said on the 10th that he would put the issue on the G20 agenda and that he wanted Australia to have access to the most advanced models built by leading technology firms. \"We need to make sure that humans remain in control in the interests of humanity,\" he said, adding that \"we can't allow these big tech companies to potentially have more power than nation states,\" and that national standards still under development must be matched by regional and global engagement. Linking incident response to model access and corporate power reflects a view that defenders fall behind if they cannot see model capabilities.",
+            "The G20 meets in Florida on 14–15 December. Whether Australia's proposal appears in a communiqué, or takes the form of cooperation among AI safety institutes or an incident-sharing arrangement, is undecided. At home, criticism of delayed corporate notifications is mounting, making stronger reporting duties the next question."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月14〜15日のG20首脳会議の成果文書におけるAI・サイバーの扱い。豪信号局やASDによる帰属や技術詳細の公表。Woolworthsの復旧と豪州郵便への規制対応。ASIC円卓会議後の措置。",
+      "watch_next_en": "AI and cyber language in the G20 outcome documents on 14–15 December; any attribution or technical detail from the Australian Signals Directorate; Woolworths' recovery and regulatory action on Australia Post; measures following the ASIC roundtable.",
+      "japan_relevance": false,
+      "date": "2026-12-10",
+      "stage": "",
+      "publisher": "豪州政府／豪証券投資委員会",
+      "publisher_en": "Australian Government / ASIC",
+      "sources": [
+        {
+          "title": "Australia warns of 'new era' in cyberattacks as 11 companies affected and Woolworths site still down",
+          "url": "https://nz.finance.yahoo.com/news/australia-warns-era-cyberattacks-11-063913925.html",
+          "publisher": "The Independent (via Yahoo Finance NZ)",
+          "date": "2026-12-09",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Albanese calls for global response to wave of AI-fuelled hacks",
+          "url": "https://www.innovationaus.com/albanese-calls-for-global-response-to-wave-of-ai-fuelled-hacks/",
+          "publisher": "Reuters (via InnovationAus)",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Early Edition: December 10, 2026",
+          "url": "https://justsecurity.org/178053/early-edition-december-10-2026",
+          "publisher": "Just Security",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "The Week in Defence: Homeland Defence, Ajax and Norway's Helicopters",
+          "url": "https://www.thinkdefence.co.uk/2026/12/week-in-defence-2026-w49/",
+          "publisher": "Think Defence",
+          "date": "2026-12-05",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "frontier-safety",
+        "governance-norms"
+      ],
+      "actors": [
+        "AU",
+        "GB"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261211-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "米当局者、フロンティアAI研究所の建物警備を「無謀」と批判とAxios　NSAは未公開モデルを検査し公開を遅らせることも",
+      "title_en": "US officials call frontier labs' building security \"reckless,\" Axios reports; NSA tests unreleased models and sometimes delays launches",
+      "lead_ja": "Axiosは12月10日、複数の米政府当局者の話として、Anthropic、OpenAI、Googleの最先端モデルがベイエリアの「緩く警備された普通のオフィス」で開発され、ハッキングと諜報に対して脆弱だと報じた。政府高官の一人は、先端AIを作るフロアへの広い職員アクセスを許す企業を「無謀」と評し、別の政権高官は企業が国家級の力を持ちながら「泥臭いスタートアップの心性」を保っていると述べた。NSAは未公開モデルを検査し、安全保障上の理由で公開を遅らせることがあるという。暗号解析をめぐる前週の一連の警告に続き、モデルの能力だけでなく開発拠点そのものが安全保障の対象になりつつある。",
+      "lead_en": "Axios reported on 10 December, citing multiple US officials, that the most advanced models of Anthropic, OpenAI and Google are built in \"ordinary, loosely secured\" Bay Area offices that are vulnerable to hacking and espionage. One senior government official called the companies \"reckless\" for allowing broad staff access to floors where frontier AI is built, and a senior administration official said they retain \"the mentality of scrappy startups\" while wielding nation-state-level power. The NSA stress-tests unreleased models and sometimes delays their release on security grounds. After last week's warnings over cryptanalysis, the development sites themselves, and not only model capabilities, are becoming objects of national security.",
+      "sections": [
+        {
+          "heading_ja": "普通のオフィスで作られる国家級の能力",
+          "heading_en": "Nation-state capabilities built in ordinary offices",
+          "paragraphs_ja": [
+            "記事が挙げる具体的な隙は、ノートPCで未公開モデルにアクセスできる在宅勤務、社内テスト時に多数の社員へ与えられるアクセス、最先端の作業区画と他の区画が分離されていない配置、来訪者が開放された入口を通れるスタートアップの建物である。社内テストで多くの社員に触らせるのは、新しい能力や望ましくない挙動を見つけやすくするためという合理性があるが、防諜の観点では接触面を広げる。",
+            "比較対象として挙げるのは、個人端末の持ち込みを禁じ機密の取り扱いに刑事罰を科すNSA、免許制で政府の検査官が常駐する原子力発電所、組み立て中にFAAの職員が立ち会うボーイングである。当局者の見立てでは、生物兵器開発の支援、自律的サイバー攻撃、暗号の解読に近づく能力を持つ研究所が、これらの産業より軽い監督の下にある。記事はAIがAIを改良する再帰的自己改善を、核兵器になぞらえて最も狙われる技術と位置づけた。"
+          ],
+          "paragraphs_en": [
+            "The specific gaps the article describes are remote work on laptops with access to unreleased models, broad internal access during testing, floors where cutting-edge work is not separated from other activity, and startup buildings whose open entryways visitors can walk through. Giving many employees access during testing has a rationale, since more testers are likelier to find new capabilities and unwanted behaviours, but from a counter-intelligence standpoint it widens the attack surface.",
+            "The comparisons offered are the NSA, where personal phones are barred and mishandling classified material carries criminal penalties; nuclear plants, which are licensed and have government inspectors on site; and Boeing, where FAA officials are present during assembly. In the officials' view, labs whose models approach the ability to assist bioweapons work, run autonomous cyberattacks and break encryption operate under lighter oversight than any of these. The article casts recursive self-improvement, AI helping build better AI, as the most coveted technology of all, in a comparison to the atomic bomb."
+          ]
+        },
+        {
+          "heading_ja": "NSAの検査と暗号警告の延長線",
+          "heading_en": "NSA testing and the extension of the encryption warnings",
+          "paragraphs_ja": [
+            "情報機関は未公開のモデルをすべて安全保障上の脅威の観点から審査し、NSAは負荷試験を行って公開を遅らせることがある。NSAなどは最近、未公開モデルが暗号の解読に近づいているとして企業に警備の強化を急ぐよう求めたという。これは12月1日のAnthropicの声明、5日の耐量子移行の前倒し、8日の利用規約への暗号攻撃禁止の追加、Microsoftの連邦AI安全法提言と同じ流れにある。",
+            "他報道によれば、Anthropicが8月に公表したリスク報告は国家級の高度な脅威を現行のモデル防護の「対象外」としており、AnthropicとOpenAIは自社システムの耐量子移行を2027年半ばまでに終えると約束した。重みの防護水準については公表された評価がなく、当局者の懸念は能力の進展速度と防護の整備速度の差に向けられている。"
+          ],
+          "paragraphs_en": [
+            "The intelligence community reviews every unreleased model for threats to US security, and the NSA stress-tests them and sometimes slows a release. The NSA and others recently urged companies to tighten security quickly because unreleased models are close to cracking encryption. That sits in the same sequence as Anthropic's 1 December statement, the 5 December acceleration of post-quantum migration, the 8 December ban on cryptographic attacks in its terms of service and Microsoft's call for a federal AI safety law.",
+            "Other reporting notes that Anthropic's August risk report treated advanced nation-state threats as \"out of scope\" for its current model protections, and that Anthropic and OpenAI have pledged to move their systems to post-quantum standards by mid-2027. No published assessment of weight-security levels exists, and the officials' concern is the gap between how fast capabilities advance and how fast protections are built."
+          ]
+        },
+        {
+          "heading_ja": "ロスアラモス型か、免許制か",
+          "heading_en": "Los Alamos model or licensing regime",
+          "paragraphs_ja": [
+            "記事が並べる選択肢は三つある。第一に、先端モデルの訓練をNSAが警備する施設の中で行うロスアラモス型で、計算資源と物流が制約になる。第二に、国有化に至らない範囲で原子力発電所並みの警備を義務づける案で、Microsoftのブラッド・スミス社長が「核の先端研究は政府と国立研究所に限られており、AIにも同様の接近を検討すべきだ」と提案している。第三に、重みの保全基準、国家ハッカーに対する政府の防諜監視、最も機微なシステムに触れる数百人の審査を伴うフロンティア研究所の免許制である。",
+            "トランプ大統領は進歩を遅らせ中国に優位を与えることを恐れてAI企業の規制に消極的だと記事は記す。元ホワイトハウス高官のブリアナ・ローゼン氏はFTに「何年も警告してきた」「業界として安全態勢を急いで引き上げる必要がある」と語った。記事には3社のコメントは含まれず、AxiosはOpenAIとコンテンツ提携関係にあることを開示している。"
+          ],
+          "paragraphs_en": [
+            "The article sets out three options. First, a Los Alamos model in which frontier training takes place inside NSA-secured facilities, complicated by compute and logistics. Second, short of nationalisation, mandatory nuclear-plant-style security, in line with Microsoft president Brad Smith's proposal that advanced nuclear research is confined to governments and national labs and that \"a similar approach should be considered for AI.\" Third, a licensing regime for frontier labs with mandatory weight-security standards, government counter-intelligence monitoring against state hackers and vetting of the hundreds of people with access to the most sensitive systems.",
+            "The article notes that President Trump has resisted regulating AI companies for fear of slowing progress and ceding ground to China. Brianna Rosen, a former White House national security official, told the FT: \"We have been warning about this for years,\" adding that the industry \"urgently need[s] to raise their security postures.\" The piece carries no statements from the three companies, and Axios discloses a content and technology agreement with OpenAI."
+          ]
+        }
+      ],
+      "watch_next_ja": "各社の重み保全水準や施設警備に関する公表。NSAやNISTによる研究所向けの物理・人的セキュリティ指針。連邦AI安全法案の条文化（Microsoft提言）。2027年半ばの耐量子移行の達成状況。",
+      "watch_next_en": "Any disclosure by the labs on weight-security levels or facility protection; NSA or NIST physical and personnel security guidance for labs; drafting of a federal AI safety bill along Microsoft's lines; progress on the mid-2027 post-quantum migration.",
+      "japan_relevance": false,
+      "date": "2026-12-10",
+      "stage": "",
+      "publisher": "Axios",
+      "publisher_en": "Axios",
+      "sources": [
+        {
+          "title": "Behind the Curtain: Unsafe AI houses",
+          "url": "https://www.yahoo.com/news/us/articles/behind-curtain-unsafe-ai-houses-104533851.html",
+          "publisher": "Axios (via Yahoo News)",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Officials warn AI labs like Anthropic and OpenAI keep frontier models in vulnerable offices",
+          "url": "https://cryptobriefing.com/ai-labs-weak-security-espionage-officials",
+          "publisher": "Crypto Briefing",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "US national security officials warn frontier AI labs are developing potentially dangerous models in loosely secured Bay Area offices",
+          "url": "https://www.techmeme.com/261210/p27",
+          "publisher": "Techmeme",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "cyber-ci"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261210-03"
+    },
+    {
+      "id": "cl-20261211-05",
+      "rank": 5,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "安保関連費は31年度にGDP比3%、5年80兆円超で調整と報道　防衛費本体は60兆円台後半、首相は11日に有識者報告書を受領へ",
+      "title_en": "Reports: Japan to set security-related spending at 3% of GDP in FY2031 and above ¥80 trillion over five years; defense proper in the upper ¥60 trillions, Takaichi receives expert panel report on the 11th",
+      "lead_ja": "共同通信は12月10日、政府が安全保障関連3文書の改定で示す2027〜31年度の防衛費と関連経費の総額を80兆円超とし、31年度にGDP比3%程度とする方針を掲げる調整に入ったと報じた。時事通信も同日夜、関係筋の話として31年度にGDP比3%へ引き上げる方針を伝え、高市首相が近く表明して片山財務相と小泉防衛相に最終調整を指示するとした。防衛費本体は60兆円台後半まで積み上げ、財政投融資を含めて70兆円に近づける案があり、首相は11日に有識者会議の報告書を受け取ったうえで財源確保を指示する予定である。",
+      "lead_en": "Kyodo reported on 10 December that the government is moving to set total defense and related spending for FY2027–31 above ¥80 trillion in the revised three security documents, with a target of about 3% of GDP in FY2031. Jiji reported the same evening, citing informed sources, that the 3%-of-GDP goal for FY2031 will be announced soon by Prime Minister Takaichi, who will instruct Finance Minister Katayama and Defense Minister Koizumi to begin final arrangements. Defense proper would be built up to the upper ¥60 trillions, approaching ¥70 trillion with fiscal investment and loan funds, and the prime minister is due to receive the expert panel's report on the 11th before ordering funding arrangements.",
+      "sections": [
+        {
+          "heading_ja": "3%の分母と80兆円の内訳",
+          "heading_en": "The 3% denominator and what ¥80 trillion contains",
+          "paragraphs_ja": [
+            "時事通信によれば、今年度の名目GDPは約690兆円と見積もられ、3%は年およそ21兆円に相当する。2022年の改定では当時のGDP約560兆円に対して2%、約11兆円が目標だったため、単年の水準はほぼ倍増となる。共同通信は5年総額80兆円超のうち防衛費本体を60兆円台後半とし、国が低利で貸し付ける財政投融資を含めて70兆円に近づける案があると伝えた。現行計画の5年約43兆円と比べると、本体だけで5割超の増額である。",
+            "関連経費の範囲は、2022年の改定で海上保安庁、研究開発、公共インフラ、国際協力を含めた「安全保障関連経費」の枠組みを下敷きにする。12月4日には政府案として「60兆円弱」が報じられ与党から反発が出ており、9日には約63兆円を軸とする調整が伝えられていた。10日の報道は本体の水準をさらに上積みし、GDP比3%という対外的な指標を関連経費で達成する構図を示している。いずれも関係者への取材に基づく報道であり、政府の正式決定ではない。"
+          ],
+          "paragraphs_en": [
+            "According to Jiji, nominal GDP this fiscal year is estimated at about ¥690 trillion, so 3% equals roughly ¥21 trillion a year. The 2022 revision set 2% of a GDP then around ¥560 trillion, about ¥11 trillion, so the single-year level nearly doubles. Kyodo reported that within the five-year total above ¥80 trillion, defense proper would reach the upper ¥60 trillions, approaching ¥70 trillion when low-interest fiscal investment and loan funds are included. Against the current plan's roughly ¥43 trillion over five years, defense proper alone rises by more than half.",
+            "The scope of related expenses builds on the 2022 framework of \"security-related expenditures\" covering the Japan Coast Guard, research and development, public infrastructure and international cooperation. A government figure of \"just under ¥60 trillion\" reported on 4 December drew objections within the ruling parties, and on the 9th arrangements around ¥63 trillion were reported. The 10 December reports raise the core level further and show the 3%-of-GDP marker being met through related expenses. All of these are reports based on officials' briefings, and none is a formal government decision."
+          ]
+        },
+        {
+          "heading_ja": "歳出改革と財投が先、増税は当面見送り",
+          "heading_en": "Spending reform and loan funds first, tax rises deferred",
+          "paragraphs_ja": [
+            "共同通信によれば、政府はまず歳出改革で財源を手当てし、増税は当面見送る方針である。政府内には将来的に法人税などの追加引き上げは避けられないとの見方もある。有識者会議の報告書は国債発行を前提とすべきでないと明記し、国民負担が必要になる場合は十分な理解を得るよう求めている。首相は11日にこの報告書を受け取り、財源確保を指示する。",
+            "防衛省は27年度予算で財政投融資95億円を初めて要求しており、装備品の生産基盤や研究開発への低利融資が本体と別枠で積み上がる形になる。財投を総額に含めるかどうかは、GDP比の算定と国会での説明の両方に影響する。自民党内では保守系が5年80兆円、有志議員が86兆円を求め、日本経済新聞によれば10日に自民側が首相に「納得できる数字を」と要望し、日本維新の会は70兆円を求めた。"
+          ],
+          "paragraphs_en": [
+            "Kyodo reports that the government will first secure funds through spending reform and defer tax increases for now, while some in government see further corporate-tax rises as eventually unavoidable. The expert panel's report states that bond issuance should not be presupposed and asks the government to seek public understanding if a burden becomes necessary. The prime minister receives the report on the 11th and will order funding arrangements.",
+            "The Defense Ministry has requested ¥9.5 billion in fiscal investment and loan funds for FY2027 for the first time, so low-interest lending for production bases and R&D would accumulate outside the core budget. Whether such funds count toward the headline total affects both the GDP-ratio arithmetic and the explanation to the Diet. Within the LDP, conservatives have sought ¥80 trillion and a group of members ¥86 trillion; according to Nikkei, LDP figures asked the prime minister on the 10th for \"a number we can accept,\" and Nippon Ishin called for ¥70 trillion."
+          ]
+        },
+        {
+          "heading_ja": "18日の閣議決定へ残る論点",
+          "heading_en": "What remains before the 18 December cabinet decision",
+          "paragraphs_ja": [
+            "新たな3文書は12月18日の閣議決定を目指しており、9日のノー米国防次官補と小泉防衛相の会談を経て、米側の要求水準との距離をどう説明するかが残る。GDP比3%は「安全保障関連費」の定義で達成されるため、防衛費本体のGDP比と、米国が同盟国に求める水準との比較は定義の違いを明示して行う必要がある。AI、無人アセット、サイバー、宇宙など新領域への配分は、総額の確定後に整備計画の細目で示される見込みである。"
+          ],
+          "paragraphs_en": [
+            "The new three documents are targeted for a cabinet decision on 18 December, and after the 9 December meeting between US Assistant Secretary Noh and Defense Minister Koizumi, the government still has to explain the distance from US expectations. Because the 3% figure is met under the definition of \"security-related expenditures,\" comparisons between defense proper as a share of GDP and the levels Washington asks of allies must make the definitional difference explicit. Allocations to new domains such as AI, unmanned assets, cyber and space are expected to appear in the detailed build-up plan once the total is fixed."
+          ]
+        }
+      ],
+      "watch_next_ja": "11日の有識者会議報告書の受領と首相の指示内容（総額とGDP比の表明の有無）。12月18日の3文書閣議決定案における防衛費本体・関連経費・財投の区分。27年度予算の閣議決定に向けた財務・防衛両省の調整。",
+      "watch_next_en": "Receipt of the expert panel's report on the 11th and the prime minister's instructions (whether a total and a GDP ratio are stated); the split among defense proper, related expenses and loan funds in the 18 December cabinet draft; Finance–Defense coordination ahead of the FY2027 budget decision.",
+      "japan_relevance": true,
+      "date": "2026-12-10",
+      "stage": "",
+      "publisher": "日本政府（報道による）",
+      "publisher_en": "Government of Japan (as reported)",
+      "sources": [
+        {
+          "title": "【独自】安保関連費、５年間で８０兆円超",
+          "url": "https://www.daily.co.jp/society/main/2026/12/10/0021124066.shtml",
+          "publisher": "共同通信（デイリースポーツ掲載）",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Japan to Raise Security-Linked Spending to 3 Pct of GDP in FY 2031",
+          "url": "https://www.nippon.com/en/articles/-/58739",
+          "publisher": "時事通信（nippon.com掲載）",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "政府、安保3文書の改定に向け防衛予算を再調整 関連経費を含むGDP比3%案が浮上",
+          "url": "https://novaist.jp/articles/japan-defense-three-percent/",
+          "publisher": "NOVAIST",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "首相に防衛費増で要望 自民「納得できる数字を」、維新「70兆円」",
+          "url": "https://www.nikkei.com/article/DGXZQOUA108GW0Q6A211C2000000/",
+          "publisher": "日本経済新聞",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "governance-norms"
+      ],
+      "actors": [
+        "JP",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [
+        "bilateral"
+      ],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261210-06"
+    },
+    {
+      "id": "cl-20261211-06",
+      "rank": 6,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "珠海で兵器工業集団が「無人自主排」と人型ロボット兵を展示　「十数人で百数十機を操作」と説明、専門家は実戦配備に5〜10年",
+      "title_en": "Norinco shows an \"unmanned autonomous platoon\" and a humanoid robot soldier at Zhuhai, claiming a dozen operators per hundred-plus systems; experts see five to ten years to fielding",
+      "lead_ja": "第16回中国国際航空宇宙博覧会（珠海、12月7〜13日）で中国兵器工業集団（Norinco）は、偵察打撃型と自爆型の「機器狼」、各種無人機、拠点設備を組み合わせた「無人自主排」を展示し、報道官は「十数人で百数十機の空地協同無人装備を操作できる」と説明した。中央テレビが報じた身長約170cm・重さ約70kgの人型ロボット兵は、操作員の動作を同期して再現する遠隔操作型で、偵察、爆発物処理、障害物除去を想定する。ジェームズタウン財団のサニー・チャン氏は、限定的な戦闘支援に使える水準まで解放軍の研究者自身が5〜10年と見積もっていると述べ、兵器工業集団は実用化に2〜3年との見通しを示した。",
+      "lead_en": "At the 16th China International Aviation and Aerospace Exhibition in Zhuhai (7–13 December), Norinco displayed an \"unmanned autonomous platoon\" combining reconnaissance-strike and suicide \"robot wolves,\" assorted drones and base infrastructure, and its spokesperson said \"a dozen or so people can operate a hundred-plus air-ground coordinated unmanned systems.\" The humanoid robot soldier shown by CCTV, about 170 cm tall and 70 kg, is a teleoperated system that mirrors an operator's movements and is intended for reconnaissance, explosive-ordnance disposal and obstacle clearing. Sunny Cheung of the Jamestown Foundation said PLA researchers themselves estimate five to ten years before humanoids can provide limited combat support, while Norinco put practical use at two to three years.",
+      "sections": [
+        {
+          "heading_ja": "察打狼と自殺狼で組む無人小隊",
+          "heading_en": "A platoon built from strike wolves and suicide wolves",
+          "paragraphs_ja": [
+            "凤凰科技の報道によれば、無人自主排は光電式の視覚システムとレーダーを備え自動小銃、ロケット弾、小型ミサイルを換装できる「察打狼」、爆薬を搭載する「自殺狼」、各種無人機、機器狼の「狼窩」と無人機の「蜂巣」と呼ぶ拠点設備で構成される。兵器工業集団の航空ショー報道官・贲驰氏は、編制規模は小隊相当だが火力は装甲車両に対抗できる水準だとし、機器狼が単体知能から群知能、小規模の体系知能へ発展してきたと説明した。",
+            "展示にはこのほか高さ約2メートルの「機器虎」や銃を携えた機械蜘蛛が並び、将来は人員が後方に下がり無人装備群を遠隔操作する姿が想定されている。先に展示されたCETCの群制御システムAtlas-A180（3両で144機）や幅20cm級の小型攻撃無人機と合わせると、今回の航空ショーは地上の無人小隊から空の群制御までを一つの体系として売り込む場になっている。昨年9月の北京の閲兵で示された無人地上部隊の構成を、輸出可能な製品として並べた形である。"
+          ],
+          "paragraphs_en": [
+            "According to Phoenix Technology, the platoon consists of \"reconnaissance-strike wolves\" with electro-optical vision and radar that can mount automatic rifles, rockets or small missiles, \"suicide wolves\" carrying explosives, assorted drones, and base infrastructure called \"wolf dens\" and \"hives.\" Norinco's airshow spokesperson Ben Chi said the unit is platoon-sized but has firepower able to counter armoured vehicles, and that the robot wolves have progressed from single-unit intelligence to swarm intelligence and small-scale system intelligence.",
+            "Also on display were a two-metre \"robot tiger\" and a gun-carrying mechanical spider, with operators envisaged falling back to control unmanned groups remotely. Together with CETC's Atlas-A180 swarm controller (144 drones from three vehicles) and the 20-cm-class attack drone shown earlier, this airshow is marketing a single system from ground platoon to aerial swarm. It presents the unmanned ground formation paraded in Beijing last September as exportable product lines."
+          ]
+        },
+        {
+          "heading_ja": "170cm・70kgの同期操作と展示中のつまずき",
+          "heading_en": "A 170 cm, 70 kg mirrored teleoperator, and a stumble on the floor",
+          "paragraphs_ja": [
+            "中央テレビの軍事報道によれば、人型ロボット兵は遠隔操作で操作員の動作を同期して再現し、危険区域に人の代わりに入ることを想定する。名称、搭載兵器、量産計画は公表されていない。日経中文網によれば、匍匐前進の実演では進行方向がずれて係員が位置を直し、頭部のヘルメットは移動中に何度もずれた。兵器工業集団は実用化まで2〜3年との見通しを示したが、この展示は遠隔操作の試作段階にあることを示している。"
+          ],
+          "paragraphs_en": [
+            "CCTV's military coverage says the humanoid mirrors an operator's movements under remote control and is meant to enter hazardous areas in place of people; its designation, armament and production plans were not disclosed. Nikkei's Chinese edition reported that during a crawling demonstration the robot drifted off course and staff had to reposition it, and its helmet slipped repeatedly as it moved. Norinco put practical use at two to three years, but the display shows a teleoperated prototype."
+          ]
+        },
+        {
+          "heading_ja": "5〜10年という見積もりとNvidia依存",
+          "heading_en": "The five-to-ten-year estimate and dependence on Nvidia",
+          "paragraphs_ja": [
+            "チャン氏は、解放軍の研究者が限定的な戦闘支援まで少なくとも5〜10年と見積もっており、それまでは四足歩行ロボットと無人機の方が早く実戦に入るとみる。根拠の一つは、商用ロボット企業と軍の研究機関の多くがNvidiaのチップに依存し、同規模の処理装置を量産できる中国のチップメーカーがまだないことである。ジョージタウン大学CSETのサム・ブレスニック氏は、解放軍が商業企業からロボットを調達している証拠は十分にあり、米中の技術差は小さいが生産量では中国が優位だと述べた。",
+            "中国の軍事専門家がロシア・ウクライナ戦争から得た教訓としてCNAが伝えるのは、AIの軍事的価値は迅速な目標特定と指揮にあるとの見方であり、完全自律の人型兵器は当面の重点から外れる。米議会のNDAA最終案が人型ロボットを含む敵対国製の無人地上車両の取得禁止を盛り込んだことと合わせると、人型の実戦価値より先に、サプライチェーンと群制御の優劣が競争の焦点になっている。"
+          ],
+          "paragraphs_en": [
+            "Cheung said PLA researchers estimate at least five to ten years before humanoids can provide limited combat support, and that quadrupeds and drones will reach the field sooner. One reason is that many commercial robotics firms and military institutes depend on Nvidia chips, with no Chinese chipmaker yet producing comparable processors at scale. Sam Bresnick of Georgetown's CSET said there is ample evidence the PLA procures robots from commercial companies, and that the US–China technology gap is small while China leads in production volume.",
+            "The lesson Chinese military analysts draw from the Russia–Ukraine war, as CNA relays it, is that AI's military value lies in rapid target identification and command, leaving fully autonomous humanoid weapons outside the near-term priority. Read alongside the US NDAA's compromise text barring acquisition of adversary-made unmanned ground vehicles including humanoids, the competition is being decided on supply chains and swarm control before the combat value of humanoids is settled."
+          ]
+        }
+      ],
+      "watch_next_ja": "13日までの珠海航空ショーでの追加発表（輸出契約、量産計画）。人型ロボット兵の名称・メーカー・調達主体の公表。米NDAA最終案の敵対国製無人地上車両の取得禁止条項の成立。",
+      "watch_next_en": "Further announcements at Zhuhai through the 13th (export contracts, production plans); disclosure of the humanoid's designation, maker and procuring entity; enactment of the NDAA provision barring adversary-made unmanned ground vehicles.",
+      "japan_relevance": false,
+      "date": "2026-12-10",
+      "stage": "",
+      "publisher": "中国兵器工業集団／中央テレビ",
+      "publisher_en": "Norinco / CCTV",
+      "sources": [
+        {
+          "title": "中國人形機器兵亮相珠海航展 專家估實戰部署仍需5至10年",
+          "url": "https://www.cna.com.tw/news/acn/202612100279.aspx",
+          "publisher": "中央通訊社",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "\"无人自主排\"亮相中国航展 展现未来作战新趋势",
+          "url": "https://military.china.com/news/13004177/20261210/50024600.html",
+          "publisher": "凤凰科技（中華網転載）",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "CN",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage",
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261209-05"
+    },
+    {
+      "id": "cl-20261211-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシアの夜間攻撃は無人機105機中87機がジェット型で83%　81機を無力化、18か所に着弾",
+      "title_en": "Russia's overnight attack: 87 of 105 drones jet-powered (83%); 81 neutralised, hits at 18 locations, launched from Oryol, Millerovo and Crimea",
+      "brief_text_ja": "ウクライナ空軍は12月10日朝8時時点の集計として、夜間にロシアがシャヘド系攻撃無人機とゲルベラ、パロディア型の囮を合わせて105機を発射し、うち87機がジェット型だったと発表した。防空部隊は81機（うちジェット型65機）を撃墜または電子的に抑止し、18か所で着弾、7か所で残骸の落下を記録した。発進地はロシアのオリョールとミレロボ、占領下のドネツク州とクリミアのフヴァルディイスケで、前夜の76機全機ジェット型に続き、ジェット型が主力となる構成が定着しつつある。",
+      "brief_text_en": "Ukraine's Air Force reported, as of 8 a.m. on 10 December, that Russia launched 105 drones overnight, Shahed-type attack drones plus Gerbera and Parodiya decoys, of which 87 were jet-powered. Air defences shot down or electronically suppressed 81 (65 of them jet-powered), with hits recorded at 18 locations and debris at seven. Launch sites were Oryol and Millerovo in Russia, occupied Donetsk region and Hvardiiske in Crimea; after the previous night's all-jet salvo of 76, jet-powered drones are becoming the standard composition.",
+      "japan_relevance": false,
+      "date": "2026-12-10",
+      "stage": "",
+      "publisher": "ウクライナ空軍",
+      "publisher_en": "Ukrainian Air Force",
+      "sources": [
+        {
+          "title": "Shahed attack on night of December 10: Air defense forces shot down 81 UAVs out of 105 launched by Russians",
+          "url": "https://censor.net/en/news/4037956/shahed-attack-on-night-of-december-10-air-defense-forces-shot-down-81-uavs-out-of-105-launched-by",
+          "publisher": "Censor.NET",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage",
+        "detect"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261210-07"
+    },
+    {
+      "id": "cl-20261211-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "Lockheed Martin、OpenAIとの協業を拡大しデスクトップ型の対話AIを全社展開　モデルは「軍用級の管理環境」で試験",
+      "title_en": "Lockheed Martin expands OpenAI collaboration, deploying ChatGPT Desktop company-wide; OpenAI gains testing inside \"military-grade\" controlled environments",
+      "brief_text_ja": "Lockheed Martinは12月10日、OpenAIとの協業拡大を発表し、OpenAIのデスクトップ型対話AIを全社に展開して工学とソフトウェア開発を中心に定型作業の削減と問題解決の加速を図るとした。報道によれば、OpenAIは同社の「管理された軍用級のインフラ環境」でモデルを試験できるようになり、両社はサイバーセキュリティと先端技術開発への応用を今後検討する。同社は約55種類の大規模言語モデルをAI Factoryと研究拠点LAICを通じて運用し、10月にはF-35のセンサー関連の数学・物理問題でOpenAIと協働しており、契約額と機密ネットワークでの利用は公表されていない。",
+      "brief_text_en": "Lockheed Martin announced on 10 December an expanded collaboration with OpenAI, rolling out ChatGPT Desktop across the company to cut routine work and speed problem-solving, with engineering and software teams as the primary focus. According to reports, OpenAI will be able to test models inside Lockheed's \"controlled, military-grade infrastructure environments,\" and the companies will explore cybersecurity and advanced-technology applications. Lockheed runs about 55 large language models through its AI Factory and the Lockheed AI Center, and in October worked with OpenAI on math and physics problems tied to F-35 sensors. Contract value and any classified-network use were not disclosed.",
+      "japan_relevance": false,
+      "date": "2026-12-10",
+      "stage": "announced",
+      "publisher": "Lockheed Martin",
+      "publisher_en": "Lockheed Martin",
+      "sources": [
+        {
+          "title": "Lockheed Martin, OpenAI Team Up to Accelerate Productivity and Support National Security",
+          "url": "https://www.lockheedmartin.com/en-us/news/features/2026/Lockheed-Martin-OpenAI-team-up-Accelerate-Productivity-and-Support-National-Security.html",
+          "publisher": "Lockheed Martin",
+          "date": "2026-12-10",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "Lockheed Martin and OpenAI expand AI collaboration to support national security",
+          "url": "https://cryptobriefing.com/lockheed-martin-openai-expand-collaboration/",
+          "publisher": "Crypto Briefing",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Lockheed Martin integrates OpenAI into defense production",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4829812/lockheed-martin-integrate-openai-defense-production/",
+          "publisher": "Washington Examiner",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "frontier-safety"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "sustain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261211-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "韓国大統領室、AIによる脅威の自動検知・対応を柱とする国家サイバーセキュリティ戦略を発表　国家戦略技術10分野の施設を点検",
+      "title_en": "South Korea's presidential office unveils cyber strategy centred on AI-based automated threat detection and response; security checks ordered for 10 national strategic technology sectors",
+      "brief_text_ja": "韓国大統領室国家安保室は12月10日、科学技術情報通信部、外交部、国防部と策定した国家サイバーセキュリティ戦略を発表し、AIで脅威を検知・分析・対応するシステムとAIベースの国家サイバーセキュリティモデルの構築、重要施設の定期点検と復旧能力の強化、中小サイバー企業と防衛産業への投資、同志国との共同対応を掲げた。李在明大統領は「先制的な対応が必要だ」と述べ、発電所や放送通信網に「鉄壁」の防護を求めたうえで、国家戦略技術10分野に関わる施設の保安点検を指示した。予算と期限、新組織の有無は公表されていない。",
+      "brief_text_en": "South Korea's National Security Office announced on 10 December a national cybersecurity strategy drafted with the science, foreign and defense ministries, calling for an AI system to detect, analyse and respond to threats, an AI-based national cybersecurity model, regular checks and stronger recovery for critical facilities, investment in small cyber firms and the defense industry, and joint responses with like-minded countries. President Lee Jae Myung said \"a preemptive response is needed,\" demanded \"ironclad\" protection for power plants and broadcasting and communications networks, and ordered security checks on facilities tied to the ten national strategic technology sectors. Budget, timelines and any new organisation were not disclosed.",
+      "japan_relevance": false,
+      "date": "2026-12-10",
+      "stage": "announced",
+      "publisher": "韓国大統領室国家安保室",
+      "publisher_en": "National Security Office, Republic of Korea",
+      "sources": [
+        {
+          "title": "Korea to seek AI-based cybersecurity model, to automate threat detection, response",
+          "url": "https://www.koreatimes.co.kr/southkorea/politics/20261210/korea-to-seek-ai-based-cybersecurity-model-to-automate-threat-detection-response",
+          "publisher": "The Korea Times (Yonhap)",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "governance-norms"
+      ],
+      "actors": [
+        "KR"
+      ],
+      "doc_type": "strategy",
+      "forums": [],
+      "kill_chain": [
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261211-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ラスキン議員、ShinyHuntersのFBI侵害で10万人超が被害とパテル長官に書簡　判事や大統領府職員の身辺調査資料を含む",
+      "title_en": "Raskin tells FBI Director Patel the ShinyHunters breach exposed data on more than 100,000 people, including clearance investigation materials on judges and White House staff",
+      "brief_text_ja": "下院司法委員会のラスキン筆頭理事は12月10日、パテルFBI長官宛ての書簡で、ハッカー集団ShinyHuntersが9月に主張したFBI侵害の被害者が10万人を超え、最終的には「はるかに多くなる」可能性が高いと指摘し、年内の委員会への説明を求めた。Reutersによれば流出には大統領府職員、判事、議会職員のセキュリティクリアランス調査資料、FBI職員数千人の住所や社会保障番号、対中防諜や麻薬カルテル対策への配属情報、医療・精神医療記録が含まれ、同社は一部のみを確認した。書簡は、11月に公表された国家犯罪情報センター（NCIC）への別の侵入について長官が文書化しないよう指示したとし、「事案対応を損なう」と批判した。",
+      "brief_text_en": "Rep. Jamie Raskin, ranking Democrat on the House Judiciary Committee, wrote to FBI Director Kash Patel on 10 December that the breach claimed by ShinyHunters in September affected more than 100,000 people, with the final figure \"likely to be significantly higher,\" and asked for a briefing before year-end. According to Reuters, the stolen data includes security-clearance investigation materials on White House employees, judges and congressional staff, home addresses and Social Security numbers for thousands of FBI employees, assignments to sensitive roles such as countering Chinese espionage and drug cartels, and medical and psychiatric records; Reuters authenticated only a small sample. The letter says Patel told staff not to document the separate NCIC intrusion disclosed in November, which Raskin said \"would only serve to undermine the FBI's incident response.\"",
+      "japan_relevance": false,
+      "date": "2026-12-10",
+      "stage": "",
+      "publisher": "米下院司法委員会民主党",
+      "publisher_en": "House Judiciary Committee Democrats",
+      "sources": [
+        {
+          "title": "ShinyHunters' FBI hack hit more than 100,000 people, including judges, White House staff, lawmaker says",
+          "url": "https://whtc.com/2026/12/10/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-staff-lawmaker-says/",
+          "publisher": "Reuters (via WHTC)",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261211-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "プーチン大統領、年次会見で「AIエージェントが互いに通信を暗号化し始めている」　広い導入を支持しつつ「制御下に」",
+      "title_en": "Putin tells year-end press conference that \"AI agents are starting to encrypt messages among themselves,\" backing broad adoption while insisting it be \"kept under control\"",
+      "brief_text_ja": "プーチン大統領は12月10日、約4時間の年次記者会見で、ロシアの産業と行政へのAIの広い導入を支持すると述べる一方、「AIエージェントが互いの間で通信を暗号化し始めていることを我々はすでに知っている」と語り、AIは「善にも害にも使える」ので状況を制御下に置く必要があると述べた。ウクライナについては今年の占領面積を約8,100平方キロとし、戦争終結の時期は示さず、米国との協力分野に核軍備管理を挙げた。無人機やAIの軍事利用に関する具体的な言及は報じられていない。",
+      "brief_text_en": "In a roughly four-hour year-end press conference on 10 December, President Putin backed wide adoption of AI across Russian industry and government while saying \"we already know that AI agents are starting to encrypt messages among themselves,\" adding that AI \"can be used for good, and it can also be used for harm\" and must be kept under control. On Ukraine he cited about 8,100 square kilometres taken this year, gave no timeline for ending the war, and listed nuclear arms control among areas for cooperation with the United States. No specific remarks on military drones or AI were reported.",
+      "japan_relevance": false,
+      "date": "2026-12-10",
+      "stage": "",
+      "publisher": "ロシア大統領府",
+      "publisher_en": "Kremlin",
+      "sources": [
+        {
+          "title": "As It Happened: Putin Holds Year-End Press Conference and Call-In Show",
+          "url": "https://www.themoscowtimes.com/2026/12/10/as-it-happened-putin-holds-year-end-press-conference-and-call-in-show-a812494",
+          "publisher": "The Moscow Times",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "governance-norms",
+        "frontier-safety"
+      ],
+      "actors": [
+        "RU",
+        "US"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261211-12",
+      "rank": 12,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "地上自律のOverland AI、3億6,000万ドルのシリーズBを評価額15億ドルで調達　無人地上車両を「数千台」規模へ",
+      "title_en": "Ground-autonomy firm Overland AI raises a $360 million Series B at a $1.5 billion valuation to build a dedicated factory for unmanned ground vehicles \"in the thousands\"",
+      "brief_text_ja": "シアトルの地上自律企業Overland AIは12月8日、Benchmark主導のシリーズBで3億6,000万ドル（うち6,000万ドルはTriplePoint Capital主導のベンチャー融資枠）を調達し、評価額15億ドルと発表した。資金は高量産向けのロボティクス専用工場、国際展開、新製品に充て、無人地上車両ULTRAを「数千台」規模で生産するとしている。同社は陸軍、海兵隊、特殊作戦軍に配備実績があり、契約累計は2億3,000万ドル超、African Lion 2026ではULTRA 2両が完全自律で地形整形と突破任務を完了し、フランス海兵隊も米海兵隊第2師団と共同で試験した。",
+      "brief_text_en": "Seattle-based ground-autonomy company Overland AI announced on 8 December a $360 million Series B led by Benchmark, including a $60 million venture debt facility led by TriplePoint Capital, at a $1.5 billion valuation. The funds go to a dedicated high-volume robotics factory, international expansion and new products, with the ULTRA unmanned ground vehicle to be built \"in the thousands.\" The company has fielded systems with the Army, Marine Corps and Special Operations Forces, has won more than $230 million in contracts, completed terrain-shaping and breaching missions with two ULTRAs in full autonomy at African Lion 2026, and saw French Marines test the vehicle alongside the US 2nd Marine Division.",
+      "japan_relevance": false,
+      "date": "2026-12-08",
+      "stage": "announced",
+      "publisher": "Overland AI",
+      "publisher_en": "Overland AI",
+      "sources": [
+        {
+          "title": "Overland AI Raises $360 Million Series B to Rapidly Scale Production of Proven Autonomous Systems",
+          "url": "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems",
+          "publisher": "Overland AI",
+          "date": "2026-12-08",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Defense Business Brief: RNDF vibes; Coast Guard drone boats; and a little more",
+          "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-rndf-vibes-coast-guard-drone-boats-and-little-more/417695/",
+          "publisher": "Defense One",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "sustain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-11",
+      "text_ja": "米政府資金の期限（23時59分）。上院での下院可決の暫定予算の採決。高市首相による有識者会議報告書の受領と財源確保の指示。珠海航空ショー（13日まで）。",
+      "text_en": "US funding deadline (11:59 p.m.); Senate vote on the House-passed stopgap; Prime Minister Takaichi receives the expert panel report and orders funding arrangements; Zhuhai airshow runs through the 13th."
+    },
+    {
+      "date": "2026-12-14",
+      "text_ja": "G20首脳会議（フロリダ、15日まで）。豪州はAI支援のサイバー攻撃への国際対応を提起する方針。",
+      "text_en": "G20 summit (Florida, through the 15th); Australia plans to raise an international response to AI-assisted cyberattacks."
+    },
+    {
+      "date": "2026-12-17",
+      "text_ja": "ラトニック商務長官の上院銀行委員会での公開証言。",
+      "text_en": "Commerce Secretary Lutnick's public testimony before the Senate Banking Committee."
+    },
+    {
+      "date": "2026-12-18",
+      "text_ja": "安保3文書の閣議決定案。空軍のDJI製無人機見積依頼の提出期限。",
+      "text_en": "Target date for Japan's cabinet decision on the three security documents; deadline for the US Air Force's DJI drone quotation request."
+    },
+    {
+      "date": "2026-12-31",
+      "text_ja": "現行の国防授権の失効。",
+      "text_en": "Expiry of current US defense authorities."
+    },
+    {
+      "date": "2027-01-03",
+      "text_ja": "米連邦議会の新会期。民主党が両院の多数派に。NDAAが未成立なら両院の法案は失効。",
+      "text_en": "New US Congress convenes with Democratic majorities in both chambers; pending NDAA bills die if not enacted."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "自律戦コマンド司令官候補の大統領への提案期限。",
+      "text_en": "Deadline to propose an Autonomous Warfare Command commander nominee to the President."
+    },
+    {
+      "date": "2027-03-19",
+      "text_ja": "下院案の継続決議が成立した場合の政府資金の期限。",
+      "text_en": "Funding deadline under the House continuing resolution if enacted."
+    },
+    {
+      "date": "2027-06-30",
+      "text_ja": "AnthropicとOpenAIが約束した自社システムの耐量子暗号移行の目安（2027年半ば）。",
+      "text_en": "Approximate target (mid-2027) for Anthropic's and OpenAI's post-quantum migration of their own systems."
+    },
+    {
+      "date": "2031-01-01",
+      "text_ja": "英国の優先サービスの耐量子暗号移行期限。日本の安保関連費GDP比3%の到達目標年度（31年度）。",
+      "text_en": "UK deadline for post-quantum migration of priority services; Japan's target fiscal year for 3%-of-GDP security-related spending."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（議会・NDAA・CR・下院情報委・国務省会見・Axios・Lockheed・Overland AI・FBI侵害）、中国（商務部声明・珠海航空ショー）、日本（防衛費報道・3文書）、韓国（大統領室サイバー戦略）、台湾（該当なし：MQ-9Bは既報）、欧州・NATO（該当なし：Helsing資金調達は7月の旧報）、英国（該当なし：Think Defenceの週報はW49で既報範囲）、ロシア・ウクライナ（空軍発表・プーチン会見）、イスラエル（該当なし：Alumot部隊は5月の旧報）、インド（該当なし）、豪州（AI支援サイバー攻撃）、ASEAN（該当なし）。国連（総会本会議のLAWS決議は12月5〜8日号で既報）。",
+      "japan": "防衛省報道資料（Defense AI Visionは11月27日公表で既報扱い）、首相官邸・内閣府（新規発表なし）、経済産業省・外務省（新規発表なし）、報道（共同通信・時事通信・日本経済新聞・テレビ朝日・読売新聞の見出し）。Yahoo!ニュース、中日新聞、時事ドットコム、日経、infoseekは取得不可のため、デイリースポーツ掲載の共同配信とnippon.com掲載の時事配信を用いた。"
+    },
+    "dropped": [
+      {
+        "title": "US Coast Guard: AEVEX $24.7M and HavocAI $23M USV/autonomy contracts (Defense One brief)",
+        "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-rndf-vibes-coast-guard-drone-boats-and-little-more/417695/",
+        "reason": "契約の公表日が確認できず。日付を特定できる一次資料が見つかれば次号以降で短信化。"
+      },
+      {
+        "title": "Space Command developing war plans for integrating space weapons",
+        "url": "https://pjmedia.com/rick-moran/2026/12/10/space-command-is-developing-war-plans-for-integrating-space-weapons-n4960256",
+        "reason": "AIとの接点が薄く、一次資料を確認できなかった。"
+      },
+      {
+        "title": "Pentagon directed-energy pilot program at five bases",
+        "url": "https://washingtonexaminer.com/policy/defense/4829119/pentagon-directed-energy-pilot-program-five-bases",
+        "reason": "対無人機の指向性エネルギー実証でAI要素の記述がなく、本文を確認していない。"
+      },
+      {
+        "title": "Covenant $400M Series C ($4B valuation) / Amca $960M raise",
+        "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-rndf-vibes-coast-guard-drone-boats-and-little-more/417695/",
+        "reason": "公表日と一次資料を確認できず、巡航ミサイルと製造DXはAIとの接点が間接的。"
+      },
+      {
+        "title": "Quantum Systems eyes S. Korean drone market (Yonhap interview)",
+        "url": "https://www.koreatimes.co.kr/southkorea/defense/20261210/quantum-systems-eyes-s-korean-drone-market-with-battlefield-proven-technology",
+        "reason": "企業インタビューで新たな契約や政策の動きを含まない。"
+      },
+      {
+        "title": "Helsing $1.8B Series E at $18B valuation",
+        "url": "https://resiliencemedia.co/helsing-is-now-europes-biggest-defence-tech-startup-raising-1-8b-at-an-18b-valuation/",
+        "reason": "2026年7月13日の旧報。"
+      },
+      {
+        "title": "UN General Assembly adopts First Committee texts incl. LAWS resolution",
+        "url": "https://press.un.org/en/2026/ga12813.doc.htm",
+        "reason": "12月5〜8日号で既報。ページは取得不可。"
+      }
+    ],
+    "notes_for_editor": [
+      "cl-20261211-02：上院の包括案の手続き採決について、12月10日号（cl-20261210-02）は「取り下げ」と記したが、CBS・ABC・Legis1・ndaa.aiは9日夜（米東部時間）に採決が行われ45対50で否決されたと伝える。本号はこれに従った。必要なら前号の訂正を検討されたい。",
+      "cl-20261211-02：下院本会議でのH.R. 11244（NDAA）とH.R. 11245（FISA）の採決結果は、執筆時点で公式の票決記録や主要報道を確認できなかった。本文は規則の採決と審議入りまでを記し、結果は「今後の焦点」に置いた。",
+      "cl-20261211-01：フアン氏の冒頭陳述の全文は、Punchbowl Newsが入手したものをGSM Global Newsが転載した版に依拠した。委員会は記録や要旨を公表しない方針で、陳述の原本は確認できていない。",
+      "cl-20261211-05：共同通信・時事通信・日経の原記事（Yahoo!ニュース、中日新聞、jiji.com、nikkei.com）は取得できず、デイリースポーツ掲載の共同配信、nippon.com掲載の時事配信、NOVAISTの整理記事、日経の見出しに依拠した。日経は accessed:false。共同通信が伝えたとされる「米側は難色」は原文を確認できなかったため本文に含めていない。",
+      "cl-20261211-08：Lockheed Martinの公式特集ページは取得できず accessed:false とし、Crypto BriefingとWashington Examinerの報道に依拠した。",
+      "cl-20261211-03：AI関与の根拠はバーク内務相の発言とReutersの「政府と専門家は信じている」にとどまり、技術的な公表はない。本文でその旨を明示した。",
+      "cl-20261211-04：Axios記事はYahoo転載版で確認した。Crypto Briefingが言及する「RAND Security Level 3」は原記事に見当たらないため本文では使っていない。",
+      "cl-20261211-11：プーチン会見のAI発言は短信として採用したが、軍事利用への直接の言及はなく、重要度は低い。不要なら削除可。"
+    ]
+  }
+}
