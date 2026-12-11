@@ -206,7 +206,7 @@
           "heading_ja": "AI標準の法制化と米AI企業首脳への要請",
           "heading_en": "Legislating AI standards and a request to the US AI companies",
           "paragraphs_ja": [
-            "政府は来年AI標準を法制化し、プライバシー改革の次の段階として企業の収集データの制限と不要データの定期削除を義務づける方針で、保持期限の具体化は作業中である。首相は12日に出発してマイアミでのG20に出席し、OpenAIのアルトマン、AnthropicのアモデイStop、GoogleのピチャイStopの各氏と会う。会見で危機の最中に出国することを問われ、「仕事をしに行く」と答えた。",
+            "政府は来年AI標準を法制化し、プライバシー改革の次の段階として企業の収集データの制限と不要データの定期削除を義務づける方針で、保持期限の具体化は作業中である。首相は12日に出発してマイアミでのG20に出席し、OpenAIのアルトマン、Anthropicのアモデイ、Googleのピチャイの各氏と会う。会見で危機の最中に出国することを問われ、「仕事をしに行く」と答えた。",
             "野党のヒューム副党首は協調した国家的対応を求めた。企業への実務的な助言は、不審な活動の豪サイバーセキュリティセンターへの即時報告、パスフレーズ、更新の即時適用、多要素認証の有効化にとどまり、AI標準の法案が開発企業にどの義務を課すかは示されていない。G20での米企業首脳との会談は、国内立法と、モデル提供者の責任をめぐる国際的な議論を接続する場になる。"
           ],
           "paragraphs_en": [
@@ -797,7 +797,7 @@
       "importance": 1,
       "title_ja": "英国防省の新技術責任者、AI攻撃で「7分で麻痺」と警告した発言が報道　「AIエージェントは千人のハッカーの仕事を数秒で」",
       "title_en": "UK MoD's new technology chief warned of \"paralysis in seven minutes\" from AI attacks, The Times reports: \"AI agents can do the work of a thousand hackers in seconds\"",
-      "brief_text_ja": "アルジャジーラが12月11日に伝えたタイムズ紙の報道によれば、約6週間前に英国防省の初代イノベーション担当局長に就いた元陸軍将校でDeloitte出身のアンソニー・リーブス氏は、就任前の経営者向け会合で、大規模なAI主導のサイバー攻撃が電力、交通、金融、通信、水道と供給網を数分の間に順次停止させ、英国を「わずか7分」で麻痺させうると述べ、「AIエージェントは千人のハッカーの仕事を数か月かかる仕事を数秒でこなす」「狙いは物理的破壊というより麻痺だ」と語った。政府は12月公表の国家サイバー行動計画（40超の施策）と、72時間の自活を求める「Be Ready」キャンペーンで備えを促しており、MI6のメトレウェリ長官はドーハ・フォーラムで「広範で複雑なサイバー混乱の期間」を予想すると述べた。",
+      "brief_text_ja": "アルジャジーラが12月11日に伝えたタイムズ紙の報道によれば、約6週間前に英国防省の初代イノベーション担当局長に就いた元陸軍将校でDeloitte出身のアンソニー・リーブス氏は、就任前の経営者向け会合で、大規模なAI主導のサイバー攻撃が電力、交通、金融、通信、水道と供給網を数分の間に順次停止させ、英国を「わずか7分」で麻痺させうると述べ、「AIエージェントは千人のハッカーが数か月かかる仕事を数秒でこなす」「狙いは物理的破壊というより麻痺だ」と語った。政府は12月公表の国家サイバー行動計画（40超の施策）と、72時間の自活を求める「Be Ready」キャンペーンで備えを促しており、MI6のメトレウェリ長官はドーハ・フォーラムで「広範で複雑なサイバー混乱の期間」を予想すると述べた。",
       "brief_text_en": "In a Times report relayed by Al Jazeera on 11 December, Anthony Reeves, a former army officer and Deloitte partner appointed about six weeks earlier as the Ministry of Defence's first director general for innovation, is quoted telling a business forum before taking the post that a large-scale AI-driven cyberattack could bring the UK to a standstill in \"as little as seven minutes\" by taking down power, transport, finance, communications, water and supply chains within minutes of each other, adding that AI agents can \"do the work of a thousand hackers in seconds rather than months\" and that \"the aim is paralysis, not necessarily physical destruction\". The government points to December's National Cyber Action Plan with more than 40 measures and the \"Be Ready\" campaign asking households to cope alone for 72 hours, while MI6 chief Blaise Metreweli told the Doha Forum to expect \"a period of broad, complex cyberdisruption ahead\".",
       "japan_relevance": false,
       "date": "2026-12-11",
