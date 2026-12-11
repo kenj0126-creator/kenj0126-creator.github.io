@@ -1,0 +1,964 @@
+{
+  "week": "2026-W50",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T07:30:00+09:00",
+  "coverage_from": "2026-12-07",
+  "coverage_to": "2026-12-11",
+  "title_ja": "AIの安全保障管理は、能力を持つ企業を国家の内側へ取り込み始めた",
+  "title_en": "U.S. AI Security Policy Has Begun Drawing Capability-Holding Firms inside the State",
+  "lead_ja": "今週、米国では最先端AIを開発する企業が、規制を受ける事業者から、国家が管理すべき能力の保有者へと扱いを変え始めた。NSAは暗号解析研究の停止と要員の機密取扱資格を求めたと報じられ、CIAは中国のAI開発に関する機密情報を主要5社に共有し、当局者は研究所の警備を「無謀」と評した。チップでも、議会の国防授権法最終案が出荷後の所在確認を義務づけ、Nvidiaは自社がシステムの所有権を持ち続ける枠組みを示した。他方、同じ週に被害として現れたのは、豪州の連続侵害のように管理の外で広がる自動化攻撃であり、囲い込みが担えるのは防御の一部にとどまる。日本は防衛費5年66.3兆円の枠組みの中で、AIの能力を持つ事業者をどう管理し、米国の管理体制にどう接続するかを問われている。",
+  "lead_en": "This week the United States began treating the companies that build frontier AI less as regulated businesses and more as holders of capabilities the state must keep in custody. The NSA reportedly asked labs to halt AI cryptanalysis research and weighed security clearances for their staff, the CIA is sharing classified intelligence on Chinese AI with five leading firms, and officials called the labs' physical security 'reckless'. On chips, the final NDAA texts require post-shipment location verification, and Nvidia proposed a framework under which it would retain ownership of its systems. Yet the harm that surfaced in the same week, such as the wave of intrusions in Australia, came from automated attack tools spreading outside any custody regime, so containment can carry only part of the defensive load. Within its new ¥66.3 trillion five-year defence envelope, Japan now has to decide how to govern domestic holders of AI capability and how to connect them to the U.S. custody regime.",
+  "themes": [
+    "frontier-safety",
+    "compute-export",
+    "cyber-ci",
+    "autonomy-laws",
+    "industry-procurement",
+    "governance-norms"
+  ],
+  "sections": [
+    {
+      "id": "cryptanalysis-under-state-custody",
+      "title_ja": "暗号解析の研究に国家の手が入った",
+      "title_en": "The State Reaches into Cryptanalysis Research",
+      "claim_ja": "今週、米国の情報機関は最先端AIの研究段階にまで管理を広げ、企業は利用規約の改定と協力でこれに応じた。",
+      "claim_en": "This week U.S. intelligence agencies extended their reach into the research stage of frontier AI, and the companies responded with policy changes and cooperation.",
+      "paragraphs_ja": [
+        "Reutersは12月6日、NSAがGoogle、OpenAI、Anthropicに対し、AIで暗号の弱点を探す研究を止めるよう求め、3社が応じたと関係者2人の話として報じた。NSAはさらに、機微な暗号研究に携わる企業の要員への機密取扱資格の義務化、商業利用者による解析の制限、重要な発見をNSAが最初に確認する仕組みを検討している。Anthropicは8日、広く使われる暗号を破る手法の開発に自社モデルを使うことを全顧客に禁じ、審査済みの研究者にも例外を設けなかった。同じ日にMicrosoftは、暗号を破るために設計されたAIの禁止、公開前の政府評価と差し止め権限、計算資源の顧客確認を柱とする連邦AI安全法の2027年前半の成立を議会に求めた。",
+        "管理の経路は暗号にとどまらない。Washington Postは8日、CIAが中国のAI開発に関する機密情報をOpenAI、Anthropic、Google、Meta、xAIに共有し、専用の部署を設けていると報じた。Axiosは10日、米当局者が最先端モデルの開発拠点の警備を「無謀」と評し、NSAが未公開モデルを検査して公開を遅らせる場合もあると伝えた。6月2日の大統領令が定めた最大30日の公開前アクセスと合わせると、資格審査、機密の共有、施設の防護、公開前の審査という、防衛産業が秘密を扱う際の管理の要素がAI企業にそろって適用され始めたと考えられる。SIPRIの軍需上位100社にAndurilとPalantirが初めて入ったことも、同じ方向を示唆する。",
+        "ただし、この取り込みは法の形を取る前の段階にある。NSAの要請と検討中の規則は匿名の関係者の証言で伝えられたもので、拘束力も執行機関も定まっていない。CIAの共有は、外国の商業情報を自国企業の競争優位のために集めることを禁じた2014年と2022年の大統領指令との整合が説明されておらず、中国外交部は9日に「重大な懸念」を表明した。暗号研究者と一部の上院議員は、Anthropicの規約を「公開研究の終わり」と批判している。企業の側から立法を求めたMicrosoftの提言は、非公式の要請と自主規制の積み重ねでは管理の範囲と責任の所在が定まりにくい、という認識の表れと読める。"
+      ],
+      "paragraphs_en": [
+        "Reuters reported on 6 December, citing two people familiar with the matter, that the NSA had asked Google, OpenAI and Anthropic to stop using AI to look for weaknesses in cryptography, and that all three complied. The NSA is also weighing mandatory security clearances for company staff doing sensitive cryptographic work, limits on what commercial users can probe, and a mechanism giving it first look at significant findings. On 8 December Anthropic barred all customers from using its models to develop methods for breaking widely used cryptography, with no exception for vetted researchers. The same day Microsoft urged Congress to pass a federal AI safety law in the first half of 2027 built on a ban on AI designed to break encryption, pre-release government evaluation with authority to halt release, and know-your-customer rules for compute.",
+        "The channels of control go beyond cryptography. The Washington Post reported on 8 December that the CIA is sharing classified intelligence on Chinese AI development with OpenAI, Anthropic, Google, Meta and xAI through a dedicated unit. Axios reported on 10 December that U.S. officials consider the security of the Bay Area offices where frontier models are built 'reckless', and that the NSA sometimes inspects unreleased models and delays their release. Taken together with the up-to-30-day pre-release access established by the 2 June executive order, the elements used to govern defence contractors that handle secrets, namely vetting, classified sharing, facility protection and pre-release review, appear to be arriving at AI firms as a set. Anduril and Palantir entering SIPRI's Top 100 for the first time points in the same direction.",
+        "This incorporation has not yet taken legal form, however. The NSA's request and the rules under consideration were reported through anonymous sources, and neither their binding force nor the enforcing agency is settled. The CIA arrangement has not been reconciled publicly with presidential directives from 2014 and 2022 that bar collecting foreign commercial information to give U.S. firms a competitive edge, and China's foreign ministry voiced 'serious concern' on 9 December. Cryptographers and some senators have called Anthropic's policy 'the end of open research'. Microsoft's call for legislation can be read as recognition, from industry itself, that informal requests and self-restraint leave the scope of control and the locus of responsibility unsettled."
+      ],
+      "item_ids": [
+        "cl-20261208-01",
+        "cl-20261210-03",
+        "cl-20261209-04",
+        "cl-20261210-04",
+        "cl-20261211-04",
+        "cl-20261208-02"
+      ],
+      "source_ids": [
+        "W1",
+        "W2",
+        "W3",
+        "W4",
+        "W5",
+        "W6",
+        "W7",
+        "W8",
+        "W9",
+        "W10"
+      ]
+    },
+    {
+      "id": "chips-custody-after-sale",
+      "title_ja": "チップは売った後も管理される",
+      "title_en": "Chips Stay under Control after the Sale",
+      "claim_ja": "計算資源の管理も、輸出時点の許可から、出荷後の所在と所有を追い続ける方式へ移り始めた。",
+      "claim_en": "Control of compute is also shifting from a licence decision at export to continuous tracking of location and ownership after shipment.",
+      "paragraphs_ja": [
+        "上下両院の軍事委員会が12月8日に公表した27年度国防授権法（NDAA）の最終案は、チップ輸出に関する3法案を第103編として本文に取り込んだ。懸念国向けの先端チップには個別許可を義務づけ、商務省は許可の15日前に議会へ通知する。輸出チップには1年以内に所在確認などの「チップ・セキュリティ機構」を求め、閉鎖モデルへの「モデル抽出攻撃」を行う主体のエンティティリスト掲載を210日で判断させる。製造装置については90日で要所を列挙し、150日で同盟国の規制との整合を証明させる。条文は、出荷の可否を一度判断する管理から、出荷後の所在を継続して確かめる管理への移行を法文に書き込んだものである。",
+        "執行の空白も同じ週に露わになった。ニューヨーク南部地区連邦検察は8日、Nvidia製GPU搭載サーバーを中国へ転売した25億ドル規模の事件で、シンガポールのMegaspeed側の資金提供者とされる中国人経営者を追起訴した。NvidiaのフアンCEOは10日、下院情報委員会の秘密聴聞会で自社のチップが中国へ転用されてきたことを認め、統合システムを供給して耐用期間を通じて所有権を保持し、クラウド事業者に最終利用者の開示を求める枠組みを示した。供給企業が販売後も管理者であり続けるこの構想は、AI研究所に求められつつある管理と同じ型をハードウェアの層に当てはめたものと位置づけられる。",
+        "この方式には二つの限界がある。第一に、実効性が一企業の契約条件に依存し、政府内の責任の所在が曖昧になる。ルビオ国務長官は9日に「輸出管理の政策は最終的に商務省が作る」と述べたが、ケネディ、コットン両上院議員は商務省の執行に強い不満を示し、権限の剥奪にも言及した。第二に、相手国と同盟国の反応である。中国商務部は10日、NDAAの対中条項に「断固たる反制」を予告した。出荷後の追跡と製造装置の整合は同盟国の企業にも義務を広げるため、管理の網が広がるほど同盟国との調整の負担も増す。"
+      ],
+      "paragraphs_en": [
+        "The final FY2027 NDAA texts released by the House and Senate Armed Services Committees on 8 December fold three chip-export bills into the law as Title CIII. Advanced chips bound for countries of concern require individual licences, and Commerce must notify Congress 15 days before granting one. Exported chips must carry a 'chip security mechanism', such as location verification, within a year, and Commerce has 210 days to decide whether to list entities that conduct 'model extraction attacks' on closed models. For manufacturing equipment, chokepoints are to be listed in 90 days and allied alignment certified in 150. The text writes into statute a move from a one-time judgement on whether to ship to continuous verification of where chips are after they ship.",
+        "The enforcement gap was laid bare the same week. On 8 December federal prosecutors in the Southern District of New York filed a superseding indictment against a Chinese executive alleged to have financed purchases for Singapore's Megaspeed in a $2.5 billion scheme to divert Nvidia-equipped servers to China. On 10 December Nvidia CEO Jensen Huang acknowledged in a classified House Intelligence Committee hearing that the company's chips had been diverted to China, and proposed that Nvidia supply integrated systems, retain ownership over their service life and require cloud operators to disclose end users. A supplier remaining custodian after the sale applies to hardware the same model now being pressed on AI labs.",
+        "The approach has two limits. First, its effectiveness depends on one company's contract terms, which blurs accountability inside government. Secretary of State Marco Rubio said on 9 December that export-control policy is ultimately made by Commerce, while Senators John Kennedy and Tom Cotton voiced sharp dissatisfaction with Commerce's enforcement, and Kennedy floated stripping its authority. Second, there is the reaction abroad. China's Commerce Ministry promised 'resolute countermeasures' against the NDAA's China provisions on 10 December. Because post-shipment tracking and equipment alignment extend obligations to allied firms, the wider the net, the heavier the burden of coordinating with allies."
+      ],
+      "item_ids": [
+        "cl-20261210-01",
+        "cl-20261209-03",
+        "cl-20261211-01",
+        "cl-20261211-02",
+        "cl-20261207-08",
+        "cl-20261208-08"
+      ],
+      "source_ids": [
+        "W12",
+        "W13",
+        "W14",
+        "W15",
+        "W16",
+        "W17"
+      ]
+    },
+    {
+      "id": "attacks-outside-the-fence",
+      "title_ja": "囲い込みの外で攻撃は自動化されている",
+      "title_en": "Attacks Are Automating Outside the Fence",
+      "claim_ja": "同じ週に被害として現れた脅威は管理対象の最先端モデルの外で広がる攻撃基盤から生じており、囲い込みは防御の一部を担うにとどまる。",
+      "claim_en": "The threats that caused harm this week came from attack tooling spreading outside the frontier models under custody, so containment covers only part of defence.",
+      "paragraphs_ja": [
+        "FBIは12月5日の公共警報で、偵察から持ち出しまでを自動化する攻撃基盤が10月以降、政府・法執行機関を含む重要インフラを標的にしていると警告し、オープンソースの侵入試験ツールARTEXを「超知能に駆動された、大部分が自動化された攻撃」への変化の一例とした。豪州では少なくとも11社が攻撃を受け、豪州郵便は顧客500万人と現旧職員33万5,000人の情報流出を公表した。アルバニージー首相は11日、AIを「主要な要因」と呼び、バーク内務相はARTEXを名指しし、信号局は6分に1件の攻撃が起きていると説明した。",
+        "各国の対応は、能力の封じ込めより防御側の自動化と組織の強化に重心を置いている。FBIは封じ込めの自動化と、AIツールが機微な操作を行う前の人の承認を勧めた。英国は9日、公共部門と重要インフラの身代金支払い禁止、4,000万ポンドの「国家エージェントAI安全部隊」、耐量子暗号への2031年移行期限を含む国家サイバー行動計画を公表した。米国家アカデミーは11日、独立したサイバー軍種の創設に反対し、人材と調達の改革と段階的な拡張を勧告した。豪州は来年AI標準を法制化し、首相はG20に合わせてOpenAI、Anthropic、Googleの首脳と会う予定である。",
+        "この点は本稿の主張に対する有力な反論となる。暗号研究の制限については、企業の要員が世界に分散し外国の競合もいる以上、実効性に乏しいとの専門家の見方が報じられた。NSAなどの機関も、AIによる最近の発見は既存の暗号に「即時かつ広範な脅威」をもたらすものとは見ていない。脅威の多くが既に拡散した道具から来るなら、少数の研究所への管理を強めても被害は減りにくい。他方、豪州が米企業の首脳に製品が脅威を増幅しないよう求めるように、防御の議論でも最先端企業は責任の主体として扱われている。囲い込みと防御の強化は、代替より補完の関係にあると考えるのが妥当である。"
+      ],
+      "paragraphs_en": [
+        "In a public service announcement on 5 December, the FBI warned that attack infrastructure automating everything from reconnaissance to exfiltration has targeted critical-infrastructure organisations, including government and law enforcement, since October, and cited the open-source penetration-testing tool ARTEX as one example of a shift toward 'largely automated attacks driven by super intelligence'. In Australia at least 11 companies were hit, and Australia Post disclosed that data on 5 million customers and 335,000 current and former staff had been exposed. On 11 December Prime Minister Anthony Albanese called AI 'a major factor', Home Affairs Minister Tony Burke named ARTEX, and the Signals Directorate said an attack now occurs every six minutes.",
+        "Governments are putting the weight of their response on automating defence and strengthening organisations more than on containing capability. The FBI recommended automated containment and human approval before AI tools perform sensitive operations. On 9 December the UK published a National Cyber Action Plan that bans ransom payments by the public sector and critical infrastructure, creates a £40 million National Agentic AI Security Unit and sets a 2031 deadline for post-quantum migration. On 11 December the U.S. National Academies came out against a separate cyber service and recommended personnel and acquisition reform with phased expansion. Australia will legislate AI standards next year, and Albanese plans to meet the heads of OpenAI, Anthropic and Google around the G20.",
+        "This is the strongest objection to the argument here. Experts have been reported as doubting that curbs on cryptographic research can work when company staff are spread worldwide and foreign competitors exist, and the NSA and other agencies do not regard recent AI findings as an 'immediate and widespread threat' to existing cryptography. If most of the threat comes from tools that have already diffused, tighter control of a few labs will do little to reduce harm. Yet, as Australia's request that U.S. executives keep their products from amplifying threats shows, frontier firms are treated as responsible parties in the defensive debate too. Containment and stronger defence are best seen as complements rather than substitutes."
+      ],
+      "item_ids": [
+        "cl-20261207-04",
+        "cl-20261211-03",
+        "cl-20261212-02",
+        "cl-20261210-05",
+        "cl-20261212-05",
+        "cl-20261207-09"
+      ],
+      "source_ids": [
+        "W18",
+        "W19",
+        "W20",
+        "W21",
+        "W22",
+        "W23",
+        "W24",
+        "W2",
+        "W37"
+      ]
+    },
+    {
+      "id": "battlefield-after-the-fact",
+      "title_ja": "戦場の自動化には事後の報告制度が付いた",
+      "title_en": "Battlefield Automation Gets After-the-Fact Reporting",
+      "claim_ja": "軍事運用でも自動化は前進し、それを統制する手段は事故報告と用語の再定義という事後的で緩やかな形で整えられている。",
+      "claim_en": "Automation is advancing in military operations as well, and the tools to govern it are taking a looser, after-the-fact form: incident reporting and redefined terms.",
+      "paragraphs_ja": [
+        "戦場では自動化が運用の前提になりつつある。ウクライナ国防省は8日、AIで終末誘導する迎撃無人機がジェット推進型のGeran-5を正面から撃墜したと発表した（信頼度B3）。ウクライナ側が公表したロシアの夜間攻撃の内訳では、ジェット型が過半を占める夜が続き、9日は76機の全てがジェット型だった。珠海航空ショーでは、CETCが1人の操作員で最大96機を制御するとする群制御システムAtlas-A180の輸出型を公開した。マクロン大統領は10日、「戦争の第五の時代」に入ったと述べ、自律兵器をめぐる用語を「ループ内の人間」から「適切な人間の統制」へ改めた。",
+        "米議会の対応は、運用を止める仕組みより、起きたことを記録する仕組みに向かっている。NDAA最終案の第1542条は、国防総省にAI事故の報告と是正を担う全省的なプログラムを義務づけ、2027年から31年まで毎年、事故の件数と深刻度、米軍人の死傷に至った事故の全件を議会に報告させる。開示した職員と契約企業への報復も禁じた。他方、上院の当初案にあった契約企業の72時間以内の通報義務は「迅速な報告」に置き換わった。同じ法案は自律戦コマンドの設置を認め、下院が9日に可決した暫定予算は国防総省のサイバーとAIに20億ドルの特例を設けた。",
+        "研究所とチップに課されつつある事前の管理と比べると、軍の運用に対する統制は事後の記録に多くを依存している。中央軍は6日、F-16の墜落を別の米軍機による「誤った標的設定」と認め、国防総省は「友軍誤射」の語を改めたが、射撃した機体と兵器は公表待ちである。この事例はAIの関与と切り離して扱うべきだが、誤認の検証と公表に時間を要することを示す。報告の定義と期限が条文で曖昧なままなら、事故報告は統制の手段として弱い。中国空軍が珠海で無人智能の統治を議論する多国間の場を提唱したように、規範の主導権をめぐる競争も始まっている。"
+      ],
+      "paragraphs_en": [
+        "On the battlefield, automation is becoming a working assumption. Ukraine's defence ministry announced on 8 December that an interceptor drone using AI terminal guidance had downed a jet-powered Geran-5 head-on (reliability B3). In the breakdowns of Russian night attacks published by Ukraine, jet-powered drones made up the majority on night after night, and on 9 December all 76 were jets. At the Zhuhai air show CETC unveiled an export version of its Atlas-A180 swarm system, which it says lets one operator control up to 96 drones. On 10 December President Emmanuel Macron declared that war had entered its 'fifth age' and changed France's language on autonomous weapons from 'human in the loop' to 'appropriate human control'.",
+        "Congress is building mechanisms to record what happens more than mechanisms to stop operations. Section 1542 of the final NDAA requires the Pentagon to set up a department-wide programme for reporting and remedying AI incidents and to report to Congress each year from 2027 to 2031 on their number and severity, including every incident that led to the death or injury of U.S. personnel. It also bars retaliation against employees and contractors who disclose them. The Senate's original 72-hour notification requirement for contractors, however, became 'prompt reporting'. The same bill authorises an Autonomous Warfare Command, and the stopgap the House passed on 9 December carves out $2 billion for Pentagon cyber and AI.",
+        "Compared with the up-front controls being placed on labs and chips, governance of military operations relies largely on after-the-fact records. On 6 December Central Command acknowledged that the F-16 loss was caused by 'incorrect targeting' by another U.S. aircraft, and the Pentagon retired the term 'friendly fire', but the shooter and weapon are still to be disclosed. The case should be kept separate from any AI involvement, yet it shows how long verifying and disclosing misidentification takes. If the definitions and deadlines for reporting stay vague in the text, incident reporting will be a weak instrument of control. And with China's air force proposing at Zhuhai a multilateral forum on governing unmanned intelligence, competition over who sets the norms has begun."
+      ],
+      "item_ids": [
+        "cl-20261209-02",
+        "cl-20261210-07",
+        "cl-20261209-05",
+        "cl-20261212-03",
+        "cl-20261212-04",
+        "cl-20261210-02",
+        "cl-20261208-04",
+        "cl-20261207-05"
+      ],
+      "source_ids": [
+        "W25",
+        "W30",
+        "W27",
+        "W26",
+        "W13",
+        "W29",
+        "W28",
+        "W31"
+      ]
+    }
+  ],
+  "japan_paragraphs_ja": [
+    "高市首相は12月11日、2027〜31年度の防衛費を約66.3兆円、安全保障関連経費を約90兆円とする意向を表明し、同日の有識者会議報告書はAIと無人機を活用した「新しい戦い方」への対応を求めた。27年度予算ではミサイル誘導に使う「戦術AI衛星」の実証機試作が事項要求から採択される方向と報じられている。予算の枠が固まるにつれて問われるのは、能力を誰がどう管理するかである。米国はAI企業とチップの供給者を国家の管理体制に取り込みつつあり、日本の防衛装備や政府の計算基盤が米国の最先端モデルと計算資源に依存するほど、公開前の審査、所在確認、最終利用者の開示といった米国側の条件が日本の調達と運用にも及ぶと考えられる。",
+    "日本は2025年5月に施行された重要経済安保情報保護活用法により、民間事業者の従業者に適性評価を行う制度を持つ。この制度をAIの開発・運用を担う国内事業者やデータセンター事業者に適用するか、米国の機密共有や公開前審査に相当する仕組みを日本の評価機関とどう接続するかは、18日に予定される安保3文書と、その後の実行計画で具体化すべき論点である。あわせて、自衛隊のAI運用には、NDAAが定めたような事故報告と告発者保護の制度を当初から組み込む方が、後から加えるより負担が小さい。製造装置の同盟国整合を求める条項は、150日の期限で日本の輸出規制にも整合の圧力を及ぼしうる。"
+  ],
+  "japan_source_ids": [
+    "W33",
+    "W34",
+    "W35",
+    "W36",
+    "W13"
+  ],
+  "japan_paragraphs_en": [
+    "On 11 December Prime Minister Sanae Takaichi announced defence spending of about ¥66.3 trillion for FY2027–31 and security-related spending of about ¥90 trillion, and an expert panel report delivered the same day called for adapting to 'new ways of fighting' that use AI and drones. The FY2027 budget is reported to fund a prototype 'tactical AI satellite' for missile guidance. As the envelope firms up, the question becomes who governs these capabilities and how. The United States is drawing AI firms and chip suppliers into a state custody regime, and the more Japan's defence equipment and government compute depend on U.S. frontier models and hardware, the more U.S. conditions such as pre-release review, location verification and end-user disclosure are likely to reach Japanese procurement and operations.",
+    "Since May 2025 Japan has had, under the Act on the Protection and Utilization of Critical Economic Security Information, a system for vetting employees of private companies. Whether to apply it to domestic AI developers, operators and data-centre companies, and how to connect Japan's evaluation bodies to arrangements equivalent to U.S. classified sharing and pre-release review, are issues to be settled in the three security documents due on 18 December and in the implementation plans that follow. Building incident reporting and whistleblower protection of the kind the NDAA sets out into the Self-Defense Forces' use of AI from the start would also cost less than adding them later. The provision requiring allied alignment on manufacturing equipment could put pressure on Japan's export controls within 150 days."
+  ],
+  "verification": [
+    {
+      "text_ja": "NDAA（H.R. 11244）の両院での採決と成立時期。成立後に商務省が負う60日以内の最終規則と、1年以内に義務化される「チップ・セキュリティ機構」の具体像。",
+      "text_en": "Floor votes and enactment of the NDAA (H.R. 11244); after enactment, Commerce's final rule due within 60 days and the design of the 'chip security mechanism' required within a year."
+    },
+    {
+      "text_ja": "NSAが検討する暗号研究の規則が、大統領令・規則・契約条件のいずれの形を取るか。OpenAIとGoogleが利用規約で暗号攻撃をどう扱うか。",
+      "text_en": "Whether the NSA's contemplated rules on cryptographic research take the form of an executive order, a regulation or contract terms, and how OpenAI and Google treat cryptographic attacks in their usage policies."
+    },
+    {
+      "text_ja": "12月14日からのG20首脳会議で、AIを用いたサイバー攻撃への対応が首脳文書に入るか。豪州首相と米AI企業首脳の会談の結果。",
+      "text_en": "Whether the G20 summit opening on 14 December addresses AI-enabled cyberattacks in its leaders' text, and the outcome of the Australian prime minister's meetings with U.S. AI executives."
+    },
+    {
+      "text_ja": "12月17日のラトニック商務長官の議会公聴会で、輸出管理の執行体制と権限の所在がどう扱われるか。",
+      "text_en": "How Commerce Secretary Howard Lutnick's congressional hearing on 17 December handles export-control enforcement and where authority should sit."
+    },
+    {
+      "text_ja": "18日に閣議決定が予定される安保3文書が、AI・無人機の「新しい戦い方」と、AI事業者の情報保全・適性評価をどう書き込むか。",
+      "text_en": "How the three security documents due for Cabinet approval on 18 December treat AI- and drone-based 'new ways of fighting' and information security and vetting for AI companies."
+    }
+  ],
+  "developments": [
+    {
+      "date": "2026-12-05",
+      "title_ja": "FBI、超知能駆動の自動化攻撃で公共警報　ARTEXを一例に",
+      "title_en": "FBI issues public warning on 'super intelligence'-driven automated attacks, citing ARTEX",
+      "actor_ja": "FBI",
+      "actor_en": "FBI",
+      "stage_ja": "警報",
+      "stage_en": "Advisory",
+      "source_ids": [
+        "W18",
+        "W19"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261207-04"
+    },
+    {
+      "date": "2026-12-06",
+      "title_ja": "NSA、AI暗号解析の停止を3社に要請と報道　機密資格と先行閲覧を検討",
+      "title_en": "NSA reportedly asked three labs to halt AI cryptanalysis; weighs clearances and first look",
+      "actor_ja": "米国家安全保障局（報道）",
+      "actor_en": "NSA (reported)",
+      "stage_ja": "要請・検討",
+      "stage_en": "Request / under consideration",
+      "source_ids": [
+        "W1",
+        "W2"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261208-01"
+    },
+    {
+      "date": "2026-12-06",
+      "title_ja": "中央軍、F-16墜落は米軍機の「誤った標的設定」と予備評価",
+      "title_en": "CENTCOM preliminary assessment: F-16 loss caused by 'incorrect targeting' by U.S. aircraft",
+      "actor_ja": "米中央軍",
+      "actor_en": "U.S. Central Command",
+      "stage_ja": "予備評価",
+      "stage_en": "Preliminary assessment",
+      "source_ids": [
+        "W28"
+      ],
+      "confidence": "B2",
+      "item_id": "cl-20261208-04"
+    },
+    {
+      "date": "2026-12-06",
+      "title_ja": "中国空軍、珠海で30か国超と無人智能の研討会　多国間の統治の場を提唱",
+      "title_en": "PLA Air Force hosts unmanned-intelligence forum with 30+ air forces, proposes multilateral governance platform",
+      "actor_ja": "中国人民解放軍空軍",
+      "actor_en": "PLA Air Force",
+      "stage_ja": "会議・提唱",
+      "stage_en": "Forum / proposal",
+      "source_ids": [
+        "W31"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261207-05"
+    },
+    {
+      "date": "2026-12-07",
+      "title_ja": "SIPRI軍需上位100社、AndurilとPalantirが初登場",
+      "title_en": "SIPRI Top 100: Anduril and Palantir enter for the first time",
+      "actor_ja": "SIPRI",
+      "actor_en": "SIPRI",
+      "stage_ja": "統計公表",
+      "stage_en": "Data release",
+      "source_ids": [
+        "W10"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261208-02"
+    },
+    {
+      "date": "2026-12-07",
+      "title_ja": "27年度防衛費10兆円超で調整と報道　戦術AI衛星の実証機を採択",
+      "title_en": "Japan's FY2027 defence budget reportedly to exceed ¥10 trillion, including tactical AI satellite demonstrator",
+      "actor_ja": "日本政府（報道）",
+      "actor_en": "Government of Japan (reported)",
+      "stage_ja": "予算編成",
+      "stage_en": "Budget formulation",
+      "source_ids": [
+        "W34"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261208-03"
+    },
+    {
+      "date": "2026-12-08",
+      "title_ja": "上下両院がNDAA最終案を公表　チップ輸出3法案を第103編に",
+      "title_en": "House and Senate release final NDAA texts; chip-export bills become Title CIII",
+      "actor_ja": "米下院・上院軍事委員会",
+      "actor_en": "House and Senate Armed Services Committees",
+      "stage_ja": "法案（最終案）",
+      "stage_en": "Bill (final text)",
+      "source_ids": [
+        "W12",
+        "W13"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261210-01"
+    },
+    {
+      "date": "2026-12-08",
+      "title_ja": "下院、暫定予算案で国防サイバー・AIに20億ドルの特例",
+      "title_en": "House stopgap carves out $2B for Pentagon cyber and AI",
+      "actor_ja": "米下院歳出委員会",
+      "actor_en": "House Appropriations Committee",
+      "stage_ja": "予算案",
+      "stage_en": "Appropriations bill",
+      "source_ids": [
+        "W29"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261209-01"
+    },
+    {
+      "date": "2026-12-08",
+      "title_ja": "Nvidia搭載サーバーの対中転売でMegaspeed側の中国人CEOを追起訴",
+      "title_en": "Superseding indictment of Chinese CEO tied to Megaspeed over Nvidia server diversion",
+      "actor_ja": "米司法省（ニューヨーク南部地区）",
+      "actor_en": "U.S. Department of Justice (SDNY)",
+      "stage_ja": "起訴",
+      "stage_en": "Indictment",
+      "source_ids": [
+        "W14"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261209-03"
+    },
+    {
+      "date": "2026-12-08",
+      "title_ja": "Microsoft、連邦AI安全法の27年前半成立を議会に要請",
+      "title_en": "Microsoft urges Congress to pass a federal AI safety law in early 2027",
+      "actor_ja": "Microsoft",
+      "actor_en": "Microsoft",
+      "stage_ja": "政策提言",
+      "stage_en": "Policy proposal",
+      "source_ids": [
+        "W5"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261209-04"
+    },
+    {
+      "date": "2026-12-08",
+      "title_ja": "Anthropic、利用規約に「暗号攻撃の禁止」を追加",
+      "title_en": "Anthropic adds a ban on developing cryptographic attacks to its usage policy",
+      "actor_ja": "Anthropic",
+      "actor_en": "Anthropic",
+      "stage_ja": "規約改定",
+      "stage_en": "Policy change",
+      "source_ids": [
+        "W3",
+        "W4"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261210-03"
+    },
+    {
+      "date": "2026-12-08",
+      "title_ja": "CIAが中国AI機密を主要5社に共有とWashington Post",
+      "title_en": "Washington Post: CIA sharing classified intelligence on Chinese AI with five firms",
+      "actor_ja": "CIA（報道）",
+      "actor_en": "CIA (reported)",
+      "stage_ja": "運用（報道）",
+      "stage_en": "Practice (reported)",
+      "source_ids": [
+        "W6",
+        "W7"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261210-04"
+    },
+    {
+      "date": "2026-12-08",
+      "title_ja": "ウクライナ、AI誘導の迎撃無人機がGeran-5を正面から初撃墜と発表",
+      "title_en": "Ukraine says AI-guided interceptor downed a Geran-5 head-on",
+      "actor_ja": "ウクライナ国防省",
+      "actor_en": "Ukrainian Ministry of Defence",
+      "stage_ja": "実戦使用（主張）",
+      "stage_en": "Combat use (claimed)",
+      "source_ids": [
+        "W25"
+      ],
+      "confidence": "B3",
+      "item_id": "cl-20261209-02"
+    },
+    {
+      "date": "2026-12-08",
+      "title_ja": "珠海でCETCが輸出型の群制御システムAtlas-A180を公開",
+      "title_en": "CETC unveils export Atlas-A180 swarm system at Zhuhai",
+      "actor_ja": "中国電子科技集団",
+      "actor_en": "CETC",
+      "stage_ja": "展示",
+      "stage_en": "Exhibition",
+      "source_ids": [
+        "W30"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261209-05"
+    },
+    {
+      "date": "2026-12-09",
+      "title_ja": "英国、国家サイバー行動計画を公表　エージェントAI安全部隊を新設",
+      "title_en": "UK publishes National Cyber Action Plan with an agentic AI security unit",
+      "actor_ja": "英内閣府",
+      "actor_en": "UK Cabinet Office",
+      "stage_ja": "計画",
+      "stage_en": "Plan",
+      "source_ids": [
+        "W23"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261210-05"
+    },
+    {
+      "date": "2026-12-10",
+      "title_ja": "フアンCEO、秘密聴聞で所有権保持の転売防止枠組みを提示",
+      "title_en": "Huang proposes ownership-retention anti-diversion framework in classified hearing",
+      "actor_ja": "Nvidia／米下院情報委員会",
+      "actor_en": "Nvidia / House Intelligence Committee",
+      "stage_ja": "証言・提案",
+      "stage_en": "Testimony / proposal",
+      "source_ids": [
+        "W15"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261211-01"
+    },
+    {
+      "date": "2026-12-10",
+      "title_ja": "中国商務部、NDAAの対中条項に「断固たる反制」を予告",
+      "title_en": "China's Commerce Ministry promises 'resolute countermeasures' to NDAA China provisions",
+      "actor_ja": "中国商務部",
+      "actor_en": "Chinese Ministry of Commerce",
+      "stage_ja": "声明",
+      "stage_en": "Statement",
+      "source_ids": [
+        "W16"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261211-02"
+    },
+    {
+      "date": "2026-12-10",
+      "title_ja": "米当局者、フロンティアAI研究所の警備を「無謀」と批判とAxios",
+      "title_en": "Axios: U.S. officials call frontier lab security 'reckless'",
+      "actor_ja": "米政府当局者（報道）",
+      "actor_en": "U.S. officials (reported)",
+      "stage_ja": "評価（報道）",
+      "stage_en": "Assessment (reported)",
+      "source_ids": [
+        "W8"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261211-04"
+    },
+    {
+      "date": "2026-12-10",
+      "title_ja": "豪首相、AI支援のサイバー攻撃の波に世界的対応を要請",
+      "title_en": "Australian PM calls for global response to wave of AI-assisted cyberattacks",
+      "actor_ja": "豪州政府",
+      "actor_en": "Australian Government",
+      "stage_ja": "声明",
+      "stage_en": "Statement",
+      "source_ids": [
+        "W21"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261211-03"
+    },
+    {
+      "date": "2026-12-10",
+      "title_ja": "Lockheed Martin、OpenAIとの協業を全社に拡大",
+      "title_en": "Lockheed Martin expands OpenAI collaboration company-wide",
+      "actor_ja": "Lockheed Martin",
+      "actor_en": "Lockheed Martin",
+      "stage_ja": "導入",
+      "stage_en": "Adoption",
+      "source_ids": [
+        "W11"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261211-08"
+    },
+    {
+      "date": "2026-12-10",
+      "title_ja": "マクロン大統領、「戦争の第五の時代」を宣言し「適切な人間の統制」へ",
+      "title_en": "Macron declares the 'fifth age of war' and shifts to 'appropriate human control'",
+      "actor_ja": "フランス大統領府",
+      "actor_en": "Élysée",
+      "stage_ja": "演説",
+      "stage_en": "Speech",
+      "source_ids": [
+        "W27"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261212-03"
+    },
+    {
+      "date": "2026-12-10",
+      "title_ja": "NDAA最終案、国防総省にAI事故の報告ハブを義務づけと報道",
+      "title_en": "Final NDAA would require a Pentagon AI incident-reporting hub",
+      "actor_ja": "米連邦議会",
+      "actor_en": "U.S. Congress",
+      "stage_ja": "法案（最終案）",
+      "stage_en": "Bill (final text)",
+      "source_ids": [
+        "W26",
+        "W13"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261212-04"
+    },
+    {
+      "date": "2026-12-11",
+      "title_ja": "豪首相「AIは主要因」、信号局がAI攻撃ツールの勧告を公表",
+      "title_en": "Australian PM calls AI 'a major factor'; ASD publishes advisory on AI-enabled offensive tools",
+      "actor_ja": "豪州政府・豪州信号局",
+      "actor_en": "Australian Government / ASD",
+      "stage_ja": "声明・勧告",
+      "stage_en": "Statement / advisory",
+      "source_ids": [
+        "W20",
+        "W22"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261212-02"
+    },
+    {
+      "date": "2026-12-11",
+      "title_ja": "米国家アカデミー、独立サイバー軍種の創設に反対",
+      "title_en": "National Academies oppose creating a separate cyber service",
+      "actor_ja": "米国科学・工学・医学アカデミー",
+      "actor_en": "National Academies",
+      "stage_ja": "報告書",
+      "stage_en": "Report",
+      "source_ids": [
+        "W24"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261212-05"
+    },
+    {
+      "date": "2026-12-11",
+      "title_ja": "高市首相、防衛費5年66.3兆円を表明　有識者会議はAI・無人機の「新しい戦い方」を要請",
+      "title_en": "Takaichi announces ¥66.3 trillion five-year defence spending; panel urges AI- and drone-based 'new ways of fighting'",
+      "actor_ja": "首相官邸・内閣官房",
+      "actor_en": "Prime Minister's Office / Cabinet Secretariat",
+      "stage_ja": "方針表明",
+      "stage_en": "Policy announcement",
+      "source_ids": [
+        "W32",
+        "W33"
+      ],
+      "confidence": "",
+      "item_id": "cl-20261212-01"
+    }
+  ],
+  "reading": [
+    {
+      "source_id": "W13",
+      "reason_ja": "チップ輸出の第103編とAI事故報告の第1542条を条文で確かめられ、出荷後管理と事後報告の設計の違いが読み取れる。",
+      "reason_en": "The statutory text of Title CIII and Section 1542 shows the contrast between post-shipment control and after-the-fact reporting."
+    },
+    {
+      "source_id": "W5",
+      "reason_ja": "企業が自ら求める連邦AI安全法の骨格で、暗号解読AIの禁止や公開差し止め権限など国家管理の範囲を企業側から示している。",
+      "reason_en": "Industry's own blueprint for a federal AI safety law, setting out from the company side how far state control should reach."
+    },
+    {
+      "source_id": "W20",
+      "reason_ja": "AIを用いた攻撃ツールの実際の手口を政府機関が整理した資料で、囲い込みの外で進む脅威の具体像を把握できる。",
+      "reason_en": "A government agency's account of how AI-enabled offensive tools are actually used, showing the threat developing outside any custody regime."
+    },
+    {
+      "source_id": "W24",
+      "reason_ja": "新組織の創設より既存組織の改革を選んだ419ページの合意報告で、AI時代のサイバー防衛の組織論の基準になる。",
+      "reason_en": "A 419-page consensus report favouring reform over a new service, likely to anchor debate on organising cyber defence in the AI era."
+    },
+    {
+      "source_id": "W23",
+      "reason_ja": "エージェント型AIへの対処部隊や耐量子移行期限を含む40超の措置で、防御強化型の政策パッケージの代表例である。",
+      "reason_en": "Forty-plus measures including an agentic AI security unit and a post-quantum deadline: a model defence-first policy package."
+    }
+  ],
+  "sources": [
+    {
+      "id": "W1",
+      "title": "US NSA weighs curbs on AI cryptography work, seeks first look at findings (Reuters)",
+      "publisher": "Reuters (via Business Standard)",
+      "url": "https://www.business-standard.com/amp/world-news/us-nsa-weighs-curbs-on-ai-cryptography-work-seeks-first-look-at-findings-126120700058_1.html",
+      "date": "2026-12-07",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W2",
+      "title": "NSA told AI labs to halt AI-enabled encryption research as it mulls tighter restrictions",
+      "publisher": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/06/nsa-told-ai-labs-to-halt-ai-enabled-encryption-research-as-it-mulls-tighter-restrictions/",
+      "date": "2026-12-06",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W3",
+      "title": "Usage Policy – Do Not Develop Cryptographic Attacks",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/legal/aup",
+      "date": "2026-12-08",
+      "kind": "primary",
+      "accessed": false
+    },
+    {
+      "id": "W4",
+      "title": "Anthropic updates usage policy to ban breaking of cryptography",
+      "publisher": "Computerworld",
+      "url": "https://www.computerworld.com/article/4258157/anthropic-updates-usage-policy-to-ban-breaking-of-cryptography.html",
+      "date": "2026-12-08",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W5",
+      "title": "AI safety can't wait—We need bold action now to protect the public",
+      "publisher": "Microsoft",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "date": "2026-12-08",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W6",
+      "title": "CIA is sharing secret economic intelligence with top AI companies, officials say",
+      "publisher": "The Washington Post",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+      "date": "2026-12-08",
+      "kind": "media",
+      "accessed": false
+    },
+    {
+      "id": "W7",
+      "title": "Trump's CIA is Sharing Chinese Tech Secrets With U.S. AI Companies: Report",
+      "publisher": "Gizmodo",
+      "url": "https://gizmodo.com/trumps-cia-is-sharing-chinese-tech-secrets-with-u-s-ai-companies-report-2000850545",
+      "date": "2026-12-08",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W8",
+      "title": "Behind the Curtain: Unsafe AI houses",
+      "publisher": "Axios (via Yahoo News)",
+      "url": "https://www.yahoo.com/news/us/articles/behind-curtain-unsafe-ai-houses-104533851.html",
+      "date": "2026-12-10",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W9",
+      "title": "New Executive Order Addressing Early Government Access to Frontier AI Models",
+      "publisher": "WilmerHale",
+      "url": "https://www.wilmerhale.com/en/insights/client-alerts/20260602-new-executive-order-addressing-early-government-access-to-frontier-ai-models",
+      "date": "2026-06-02",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W10",
+      "title": "Global arms industry revenues reach record high, as 85 of the Top 100 arms companies report growth",
+      "publisher": "SIPRI",
+      "url": "https://www.sipri.org/media/press-release/2026/global-arms-industry-revenues-reach-record-high-85-top-100-arms-companies-report-growth",
+      "date": "2026-12-07",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W11",
+      "title": "Lockheed Martin, OpenAI Team Up to Accelerate Productivity and Support National Security",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/news/features/2026/Lockheed-Martin-OpenAI-team-up-Accelerate-Productivity-and-Support-National-Security.html",
+      "date": "2026-12-10",
+      "kind": "primary",
+      "accessed": false
+    },
+    {
+      "id": "W12",
+      "title": "Rogers Releases FY27 NDAA Text",
+      "publisher": "House Armed Services Committee",
+      "url": "https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6792",
+      "date": "2026-12-08",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W13",
+      "title": "H.R. 11244 – Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+      "publisher": "House Committee on Rules",
+      "url": "https://rules.house.gov/bill/119/NDAA-FY-27",
+      "date": "2026-12-08",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W14",
+      "title": "Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China",
+      "publisher": "U.S. Department of Justice (SDNY)",
+      "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "date": "2026-12-08",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W15",
+      "title": "Full Text of Huang's Statement to the House Intelligence Committee",
+      "publisher": "GSM Global News",
+      "url": "https://gsmglobalnews.com/article/d20261210-huangintel2.html",
+      "date": "2026-12-10",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W16",
+      "title": "商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问",
+      "publisher": "中国商務部（新華網掲載）",
+      "url": "https://www.news.cn/world/20261210/bff32d63e0b244e6a151cd8abcc24ff4/c.html",
+      "date": "2026-12-10",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W17",
+      "title": "Senators Blast Lutnick Over Restricted Nvidia Chips Reaching China",
+      "publisher": "Forbes",
+      "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/06/sen-john-kennedy-says-congress-could-axe-lutnicks-authority-over-export-controls-after-nvidia-scandal/",
+      "date": "2026-12-06",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W18",
+      "title": "Public Service Announcement I-120526-PSA",
+      "publisher": "FBI / IC3",
+      "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+      "date": "2026-12-05",
+      "kind": "primary",
+      "accessed": false
+    },
+    {
+      "id": "W19",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "publisher": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "date": "2026-12-05",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W20",
+      "title": "Recent experiences of AI-enabled offensive security tools",
+      "publisher": "Australian Signals Directorate",
+      "url": "https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools",
+      "date": "2026-12-11",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W21",
+      "title": "Albanese calls for global response to wave of AI-fuelled hacks (Reuters)",
+      "publisher": "InnovationAus",
+      "url": "https://www.innovationaus.com/albanese-calls-for-global-response-to-wave-of-ai-fuelled-hacks/",
+      "date": "2026-12-10",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W22",
+      "title": "Anthony Albanese addresses nation as he reveals Australia under attack 'every six minutes'",
+      "publisher": "Yahoo News Australia",
+      "url": "https://au.news.yahoo.com/anthony-albanese-addresses-nation-as-he-reveals-australia-under-attack-every-six-minutes-015509972.html",
+      "date": "2026-12-11",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W23",
+      "title": "National Cyber Action Plan",
+      "publisher": "UK Cabinet Office",
+      "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html",
+      "date": "2026-12-09",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W24",
+      "title": "Assessment of Organizational Models for U.S. Cyber Forces in a Highly Dynamic World",
+      "publisher": "National Academies of Sciences, Engineering, and Medicine",
+      "url": "https://www.nationalacademies.org/projects/DEPS-CSTB-25-02/publication/29397",
+      "date": "2026-12-11",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W25",
+      "title": "AI-guided drone takes down Geran-5 head-on, Ukraine says",
+      "publisher": "Kyiv Independent",
+      "url": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says/",
+      "date": "2026-12-08",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W26",
+      "title": "NDAA proposals would require DOD to reveal unsafe and unintended AI incidents",
+      "publisher": "DefenseScoop",
+      "url": "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents/",
+      "date": "2026-12-10",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W27",
+      "title": "150 ans de l'École de guerre",
+      "publisher": "Élysée",
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+      "date": "2026-12-10",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W28",
+      "title": "US Fighter Accidentally Shot Down F-16 Near Iran, Pentagon Says",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/us-fighter-jet-accidentally-shot-down-f-16-iran-pentagon/",
+      "date": "2026-12-06",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W29",
+      "title": "House appropriators propose funding stopgap with $2B boost for DoD cyber, AI",
+      "publisher": "Breaking Defense",
+      "url": "https://breakingdefense.com/2026/12/house-appropriators-propose-funding-stopgap-with-2b-boost-for-dod-cyber-ai/",
+      "date": "2026-12-08",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W30",
+      "title": "China unveils 144-drone Atlas AI swarm system with single-operator control at Zhuhai air show",
+      "publisher": "Dunya News",
+      "url": "https://dunyanews.tv/en/World/987218-china-unveils-144drone-atlas-ai-swarm-system-with-singleoperator-con",
+      "date": "2026-12-08",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W31",
+      "title": "Chinese Air Force calls for peaceful development of unmanned intelligence",
+      "publisher": "Xinhua",
+      "url": "https://english.news.cn/20261206/81ed590badd0449b8994b92c2c841511/c.html",
+      "date": "2026-12-06",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W32",
+      "title": "「総合的な国力から安全保障を考える有識者会議」報告書",
+      "publisher": "内閣官房",
+      "url": "https://www.cas.go.jp/jp/seisaku/boueiryoku_kaigi/sogoteki_dai6/houkokusyo.pdf",
+      "date": "2026-12-11",
+      "kind": "primary",
+      "accessed": false
+    },
+    {
+      "id": "W33",
+      "title": "PM Takaichi Announces 5-Year Defense Spending of 66.3 T. Yen (Jiji Press)",
+      "publisher": "nippon.com",
+      "url": "https://www.nippon.com/en/articles/-/58811",
+      "date": "2026-12-11",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W34",
+      "title": "【独自】２７年度防衛費、１０兆円超　政府、国際政策局新設へ（共同通信）",
+      "publisher": "デイリースポーツ／共同通信",
+      "url": "https://www.daily.co.jp/society/main/2026/12/07/0021113840.shtml",
+      "date": "2026-12-07",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W35",
+      "title": "重要経済安保情報の保護及び活用に関する法律（令和6年法律第27号）",
+      "publisher": "内閣府",
+      "url": "https://www.cao.go.jp/keizai_anzen_hosho/hogokatsuyou/hogokatsuyou.html",
+      "date": "2024-05-17",
+      "kind": "primary",
+      "accessed": true
+    },
+    {
+      "id": "W36",
+      "title": "セキュリティ・クリアランス制度の概要を重要経済安保情報保護活用法に基づき解説",
+      "publisher": "BUSINESS LAWYERS（アンダーソン・毛利・友常法律事務所）",
+      "url": "https://www.businesslawyers.jp/articles/1402",
+      "date": "2025-12-26",
+      "kind": "media",
+      "accessed": true
+    },
+    {
+      "id": "W37",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "date": "2026-12-05",
+      "kind": "media",
+      "accessed": true
+    }
+  ],
+  "item_ids": [
+    "cl-20261207-04",
+    "cl-20261207-05",
+    "cl-20261207-08",
+    "cl-20261207-09",
+    "cl-20261208-01",
+    "cl-20261208-02",
+    "cl-20261208-03",
+    "cl-20261208-04",
+    "cl-20261208-08",
+    "cl-20261209-01",
+    "cl-20261209-02",
+    "cl-20261209-03",
+    "cl-20261209-04",
+    "cl-20261209-05",
+    "cl-20261210-01",
+    "cl-20261210-02",
+    "cl-20261210-03",
+    "cl-20261210-04",
+    "cl-20261210-05",
+    "cl-20261210-07",
+    "cl-20261211-01",
+    "cl-20261211-02",
+    "cl-20261211-03",
+    "cl-20261211-04",
+    "cl-20261211-08",
+    "cl-20261212-01",
+    "cl-20261212-02",
+    "cl-20261212-03",
+    "cl-20261212-04",
+    "cl-20261212-05"
+  ],
+  "internal": {
+    "scan": "日次6号（2026-12-07〜12-12、handoff/daily）を全件確認。補足として、NSAの要請に関するSiliconANGLEの報道、6月2日の大統領令（公開前アクセス）の解説、重要経済安保情報保護活用法の内閣府ページと施行日・適性評価の解説を確認した。",
+    "notes_for_editor": [
+      "主張の中心（AI企業の国家管理への取り込み）は、NSAの要請・CIAの共有・Axiosの報道など匿名情報源に依拠する報道が多い。本文では報道として書き分けた。",
+      "CIAの共有と2014年・2022年大統領指令の整合は日次原稿の記述に従った（WaPo本文は直接未確認）。",
+      "日本にとっての論点で、MATCH法相当条項が日本の輸出規制に及ぼす影響は推論として記した。",
+      "F-16の事例はAIの関与が示されていないため、事後検証の時間を示す例としてのみ用いた。"
+    ]
+  }
+}
