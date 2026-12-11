@@ -1,0 +1,982 @@
+{
+  "edition_date": "2026-12-12",
+  "generated_at": "2026-12-12T06:05:00+09:00",
+  "window_from": "2026-12-11T06:15:00+09:00",
+  "edition_title_ja": "「新しい戦い方」に値札と報告義務が付いた日",
+  "edition_title_en": "A Price Tag and a Reporting Duty for the \"New Way of Fighting\"",
+  "edition_dek_ja": "日本の5年総額、米国のAI事故報告義務、豪州のAI標準法制化、仏大統領の「第五の時代」が同じ週に並んだ。",
+  "edition_dek_en": "Japan's five-year total, a US duty to report military AI incidents, Australia's AI standards and Macron's \"fifth age of war\" arrived in the same week.",
+  "lead_points_ja": [
+    "11日の動きを貫くのは、AIと無人機を前提にした「新しい戦い方」が、各国で予算の総額、法律上の報告義務、立法の予告という具体的な制度に姿を変えたことである。高市首相は2027〜31年度の防衛費を約66.3兆円、安全保障関連経費を約90兆円とし、有識者会議は国債に依拠しない財源とAI・無人機への対応を求めた。",
+    "米議会の27年度NDAA最終案は、国防総省にAI事故と脆弱性の全省的な報告ハブを義務づけ、死傷事故の全件報告と内部告発者の保護を盛り込んだ。他方で契約企業の72時間通報は「迅速な報告」へ後退した。米国家アカデミーは独立サイバー軍種の創設に反対し、段階的拡張を勧告した。",
+    "豪州のアルバニージー首相は国民向けに「AIは主要因」と述べ、内務相はエージェント型の攻撃ツールARTEXを名指しした。政府は来年AI標準を法制化し、首相はG20に合わせてOpenAI、Anthropic、Googleの首脳と会う。マクロン大統領は10日、「戦争の第五の時代」を宣言し、「適切な人間の統制」とMistralへの欧州の支援を訴えた。",
+    "米上院は下院可決の3月19日までの暫定予算の討論終結を85対14で可決し、NDAAと国防補正は「別々に、できるとしても」扱う。ロシアの夜間攻撃は巡航・弾道ミサイル36発超と無人機158機（うちジェット型107機）に及び、ウクライナ空軍は164を無力化したと発表した。"
+  ],
+  "lead_points_en": [
+    "The thread running through 11 December is that the AI- and drone-centred \"new way of fighting\" took concrete institutional form in several countries at once: a spending total, a statutory reporting duty and a promise of legislation. Prime Minister Takaichi set defence spending for FY2027–31 at about ¥66.3 trillion and security-related spending at about ¥90 trillion, while the government's expert panel ruled out debt-based funding and stressed AI and unmanned systems.",
+    "The final FY2027 NDAA text would require the Pentagon to run a department-wide hub for AI incidents and vulnerabilities, with a full accounting of incidents causing death or injury and protection for whistleblowers; a 72-hour contractor notification was softened to \"prompt reporting\". The US National Academies advised against a separate cyber service and recommended phased expansion instead.",
+    "Australia's Prime Minister Albanese told the nation that AI is \"a major factor\" in the attacks, and the Home Affairs minister named the agentic attack tool ARTEX. The government will legislate AI standards next year, and Albanese will meet the heads of OpenAI, Anthropic and Google around the G20. President Macron declared a \"fifth age of war\" on the 10th, shifting to \"appropriate human control\" and asking Europe to back Mistral.",
+    "The US Senate invoked cloture 85–14 on the House-passed stopgap to 19 March, with the NDAA and the defence supplemental to be handled \"separately, if at all\". Russia's overnight strike used more than 36 cruise and ballistic missiles and 158 drones, 107 of them jet-powered; Ukraine's Air Force reported 164 neutralised."
+  ],
+  "items": [
+    {
+      "id": "cl-20261212-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 3,
+      "title_ja": "高市首相、防衛費5年66.3兆円・関連経費90兆円を表明　有識者会議は国債に依拠せずAI・無人機の「新しい戦い方」を要請",
+      "title_en": "Takaichi sets five-year defence spending at ¥66.3 trillion and security-related spending at ¥90 trillion; expert panel rules out debt and calls for AI- and drone-based \"new way of fighting\"",
+      "lead_ja": "高市早苗首相は12月11日夜、首相官邸で記者団に、2027年度から31年度までの5年間の防衛費総額を約66.3兆円とする意向を表明した。同日、「総合的な国力から安全保障を考える有識者会議」が報告書を提出し、AIや無人機を活用した「新しい戦い方」への対応を重視するとともに、防衛財源について国債発行を前提とすることがあってはならないと明記した。現行計画の約43兆円から約23兆円の上積みは、米軍再編費などを含む安全保障関連経費で約90兆円、最終年度の31年度にGDP比3%という枠組みの中に置かれ、首相は14日からのG20でトランプ大統領に説明する考えである。",
+      "lead_en": "On the evening of 11 December, Prime Minister Sanae Takaichi told reporters at her office that defence spending for the five years from FY2027 to FY2031 will total about ¥66.3 trillion. The same day, the Advisory Panel on Security from the Perspective of Comprehensive National Power delivered its report, which stresses responding to a \"new way of fighting\" built on AI and unmanned systems and states that defence funding must never presuppose the issuance of government bonds. The roughly ¥23 trillion increase over the current plan's ¥43 trillion sits inside a wider frame of about ¥90 trillion in security-related spending, reaching 3% of GDP in FY2031, and Takaichi intends to explain the decision to President Trump at the G20 from the 14th.",
+      "sections": [
+        {
+          "heading_ja": "66.3兆円、70兆円、90兆円の三つの数字",
+          "heading_en": "Three numbers: ¥66.3 trillion, ¥70 trillion and ¥90 trillion",
+          "paragraphs_ja": [
+            "時事通信によれば、首相は5年間の防衛費を約66.3兆円とし、防衛費を中心とする安全保障関連経費は最終年度の31年度に約20兆円、GDP比約3%に達する見通しである。ロイターは、財政投融資2〜3兆円を防衛産業基盤の強化に充てて防衛力整備の総額を約70兆円とし、米軍再編費などを含む安全保障関連経費全体を約90兆円に調整したと伝えた。31年度の純粋な防衛費は13.5兆円で、26年度GDP（約690兆円見込み）の約2%に相当する。",
+            "朝雲新聞は現行計画の約43兆円から約23兆円の増額と整理し、ロイターは54%増、年平均13.3兆円で今年度GDP見通しの約1.9%と計算した。数週間続いた防衛省と財務省の折衝は、関連経費を広く取り込んでGDP比3%の到達を示しつつ、防衛費本体の伸びを60兆円台に収める形で決着した。したがって、どの数字を「防衛費」と呼ぶかが、対外説明と国内の財源議論の両方を左右する構造になっている。"
+          ],
+          "paragraphs_en": [
+            "According to Jiji Press, the five-year defence total is about ¥66.3 trillion, and security-related spending centred on defence is expected to reach about ¥20 trillion, or roughly 3% of GDP, in FY2031. Reuters reported that ¥2–3 trillion in Fiscal Investment and Loan Program funds will go to strengthening the defence industrial base, bringing the total for building defence capability to about ¥70 trillion, while overall security-related spending including US force realignment costs was set at about ¥90 trillion. Core defence spending in FY2031 would be ¥13.5 trillion, about 2% of projected FY2026 GDP of roughly ¥690 trillion.",
+            "Asagumo Shimbun framed the increase as about ¥23 trillion over the current ¥43 trillion plan; Reuters put it at 54%, an average of ¥13.3 trillion a year, or about 1.9% of this fiscal year's projected GDP. Weeks of negotiation between the Defence Ministry and the Finance Ministry ended with a formula that reaches 3% of GDP by counting related spending broadly while holding core defence spending in the ¥60 trillions. Which figure is called \"defence spending\" therefore shapes both the explanation to allies and the domestic debate on funding."
+          ]
+        },
+        {
+          "heading_ja": "国債に依拠しない財源と来年末の法人課税判断",
+          "heading_en": "Funding without bonds and a corporate-tax decision at the end of next year",
+          "paragraphs_ja": [
+            "共同通信によれば、報告書は防衛費増額と安定財源確保の必要性を指摘し、国債発行を前提とすることがあってはならないと強調したうえで、歳出効率化で財源を確保しつつ、不足分は国民全体の負担も視野に入れるべきだとした。首相は66.3兆円について「5分の4は歳出改革などで確保する」と述べ、残る5分の1は「法人課税も含め来年末に方針を示す」とした。31年度に必要となる追加財源4.6兆円は「広く負担を分かち合う必要があり、段階的に確保する」と説明した。",
+            "当面の財源は、税制措置、防衛力強化資金、決算剰余金、歳出改革、予算編成改革、一時的な税外収入で賄う。時事は31年度に新たに約0.9兆円が必要になり、法人税措置などを検討すると伝えた。首相は小泉防衛相、片山財務相、与党税制調査会の幹部に財源措置などの検討を指示しており、増税の判断は来年末まで持ち越される。非核三原則の扱いなど公表分以外の論点について、首相は「引き続き詰めの作業を行っている」と述べるにとどめた。"
+          ],
+          "paragraphs_en": [
+            "Kyodo reported that the panel's report calls for higher defence spending and stable funding, insists that funding must never presuppose bond issuance, and says the shortfall after spending efficiencies should be borne by the public as a whole. Takaichi said four-fifths of the ¥66.3 trillion will be secured through spending reform and similar measures, and that for the remaining fifth she will set a policy \"including corporate taxation\" by the end of next year. The additional ¥4.6 trillion needed in FY2031 \"must be shared broadly and secured in stages\".",
+            "Near-term funding will come from tax measures, the defence capability strengthening fund, settlement surpluses, spending reform, budget-process reform and one-off non-tax revenue. Jiji reported that about ¥0.9 trillion in new revenue will be needed in FY2031 and that corporate-tax measures are among the options. Takaichi has instructed Defence Minister Koizumi, Finance Minister Katayama and the ruling parties' tax commission leadership to work on funding, leaving the tax decision until the end of 2027. On points outside the published outline, including the three non-nuclear principles, she said only that \"work to finalise them continues\"."
+          ]
+        },
+        {
+          "heading_ja": "AI・無人アセットの「新しい戦い方」と産業基盤",
+          "heading_en": "AI, unmanned assets and the industrial base behind the \"new way of fighting\"",
+          "paragraphs_ja": [
+            "報告書は、複雑化する安全保障環境を踏まえ、AIや無人機を活用した「新しい戦い方」への対応が重要だとした。朝雲新聞によれば、政府は無人アセットやAIを活用した「新しい戦い方」への対応とスタンド・オフ防衛能力の強化を進め、防衛産業基盤の抜本的な強化に乗り出す。財投2〜3兆円を産業基盤に充てる設計は、装備品の購入予算とは別の経路で製造能力と研究開発に資金を流す試みであり、11月27日公表の防衛省のAI構想（Defense AI Vision）と予算面で接続することになる。",
+            "ロイターは、ウクライナと中東の戦訓を踏まえて日本が軍用無人機の取得とAIの活用に向かい、長期戦に備えて長射程ミサイルを含む弾薬の備蓄を拡大する見通しだと報じた。他方で、円安と装備・人件・建設費の上昇が既に予算の購買力を侵食しており、総額の上積みがどの程度の能力に換算されるかは、年内に改定される安保3文書と27年度予算案の積み上げで見えてくる。"
+          ],
+          "paragraphs_en": [
+            "The report says that, given an increasingly complex security environment, responding to a \"new way of fighting\" that uses AI and unmanned aircraft is essential. According to Asagumo Shimbun, the government will pursue that response together with stronger stand-off defence capabilities and a fundamental strengthening of the defence industrial base. Channelling ¥2–3 trillion of FILP money into the industrial base creates a funding route for manufacturing capacity and R&D separate from equipment procurement, and connects in budget terms with the Defence Ministry's Defense AI Vision published on 27 November.",
+            "Reuters reported that Japan is acquiring military drones and turning to AI, drawing lessons from the wars in Ukraine and the Middle East, and is expected to expand munitions stocks including longer-range missiles for a prolonged conflict. At the same time, a weaker yen and rising equipment, labour and construction costs have already eroded the budget's purchasing power, so how much capability the larger total buys will become clear only through the three security documents due by year-end and the FY2027 budget request."
+          ]
+        },
+        {
+          "heading_ja": "NATO基準では1.7%、G20での対米説明",
+          "heading_en": "About 1.7% on NATO's definition, and the explanation due at the G20",
+          "paragraphs_ja": [
+            "ロイターによれば、米国は同盟国にGDP比3.5%の国防支出を求めており、今回の計画はその水準に届かない。ヘグセス国防長官は5日の演説で、日本は「相応の責任を果たす」べきだと述べ、3.5%を約束した韓国を称賛した。航空万能論GFの独自計算では、66.3兆円の年平均約13.3兆円を当該年の名目GDPで割るNATO基準では約1.7%にとどまり、政府が示す「26年度GDP基準で2%」とは測り方が異なる。安全保障関連経費のGDP比3%という日本独自の指標が、米国の求める中核的な国防費の基準と噛み合うかが、対米説明の焦点になる。",
+            "首相は14日からのG20首脳会議に合わせてトランプ大統領に決定を説明する考えであり、ノー次官補が9日に小泉防衛相と会談した直後の表明という順序は、同盟国への説明を意識した日程と読める。年内の3文書改定で数字が文書に固定された後、来年末の税制措置の判断と27年度予算の国会審議が、計画の実効性を測る次の指標になる。"
+          ],
+          "paragraphs_en": [
+            "Reuters noted that Washington has asked allies to spend 3.5% of GDP on defence and that the plan falls short of that level; Defense Secretary Hegseth said in a speech on the 5th that Japan should \"pull its weight\" and praised South Korea for committing to 3.5%. By the independent calculation of the Japanese defence blog Grand Fleet, dividing the ¥13.3 trillion annual average by each year's nominal GDP, as NATO does, yields only about 1.7%, a different measure from the government's \"2% of FY2026 GDP\". Whether Japan's own metric of 3% of GDP in security-related spending can be reconciled with the core-defence benchmark the US uses is the central question for the explanation to Washington.",
+            "Takaichi intends to brief President Trump on the sidelines of the G20 summit from the 14th, and the announcement coming two days after Assistant Secretary Noh met Defence Minister Koizumi reads as a sequence designed with allied consultations in mind. Once the figures are fixed in the three security documents by year-end, the tax decision at the end of 2027 and Diet deliberation on the FY2027 budget will be the next measures of whether the plan holds."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月14〜15日のG20での日米首脳のやり取り。12月18日を目安とする安保3文書の閣議決定と、防衛費66.3兆円・関連経費90兆円の文書上の内訳。27年度予算案の防衛費と、AI・無人アセット関連の計上額。来年末の法人課税を含む税制措置の方針。",
+      "watch_next_en": "Takaichi–Trump exchanges at the G20 on 14–15 December; the cabinet decision on the three security documents targeted for 18 December and the documented breakdown of ¥66.3 trillion and ¥90 trillion; the FY2027 budget request for defence and its AI and unmanned-asset lines; the tax policy, including corporate taxation, due by the end of 2027.",
+      "japan_relevance": true,
+      "date": "2026-12-11",
+      "stage": "announced",
+      "publisher": "首相官邸・内閣官房",
+      "publisher_en": "Prime Minister's Office / Cabinet Secretariat of Japan",
+      "sources": [
+        {
+          "title": "総合的な国力から安全保障を考える有識者会議（令和8年12月11日）",
+          "url": "https://www.kantei.go.jp/jp/105/actions/202612/11sougouanzenhosyou.html",
+          "publisher": "首相官邸",
+          "date": "2026-12-11",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "「総合的な国力から安全保障を考える有識者会議」報告書（令和8年12月11日）",
+          "url": "https://www.cas.go.jp/jp/seisaku/boueiryoku_kaigi/sogoteki_dai6/houkokusyo.pdf",
+          "publisher": "内閣官房",
+          "date": "2026-12-11",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "PM Takaichi Announces 5-Year Defense Spending of 66.3 T. Yen",
+          "url": "https://www.nippon.com/en/articles/-/58811",
+          "publisher": "nippon.com（時事通信）",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "防衛費5年で66.3兆円、法人税含め財源検討 「来年末に方針」と高市首相",
+          "url": "https://www.newsweekjapan.jp/articles/-/343035",
+          "publisher": "ニューズウィーク日本版（ロイター）",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Japan sets $410 billion defence plan as US presses allies for more",
+          "url": "https://www.yahoo.com/news/articles/japan-sets-410-billion-defence-125424632.html",
+          "publisher": "Reuters（Yahoo! News）",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "首相、防衛費規模決定へ ５年総額、財源措置指示",
+          "url": "https://www.toonippo.co.jp/articles/-/2422778",
+          "publisher": "東奥日報（共同通信）",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "防衛費５年間で66.3兆円 追加財源4.6兆円 税制措置は来年末までに検討",
+          "url": "https://www.asagumo-news.com/post/26121109",
+          "publisher": "朝雲新聞",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "今後5年間の防衛費総額は66.3兆円、NATO基準ならGDP比1.7％程度",
+          "url": "https://grandfleet.info/japan-related/total-defense-spending-over-the-next-five-years-will-reach-66-3-trillion-yen-approximately-1-7-of-gdp-based-on-nato-standards/",
+          "publisher": "航空万能論GF",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "JP",
+        "US"
+      ],
+      "doc_type": "official-report",
+      "forums": [
+        "bilateral"
+      ],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261211-05"
+    },
+    {
+      "id": "cl-20261212-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "豪首相、「AIは主要因」と表明し攻撃ツールARTEXを名指し　来年AI標準を法制化、G20で米AI企業首脳と会談へ",
+      "title_en": "Albanese tells Australians AI is \"a major factor\" and names the agentic attack tool ARTEX; AI standards to be legislated next year and talks with US AI chiefs at the G20",
+      "lead_ja": "豪州のアルバニージー首相は12月11日、シドニーでバーク内務相とともに会見し、Woolworths、豪州郵便、Bunnings、NABなどを襲った一連のサイバー攻撃について「AIの急速な発展が世界的な事案の増加に寄与している。すべての事案の原因ではないが、主要な要因である」と述べた。バーク内務相は犯罪集団がAI能力を手にしたとして、エージェント型の攻撃フレームワークARTEXを最も顕著な例に挙げ、信号局（ASD）のブラッドショー長官は6分に1件の攻撃が起きる「加速するサイバー脅威の新時代」に入ったと説明した。政府は来年AI標準を法制化し、首相はG20に合わせてOpenAI、Anthropic、Googleの首脳と会い、製品が脅威を増幅しないよう求める。",
+      "lead_en": "At a press conference in Sydney on 11 December with Home Affairs Minister Tony Burke, Prime Minister Anthony Albanese said of the attacks on Woolworths, Australia Post, Bunnings, NAB and others that \"the rapid development of AI is contributing to the rise of these incidents globally. It's not the cause of every incident, but it is a major factor.\" Burke said criminal gangs now have AI capabilities they lacked before and named the agentic attack framework ARTEX as the most notable example, while Australian Signals Directorate chief Abigail Bradshaw described a \"new era of accelerated cybersecurity threats\" with an attack every six minutes. The government will legislate AI standards next year, and Albanese will meet the heads of OpenAI, Anthropic and Google around the G20 to press them to ensure their products do not add to the threat.",
+      "sections": [
+        {
+          "heading_ja": "「AIは主要因」と名指しされたARTEX",
+          "heading_en": "\"A major factor\": ARTEX named from the podium",
+          "paragraphs_ja": [
+            "首相は「人間がAIの統制を保たなければならない」と述べ、脅威は現実だとしつつ「対応は可能だ」と国民に呼びかけた。バーク内務相はARTEXを名指ししたが、豪州の今回の攻撃に使われたかは確認していないと留保した。ASDの既存の勧告によれば、ARTEXは脅威主体が悪用するエージェント型AIフレームワークで、複数のエージェントが並列に動き、戦術が成功するか時間切れになるまで適応と再試行を続ける。従来型のマルウェアより正規の認証情報とIDの悪用を好み、隠密性より速度を優先するため「騒がしい」という特徴も記されている。",
+            "チャーマーズ財務相は国家と非国家の主体が混在すると述べ、ASDは帰属より修復を優先するとした。一連の事案が互いに関連しているか、誰が背後にいるかは公表されておらず、首相は豪州郵便の侵害が自身に伝わるまでの短い遅れを擁護した。10日に「世界的な対応」を求めた段階から、AIツールの名指しと国内立法の予告へ踏み込んだ点が、この日の変化である。"
+          ],
+          "paragraphs_en": [
+            "Albanese said that \"humans must remain in control of artificial intelligence\" and told the public that the threats are real but can be answered. Burke named ARTEX while adding that he could not confirm it had been used in the Australian attacks. ASD's existing advisory describes ARTEX as an agentic AI framework abused by threat actors, in which multiple agents run in parallel and keep adapting and retrying a tactic until it succeeds or time runs out; such tools favour the abuse of legitimate credentials and identities over traditional malware and trade stealth for speed, which makes them \"noisy\".",
+            "Treasurer Jim Chalmers described a mix of state and non-state actors, and ASD said remediation comes before attribution. Whether the incidents are linked, and who is behind them, has not been disclosed, and the Prime Minister defended a brief delay before he was told of the Australia Post breach. The shift from the call for a \"global response\" on the 10th to naming a specific AI tool and promising domestic legislation is what changed on the 11th."
+          ]
+        },
+        {
+          "heading_ja": "数分で全域侵害に至った事例と広がる被害",
+          "heading_en": "Minutes to domain-wide compromise, and a widening list of victims",
+          "paragraphs_ja": [
+            "ASDの勧告は、豪州のある事案で攻撃者が初期侵入から相互接続された2組織の全域侵害まで数分で到達し、EDRが20分以内に検知した時点で既に認証情報と特権アクセスを奪われていたと記す。別の事案では、第三者の学習管理プラットフォームとウェブホスティングを踏み台に豪州の組織へ達し、3組織が対応を迫られてサービスを停止した。オンプレミスからクラウドへの横展開も、弱いID管理とAPI、特権設定の悪用で起きている。",
+            "被害は11日時点でWoolworths、豪州郵便、NABに加え、Wesfarmers傘下のBunnings（顧客・取引先約7万件）、送金業のOFX（顧客資金への影響なし）、TFE Hotels（7日に予約情報の一部）に広がり、司法長官省では家族紛争解決実務者約2,500人の登録簿で「サイバー事案」が起き、身分証明書へのアクセスの証拠はないとされた。内閣の国家安全保障委員会が開かれ、国家調整メカニズムが州・準州を含めて動いている。"
+          ],
+          "paragraphs_en": [
+            "ASD's advisory records an Australian incident in which an actor went from initial access to domain-wide compromise of two interconnected organisations within minutes; endpoint detection fired within 20 minutes, but credentials and privileged access had already been taken. In another case, an AI tool compromised third-party learning-management platforms and web hosting to reach an Australian organisation, forcing three organisations into incident response and service outages. Pivots from on-premises systems into cloud environments exploited weak identity workflows, APIs and privileged-access configurations.",
+            "By the 11th the victims included, beyond Woolworths, Australia Post and NAB, Wesfarmers' Bunnings (about 70,000 customer and supplier records), the money-transfer firm OFX (no client funds affected) and TFE Hotels (some reservation details on 7 December), while the Attorney-General's Department reported a \"cyber incident\" involving a register of about 2,500 family dispute resolution practitioners with no evidence that identity documents were accessed. The National Security Committee of Cabinet has met and the National Coordination Mechanism, which includes the states and territories, is active."
+          ]
+        },
+        {
+          "heading_ja": "AI標準の法制化と米AI企業首脳への要請",
+          "heading_en": "Legislating AI standards and a request to the US AI companies",
+          "paragraphs_ja": [
+            "政府は来年AI標準を法制化し、プライバシー改革の次の段階として企業の収集データの制限と不要データの定期削除を義務づける方針で、保持期限の具体化は作業中である。首相は12日に出発してマイアミでのG20に出席し、OpenAIのアルトマン、AnthropicのアモデイStop、GoogleのピチャイStopの各氏と会う。会見で危機の最中に出国することを問われ、「仕事をしに行く」と答えた。",
+            "野党のヒューム副党首は協調した国家的対応を求めた。企業への実務的な助言は、不審な活動の豪サイバーセキュリティセンターへの即時報告、パスフレーズ、更新の即時適用、多要素認証の有効化にとどまり、AI標準の法案が開発企業にどの義務を課すかは示されていない。G20での米企業首脳との会談は、国内立法と、モデル提供者の責任をめぐる国際的な議論を接続する場になる。"
+          ],
+          "paragraphs_en": [
+            "The government will legislate AI standards next year, and the next tranche of privacy reform, due in the new year, would limit how much data companies collect and require regular deletion of data they no longer need, with retention limits still being worked out. Albanese leaves on the 12th for the G20 in Miami, where he plans to meet OpenAI's Sam Altman, Anthropic's Dario Amodei and Google's Sundar Pichai; asked about departing mid-crisis, he replied, \"I'm leaving to do my work.\"",
+            "Deputy Opposition Leader Jane Hume called for a coordinated national response. Practical advice to businesses so far goes no further than reporting unusual activity to the Australian Cyber Security Centre at once, using passphrases, applying updates immediately and enabling multi-factor authentication, and the obligations the AI standards bill would place on developers have not been set out. The meetings with US company leaders at the G20 will connect the domestic legislation with the international argument over model providers' responsibilities."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月14〜15日のG20でのアルバニージー首相とAI企業首脳の会談内容。ASDによる帰属の公表の有無。Woolworthsのオンラインサービスの全面復旧。来年提出予定のAI標準法案とプライバシー改革第2弾の条文。",
+      "watch_next_en": "What Albanese and the AI company leaders agree at the G20 on 14–15 December; whether ASD publishes an attribution; full restoration of Woolworths' online services; the text of next year's AI standards bill and the second tranche of privacy reform.",
+      "japan_relevance": false,
+      "date": "2026-12-11",
+      "stage": "announced",
+      "publisher": "豪州政府・豪州信号局",
+      "publisher_en": "Australian Government / Australian Signals Directorate",
+      "sources": [
+        {
+          "title": "Recent experiences of AI-enabled offensive security tools",
+          "url": "https://www.cyber.gov.au/advisory/recent-experiences-of-ai-enabled-offensive-security-tools",
+          "publisher": "Australian Signals Directorate",
+          "date": "2026-12-11",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "What did Albanese say about the cyber attacks? AI a 'major factor', privacy laws next year",
+          "url": "https://www.nacionale.com/en/articles/what-did-albanese-say-cyber-attacks-press-conference-ai-privacy-law-woolworths",
+          "publisher": "Nacionale",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Anthony Albanese addresses nation as he reveals Australia under attack 'every six minutes'",
+          "url": "https://au.news.yahoo.com/anthony-albanese-addresses-nation-as-he-reveals-australia-under-attack-every-six-minutes-015509972.html",
+          "publisher": "Yahoo News Australia",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Albanese urges calm as cyber attacks hit Woolworths, Australia Post and federal agencies",
+          "url": "https://neoskosmos.com/en/2026/12/11/news/australia/albanese-cyber-attacks-woolworths-australia-post/",
+          "publisher": "Neos Kosmos",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "frontier-safety",
+        "governance-norms"
+      ],
+      "actors": [
+        "AU",
+        "US"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261211-03"
+    },
+    {
+      "id": "cl-20261212-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "マクロン大統領、「戦争の第五の時代」を宣言　「適切な人間の統制」へ転換し、Mistralを「欧州の公共財」に",
+      "title_en": "Macron declares a \"fifth age of war\", moves from \"human in the loop\" to \"appropriate human control\" and calls Mistral \"a European public good\"",
+      "lead_ja": "フランスのマクロン大統領は12月10日、パリの陸軍士官学校（エコール・ミリテール）のフォッシュ講堂で、戦争大学（エコール・ド・ゲール）創設150年の式典に臨み、AIとロボット化が「真の人類学的断絶」をもたらし「我々は新しい時代、戦争の第五の時代に本格的に入った」と述べた。演説は、AIと無人機の問題が使用の是非から「急速かつ大規模な一般化」に移ったとし、自律兵器に関する用語を「ループ内の人間」から「適切な人間の統制」へ改めたうえで、Mistral AIを欧州の「最良の希望」であり「欧州の公共財」と呼んで資金と販路の保証を求めた。欧州の首脳が軍事AIの時代区分、統制の原則、産業政策を一つの演説で結びつけた点に意味がある。",
+      "lead_en": "On 10 December, at the Foch amphitheatre of the École militaire in Paris, President Emmanuel Macron marked the 150th anniversary of the École de guerre by declaring that AI and robotisation amount to \"a genuine anthropological rupture\" and that \"we are entering fully into a new age: the fifth age of war\". The speech said the question for AI and drones has moved from whether to use them to their \"rapid and massive generalisation\", replaced \"human in the loop\" with \"appropriate human control\" as the governing term for AI-enabled weapons, and called Mistral AI Europe's \"best hope\" and \"a European public good\" deserving guaranteed financing and markets. Its significance lies in a European head of state tying together a periodisation of military AI, a control principle and an industrial policy in a single address.",
+      "sections": [
+        {
+          "heading_ja": "「第五の時代」と人類学的断絶",
+          "heading_en": "The \"fifth age\" and an anthropological rupture",
+          "paragraphs_ja": [
+            "エリゼ宮が公表した正文（「口述のみが正文」）によれば、大統領はAIが「意思決定の根本的な加速、戦場の非物質化と透明化」を可能にすると述べ、AIの「幻覚」と認知的な飽和の危険にも触れた。新華社によれば、フランスはAI、無人機、ロボットを広く用いて軍の変革を加速しなければならず、欧州は戦略的・軍事的能力と産業の独立を強化し、新たな依存を避けるため革新的技術を加速すべきだと訴えた。",
+            "演説は、2018年の国防イノベーション庁、2024年の国防AI省庁、大西洋無人艇小艦隊、PendragonとHypAIRionの各計画、主権クラウドと計算能力を既存の布石として列挙した。2022年春に始めた「戦争経済」については、DGAが担う長期プログラムと、消耗品としての無人機・弾薬・ソフトウェアの短期調達という「二つの時計」を区別しており、無人機を消耗品として買う発想が公式の語彙に定着している。"
+          ],
+          "paragraphs_en": [
+            "In the text released by the Élysée (\"only the spoken version is authoritative\"), the President said AI enables \"a radical acceleration of decision-making, the dematerialisation and transparency of the battlefield\", and warned of AI \"hallucinations\" and cognitive saturation. According to Xinhua, he said France must make widespread use of AI, drones and robots to accelerate the transformation of its armed forces, and that Europeans must strengthen strategic and military capability and industrial independence while accelerating breakthrough technologies to avoid new dependencies.",
+            "The speech listed the Defence Innovation Agency of 2018, the ministerial defence AI agency of 2024, the Atlantic naval drone flotilla, the Pendragon and HypAIRion projects, and a sovereign cloud with computing capacity as groundwork already laid. On the \"war economy\" launched in spring 2022, it distinguished \"two clocks\": long programmes run by the DGA and short-cycle purchases of consumable drones, munitions and software, so that buying drones as consumables is now part of the official vocabulary."
+          ]
+        },
+        {
+          "heading_ja": "「ループ内の人間」から「適切な人間の統制」へ",
+          "heading_en": "From \"human in the loop\" to \"appropriate human control\"",
+          "paragraphs_ja": [
+            "大統領は、人間の関与を示す従来の「ループ内の人間」という表現から「適切な人間の統制」という概念へ移ると明言し、その統制は武力紛争法の遵守を可能にするものでなければならないとした。この用語は、2025年2月のパリAI行動サミットで仏が主導した「AI対応兵器システムにおける人間の統制維持に関するパリ宣言」の語彙と重なり、CCWの政府専門家会合が9月に採択した「統制と人間の判断」の要素とも整合する。",
+            "一方で、「適切」の中身をどの段階で誰が判断するかは演説で定義されておらず、2027年夏に向けて報じられる戦闘ロボット部隊の編成や消耗型無人機の大量調達が進むほど、統制の実装が問われる。11月のCCW再検討会議が拘束力ある文書の交渉開始に合意できなかった後だけに、主要な軍事大国の元首が「適切な人間の統制」を自国の原則として語った意味は、国際規範の議論に跳ね返る。"
+          ],
+          "paragraphs_en": [
+            "The President said explicitly that the language of human involvement moves from the familiar \"human in the loop\" to the concept of \"appropriate human control\", and that such control must make compliance with the law of armed conflict possible. The term matches the vocabulary of the Paris Declaration on Maintaining Human Control in AI-Enabled Weapon Systems that France led at the February 2025 AI Action Summit, and is consistent with the \"control and human judgement\" element adopted by the CCW Group of Governmental Experts in September.",
+            "What counts as \"appropriate\", and who decides it at which stage, was left undefined, and the question of implementation will sharpen as the combat-robotics unit reported for summer 2027 and large purchases of consumable drones proceed. Coming after the November CCW Review Conference failed to agree to negotiate a binding instrument, a major military power's head of state adopting \"appropriate human control\" as national doctrine feeds back into the international norms debate."
+          ]
+        },
+        {
+          "heading_ja": "Mistralを欧州の公共財とする要請",
+          "heading_en": "Asking Europe to treat Mistral as a public good",
+          "paragraphs_ja": [
+            "大統領は欧州のフロンティアAI企業について「それはMistral AIだ」「唯一の存在だ」と述べ、同社を「我々の最良の希望」「欧州の公共財」と位置づけて、資金調達と販路を保証し産業連携を築くよう欧州各国に求めた。「各自がばらばらに」進む姿勢を戒め、有志連合、前方抑止、欧州介入イニシアティブを欧州の防衛協力の実績として挙げた。",
+            "予算面では、軍事計画法を通じて10年で国防予算を倍増させ、2024〜30年の軍事計画法は4,130億ユーロ、8月に公布された更新で360億ユーロを上積みしたと説明したうえで、それでは足りないと述べた。米国と中国の企業への依存を減らす目的で一社を名指しする手法は、各国が競って自国企業を推す欧州の防衛AI市場に、フランスが先手を打った形である。"
+          ],
+          "paragraphs_en": [
+            "Of Europe's frontier AI companies the President said \"it is Mistral AI\" and \"the only one\", calling the company \"our best hope\" and \"a European public good\" and urging European governments to guarantee its financing and market access and build industrial partnerships. He warned against an \"every man for himself\" approach and cited the Coalition of the Willing, forward deterrence and the European Intervention Initiative as evidence of European defence cooperation.",
+            "On budgets, he said the military programming laws had doubled the defence budget in ten years, with the 2024–2030 law at €413 billion and the update promulgated in August adding €36 billion, and that this will not be enough. Naming a single company in order to reduce dependence on US and Chinese firms is France's opening move in a European defence AI market where each government is tempted to promote its own champion."
+          ]
+        }
+      ],
+      "watch_next_ja": "仏国防省による演説の実施計画（戦闘ロボット部隊、無人艇小艦隊、国防AI省庁の予算）。欧州各国のMistral支援への反応とEU防衛産業計画との接続。2027年のCCWでの「適切な人間の統制」の語彙の扱い。",
+      "watch_next_en": "The French Defence Ministry's implementation plan (combat-robotics unit, naval drone flotilla, defence AI agency budget); other European governments' response to the Mistral request and its link to EU defence-industry programmes; how \"appropriate human control\" is treated at the CCW in 2027.",
+      "japan_relevance": false,
+      "date": "2026-12-10",
+      "stage": "announced",
+      "publisher": "フランス大統領府",
+      "publisher_en": "Élysée (Presidency of the French Republic)",
+      "sources": [
+        {
+          "title": "150 ans de l'École de guerre.",
+          "url": "https://www.elysee.fr/emmanuel-macron/2026/12/10/150-ans-de-lecole-de-guerre",
+          "publisher": "Élysée",
+          "date": "2026-12-10",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Macron calls for European cooperation in AI, stressing AI use in warfare",
+          "url": "https://english.news.cn/europe/20261210/7c920460b67a4bf9b1f1aac8c7dd6fa1/c.html",
+          "publisher": "Xinhua",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Macron Calls for 'Existential' Military Overhaul to Meet AI‑Driven 'Fifth Age of War'",
+          "url": "https://particle.news/story/macron-calls-for-existential-military-overhaul-to-meet-aidriven-fifth-age-of-war",
+          "publisher": "Particle News",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "governance-norms",
+        "frontier-safety"
+      ],
+      "actors": [
+        "EU"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [
+        "ccw-gge",
+        "political-declaration"
+      ],
+      "kill_chain": [
+        "decide"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261212-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "NDAA最終案、国防総省にAI事故の報告ハブを義務づけ　死傷事故の全件報告と告発者保護、72時間通報は「迅速な報告」に後退",
+      "title_en": "Final FY2027 NDAA text would make the Pentagon run an AI incident and vulnerability hub, with a full accounting of deaths and injuries and whistleblower protection; a 72-hour notice became \"prompt reporting\"",
+      "lead_ja": "12月8日に公表された27年度国防授権法（NDAA）の上下両院の最終案は、第1542条で国防総省にAI事故と欠陥の報告、追跡、分析、是正を担う全省的な集中プログラムの設置を求める。DefenseScoopが10日に伝えた条文によれば、国防長官は担当官を指名し、2027年から31年まで毎年、事故の件数と深刻度、主な失敗の傾向、是正措置に加え、米軍人の死亡または身体的損害に至ったAI事故の全件を議会国防委員会に報告する。AI事故を開示した職員と契約企業への報復を禁じる保護規定も盛り込まれた一方、上院の当初案にあった契約企業の72時間以内の通報義務は「迅速な報告」という文言に置き換わり、対象となるリスクと期限の定義は条文に見当たらない。",
+      "lead_en": "The House and Senate conference text of the FY2027 National Defense Authorization Act released on 8 December would, in Section 1542, require the Pentagon to establish a centralised, department-wide programme for reporting, tracking, analysing and remediating AI incidents and deficiencies. As DefenseScoop reported on the 10th, the defense secretary would designate an official to lead it and submit annual reports to the congressional defense committees from 2027 through 2031 covering the number and severity of incidents, major failure trends and corrective actions, together with a detailed accounting of every AI incident that caused death or bodily harm to a US service member. The text adds safeguards against retaliation for officials and contractors who disclose AI mishaps, but an earlier Senate requirement that contractors notify the Pentagon within 72 hours became \"prompt reporting\", with covered risks and deadlines left undefined.",
+      "sections": [
+        {
+          "heading_ja": "ニアミスを含む全省的な報告ハブ",
+          "heading_en": "A department-wide hub that counts near-misses",
+          "paragraphs_ja": [
+            "条文の目的は、繰り返し生じるリスク、失敗モード、脆弱性、構造的な弱点を特定し、AIに関わる作戦上の事故、故障、予期しない挙動、ニアミスを記録して、緩和策と試験・調達・サイバーセキュリティ・配備の判断に反映させることにある。Future of Life Instituteのハムザ・チャウドリー氏は、合理的に予見できる状況での意図しない危害に報告義務を課す点を「軍事AIで初めてのニアミス基準」と評価した。",
+            "条項は、モラン（共和・テキサス）、ホワイトサイズ（民主・カリフォルニア）、ジェイコブス（民主・カリフォルニア）の3議員が今年提出した超党派法案に由来し、両院の最終案に共通して残った。国防総省のAI利用が「前年比20倍」と説明される局面で、事故の全省的な集計が制度化されれば、議会は初めて配備規模と事故率を突き合わせる材料を得ることになる。"
+          ],
+          "paragraphs_en": [
+            "The stated purpose is to identify recurring risks, failure modes, vulnerabilities and systemic weaknesses, to document AI-related operational incidents, failures, unexpected behaviours and near-miss events, and to feed mitigation and decisions on testing, procurement, cybersecurity and deployment. Hamza Chaudhry of the Future of Life Institute said that imposing a reporting duty for unintended harm under reasonably foreseeable circumstances \"creates the first near-miss standard for military AI\".",
+            "The provision stems from a bipartisan House bill introduced this year by Representatives Nathaniel Moran (R-Texas), George Whitesides (D-Calif.) and Sara Jacobs (D-Calif.) and survived in both chambers' final text. With Pentagon AI use described as twentyfold higher than a year earlier, a department-wide tally of incidents would for the first time give Congress the means to set deployment scale against failure rates."
+          ]
+        },
+        {
+          "heading_ja": "死傷事故の全件報告と内部告発者の保護",
+          "heading_en": "A full accounting of deaths and injuries, and protection for those who report",
+          "paragraphs_ja": [
+            "年次報告は、報告された事故と欠陥の総数と深刻度、主要な故障傾向と繰り返し現れる技術的脆弱性、講じた是正措置を含み、米軍人の死亡または身体的損害をもたらしたAI事故については全件を詳細に記す。内部のAI事故を開示した国防総省職員と契約企業に対する報復を防ぐ保護規定は、企業秘密と安全保障を理由に事故が埋もれる構造への対処である。",
+            "ただし、チャウドリー氏によれば下院版の形が優先されれば、非機密の開示報告も公開されない。したがって議会は事故を把握できても、外部の研究者や同盟国が同じ情報に触れる経路は条文上は空白のままである。AI事故の情報共有を同盟国間でどう扱うかは、11月以降の自律・保証プロセスをめぐる多国間協議でも論点になっている。"
+          ],
+          "paragraphs_en": [
+            "The annual reports would cover the total number and severity of reported incidents and deficiencies, major failure trends and recurring technical vulnerabilities, and corrective actions taken, plus a detailed accounting of every AI incident that resulted in death or bodily harm to a US service member. The new safeguards against retaliation for DOD officials and contractors who disclose internal AI mishaps address the structural risk that incidents are buried behind trade secrets and security classifications.",
+            "Chaudhry noted, however, that if the House version prevails, even unclassified disclosure reports would not be public. Congress would therefore learn of incidents, but the text provides no channel through which outside researchers or allies see the same information. How AI-incident information is shared among allies has also been on the agenda of the multinational talks on autonomy and assurance processes held since November."
+          ]
+        },
+        {
+          "heading_ja": "72時間通報から「迅速な報告」へ",
+          "heading_en": "From a 72-hour notice to \"prompt reporting\"",
+          "paragraphs_ja": [
+            "CivAIのアヌシュリー・チャウドゥリ氏は、両院の最終案の第1542条が「迅速な報告」を求めるだけで具体性を欠き、期限も対象リスクも定義していないと指摘し、「歓迎すべき一歩」としつつ「当初の提案より大幅に弱い」と評した。上院の当初案は、モデル重みの窃取の疑いなど急性の安全保障リスクを知った契約企業に72時間以内の通報を義務づけていたが、その文言が最終案に残ったかは報道でも未確認である。",
+            "10月8日に上院で提出された商用フロンティアモデルへの国防総省の監督拡大法案は別建てで残る。第1542条は、第103編のチップ輸出管理と自律戦コマンド新設に比べれば目立たない条項だが、軍事AIの安全を事後の報告義務で担保する初の枠組みであり、暫定予算の成立後に両院がNDAAを単独で可決できるかが、この条項の命運を決める。"
+          ],
+          "paragraphs_en": [
+            "Anushree Chaudhuri of CivAI said that Section 1542 in both final texts \"only calls for 'prompt reporting' without any specifics\", setting no deadline and leaving covered risks undefined; she called it \"a welcome step\" but \"significantly weaker than earlier proposals\". The original Senate proposal would have required contractors to alert the Pentagon within 72 hours of learning of an acute national-security risk such as suspected theft of model weights, and whether that language survived in the final Senate text has not been confirmed by the reporting.",
+            "A separate Senate bill introduced on 8 October to expand Pentagon oversight of commercial frontier models remains outside the NDAA. Section 1542 is a modest provision beside Title CIII's chip export controls and the new Autonomous Warfare Command, but it is the first framework to secure military AI safety through after-the-fact reporting duties, and its fate now depends on whether both chambers can pass the NDAA on its own once the stopgap is enacted."
+          ]
+        }
+      ],
+      "watch_next_ja": "下院本会議と上院でのNDAA単独採決の日程と、第1542条の最終文言（72時間通報の有無、「迅速な報告」の定義）。成立した場合の担当官の指名と最初の年次報告（2027年）。10月8日の上院フロンティアモデル監督法案の扱い。",
+      "watch_next_en": "Scheduling of stand-alone NDAA votes in the House and Senate and the final wording of Section 1542 (whether a 72-hour notice survives, how \"prompt\" is defined); designation of the lead official and the first annual report in 2027 if enacted; the fate of the 8 October Senate bill on frontier-model oversight.",
+      "japan_relevance": false,
+      "date": "2026-12-10",
+      "stage": "announced",
+      "publisher": "米連邦議会（両院軍事委員会）",
+      "publisher_en": "US Congress (House and Senate Armed Services Committees)",
+      "sources": [
+        {
+          "title": "H.R. 11244 – Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+          "url": "https://rules.house.gov/bill/119/NDAA-FY-27",
+          "publisher": "House Rules Committee",
+          "date": "2026-12-08",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "NDAA proposals would require DOD to reveal unsafe and unintended AI incidents",
+          "url": "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents/",
+          "publisher": "DefenseScoop",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Bipartisan NDAA Proposals Would Create Pentagon AI Incident Reporting Hub in Fiscal 2027 Bill",
+          "url": "https://wisevoter.com/world/us/2026/12/11/pentagon-ai-incident-reporting-hub-ndaa",
+          "publisher": "Wisevoter",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "governance-norms",
+        "industry-procurement"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [
+        "assess"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261210-01"
+    },
+    {
+      "id": "cl-20261212-05",
+      "rank": 5,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "米国家アカデミー、独立「サイバー軍種」の創設に反対　「新たな継ぎ目」を生むとし人材・調達改革と段階的拡張を勧告",
+      "title_en": "US National Academies advise against a separate cyber service: it \"would create new seams\"; report recommends workforce and acquisition reforms, phased expansion and keeping the NSA dual-hat",
+      "lead_ja": "米国科学・工学・医学アカデミー（NASEM）は12月11日、25年度NDAA第1544条に基づき国防総省の委託で作成した419ページの合意研究報告書「高度に動的な世界における米サイバー部隊の組織モデルの評価」を公表し、独立したサイバー軍種の創設に反対した。報告書は、新軍種が部隊の編成と調達の実在する問題に対処する一方で「新たな継ぎ目を生み、国家全体の必要には応えない」とし、人材と調達の改革、達成可能な到達点を区切った段階的拡張、沿岸警備隊と州兵の役割拡大、サイバー軍とNSAの長官兼任の維持を勧告した。AIを含む技術競争で中露がサイバー部隊を拡充する中、米国の組織論は「新設」から「現行改革の完遂」へ傾いた。",
+      "lead_en": "On 11 December the National Academies of Sciences, Engineering, and Medicine released a 419-page consensus study, \"Assessment of Organizational Models for U.S. Cyber Forces in a Highly Dynamic World\", prepared for the Department of Defense under Section 1544 of the FY2025 NDAA, and came out against creating a separate cyber service. The report finds that a new service would address real force-generation and acquisition problems but \"would create new seams and would not solve whole-of-nation needs\", and recommends workforce and acquisition reforms, a phased expansion with achievable endpoints, larger Coast Guard and National Guard roles, and keeping the dual-hat leadership of Cyber Command and the NSA. As Russia and China expand their cyber forces amid the race for AI and other technologies, US organisational thinking has tilted from creating something new toward completing current reforms.",
+      "sections": [
+        {
+          "heading_ja": "「新たな継ぎ目」を生む独立軍種",
+          "heading_en": "A separate service that would \"create new seams\"",
+          "paragraphs_ja": [
+            "委員会は、現行体制、独立の「サイバー軍種」、段階的拡張、閣僚級の全政府イニシアティブ、全国家アプローチの各モデルを、7つの評価軸と4つの作戦シナリオで比較した。サイバー軍種はサイバー軍を「主要な部隊運用者」としたまま編成・訓練・装備を担う構想で、訓練の一貫性、キャリアパス、調達、説明責任を改善し、訓練済み要員がサイバー以外の職務へ回される問題も減らしうると評価された。",
+            "他方で、各軍に残る防御要員が攻撃技能を失う「持てる者と持たざる者」の問題、移行期の即応性低下、新たな司令部・学校・人事制度の費用、他領域の知識の欠如が懸念として挙げられた。報告書は「新たなサイバー軍種の創設は実在する部隊編成と調達の問題のいくつかに対処するが、新たな継ぎ目を生む」と結論し、「人材と調達の改革を採用し、新軍種の設立は勧めない」とした。"
+          ],
+          "paragraphs_en": [
+            "The committee compared the current arrangement, a distinct \"Cyber Service\", phased expansion, a cabinet-level whole-of-government initiative and a whole-of-nation approach against seven evaluation dimensions and four operational scenarios. A Cyber Service, which would organise, train and equip while Cyber Command remained the \"primary force employer\", was credited with improving consistency of training, career paths, acquisition and accountability, and with reducing the rotation of trained personnel out of cyber work.",
+            "Against that, the committee cited a \"haves and have-nots\" problem in which service-retained defenders lose offensive skills, a short-term loss of readiness during transition, the cost of new headquarters, schools and personnel systems, and a lack of knowledge of other domains. The report concludes that \"creating a new Cyber Service would address some real force-generation and acquisition problems but would create new seams\" and \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service\"."
+          ]
+        },
+        {
+          "heading_ja": "段階的拡張とCYBERCOM 2.0の完遂が先",
+          "heading_en": "Phased expansion, and finishing Cybercom 2.0 first",
+          "paragraphs_ja": [
+            "報告書は「最も緊急の行動」を、国防総省が進めるCYBERCOM 2.0の変更を成功させることとし、次の段階で攻撃と防御を分断せずに人材と調達の欠陥に対処するよう求めた。拡張は「単一の急激な再編」を避け、達成可能な到達点を区切った段階的で証拠に基づく方法で進める。実装経路は、現行方式、サイバー軍種案に含まれた調達改革、沿岸警備隊と州兵の能力拡大、全国家アプローチの要素を組み合わせる。",
+            "The Recordによれば、報告書は組織設計だけでは採用と即応性の問題は解決しないとし、「大規模で機動的なサイバー」を実装する資源と、兵器プラットフォームと重要インフラの防護の優先度引き上げを求めた。国家安全保障サイバー庁の構想については、閣僚級でも国防総省内の四つ星司令部でも大きな移行を伴い、プライバシーと市民的自由の懸念を伴うが、国防総省内の組織が最終的には最良になりうるとの見方が示された。"
+          ],
+          "paragraphs_en": [
+            "The report identifies \"the most urgent action\" as making the Department's Cybercom 2.0 changes succeed, and asks that the next stage address talent and acquisition gaps without splitting offence from defence. Expansion should be phased and evidence-based with achievable endpoints rather than \"a single, abrupt reorganization\". The implementation pathway combines the current approach, the acquisition reforms contained in the Cyber Service proposal, expanded Coast Guard and National Guard capabilities and elements of a whole-of-nation approach.",
+            "According to The Record, the report holds that organisational design alone will not fix recruitment and readiness, and calls for resources to implement \"agile cyber at scale\" and higher priority for defending weapons platforms and critical infrastructure. On a National Security Cyber Agency, whether cabinet-level or a four-star command inside the Department, the experts saw a major transition with privacy and civil-liberties concerns, while suggesting that a DOD-based organisation might eventually be the best approach."
+          ]
+        },
+        {
+          "heading_ja": "全政府アプローチと兼任体制の維持",
+          "heading_en": "A whole-of-government approach and the dual-hat kept",
+          "paragraphs_ja": [
+            "報告書は、国内の重要インフラ防護における沿岸警備隊と州兵の役割拡大を含む全政府アプローチを採用し、閣僚級イニシアティブはプライバシー、市民的自由、監督の保護措置を伴う場合に限って検討するよう求めた。産業と同盟国との連携拡大も勧告に含まれ、サイバー軍司令官がNSA長官を兼ねる「ダブルハット」の維持を明記した。",
+            "独立サイバー軍の支持者は、各軍がサイバーを優先せず即応性と訓練の水準が不均一だと主張してきた。議会は今年のNDAA審議でもサイバー軍創設案を取り上げ、多くの議員が専門軍種を不可避と見ているとThe Recordは伝える。来年1月に民主党多数で始まる新議会が、委託した研究の結論に従うか、別の道を選ぶかが次の焦点である。"
+          ],
+          "paragraphs_en": [
+            "The report recommends a whole-of-government approach, including larger Coast Guard and National Guard roles in protecting domestic critical infrastructure, and says a cabinet-level initiative should be considered only with safeguards for privacy, civil liberties and oversight. It also recommends expanding industry and allied partnerships and explicitly keeps the dual-hat arrangement in which one officer leads Cyber Command and the NSA.",
+            "Proponents of a stand-alone Cyber Force have argued that the services do not prioritise cyber and that readiness and training are uneven. Congress revisited the idea during this year's NDAA debate, and The Record reports that many lawmakers regard a cyber-specific service as inevitable. Whether the new Congress that convenes in January under Democratic majorities follows the conclusion of the study it commissioned, or chooses another path, is the next question."
+          ]
+        }
+      ],
+      "watch_next_ja": "両院軍事委員会の反応と、28年度NDAAでのサイバー軍種案の再提出の有無。国防総省によるCYBERCOM 2.0の次段階の公表。報告書の機密付属書の有無と議会への提出。",
+      "watch_next_en": "Reactions from the House and Senate Armed Services Committees and whether a Cyber Force proposal returns in the FY2028 NDAA; the Pentagon's announcement of the next stage of Cybercom 2.0; whether a classified annex exists and is delivered to Congress.",
+      "japan_relevance": false,
+      "date": "2026-12-11",
+      "stage": "",
+      "publisher": "米国科学・工学・医学アカデミー",
+      "publisher_en": "National Academies of Sciences, Engineering, and Medicine",
+      "sources": [
+        {
+          "title": "Assessment of Organizational Models for U.S. Cyber Forces in a Highly Dynamic World",
+          "url": "https://www.nationalacademies.org/projects/DEPS-CSTB-25-02/publication/29397",
+          "publisher": "National Academies",
+          "date": "2026-12-11",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "National Academies report comes out against establishing a new cyber-focused military service",
+          "url": "https://defensescoop.com/2026/12/11/national-academies-report-cyber-force-models/",
+          "publisher": "DefenseScoop",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Think tank rejects idea of Cyber Force, saying it would 'create new seams'",
+          "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+          "publisher": "The Record",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "c2-decision"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261212-06",
+      "rank": 6,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "上院、3月19日までの暫定予算の討論終結を85対14で可決　NDAAと国防補正は「別々に、できるとしても」",
+      "title_en": "Senate invokes cloture 85–14 on the House-passed stopgap to 19 March; final vote due before the deadline, NDAA and supplemental \"separately, if at all\"",
+      "brief_text_ja": "米上院は12月11日、下院が344対74で可決した3月19日までの暫定予算（退役軍人省、軍事建設、立法府は27年9月30日まで通年）について討論終結を85対14で可決し、スーン院内総務は「政府を開けておく」と述べて同日中の最終採決を目指した。全会一致の同意が得られなければ採決は土曜朝にずれ込み、ごく短い閉鎖が生じる。NDAA、農業法、FISA第702条の延長、軍事補正は「別々に扱う、できるとしても」とされ、補正のクリスマス前の成立には悲観的で、1月3日の民主党多数の新議会に持ち越される見通しである。",
+      "brief_text_en": "On 11 December the Senate voted 85–14 to invoke cloture on the House-passed stopgap to 19 March (with full-year funding through 30 September 2027 for Veterans Affairs, military construction and the legislative branch), and Majority Leader Thune said \"we're going to keep the government open\" while aiming for a final vote the same day; without unanimous consent the vote slips to Saturday morning with a very brief lapse. The NDAA, the farm bill, the FISA Section 702 renewal and the military supplemental are to be handled \"separately, if at all\", Thune is pessimistic about the supplemental before Christmas, and the items are expected to carry over to the Congress that convenes on 3 January under Democratic majorities.",
+      "japan_relevance": false,
+      "date": "2026-12-11",
+      "stage": "",
+      "publisher": "米上院",
+      "publisher_en": "US Senate",
+      "sources": [
+        {
+          "title": "Senate easily advances government funding in key test vote",
+          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+          "publisher": "ABC News",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Senate Passes Stopgap Spending Bill, Averting Government Shutdown",
+          "url": "https://www.express-gazette.com/us-politics/senate-passes-stopgap-spending-bill-averting-government-shutdown-271444",
+          "publisher": "The Express Gazette",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Senate Advances House Stopgap to Avert Midnight Shutdown",
+          "url": "https://particle.news/story/senate-advances-house-stopgap-to-avert-midnight-shutdown",
+          "publisher": "Particle News",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261211-02"
+    },
+    {
+      "id": "cl-20261212-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシアの夜間攻撃はミサイル36発超と無人機158機、うちジェット型107機　164を無力化、23か所に着弾",
+      "title_en": "Russia's overnight strike: more than 36 missiles and 158 drones, 107 of them jet-powered; 164 neutralised, hits at 23 locations",
+      "brief_text_ja": "ウクライナ空軍は12月11日正午時点の集計として、10日18時から続く攻撃でロシアがKh-101巡航ミサイル33発、Kh-22/32を3発、イスカンデルM/S-400弾道ミサイルとジルコン（発数未公表）に加え、シャヘド系攻撃無人機とゲルベラ、パロディア型の囮を合わせて158機を発射し、うち107機がジェット型だったと発表した。防空部隊はKh-101を29発、Kh-22/32を2発、弾道ミサイル3発、無人機130機（うちジェット型81機）の計164を撃墜または電子的に抑止し、23か所で着弾、11か所で残骸の落下を記録した。7発のミサイルは着弾地点の確認中で、発進地はオリョール、クルスク、ミレロボ、占領下のドネツク州とクリミアのフヴァルディイスケである。",
+      "brief_text_en": "Ukraine's Air Force reported, as of noon on 11 December, that in an attack under way since 6 p.m. on the 10th Russia launched 33 Kh-101 cruise missiles, three Kh-22/32s, Iskander-M/S-400 ballistic missiles and Zircons (numbers not given), and 158 drones, Shahed-type attack drones plus Gerbera and Parodiya decoys, of which 107 were jet-powered. Air defences shot down or electronically suppressed 164 targets: 29 Kh-101s, two Kh-22/32s, three ballistic missiles and 130 drones (81 of them jet-powered), with hits at 23 locations and debris at 11; seven missiles' impact sites were still being verified. Launch directions were Oryol, Kursk and Millerovo, occupied Donetsk region and Hvardiiske in Crimea.",
+      "japan_relevance": false,
+      "date": "2026-12-11",
+      "stage": "",
+      "publisher": "ウクライナ空軍",
+      "publisher_en": "Ukrainian Air Force",
+      "sources": [
+        {
+          "title": "Massive shelling on 11 December: how many missiles did air defence shoot down?",
+          "url": "https://censor.net/en/news/4038198/air-defence-forces-have-neutralised-3-ballistic-missiles-31-cruise-missiles-and-130-uavs-since-last",
+          "publisher": "Censor.NET",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russia attacks Ukraine with 33 Kh-101 cruise missiles, ballistic missiles and 158 drones",
+          "url": "https://www.yahoo.com/news/world/articles/russia-attacks-ukraine-33-kh-102600261.html",
+          "publisher": "Ukrainska Pravda（Yahoo! News）",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage",
+        "detect"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261211-07"
+    },
+    {
+      "id": "cl-20261212-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "議会、ODNI主導の「中台警戒戦略」タスクフォースをNDAA両院案に　サイバー作戦など指標を統合、180日以内に報告",
+      "title_en": "Congress puts an ODNI-led \"China-Taiwan Warning Strategy\" task force in both NDAA texts: report within 180 days, integrating indicators such as cyber operations and mobilisation",
+      "brief_text_ja": "DefenseScoopが12月11日に伝えた27年度NDAAの両院最終案は、国家情報長官室（ODNI）に情報コミュニティ主導のタスクフォースを設け、中国の対台湾軍事行動に関する早期警戒のデータ収集、分析、伝達を一元化するとともに、戦略的奇襲を防ぐための「中台警戒戦略」を策定するよう求める。戦略は、サイバー作戦や兵器の動員といった情報コミュニティが追跡する指標を軍事情報と統合し、連邦型の取り組みを既存の兆候・警戒プロセスに流し込むIT基盤と、敵の欺瞞・隠蔽の評価を記述する。ODNIは成立から180日以内に戦略の報告とタスクフォースの責任者名を提出する。",
+      "brief_text_en": "Both final FY2027 NDAA texts, as reported by DefenseScoop on 11 December, would have the Office of the Director of National Intelligence set up an intelligence-community-led task force to centralise early-warning collection, analysis and communication on possible Chinese military action against Taiwan, and produce a \"China-Taiwan Warning Strategy\" to prevent strategic surprise. The strategy must integrate military intelligence with IC-tracked indicators such as cyber operations and weapons mobilisation, describe the IT solutions that feed federated efforts into existing indications-and-warning processes, and assess adversary denial, deception and masking. ODNI must report on the strategy and name the senior officers leading the task force within 180 days of enactment.",
+      "japan_relevance": false,
+      "date": "2026-12-11",
+      "stage": "",
+      "publisher": "米連邦議会",
+      "publisher_en": "US Congress",
+      "sources": [
+        {
+          "title": "Congress calls for new IC-led 'China-Taiwan Warning Strategy' as 'Davidson Window' nears its close",
+          "url": "https://defensescoop.com/2026/12/11/intelligence-community-china-taiwan-warning-strategy/",
+          "publisher": "DefenseScoop",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting",
+        "c2-decision"
+      ],
+      "actors": [
+        "US",
+        "CN",
+        "TW"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261210-01"
+    },
+    {
+      "id": "cl-20261212-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "珠海：Norincoは人型ロボを「戦場にはまだ」、専門家は支援任務に「5〜10年」　INDOPACOMは「進化する挑戦」と声明",
+      "title_en": "Zhuhai: Norinco says its humanoid is \"not yet ready for the battlefield\", experts put limited combat-support roles five to ten years out; INDOPACOM calls China's weapons \"an evolving challenge\"",
+      "brief_text_ja": "アルジャジーラが12月11日に伝えた珠海航空ショーの続報では、Norincoの担当者が敬礼し匍匐する装甲人型ロボの試作機について戦場で使える段階にはないと説明し、ジェームズタウン財団のサニー・チャン氏は人民解放軍の研究者が「限定的な戦闘支援任務に5〜10年」と見込むのは現実的だと述べ、CSETのサム・ブレスニック氏は映像からは自律性の程度が分からず人間の操作か半自律と見るのが妥当だとした。AVICはCS-200とCS-500の低コスト攻撃無人機を年10万機まで生産できると説明し、米インド太平洋軍は中国の先端兵器開発が「進化する挑戦」であり米国は「まともな平和」を求めると声明した。中国国防部は声明に応じず、北京で米国防副次官補と実務協議を行ったと発表した。",
+      "brief_text_en": "In Al Jazeera's 11 December report from the Zhuhai airshow, a Norinco representative said the armoured humanoid prototype that saluted and belly-crawled is not yet ready for the battlefield; Sunny Cheung of the Jamestown Foundation called PLA researchers' projection of \"five to 10 years for limited combat-support roles\" realistic, and CSET's Sam Bresnick said the videos do not reveal the degree of autonomy and the machines are most likely human-controlled or semi-autonomous. AVIC said it could build up to 100,000 CS-200 and CS-500 low-cost attack drones a year, and US Indo-Pacific Command said China's advanced weapons development \"presents an evolving challenge\" while the US seeks a \"decent peace\". China's Defence Ministry did not respond to the statement and said it had held working-level talks in Beijing with a US deputy assistant secretary of defense.",
+      "japan_relevance": false,
+      "date": "2026-12-11",
+      "stage": "",
+      "publisher": "アルジャジーラ",
+      "publisher_en": "Al Jazeera",
+      "sources": [
+        {
+          "title": "China shows armed humanoid robots: Are these the soldiers of tomorrow?",
+          "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow",
+          "publisher": "Al Jazeera",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "CN",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261211-06"
+    },
+    {
+      "id": "cl-20261212-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "米空軍、電子戦の任務データ更新をAI「Anubis」で半減へ　LLMを使わず従来型機械学習で未知レーダー信号を初期分析",
+      "title_en": "US Air Force aims to halve electronic-warfare update time with \"Anubis\", an AI that uses conventional machine learning rather than an LLM to triage unfamiliar radar signals",
+      "brief_text_ja": "Breaking Defenseによれば、米空軍第350スペクトラム戦航空団隷下の第39電子戦飛行隊のブランデス中佐とシュワルツ少佐は12月9日のAOC 2026会議で、未知のレーダー信号の初期分析を自動化して異常を人間の分析官に回す新ツール「Anubis」により、従来の分析時間を「約50%削減」することを目指していると述べた。無線信号のデータは文章と性質が異なるため大規模言語モデルは使わず従来型の機械学習を用い、AIが敵信号を合成して対抗策を模擬し、上位約50案を実験室で試験し、合格したものだけ飛行試験に回す3段階で回す。同航空団は多くの旧型機で約3か月かかった任務データファイルの更新を一部で約3時間に短縮しており、最終目標は飛行中の機体への準リアルタイム更新である。",
+      "brief_text_en": "According to Breaking Defense, Lt. Col. John Brandes and Maj. Ryan Schwartz of the 39th Electronic Warfare Squadron, part of the 350th Spectrum Warfare Wing, told the AOC 2026 conference on 9 December that a new tool, Anubis, which automates the first pass at unfamiliar radar signals and flags anomalies for human analysts, is meant to deliver \"about a 50 percent reduction\" in traditional analysis time. Because radio-signal data differ from text, it relies on conventional machine learning rather than a large language model, in a three-step cycle in which AI generates synthetic adversary signals and simulates countermeasures, the top roughly 50 solutions are lab-tested and only those that pass go to flight test. The wing has already cut Mission Data File updates that took about three months for many older aircraft to about three hours in some cases, with near-real-time updates to aircraft in flight as the end goal.",
+      "japan_relevance": false,
+      "date": "2026-12-09",
+      "stage": "",
+      "publisher": "米空軍第350スペクトラム戦航空団",
+      "publisher_en": "US Air Force 350th Spectrum Warfare Wing",
+      "sources": [
+        {
+          "title": "Air Force aims to slash EW update time in half with new AI, 'Anubis'",
+          "url": "https://breakingdefense.com/2026/12/air-force-aims-to-slash-ew-update-time-in-half-with-new-ai-anubis/",
+          "publisher": "Breaking Defense",
+          "date": "2026-12-10",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting",
+        "c2-decision"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "sustain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261212-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "英国防省の新技術責任者、AI攻撃で「7分で麻痺」と警告した発言が報道　「AIエージェントは千人のハッカーの仕事を数秒で」",
+      "title_en": "UK MoD's new technology chief warned of \"paralysis in seven minutes\" from AI attacks, The Times reports: \"AI agents can do the work of a thousand hackers in seconds\"",
+      "brief_text_ja": "アルジャジーラが12月11日に伝えたタイムズ紙の報道によれば、約6週間前に英国防省の初代イノベーション担当局長に就いた元陸軍将校でDeloitte出身のアンソニー・リーブス氏は、就任前の経営者向け会合で、大規模なAI主導のサイバー攻撃が電力、交通、金融、通信、水道と供給網を数分の間に順次停止させ、英国を「わずか7分」で麻痺させうると述べ、「AIエージェントは千人のハッカーの仕事を数か月かかる仕事を数秒でこなす」「狙いは物理的破壊というより麻痺だ」と語った。政府は12月公表の国家サイバー行動計画（40超の施策）と、72時間の自活を求める「Be Ready」キャンペーンで備えを促しており、MI6のメトレウェリ長官はドーハ・フォーラムで「広範で複雑なサイバー混乱の期間」を予想すると述べた。",
+      "brief_text_en": "In a Times report relayed by Al Jazeera on 11 December, Anthony Reeves, a former army officer and Deloitte partner appointed about six weeks earlier as the Ministry of Defence's first director general for innovation, is quoted telling a business forum before taking the post that a large-scale AI-driven cyberattack could bring the UK to a standstill in \"as little as seven minutes\" by taking down power, transport, finance, communications, water and supply chains within minutes of each other, adding that AI agents can \"do the work of a thousand hackers in seconds rather than months\" and that \"the aim is paralysis, not necessarily physical destruction\". The government points to December's National Cyber Action Plan with more than 40 measures and the \"Be Ready\" campaign asking households to cope alone for 72 hours, while MI6 chief Blaise Metreweli told the Doha Forum to expect \"a period of broad, complex cyberdisruption ahead\".",
+      "japan_relevance": false,
+      "date": "2026-12-11",
+      "stage": "",
+      "publisher": "アルジャジーラ（タイムズ紙報道）",
+      "publisher_en": "Al Jazeera (citing The Times)",
+      "sources": [
+        {
+          "title": "'Seven minutes to paralysis': UK defence tech chief's warning of AI attacks",
+          "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks",
+          "publisher": "Al Jazeera",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "cognitive"
+      ],
+      "actors": [
+        "GB"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "cognitive-domain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261210-05"
+    },
+    {
+      "id": "cl-20261212-12",
+      "rank": 12,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシアのRubicon、ウクライナのジェット型長距離無人機「Bars」を迎撃無人機で初撃墜と主張　動画のみで未検証",
+      "title_en": "Russia's Rubicon unit claims the first interception of a Ukrainian jet-powered Bars long-range drone by an interceptor drone; only a video, with type, date and place unverified",
+      "brief_text_ja": "Kyiv Independentが12月11日に伝えたところでは、ロシアの無人機部隊Rubiconは8日にTelegramで、ロシア領奥地の目標へ向かっていたウクライナの小型巡航ミサイル型無人機「Bars」（射程1,000km超、最高速度約700km/h）を「標準的な」防空無人機が追尾して破壊したとする動画を公開し、同型機の初の迎撃だと主張した。機体の識別、交戦の日時と場所は独立に検証されておらず、ウクライナ軍はこの種の事案を公に論じない慣行に沿ってコメントを控えた。4月のCSIS報告はRubiconが戦闘と訓練を兼ねて戦術を他部隊に広げていると指摘しており、迎撃が常態化すればウクライナの長距離打撃に影響しうる。",
+      "brief_text_en": "The Kyiv Independent reported on 11 December that Russia's Rubicon drone unit posted a video on Telegram on the 8th claiming that a \"standard\" air-defence drone pursued and destroyed a Ukrainian Bars jet-powered drone missile (range over 1,000 km, top speed about 700 km/h) heading for a target deep inside Russia, and called it the first interception of the type. The aircraft's identity and the date and location of the engagement have not been independently verified, and Ukrainian military sources declined to comment in line with their practice of not discussing such incidents. An April CSIS report noted that Rubicon combines combat with training and spreads its tactics to other units; if such interceptions became routine they could affect Ukraine's long-range strike campaign.",
+      "japan_relevance": false,
+      "date": "2026-12-08",
+      "stage": "",
+      "publisher": "Kyiv Independent",
+      "publisher_en": "The Kyiv Independent",
+      "sources": [
+        {
+          "title": "Russia's Rubicon claims first interception of Ukrainian long-range strike drone",
+          "url": "https://kyivindependent.com/russias-rubicon-claims-first-interception-of-ukrainian-long-range-strike-drone/",
+          "publisher": "The Kyiv Independent",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "C3",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-12",
+      "text_ja": "米上院での暫定予算の最終採決と大統領署名（期限は米東部時間11日23時59分）。",
+      "text_en": "Final Senate vote on the stopgap and presidential signature (deadline 11:59 p.m. ET on the 11th)."
+    },
+    {
+      "date": "2026-12-13",
+      "text_ja": "珠海航空ショーの閉幕。",
+      "text_en": "Zhuhai airshow closes."
+    },
+    {
+      "date": "2026-12-14",
+      "text_ja": "G20首脳会議（米フロリダ、15日まで）。高市首相はトランプ大統領に防衛費の決定を説明する考え。アルバニージー首相はOpenAI、Anthropic、Googleの首脳と会談し、AI支援攻撃への国際対応を提起する方針。",
+      "text_en": "G20 summit (Florida, through the 15th). Takaichi plans to brief President Trump on the defence decision; Albanese will meet the heads of OpenAI, Anthropic and Google and raise an international response to AI-assisted attacks."
+    },
+    {
+      "date": "2026-12-17",
+      "text_ja": "ラトニック商務長官の上院銀行委員会での公開証言。",
+      "text_en": "Commerce Secretary Lutnick's public testimony before the Senate Banking Committee."
+    },
+    {
+      "date": "2026-12-18",
+      "text_ja": "安保3文書の閣議決定案。空軍のDJI製無人機見積依頼の提出期限。",
+      "text_en": "Target date for Japan's cabinet decision on the three security documents; deadline for the US Air Force's DJI drone quotation request."
+    },
+    {
+      "date": "2026-12-31",
+      "text_ja": "現行の国防授権の失効。",
+      "text_en": "Expiry of current US defense authorities."
+    },
+    {
+      "date": "2027-01-03",
+      "text_ja": "米連邦議会の新会期。民主党が両院の多数派に。NDAAが未成立なら両院の法案は失効。",
+      "text_en": "New US Congress convenes with Democratic majorities in both chambers; pending NDAA bills die if not enacted."
+    },
+    {
+      "date": "2027-03-19",
+      "text_ja": "下院案の継続決議が成立した場合の政府資金の期限。",
+      "text_en": "Funding deadline under the House continuing resolution if enacted."
+    },
+    {
+      "date": "2027-12-31",
+      "text_ja": "日本政府が法人課税を含む防衛財源の税制措置の方針を示す目安（「来年末」）。",
+      "text_en": "Approximate point (\"end of next year\") by which Japan's government will set tax measures, including corporate taxation, for defence funding."
+    },
+    {
+      "date": "2031-01-01",
+      "text_ja": "日本の安保関連費GDP比3%・約20兆円の到達目標年度（31年度）。英国の優先サービスの耐量子暗号移行期限。NDAAのAI事故年次報告の最終年。",
+      "text_en": "Japan's target fiscal year for 3%-of-GDP (about ¥20 trillion) security-related spending; UK deadline for post-quantum migration of priority services; final year of the NDAA's annual AI-incident reports."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（上院CR手続き採決・NDAA最終案のAI条項と情報コミュニティ条項・国家アカデミー報告・空軍電子戦AI・INDOPACOM声明）、中国（珠海航空ショー続報・国防部の米中実務協議）、日本（首相表明・有識者会議報告書・報道各社）、韓国（該当なし：Shield AIの韓国事務所は11月30日の旧報、国防相のAI抑止発言は8日で範囲外）、台湾（該当なし：MQ-9Bは9日号で既報）、欧州・NATO（仏大統領演説）、英国（国防省技術責任者の警告報道）、ロシア・ウクライナ（空軍発表・Rubiconの主張）、イスラエル（該当なし）、インド（該当なし：Indrajaalの対無人機AIは12月3日の旧報）、豪州（首相会見・ASD勧告）、ASEAN（該当なし）。国連（該当なし：総会本会議のLAWS決議は既報）。",
+      "japan": "首相官邸「総合的な国力から安全保障を考える有識者会議」ページと内閣官房の報告書PDF（いずれも取得不可）、防衛省報道資料（新規発表なし）、経済産業省・外務省（新規発表なし）。報道は時事通信（nippon.com掲載）、ロイター（Newsweek日本版・Yahoo!掲載）、共同通信（東奥日報掲載）、朝雲新聞（冒頭のみ）、航空万能論GFを用いた。日経、産経、NHK、ライブドア、Yahoo!ニュース日本版は取得不可。"
+    },
+    "dropped": [
+      {
+        "title": "Pentagon signs classified AI deals with Nvidia, Microsoft, AWS, Reflection AI (seven companies)",
+        "url": "https://thenextweb.com/news/pentagon-ai-deals-anthropic-safety-limits",
+        "reason": "検索結果に浮上したが2026年5月1日の旧報。"
+      },
+      {
+        "title": "Shield AI expands autonomous flight and drone partnerships in Korea",
+        "url": "https://www.koreajoongangdaily.com/korea/shield-ai-expands-autonomous-flight-and-drone-partnerships-in-korea/12997397",
+        "reason": "11月30日の旧報。"
+      },
+      {
+        "title": "DeepSeek considering Shanghai STAR listing at about $250B (Reuters via AI Affairs)",
+        "url": "https://www.aiaffairs.com/audio/2026-12-11/",
+        "reason": "ロイターの原報を開けず、評価額と日程を確認できなかった。"
+      },
+      {
+        "title": "Trump says Putin agreed to holiday ceasefires in Ukraine",
+        "url": "https://political.org/2026/12/11/senate-advances-house-passed-stopgap-bill-85-14-as-shutdown-deadline-nears-trump-says-putin-agreed-to-holiday-ceasefires-in-ukraine/",
+        "reason": "AIとの接点がなく、本サイトの対象外。"
+      },
+      {
+        "title": "Defense One: NSA working with AI companies to counter foreign espionage",
+        "url": "https://aiuniversejournal.org/issues/2026-12-11/",
+        "reason": "12月11日号（cl-20261211-04）で扱った研究所警備の論点と重なる。"
+      },
+      {
+        "title": "CSET: legal limits to export controls for AI models",
+        "url": "https://aiuniversejournal.org/issues/2026-12-11/",
+        "reason": "原文を開けず、公表日を確認できなかった。"
+      },
+      {
+        "title": "Ukraine delivers nearly 950 interceptor drones daily (NV)",
+        "url": "https://english.nv.ua/nation/ukraine-delivers-nearly-950-interceptor-drones-daily-to-counter-russian-attacks-50569478.html",
+        "reason": "2025年12月の旧報。"
+      },
+      {
+        "title": "Google Translate engineer resigns over weapons pledge (explainx)",
+        "url": "https://explainx.ai/blog/jeff-klingner-resigns-google-translate-14-years-autonomous-weapons-pledge-rsi-letter-december-2026",
+        "reason": "二次的なブログのみで、本人の文書や主要媒体の報道を確認できなかった。"
+      }
+    ],
+    "notes_for_editor": [
+      "cl-20261212-01：首相官邸の会議ページと内閣官房の報告書PDFは接続拒否で開けず、報告書の内容は共同通信・朝雲新聞・航空万能論GFの要約に依拠した。数値は時事（66.3兆円、31年度に約20兆円でGDP比約3%、新規に約0.9兆円）とロイター（関連経費約90兆円、財投込み約70兆円、31年度の防衛費13.5兆円、追加財源4.6兆円、「5分の4は歳出改革など」）を併記した。NATO基準で約1.7%とする試算は航空万能論GFの独自計算であり、本文ではその旨を明示した。",
+      "cl-20261212-04：NDAA最終案の条文（第1542条）そのものは開けておらず、DefenseScoopの報道と専門家の読み（FLI、CivAI）に依拠した。72時間通報の文言が上院版の最終案に残っているかは報道でも未確認である。",
+      "cl-20261212-06：執筆時点（米東部時間11日午後）で上院の最終採決と大統領署名は未了。本号は討論終結（85対14）までを記し、結果は次号で扱う。",
+      "cl-20261212-12：Rubiconの迎撃主張はロシア側部隊の動画のみで、機種・日時・場所は未検証。ウクライナ軍はコメントを控えている。信頼度はC3とした。",
+      "cl-20261212-03：マクロン演説はエリゼ宮の公式テキスト（「口述のみが正文」）を確認したが、Pendragon部隊の2027年夏の編成時期など一部報道の数値は公式テキストに見当たらず、本文から外した。"
+    ]
+  }
+}
