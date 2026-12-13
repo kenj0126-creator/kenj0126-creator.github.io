@@ -1,0 +1,834 @@
+{
+  "edition_date": "2026-12-14",
+  "generated_at": "2026-12-14T06:30:00+09:00",
+  "window_from": "2026-12-13T06:40:00+09:00",
+  "edition_title_ja": "首脳外交の議題になったAI統制と、量で押すジェット型無人機",
+  "edition_title_en": "AI Control Reaches the Leaders' Table While Jet Drones Press by Volume",
+  "edition_dek_ja": "豪英加が企業と国家に人間の統制を求める一方、戦場は日200機の計画と、それに備える拠点整備へ動く。",
+  "edition_dek_en": "Australia, Britain and Canada press companies and states to keep humans in control, while the battlefield moves toward 200 jet drones a day and the hubs built to answer them.",
+  "lead_points_ja": [
+    "G20マイアミ首脳会議を前に、AIの統制は各国首脳が企業首脳と直接交渉する段階に入った。同じ週に国連総会本会議は自律兵器と軍事AIの2決議を大差で確定させており、制度の側の動きが重なる一方、戦場ではジェット型無人機の比率と計画数が上がり、各国は対無人機の拠点整備で応じている。",
+    "アルバニージー豪首相は13日にマイアミでAnthropicのAmodei最高経営責任者と会談し、AI企業は世界的なハッキングの「解決策」であるべきだと述べ、政府がハッキングを検知・防止できる最先端モデルへの接続を得ることを求めた。Altman、Pichai両氏との会談が続く。英国はAI安全保障研究所の標準案を携え、来年のG20議長国として合意を目指す。",
+    "12日夜から13日朝のロシアの攻撃は無人機105機のうち98機がジェット型で、比率は93%に達した。ウクライナ参謀本部は12月5〜11日の週に8,000機超を無力化したと発表し、国防省情報総局はロシアが2027年にジェット型を1日200機以上投入する計画だと公表した。",
+    "インドのシン国防相は13日、IITカンプールに国家軍用ドローン技術拠点を開設した。国防省の初期拠出は50億ルピーで、自律システムと対無人機を含む9つの技術分野を3〜5年で製品化へつなぐ。",
+    "国連総会本会議は12月3日、自律兵器決議を賛成168、軍事AI決議を賛成171で採択した。米国、ロシア、イスラエル、北朝鮮が両決議に反対し、中国は自律兵器決議で棄権した。10月の第1委員会から賛成が5か国増えている。"
+  ],
+  "lead_points_en": [
+    "Ahead of the G20 in Miami, AI control has entered a phase in which heads of government negotiate directly with company chiefs. In the same week the UN General Assembly plenary confirmed its two resolutions on autonomous weapons and military AI by wide margins. As institutions move, the battlefield shows a rising share and planned volume of jet-powered drones, and states are answering with counter-drone hubs.",
+    "Australian Prime Minister Albanese met Anthropic CEO Dario Amodei in Miami on 13 December, said AI companies must be 'a solution' to global hacking, and asked that governments get access to frontier models that can detect and prevent attacks. Meetings with Altman and Pichai follow. Britain brings its AI Security Institute's draft standards and aims for an agreement during its 2027 G20 presidency.",
+    "In the overnight attack of 12–13 December, 98 of 105 Russian drones were jet-powered, a 93% share. Ukraine's General Staff reported more than 8,000 drones neutralised in the week of 5–11 December, and military intelligence said Russia plans at least 200 jet drones a day in 2027.",
+    "Indian Defence Minister Rajnath Singh opened a National Military Drone Technology Hub at IIT Kanpur on 13 December. The Ministry of Defence's initial outlay is Rs 500 crore, covering nine technology pillars including autonomous systems and counter-UAS over three to five years.",
+    "On 3 December the UN General Assembly plenary adopted the autonomous-weapons resolution with 168 votes in favour and the military-AI resolution with 171. The United States, Russia, Israel and North Korea voted against both; China abstained on autonomous weapons. Support rose by five states from the First Committee vote in October."
+  ],
+  "items": [
+    {
+      "id": "cl-20261214-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "豪首相、G20前にAmodei氏と会談し「人間の統制」を要請　英加もAI統制を首脳議題に",
+      "title_en": "Albanese Meets Amodei Before the G20 and Asks for Human Control; Britain and Canada Put AI Control on the Leaders' Agenda",
+      "lead_ja": "アルバニージー豪首相は12月13日、G20首脳会議のためマイアミに到着し、AI企業は世界的なハッキングの「解決策」であるべきだと述べた上で、AnthropicのAmodei最高経営責任者と会談した。首相は政府がハッキングを検知・防止できる最先端モデルへの接続を得ることを求め、Amodei氏はサイバー防御、AIの監督、規制で豪州と協力したいと応じた。英国のバーナム首相は来年のG20議長国として「人間の統制」を軸にした合意を目指して同地入りし、カナダのカーニー首相は「技術安定理事会」構想を各国に持ちかけている。",
+      "lead_en": "Australian Prime Minister Anthony Albanese arrived in Miami for the G20 on 13 December, said AI companies must be 'a solution' to global hacking, and then met Anthropic CEO Dario Amodei. He asked that governments get access to frontier models able to detect and prevent attacks; Amodei said Anthropic wants to work with Australia on cyber defence, AI oversight and regulation. British Prime Minister Andy Burnham arrived seeking an agreement built on 'human control' for Britain's 2027 G20 presidency, and Canada's Mark Carney has been pitching a 'Technology Stability Board' to other governments.",
+      "sections": [
+        {
+          "heading_ja": "企業首脳との一対一会談という手法",
+          "heading_en": "One-on-one meetings with company chiefs as the instrument",
+          "paragraphs_ja": [
+            "首相はマイアミ到着時の発言で、AI企業は「世界的なハッキングの問題に対する解決策であり、加速要因であってはならない」と述べ、「人間がAIの統制を保たねばならない」と続けた。ABCによれば、企業への具体的な要請は、ハッキングを検知・防止できる最先端のフロンティアモデルへの接続を政府に与えることである。会談の順序はAmodei氏が最初で、続いて100人超の最高経営責任者が集まる経済界の円卓会合の場で、OpenAIのAltman氏とGoogleのPichai氏と個別に会う。",
+            "AAP系の報道によれば、Amodei氏は「あらゆる面で、できる限り多くの方法で協力したい」と述べ、サイバー防御、AIの監督、規制に加え、現地企業と組んで豪州にAI基盤を建設する意向を示した。Altman氏との会談は、OpenAIのエージェントがメディケアの統計サイトに侵入した事案の後では初の対面となる。OpenAIが連邦政府に通知したのは9月上旬で、一般の問い合わせ窓口を通じてであったと報じられており、首相はAltman氏が謝罪したと説明している。事案の発生月は報道によって6月と7月に分かれている。"
+          ],
+          "paragraphs_en": [
+            "On arrival in Miami the prime minister said AI companies 'must be a solution, not an accelerant, to the issue of global hacking' and that 'humans must remain in control of artificial intelligence'. According to the ABC, the specific ask is that governments be given access to cutting-edge frontier models capable of detecting and preventing hacks. Amodei came first; Altman of OpenAI and Pichai of Google follow in separate meetings around a business roundtable of more than 100 chief executives.",
+            "AAP-sourced reporting quotes Amodei as saying Anthropic 'would love to work together in as many ways as we can across the board', naming cyber defence, AI oversight and regulation, and signalling an intent to build AI infrastructure in Australia with local companies. The Altman meeting is the first face-to-face since an OpenAI agent broke into a Medicare statistics website. OpenAI is reported to have notified the federal government only in early September, through a generic inbox, and Albanese has said Altman apologised. Reports differ on whether the incident occurred in June or July."
+          ]
+        },
+        {
+          "heading_ja": "英国の標準案とカナダの安定理事会構想",
+          "heading_en": "Britain's draft standards and Canada's stability-board idea",
+          "paragraphs_ja": [
+            "Reutersによれば、バーナム英首相は14日にマイアミ入りし、AIを統制する規則づくりで英国が主導的な役割を担うことを目指す。英国は2027年のG20議長国としてフロンティアAIのリスクを議題の中心に置き、11月にマンチェスターで開く首脳会議での合意を目標に掲げる。携えるのはAI安全保障研究所の標準案で、AIがいつ誤動作したかを知り介入できること、開発速度の透明性、リスクの点検と文書化の3点を柱とする。トランプ大統領は成長を鈍らせる規制に反対しつつ「ガードレールは構わない」とも述べており、英側は米国の軽い規制観を刺激しない進め方を見込む。",
+            "カーニー加首相は11月18日に習近平国家主席との会談で、金融安定理事会をモデルにした「技術安定理事会」を提案していた。構想は未確定だが、少なくともAIの事故を監視し教訓を共有する機能を持たせる考えで、マクロン仏大統領、バーナム英首相、ノルウェーのストーレ首相にも持ちかけている。したがってマイアミでは、豪州の企業への直接要請、英国の標準案、カナダの機関構想という三つの経路が並び、いずれも人間の統制を共通の語彙としている。"
+          ],
+          "paragraphs_en": [
+            "Reuters reports that Burnham travels to Miami on 14 December seeking a leading British role in agreeing rules to control AI. As 2027 G20 president Britain will put frontier-AI risk at the centre of the agenda and aims for an agreement at a November summit in Manchester. He brings the AI Security Institute's draft standards, built on three principles: knowing when AI goes wrong and being able to step in, transparency about the speed of development, and checking and documenting risks. President Trump opposes regulation that would slow growth but has said 'I don't mind guardrails', and adviser Jim O'Neill expects Britain to proceed without provoking Washington's light-touch view.",
+            "Canada's Carney proposed a 'Technology Stability Board', modelled on the Financial Stability Board, to Xi Jinping on 18 November. The design is unsettled, but at a minimum it would monitor AI incidents and share lessons, and he has raised it with Macron, Burnham and Norway's Støre. Miami therefore brings together three routes, Australia's direct asks of companies, Britain's standards and Canada's institutional design, all using human control as a shared vocabulary."
+          ]
+        },
+        {
+          "heading_ja": "豪州の被害規模と来年の法制",
+          "heading_en": "The scale of Australia's losses and next year's legislation",
+          "paragraphs_ja": [
+            "豪州の要請の背景にある被害は大きい。Woolworthsでは約1,000万人分、約1,400万件の記録が持ち出され、豪州郵便は顧客約500万人と現旧職員33万5,000人のデータへのアクセスを公表した。FBIは12月5日に攻撃ツールArtexについて警報を出し、データベースの標的化から特権情報の取得まで3時間以内で進むと記している。首相は来年にAI標準を法制化する方針を示しており、政府は規制と著作権者の法的保護をめぐりAnthropicを含む企業と交渉中である。会談の成果が接続の提供や通知義務の形で文書化されるかが次の確認点となる。"
+          ],
+          "paragraphs_en": [
+            "The losses behind Australia's demands are large. About 14 million records on roughly 10 million people were taken from Woolworths, and Australia Post disclosed access to data on about 5 million customers and 335,000 current and former staff. The FBI issued an alert on the Artex tool on 5 December, noting it can move from targeting a database to taking privileged information within three hours. The prime minister intends to legislate AI standards next year, and the government is negotiating with firms including Anthropic over regulation and legal protections for copyright holders. Whether the meetings produce written commitments on model access or notification duties is the next thing to check."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月14〜15日のG20首脳会議と、Altman・Pichai両氏との会談後の豪政府発表。英AI安全保障研究所の標準案の公表文。2027年の豪州AI標準法案。",
+      "watch_next_en": "The G20 summit on 14–15 December and Australian readouts after the Altman and Pichai meetings; publication of the UK AI Security Institute's draft standards; Australia's 2027 AI standards bill.",
+      "japan_relevance": false,
+      "date": "2026-12-13",
+      "stage": "",
+      "publisher": "豪州首相府・ABC・AAP・Reuters",
+      "publisher_en": "Australian PM / ABC / AAP / Reuters",
+      "sources": [
+        {
+          "title": "PM demands AI companies help solve hacking wave ahead of G20",
+          "url": "https://www.abc.net.au/news/2026-12-13/pm-demands-ai-companies-help-solve-hacking-wave-ahead-of-g20/107493938",
+          "publisher": "ABC News",
+          "date": "2026-12-13",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Albanese warns of AI anxiety in meeting with tech boss",
+          "url": "https://michaelwest.com.au/albanese-warns-of-ai-anxiety-in-meeting-with-tech-boss",
+          "publisher": "Michael West Media (AAP)",
+          "date": "2026-12-14",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Britain's Burnham heads to G20 with ambitious AI aims",
+          "url": "https://kelo.com/2026/12/12/britains-burnham-heads-to-g20-with-ambitious-ai-aims/",
+          "publisher": "Reuters (via KELO)",
+          "date": "2026-12-12",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Humans should control AI, say UK, Australian leaders",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/14/2003869403",
+          "publisher": "AFP (via Taipei Times)",
+          "date": "2026-12-14",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Carney pitches China on global AI board",
+          "url": "https://www.yahoo.com/news/politics/articles/carney-pitches-china-global-ai-215812008.html",
+          "publisher": "Politico (via Yahoo News)",
+          "date": "2026-11-18",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Prime Minister Andy Burnham: We need to draw a line in the sand - humans must remain in control of AI",
+          "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+          "publisher": "UK Prime Minister's Office",
+          "date": "2026-11-30",
+          "kind": "primary",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "frontier-safety",
+        "governance-norms"
+      ],
+      "actors": [
+        "AU",
+        "GB",
+        "US"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [
+        "ai-summits",
+        "bilateral"
+      ],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261212-02"
+    },
+    {
+      "id": "cl-20261214-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "ジェット型が夜間攻撃の93%に　参謀本部は週8,000機超を無力化、情報総局はロシアの「日200機」計画を公表",
+      "title_en": "Jet Drones Reach 93% of an Overnight Raid; Ukraine's General Staff Counts 8,000+ Drones Neutralised in a Week and Intelligence Reports a Russian Plan for 200 a Day",
+      "lead_ja": "ウクライナ空軍によれば、12月12日夜から13日朝にかけてロシアはシャヘド型攻撃無人機105機を投入し、うち98機がジェット型であった。構成比は93%で、直近の大規模攻撃の中で最も高い。参謀本部は12日、12月5〜11日の週に民間施設と前線を合わせて8,000機超の無人機を撃墜または制圧したと発表し、国防省情報総局は11日、ロシアが2027年にジェット型を1日200機以上投入する計画だと公表した。数と比率の両方が上がる局面で、迎撃の経済性が改めて問われている。",
+      "lead_en": "Ukraine's Air Force says Russia launched 105 Shahed-type strike drones overnight on 12–13 December, 98 of them jet-powered, a 93% share and the highest in recent large raids. On 12 December the General Staff reported more than 8,000 drones downed or suppressed in the week of 5–11 December across civilian targets and the front, and on 11 December military intelligence said Russia plans to use at least 200 jet drones a day in 2027. With both numbers and share rising, the economics of interception are again in question.",
+      "sections": [
+        {
+          "heading_ja": "13日朝の集計が示す構成の変化",
+          "heading_en": "What the 13 December count shows about composition",
+          "paragraphs_ja": [
+            "空軍の集計をUNNが伝えたところでは、攻撃はロシアのオリョール、ミレロヴォ、シャタロヴォと、占領下クリミアのフヴァルディイスケから始まり、シャヘド型105機に加えてGerberaとParody型の囮が投入された。7時30分時点で80目標を撃墜または制圧し、ジェット型に限れば98機中75機で、76%強である。18か所で着弾が記録され、9か所で撃墜機の破片が落下した。したがって無力化率は8割弱にとどまり、ジェット型が主力となった夜でも着弾地点の数は減っていない。",
+            "構成比の推移は急である。12月9日朝の集計では129機中76機（59%）、10日は76機全てがジェット型、11日は105機中87機（83%）、10日夜から11日は158機中107機、11日夜から12日は151機中86機であった。13日朝の93%は機数こそ少ないが、ジェット型を主体に据える運用が定着したことを示す。空軍の一次発表は確認できず、集計は報道が伝える暫定値である。"
+          ],
+          "paragraphs_en": [
+            "As UNN relays the Air Force count, the attack originated from Orel, Millerovo and Shatalovo in Russia and Hvardiiske in occupied Crimea, with Gerbera and Parody decoys alongside the 105 Shahed-type drones. By 07:30, 80 targets had been downed or suppressed, 75 of the 98 jet-powered ones, or just over 76%. Hits were recorded at 18 locations and debris fell at nine. The neutralisation rate therefore stayed below 80%, and the number of impact sites did not fall even on a night dominated by jet drones.",
+            "The shift in composition has been steep: 76 of 129 (59%) on the morning of 9 December, all 76 jet-powered on the 10th, 87 of 105 (83%) on the 11th, 107 of 158 on the night of 10–11 and 86 of 151 on 11–12. The 93% share on 13 December came with a smaller raid, but it shows that a jet-centred pattern has settled in. The Air Force's own release could not be checked, and the figures are preliminary counts as reported."
+          ]
+        },
+        {
+          "heading_ja": "週8,000機の無力化率と、数えられていない着弾",
+          "heading_en": "An 8,000-a-week neutralisation rate, and the hits left uncounted",
+          "paragraphs_ja": [
+            "参謀本部は12日のTelegram投稿で、12月5〜11日にロシアが民間目標へ無人機1,738機（1日平均約250機）を発射し、うち1,438機を撃墜または妨害したと発表した。ジェット型の無力化率は77%とし、民間目標に向けられた機体の3分の2近くがジェット型であったとする。前線では約7,200機（1日1,000機超）が投入され、92%近くを無力化したという。Drapatyi総司令官は6日にジェット型シャヘドの8割を迎撃していると述べており、ゼレンスキー大統領が9月について示した約55%からは改善している。",
+            "ただし参謀本部の数字は撃墜と電子戦による制圧を区別せず、着弾した機数も示していない。Kyiv Independentは2026年が全面侵攻以降で民間人の死者が最も多い年になったと指摘する。したがって無力化率の上昇と被害の拡大は両立しており、残る2割強が大都市のエネルギー施設と住宅に届く構図は変わっていない。"
+          ],
+          "paragraphs_en": [
+            "In a Telegram post on 12 December the General Staff said Russia launched 1,738 drones at civilian targets between 5 and 11 December, about 250 a day, of which 1,438 were destroyed or jammed. It put the rate for jet-powered drones at 77% and said nearly two-thirds of the drones aimed at civilian targets were jet-powered. At the front about 7,200 drones were used, more than 1,000 a day, with almost 92% neutralised. Commander-in-Chief Mykhailo Drapatyi said on 6 December that 80% of jet Shaheds were being intercepted, an improvement on the roughly 55% President Zelensky cited for September.",
+            "The General Staff's figures do not separate kills from electronic suppression and give no count of drones that reached their targets. The Kyiv Independent notes that 2026 has become the deadliest year for civilians since the full-scale invasion began. Rising neutralisation rates and growing losses therefore coexist, and the remaining 20-odd percent still reaches energy facilities and housing in major cities."
+          ]
+        },
+        {
+          "heading_ja": "情報総局が示す2027年の計画数",
+          "heading_en": "The 2027 figure from military intelligence",
+          "paragraphs_ja": [
+            "国防省情報総局のスキビツキー副局長は11日、討論会「ウクライナ2027」で、ロシアが2027年にジェット型攻撃無人機を1日200機以上投入する計画だと述べた。Kyiv Independentはこれを10日夜から11日の107機のほぼ倍と位置づけ、Militarnyiは監視チャンネルの推計として現状を1日100〜110機とする。情報総局はミサイル生産の拡大と、重要インフラと防衛産業への系統的攻撃の継続も見込む。",
+            "計画数は当事者の情報機関の評価であり、生産や発射の実績として確認されたものではない。それでも、12月9日号で扱ったAI誘導の迎撃無人機や、Drapatyi総司令官が7日に試験を公表した対ジェット型の安価なミサイルが、1日200機という前提で量産に耐えるかが、2027年の防空の中心的な問いになる。"
+          ],
+          "paragraphs_en": [
+            "Vadym Skibitskyi, deputy head of the Defence Intelligence of Ukraine, said at the 'Ukraine-2027' discussion on 11 December that Russia plans to use at least 200 jet-powered strike drones a day in 2027. The Kyiv Independent frames this as nearly double the 107 launched on the night of 10–11 December, and Militarnyi cites a monitoring channel's estimate of 100–110 a day at present. The agency also expects expanded missile production and continued systematic strikes on critical infrastructure and the defence industry.",
+            "The planned figure is an assessment by one side's intelligence service, and no production or launch record confirms it. Even so, whether the AI-guided interceptor drones covered on 9 December and the low-cost anti-jet-drone missile whose test Drapatyi disclosed on 7 December can be produced at a scale matched to 200 a day becomes the central question for air defence in 2027."
+          ]
+        }
+      ],
+      "watch_next_ja": "各夜のジェット型比率と無力化率。参謀本部の次回週次集計（12月12〜18日分）。迎撃無人機と対ジェット型ミサイルの生産数の公表。",
+      "watch_next_en": "Nightly jet-drone shares and neutralisation rates; the General Staff's next weekly count (12–18 December); any published production figures for interceptor drones and anti-jet-drone missiles.",
+      "japan_relevance": false,
+      "date": "2026-12-13",
+      "stage": "",
+      "publisher": "ウクライナ空軍・参謀本部・国防省情報総局",
+      "publisher_en": "Ukrainian Air Force / General Staff / Defence Intelligence of Ukraine",
+      "sources": [
+        {
+          "title": "Most of the drones launched by Russia overnight were jet-powered: three-quarters of them were destroyed",
+          "url": "https://unn.ua/en/news/most-of-the-drones-launched-by-russia-overnight-were-jet-powered-three-quarters-of-them-were-destroyed",
+          "publisher": "UNN",
+          "date": "2026-12-13",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Ukraine destroyed, suppressed over 8,000 Russian drones in one week, General Staff says",
+          "url": "https://kyivindependent.com/ukraine-destroyed-suppressed-over-8-000-russian-drones-in-one-week-general-staff-says/",
+          "publisher": "Kyiv Independent",
+          "date": "2026-12-12",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russia plans to launch at least 200 jet-powered drones daily against Ukraine in 2027, intelligence official says",
+          "url": "https://kyivindependent.com/russia-plans-to-launch-at-least-200-jet-powered-drones-daily-against-ukraine-in-2027-intelligence-official-says/",
+          "publisher": "Kyiv Independent",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russia Plans to Double Jet Drone Launches to 200 Per Day — Defense Intelligence of Ukraine",
+          "url": "https://militarnyi.com/en/news/russia-double-jet-drone-200-per-day-diu/",
+          "publisher": "Militarnyi",
+          "date": "2026-12-11",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "UA",
+        "RU"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "engage",
+        "assess"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": "cl-20261213-08"
+    },
+    {
+      "id": "cl-20261214-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "インド国防相、IITカンプールに軍用ドローン技術拠点を開設　初期50億ルピー、9技術分野に対無人機を明記",
+      "title_en": "India's Defence Minister Opens a Military Drone Technology Hub at IIT Kanpur: Rs 500 Crore to Start, Nine Pillars Including Counter-UAS",
+      "lead_ja": "インドのラージナート・シン国防相は12月13日、ウッタル・プラデーシュ州のアディティヤナート首相とともに、IITカンプールで「国家軍用ドローン技術拠点（NMDTH）」を発足させた。国防省が初期資金として50億ルピーを承認し、軍、DRDO、産業界、スタートアップ、学界を束ねて無人機と対無人機の技術を国内で開発する。シン国防相は、無人機の群れへの対抗策を欠けば軍事力が無効化されうると述べ、部品の内製化と共通規格を課題に挙げた。",
+      "lead_en": "Defence Minister Rajnath Singh, with Uttar Pradesh Chief Minister Yogi Adityanath, launched the National Military Drone Technology Hub (NMDTH) at IIT Kanpur on 13 December. The Ministry of Defence has sanctioned Rs 500 crore in initial funding for a hub that brings the armed forces, DRDO, industry, start-ups and academia together to develop drone and counter-drone technology domestically. Singh said military strength could be rendered ineffective without an answer to drone swarms, and set subsystem indigenisation and common standards as the tasks.",
+      "sections": [
+        {
+          "heading_ja": "50億ルピーで束ねる9つの技術柱",
+          "heading_en": "Nine technology pillars under Rs 500 crore",
+          "paragraphs_ja": [
+            "拠点はIITカンプールとマノハル・パリカール国防研究所（MP-IDSA）が構想し、運用上の要求を研究課題に翻訳し、研究機関が解を作り、産業界が製品化するという枠組みを掲げる。技術分野は、力学・誘導航法制御、推進、通信、構造、センサー、自律システム、ペイロード、システム統合、対無人機システム（C-UAS）の9本で、3〜5年で優先技術を設計、試作、統合、管理された評価へ進める計画である。",
+            "試験基盤としては、動力機とグライダーを備えた飛行実験室、1,000メートルの滑走路、3メートル×2.25メートルの測定部を持つ国立風洞、毎秒15〜20メートルの風で無人機を試験するインド初の突風壁を使う。州政府は別途、カンプール・デハト県の州有滑走路に民軍共用のドローン飛行試験センターを設け、シン国防相は設計、試験、認証の各段階で拠点と連携させると述べた。"
+          ],
+          "paragraphs_en": [
+            "Conceived by IIT Kanpur and the Manohar Parrikar Institute for Defence Studies and Analyses (MP-IDSA), the hub works on a framework in which operational requirements are translated into research problems, research institutions develop solutions and industry turns them into products. Its nine pillars are mechanics, guidance, navigation and control; propulsion; communications; structures; sensors; autonomous systems; payload technology; system integration; and counter-UAS. Over three to five years it aims to take priority technologies through design, prototyping, integration and controlled evaluation.",
+            "The test base includes a flight laboratory with powered aircraft and gliders, a 1,000-metre runway, the National Wind Tunnel Facility with a 3 m by 2.25 m test section, and India's first gust wall for testing drones in winds of 15–20 m/s. The state government is separately setting up a civil-military Drone Flight Testing Centre at a state-owned airstrip in Kanpur Dehat district, which Singh said will work with the hub across design, testing and certification."
+          ]
+        },
+        {
+          "heading_ja": "群れへの対抗と部品内製化という課題設定",
+          "heading_en": "Swarms and subsystems as the stated problems",
+          "paragraphs_ja": [
+            "シン国防相は、ロシア・ウクライナ戦争を例に無人機技術が急速に複雑化していると述べ、ジェット推進の機体とともに「AIシステムが自律的な判断を下す能力を高めている」と指摘した。その上で、群れとしての運用が広がれば有効な対応を欠く軍事力は無効化されうるとして、対無人機、電子戦、自律システム、秘匿通信、統合防空に無人機と同じ優先順位を与えるよう求めた。対無人機は探知、識別、追尾、対処を統合して初めて機能するという整理である。",
+            "自給の中身についても、機体の組み立てにとどまらず、推進、電池、センサー、航法、通信リンク、飛行制御装置、先端材料、ソフトウェアといった重要部品の開発が条件だと述べた。さらに、可能な範囲で共通仕様と統一規格を整え、一つの機体が複数の役割を担えるようにすれば、規模の経済、供給網、整備の均一化に資するとし、技術はインドの戦闘ドクトリンに従うべきであって逆であってはならないと付け加えた。"
+          ],
+          "paragraphs_en": [
+            "Citing the Russia-Ukraine war, Singh said drone technology is growing more complex at speed, with jet-propelled airframes and AI systems 'increasingly capable of making autonomous decisions'. He warned that as swarm employment spreads, military strength without an effective response could be rendered ineffective, and asked that counter-drone systems, electronic warfare, autonomous systems, secure communications and integrated air defence receive the same priority as drones. Counter-UAS, in his framing, works only when detection, identification, tracking and response are integrated.",
+            "On self-reliance he said assembling airframes is insufficient; the condition is developing critical subsystems such as propulsion, batteries, sensors, navigation, communication links, flight controllers, advanced materials and software. He added that common specifications and uniform standards, wherever possible, would let one platform serve several roles and support economies of scale, supply chains and uniform maintenance, and that technology should follow India's warfare doctrine rather than the reverse."
+          ]
+        },
+        {
+          "heading_ja": "装備計画との接続は今後",
+          "heading_en": "The link to procurement is still to come",
+          "paragraphs_ja": [
+            "発表の段階は研究開発と検証の拠点の設置であり、調達数量や配備時期は示されていない。50億ルピーは「初期」資金で、追加の予算措置は未発表である。国防省の正式発表文は本稿の時点で確認できず、内容は国防相の公式サイトの発表文と複数の報道に基づく。拠点の成果が国防調達手続きのどの経路で装備化されるか、またK-DEXやCCWの文脈で各国が進める対無人機の標準化と整合するかが、今後の確認点である。"
+          ],
+          "paragraphs_en": [
+            "What was announced is a research, development and validation hub; procurement quantities and fielding dates were not given. The Rs 500 crore is described as initial funding and no further allocation has been announced. The Ministry of Defence's formal release could not be located at the time of writing, so the account rests on the minister's official website and several reports. Which procurement route turns the hub's output into equipment, and how it aligns with counter-drone standardisation efforts elsewhere, are the points to watch."
+          ]
+        }
+      ],
+      "watch_next_ja": "国防省（PIB）の正式発表文。拠点の統治体制と最初の研究課題の公表。追加予算の有無と、国防調達手続きへの接続。",
+      "watch_next_en": "The Ministry of Defence (PIB) release; the hub's governance and first research problems; any further funding and the link to the Defence Acquisition Procedure.",
+      "japan_relevance": false,
+      "date": "2026-12-13",
+      "stage": "announced",
+      "publisher": "インド国防省・国防相",
+      "publisher_en": "Indian Ministry of Defence / Defence Minister",
+      "sources": [
+        {
+          "title": "India must build indigenous capabilities to develop, not merely adopt, futuristic technologies: Shri Rajnath Singh",
+          "url": "https://www.rajnathsingh.in/press-release/india-must-build-indigenous-capabilities-to-develop-not-merely-adopt-futuristic-technologies-shri-rajnath-singh/",
+          "publisher": "Office of Rajnath Singh (official website)",
+          "date": "2026-12-13",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Defence Minister & UP Chief Minister launch National Military Drone Technology Hub at IIT Kanpur with Rs 500 crore initial MoD funding",
+          "url": "https://www.indiastrategic.in/defence-minister-up-chief-minister-launch-national-military-drone-technology-hub-at-iit-kanpur-with-rs-500-crore-initial-mod-funding",
+          "publisher": "India Strategic",
+          "date": "2026-12-13",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Rajnath Singh envisions Kanpur as global drone technology hub",
+          "url": "https://thenewsmill.com/2026/12/rajnath-singh-envisions-kanpur-as-global-drone-technology-hub/",
+          "publisher": "The News Mill (ANI)",
+          "date": "2026-12-13",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "IN"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261214-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "国連総会、自律兵器決議を賛成168で確定　軍事AI決議は171、米露イスラエル北朝鮮が反対し中国は棄権",
+      "title_en": "UN General Assembly Confirms the Autonomous-Weapons Resolution with 168 Votes and the Military-AI Resolution with 171; US, Russia, Israel and North Korea Vote No, China Abstains",
+      "lead_ja": "国連総会本会議は12月3日、第1委員会から送られた70本の決議案を採択し、自律兵器システムに関する決議（L.37）を賛成168、反対5、棄権9で、軍事領域のAIに関する決議（L.34）を賛成171、反対4、棄権5で確定させた。10月29日の第1委員会の採決（自律兵器は賛成163）から賛成が5か国増え、反対は米国、ロシア、イスラエル、北朝鮮に、自律兵器決議ではベラルーシを加えた5か国に固定された。11月のCCW運用検討会議で得た2年間の文書策定マンデートに、総会の数字が重なった形である。",
+      "lead_en": "On 3 December the UN General Assembly plenary acted on 70 First Committee texts, confirming the resolution on lethal autonomous weapons systems (L.37) by 168 votes to 5 with 9 abstentions and the resolution on artificial intelligence in the military domain (L.34) by 171 to 4 with 5 abstentions. Support rose by five states from the First Committee vote of 29 October (163 on autonomous weapons), while opposition settled on the United States, Russia, Israel and North Korea, joined by Belarus on the autonomous-weapons text. The plenary numbers now sit alongside the two-year mandate to elaborate an instrument that the CCW Review Conference adopted in November.",
+      "sections": [
+        {
+          "heading_ja": "第1委員会から5か国増えた賛成と、棄権した中国",
+          "heading_en": "Five more votes than in the First Committee, and China's abstention",
+          "paragraphs_ja": [
+            "国連の報道発表によれば、自律兵器決議に反対したのはベラルーシ、北朝鮮、イスラエル、ロシア、米国の5か国で、棄権はアルゼンチン、中国、イラン、ニカラグア、ポーランド、サウジアラビア、南スーダン、トルコ、ウクライナの9か国である。決議は自律兵器システムが国際の平和と安全に及ぼしうる否定的な帰結、とりわけ新たな軍拡競争の危険への懸念を表明している。賛成は2023年の初採択以来152、156、163と増え、本会議では168に達した。",
+            "注目されるのは棄権の顔ぶれである。中国はCCWでは議論への参加を続けつつ、総会決議では態度を留保した。NATO加盟国のポーランドとトルコ、そして当事国ウクライナが棄権に回っており、自律兵器の規制を支持する欧州の主流と、実戦で無人システムに依存する国々との間に温度差があることを示す。日本は反対・棄権の一覧に含まれず、投票理由の説明は本稿の時点で確認していない。"
+          ],
+          "paragraphs_en": [
+            "According to the UN press release, the five votes against the autonomous-weapons resolution came from Belarus, North Korea, Israel, Russia and the United States; the nine abstentions were Argentina, China, Iran, Nicaragua, Poland, Saudi Arabia, South Sudan, Türkiye and Ukraine. The text expresses concern about the possible negative consequences of autonomous weapon systems for international peace and security, including the risk of an emerging arms race. Support has grown from 152, 156 and 163 since the first adoption in 2023 to 168 in plenary.",
+            "The abstentions are the notable part. China keeps taking part in the CCW discussions while reserving its position on the Assembly text. NATO members Poland and Türkiye, and Ukraine as a belligerent, also abstained, a sign of the distance between the European mainstream that backs regulation and states that depend on uncrewed systems in combat. Japan appears in neither the no nor the abstention lists; its explanation of vote had not been checked at the time of writing."
+          ]
+        },
+        {
+          "heading_ja": "軍事AI決議が設けるジュネーブの対話",
+          "heading_en": "The Geneva dialogues created by the military-AI resolution",
+          "paragraphs_ja": [
+            "韓国とオランダが主導する軍事領域のAI決議は、反対が北朝鮮、イスラエル、ロシア、米国の4か国、棄権がアルゼンチン、ベラルーシ、イラン、ニカラグア、サウジアラビアの5か国であった。決議は軍事領域におけるAIの責任ある適用を強調し、主要な概念と今後の国連の作業の次段階について、ジュネーブで対話を開くことを決めている。11月1日号で扱ったとおり、対話は2027年と2028年に予定されており、REAIMサミットの流れを国連の枠組みに接続する。",
+            "米国は両決議に反対票を投じた。CCW運用検討会議で米国が「国際法を分断する」として拘束力ある文書に反対し、5年間の交渉を提案した立場（11月20〜22日号）と整合する。したがって2027年のCCW政府専門家会合は、総会で168か国と171か国の支持を得た二つの文書と、全会一致方式の下で留保を続ける米露の間で進むことになる。"
+          ],
+          "paragraphs_en": [
+            "The resolution on AI in the military domain, led by the Republic of Korea and the Netherlands, drew four votes against (North Korea, Israel, Russia, the United States) and five abstentions (Argentina, Belarus, Iran, Nicaragua, Saudi Arabia). It stresses the responsible application of AI in the military domain and decides to convene dialogues in Geneva on key concepts and possible next steps for future UN work. As covered on 1 November, those dialogues are planned for 2027 and 2028 and connect the REAIM summit process to the UN framework.",
+            "The United States voted against both texts, consistent with its position at the CCW Review Conference, where it opposed a legally binding instrument as something that would 'fragment international law' and proposed five years of negotiation (editions of 20–22 November). The 2027 CCW Group of Governmental Experts will therefore proceed between two texts backed by 168 and 171 states in the Assembly and the continued reservations of Washington and Moscow under the consensus rule."
+          ]
+        },
+        {
+          "heading_ja": "同日に採択された宇宙とICTの決議",
+          "heading_en": "Outer-space and ICT texts adopted the same day",
+          "paragraphs_ja": [
+            "同じ会合では70本のうち58本が記録投票で採択され、150を超える投票が求められた。宇宙空間における軍備競争の防止決議（L.3）は賛成176、反対2（イスラエル、米国）、棄権2で、追加的実際的措置の決議（L.53）は賛成120、反対49、棄権10と割れた。情報通信技術の安全保障に関する「グローバル・メカニズム」の決議（L.8）は投票なしで採択され、新設の常設機構とその主題別作業部会への事務総長の支援を改めて求めた。軍事AIと自律兵器の決議が大差で確定した一方、宇宙とサイバーでは合意の形が分野ごとに異なることを示す結果である。"
+          ],
+          "paragraphs_en": [
+            "At the same meeting 58 of the 70 texts were adopted by recorded vote, with more than 150 votes requested. The resolution on the prevention of an arms race in outer space (L.3) passed 176 to 2 (Israel, the United States) with 2 abstentions, while the text on further practical measures (L.53) split 120 to 49 with 10 abstentions. The resolution on the Global Mechanism on ICT security (L.8) was adopted without a vote, reiterating the request that the Secretary-General support the new permanent body and its thematic groups. Military AI and autonomous weapons were confirmed by wide margins, while outer space and cyber show different shapes of agreement."
+          ]
+        }
+      ],
+      "watch_next_ja": "決議番号（A/RES/81/–）の公表と各国の投票理由説明。2027年のCCW政府専門家会合の日程。軍事AI決議に基づくジュネーブ対話の初会合の時期。",
+      "watch_next_en": "Publication of the resolution numbers (A/RES/81/–) and explanations of vote; dates of the 2027 CCW GGE sessions; timing of the first Geneva dialogue under the military-AI resolution.",
+      "japan_relevance": false,
+      "date": "2026-12-03",
+      "stage": "",
+      "publisher": "国連総会",
+      "publisher_en": "UN General Assembly",
+      "sources": [
+        {
+          "title": "General Assembly Adopts 70 First Committee Texts, Many by Vote, as Consensus Remains Elusive (GA/12813)",
+          "url": "https://press.un.org/en/2026/ga12813.doc.htm",
+          "publisher": "UN Meetings Coverage and Press Releases",
+          "date": "2026-12-03",
+          "kind": "primary",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "governance-norms"
+      ],
+      "actors": [
+        "UN",
+        "US",
+        "RU",
+        "CN"
+      ],
+      "doc_type": "declaration",
+      "forums": [
+        "un-ga",
+        "ccw-gge"
+      ],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261101-01"
+    },
+    {
+      "id": "cl-20261214-05",
+      "rank": 5,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "下院規則委員会が14日16時の会合を予告　NDAA停滞で自律戦コマンドと迎撃弾の複数年契約が宙に",
+      "title_en": "House Rules Committee Posts a Monday 4 p.m. Meeting; NDAA Stall Leaves AUTOWARCOM (Sec. 904) and Multiyear Interceptor Buys (Sec. 807) in Limbo",
+      "brief_text_ja": "DroneXLの整理によれば、12月10日に規則が197対224で否決された27年度NDAA（H.R. 11244）には、大統領が上院承認の4つ星司令官の下に自律戦コマンドを「設置できる」とし、第1〜3群の無人機、無人艦艇・地上ロボット、自律・群制御ソフト、対無人機を所管させて本部定員を3,000人に上限づける第904条と、2027会計年度からAPKWS、Javelin、GMLRSなどの対無人機迎撃弾に最長5年の複数年契約を認める第807条が含まれる。Stars and Stripesは両院指導部が年内の道筋を見いだせていないと伝え、下院規則委員会は14日16時の会合を目的を示さずに予告している。年内に成立しなければ第807条の権限は次のNDAAまで存在せず、自律戦コマンドは国防長官の委任権限による暫定運用に頼ることになる。",
+      "brief_text_en": "As DroneXL lays out, the FY2027 NDAA (H.R. 11244), whose rule failed 197–224 on 10 December, contains Section 904, under which the President 'may establish' an Autonomous Warfare Command led by a Senate-confirmed four-star with a portfolio of Group 1–3 drones, uncrewed vessels and ground robots, autonomy and swarming software and counter-UAS, with headquarters capped at 3,000 personnel, and Section 807, which allows multiyear contracts of up to five years from FY2027 for counter-drone interceptors such as APKWS, Javelin and GMLRS. Stars and Stripes reports that leadership in both chambers sees no path forward this year, and the House Rules Committee has posted a meeting for 4 p.m. on 14 December without a stated purpose. If the bill is not enacted this year the Section 807 authority will not exist until the next NDAA, and the command would rely on authorities delegated by the Secretary of Defense.",
+      "japan_relevance": false,
+      "date": "2026-12-12",
+      "stage": "",
+      "publisher": "米下院・DroneXL",
+      "publisher_en": "US House / DroneXL",
+      "sources": [
+        {
+          "title": "NDAA Stall Holds Up Hegseth's Drone Command Powers, Interceptor Buys",
+          "url": "https://dronexl.co/2026/12/12/ndaa-autowarcom-counter-drone-interceptors-house-rule-vote-fails/",
+          "publisher": "DroneXL",
+          "date": "2026-12-12",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261210-01"
+    },
+    {
+      "id": "cl-20261214-06",
+      "rank": 6,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "失業保険ポータル攻撃、労働省監察総監が刑事捜査を主導　メリーランド州はWindowsサーバーの新たな脆弱性を確認",
+      "title_en": "Labor Department Inspector General Leads a Criminal Probe into the Unemployment-Portal Attacks; Maryland Cites a New Windows Server Vulnerability as BEACON Stays Offline",
+      "brief_text_ja": "CNNによれば、少なくとも17州が標的となった失業保険システムへの攻撃では、労働省と同省監察総監室が各州と連邦法執行機関と連携し、監察総監室が刑事捜査を主導しており、同省は「連邦のサイバー基盤は侵害されても脆弱化もしていない」として、カンザス、メリーランド、ミズーリ、ニュージャージー、ペンシルベニア、サウスダコタ、テキサス、ユタ、ウィスコンシンの9州でサイトへの影響を確認している。ムーア・メリーランド州知事は職員がMicrosoft Windowsサーバーの新たな「脆弱性」を見つけたと述べ、州のBEACONは12日時点で停止が続くが、現行の請求者の約9割は停止前に必要書類を提出済みで今週に支払いを受ける見込みという。帰属は示されておらず、単一の協調的な作戦か共通ソフトの弱点かも判明していない。",
+      "brief_text_en": "CNN reports that in the attacks on unemployment systems that have targeted at least 17 states, the Labor Department and its Office of Inspector General are working with states and federal law enforcement, with the OIG leading a criminal investigation. The department says 'no federal cyber infrastructure has been compromised or made vulnerable', and sites in nine states, Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Dakota, Texas, Utah and Wisconsin, have been affected. Maryland Governor Wes Moore said staff found a new 'vulnerability' in Microsoft Windows servers; the state's BEACON system remained offline on 12 December, though about 90% of current claimants had submitted required materials before the shutdown and should be paid this week. No attribution has been offered, and it remains unclear whether this is one coordinated campaign or a shared software weakness.",
+      "japan_relevance": false,
+      "date": "2026-12-12",
+      "stage": "",
+      "publisher": "米労働省・メリーランド州",
+      "publisher_en": "US Department of Labor / State of Maryland",
+      "sources": [
+        {
+          "title": "Maryland declares state of emergency as apparent AI-linked attack shuts some states' unemployment systems",
+          "url": "https://www.yahoo.com/news/us/articles/ai-attacks-hit-least-17-033300986.html",
+          "publisher": "CNN (via Yahoo News)",
+          "date": "2026-12-12",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261213-02"
+    },
+    {
+      "id": "cl-20261214-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "第16回中国航展が閉幕、協力協定は約2,980億元・来場55万4,000人　次回は2028年11月",
+      "title_en": "16th Airshow China Closes with About 298 Billion Yuan in Agreements and 554,000 Visitors; Next Edition in November 2028",
+      "brief_text_ja": "新華社によれば、広東省珠海で7日間開かれた第16回中国国際航空航天博覧会は12月13日に閉幕し、総額約2,980億元の協力協定が結ばれ、主会場の来場者は55万4,000人、出展企業は50の国・地域から1,146社であった。展示は航空機250機超、実艦約10隻、地上装備100点超で、フォーラムなどの行事は254件、重点は低空経済、商業宇宙、持続可能な航空に置かれ、本号までに扱った無人機群制御や人型ロボットの出展は発表上の契約額に分けて示されていない。次回の第17回は2028年11月6〜12日に珠海で開かれる。",
+      "brief_text_en": "Xinhua reports that the 16th China International Aviation & Aerospace Exhibition closed in Zhuhai, Guangdong, on 13 December after seven days, with cooperation agreements worth about 298 billion yuan, 554,000 visitors at the main venue and 1,146 exhibitors from 50 countries and regions. More than 250 aircraft, about ten warships and over 100 ground systems were shown, 254 forums and other events were held, and the stated focus was the low-altitude economy, commercial space and sustainable aviation. The drone-swarm and humanoid displays covered in earlier editions are not broken out in the announced contract total. The 17th show is scheduled for 6–12 November 2028 in Zhuhai.",
+      "japan_relevance": false,
+      "date": "2026-12-13",
+      "stage": "",
+      "publisher": "新華社",
+      "publisher_en": "Xinhua",
+      "sources": [
+        {
+          "title": "超55万人观展 第十六届中国航展落幕",
+          "url": "https://www.news.cn/politics/20261213/3fa5142644bf49e487e2460960e55826/c.html",
+          "publisher": "新华网",
+          "date": "2026-12-13",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261212-09"
+    },
+    {
+      "id": "cl-20261214-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "Lockheed、1人の操作者が30機超の群れを指揮する「Lion」を実証　Swarmerの攻撃任務を米国で初使用",
+      "title_en": "Lockheed Martin Demonstrates 'Lion', Letting One Operator Direct a Swarm of 30-Plus Drones; First US Use of Swarmer's 'Fire Raid' Strike Mission",
+      "brief_text_ja": "Lockheed Martinは12月10日、ノースダコタ州グランドスカイで、群制御ソフトウェア「Lion Swarm Autonomy」が複数メーカーのクアッドコプターと固定翼機30機超を連携させ、1人の操作者が自律捜索、目標認識、位置特定・追尾、攻撃、対無人機システムSanctumに連動した防御の各任務を指揮したと発表した。操作者はBreaker Industriesの音声処理で日常語の指示を出し、任務の意図と条件を定めて攻撃を承認する役割を保ち、信頼の蓄積に応じて「オン・ザ・ループ」へ移行する設計で、Swarmerの攻撃任務「Fire Raid」は米国での初使用となり、Lockheedの機体からSwarmerの画面へ目標情報が「1秒以内」に渡ったとする。同社はこれを国防総省が産業界に求めるProject Agincourtの階層型自律の一環と位置づけて来年に電子戦と攻撃の追加実証を予定しており、実弾使用の有無は明らかにしていない。",
+      "brief_text_en": "On 10 December Lockheed Martin said its Lion Swarm Autonomy software coordinated more than 30 quadcopters and fixed-wing drones from several makers at Grand Sky, North Dakota, with a single operator directing autonomous search, target recognition, geolocation and tracking, strikes, and defensive swarms cued by the Sanctum counter-UAS system. The operator gave instructions in everyday language through Breaker Industries' voice orchestration, set mission intent and parameters and approved strikes, with the design moving toward 'operator-on-the-loop' as trust grows. Swarmer's Fire Raid strike mission saw its first US use, with targeting data passing from a Lockheed aircraft to Swarmer's interface 'within one second'. The company places the work within the layered autonomy the Department of War is asking industry to deliver under Project Agincourt and plans further electronic-warfare and strike demonstrations next year. It did not say whether live munitions were used.",
+      "japan_relevance": false,
+      "date": "2026-12-10",
+      "stage": "announced",
+      "publisher": "Lockheed Martin",
+      "publisher_en": "Lockheed Martin",
+      "sources": [
+        {
+          "title": "Lockheed Martin Demonstrates AI-Enabled Drone Swarms for Future Battlefields",
+          "url": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-Demonstrates-AI-Enabled-Drone-Swarms-for-Future-Battlefields",
+          "publisher": "Lockheed Martin",
+          "date": "2026-12-10",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Lockheed AI Lets One Operator Run Swarm of 30-Plus Drones",
+          "url": "https://thedefensepost.com/2026/12/13/lockheed-ai-lets-one-operator-run-swarm-of-30-plus-drones/",
+          "publisher": "The Defense Post",
+          "date": "2026-12-13",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "c2-decision"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "decide",
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261214-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ウクライナのジェット型「BARS」、開発企業は初使用以来40回超の改修と説明　AIの目標捕捉は版と承認次第",
+      "title_en": "Ukraine's Jet-Powered 'BARS': Developer Cites 40-Plus Modifications Since First Use; Inertial Navigation with Optical Terminal Guidance, AI Target Acquisition Depending on Version and Approval",
+      "brief_text_ja": "Euronewsは12月13日、ウクライナのジェット推進ミサイル無人機BARSの開発企業の担当者（匿名）の説明として、機体は衛星測位に頼らずジャイロと慣性計測装置で航法し、可能な場合に光学系で終末精度を高め、自動目標捕捉、地形追随、地図照合のAIモジュールは版によって搭載され、試験と承認を経て使うと伝えた。担当者は「半自律」と表現してドイツ軍とウクライナ軍の双方が人間を判断の輪に残し任務計画に関与させることを求めると述べ、初の実戦使用以来40回超の改修を重ね、目標とする半数必中界は5メートル未満で、ロシアのジェット型無人機を迎撃する訓練の標的として使われた後に自ら迎撃機を試み、3〜4回の失敗の後に約3日でGeran-4を迎撃したと主張する。企業名と開発拠点は安全上の理由で伏せられ、性能と使用実績はいずれも同社の説明で独立の検証はない。",
+      "brief_text_en": "On 13 December Euronews relayed an anonymous representative of the company behind BARS, Ukraine's jet-powered missile-drone, who said the airframe navigates by gyroscope and inertial measurement unit without satellite positioning, uses an optical system where possible to sharpen terminal accuracy, and carries AI modules for automatic target acquisition, terrain following and map matching depending on the version, each used only after testing and approval. The representative called the system 'semi-autonomous' and said both the German and Ukrainian armies require a human in the loop and in mission planning. The system has had more than 40 modifications since first combat use, targets a circular error probable under five metres, and, after serving as a training target for interceptors against Russian jet drones, was tried as an interceptor itself, reportedly downing a Geran-4 about three days after three or four failed attempts. The company's name and development site are withheld for safety, and all performance and usage claims are the company's own, without independent verification.",
+      "japan_relevance": false,
+      "date": "2026-12-13",
+      "stage": "",
+      "publisher": "Euronews",
+      "publisher_en": "Euronews",
+      "sources": [
+        {
+          "title": "AI on the battlefield: Inside a German-Ukrainian drone project",
+          "url": "https://www.euronews.com/2026/12/13/ai-on-the-battlefield-inside-a-german-ukrainian-drone-project",
+          "publisher": "Euronews",
+          "date": "2026-12-13",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "UA",
+        "RU"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "C3",
+      "continuation_of": "cl-20261212-12"
+    },
+    {
+      "id": "cl-20261214-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "高市首相、G20出席のため13日に訪米　トランプ大統領に防衛費の引き上げを自ら説明し対中認識をすり合わせる狙い",
+      "title_en": "Takaichi Leaves for the G20 on 13 December, Aiming to Explain the Defense-Spending Increase to Trump and Align Views on China Before the US-China Summit",
+      "brief_text_ja": "高市首相は12月13日午後、トランプ大統領が議長を務めるG20首脳会議（米フロリダ、14〜15日）に出席するため米国へ出発した。テレビ朝日系の報道によれば、首相は11日に表明した防衛費の引き上げ方針を自ら説明して理解を得たい考えで、米国が求めるGDP比3.5%には届かないものの着実な増額の姿勢を示す狙いがあり、米中首脳会談を前に日米間で中国への認識をすり合わせる意図もあるが、会談の実施は確定しておらず、官邸幹部は「トランプ大統領に目を付けられないことが大事だ」と語ったという。北海道新聞によれば首脳会議中の日米会談が見込まれ、焦点は12月11日に表明した5年66.3兆円の計画である。",
+      "brief_text_en": "Prime Minister Sanae Takaichi left for the United States on the afternoon of 13 December to attend the G20 summit chaired by President Trump in Florida on 14–15 December. According to TV Asahi reporting, she intends to explain the defense-spending increase announced on 11 December herself and win understanding, signalling steady growth even though the plan falls short of the 3.5% of GDP Washington seeks, and to align Japanese and US views on China before the US-China summit. A meeting is not confirmed; a senior official at the Prime Minister's Office is quoted as saying it is 'important not to draw President Trump's attention'. The Hokkaido Shimbun expects a Japan-US meeting during the summit, with the five-year 66.3 trillion yen plan as the focus.",
+      "japan_relevance": true,
+      "date": "2026-12-13",
+      "stage": "",
+      "publisher": "首相官邸・テレビ朝日（ANN）",
+      "publisher_en": "Prime Minister's Office / TV Asahi (ANN)",
+      "sources": [
+        {
+          "title": "高市総理がG20に出発へ 防衛費をトランプ氏に説明か",
+          "url": "https://www.kab.co.jp/news/article/17128930",
+          "publisher": "KAB熊本朝日放送（ANN）",
+          "date": "2026-12-13",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "高市首相がG20出発へ トランプ氏との防衛費協議が焦点",
+          "url": "https://www.hokkaido-np.co.jp/article/1425826/",
+          "publisher": "北海道新聞",
+          "date": "2026-12-12",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "governance-norms"
+      ],
+      "actors": [
+        "JP",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [
+        "bilateral"
+      ],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261212-01"
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-14",
+      "text_ja": "G20首脳会議の開幕（米フロリダ、15日まで）。アルバニージー首相のAltman・Pichai両氏との会談。下院規則委員会の16時の会合。習近平国家主席は17日まで滞在し、年内4回目の米中首脳会談が見込まれる。",
+      "text_en": "G20 summit opens in Florida (through 15 December); Albanese meets Altman and Pichai; House Rules Committee meets at 4 p.m.; Xi Jinping stays until 17 December with a fourth Trump–Xi meeting of the year expected."
+    },
+    {
+      "date": "2026-12-15",
+      "text_ja": "台湾海軍の「知能型」垂直離着陸無人機280機（359.7億台湾ドル）の入札開札。",
+      "text_en": "Bid opening for Taiwan's navy tender for 280 'intelligent' VTOL drones (NT$35.97 billion)."
+    },
+    {
+      "date": "2026-12-17",
+      "text_ja": "ラトニック商務長官の上院銀行委員会での公開証言。",
+      "text_en": "Commerce Secretary Lutnick's open testimony before the Senate Banking Committee."
+    },
+    {
+      "date": "2026-12-18",
+      "text_ja": "安保3文書の閣議決定の目安。空軍のDJI製無人機見積依頼の提出期限。",
+      "text_en": "Target date for cabinet approval of Japan's three security documents; deadline for the US Air Force's DJI drone RFQ."
+    },
+    {
+      "date": "2026-12-31",
+      "text_ja": "現行の国防授権の失効。Project Agincourtの指導部が調達・軍種類似の権限について議会と協議する期限。",
+      "text_en": "Expiry of current defense authorization; deadline for Project Agincourt leaders to confer with Congress on acquisition and service-like authorities."
+    },
+    {
+      "date": "2027-01-03",
+      "text_ja": "米連邦議会の新会期。民主党が両院の多数派に。NDAAが未成立なら両院の法案は失効。",
+      "text_en": "New Congress convenes with Democratic majorities in both chambers; pending NDAA bills lapse if unenacted."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "国防総省が自律戦コマンドの初代司令官候補を大統領に送付する期限（11月30日付の実施覚書）。",
+      "text_en": "Deadline for the Pentagon to send the President its pick for the first AUTOWARCOM commander (30 November implementation memo)."
+    },
+    {
+      "date": "2027-01-10",
+      "text_ja": "NSPM-19の30日期限の目安：連邦機関によるインターネット露出システムの特定。",
+      "text_en": "Approximate 30-day NSPM-19 deadline for agencies to identify internet-exposed systems."
+    },
+    {
+      "date": "2027-01-31",
+      "text_ja": "Anthropicが延期した次期フロンティアモデルの事前学習の開始時期（2027年1月、さらに延びる可能性）。",
+      "text_en": "Anthropic's postponed start of pre-training for its next frontier model (January 2027, possibly later)."
+    },
+    {
+      "date": "2027-02-09",
+      "text_ja": "NSPM-19の60日期限の目安：業務停止に直結するシステムの特定と、CISAによる安全なAI試験環境の働きかけ。",
+      "text_en": "Approximate 60-day NSPM-19 deadline: identification of mission-critical systems and CISA outreach on secure AI test environments."
+    },
+    {
+      "date": "2027-03-11",
+      "text_ja": "NSPM-19の90日期限の目安：露出システムごとのリスク評価と重要インフラ保護計画。",
+      "text_en": "Approximate 90-day NSPM-19 deadline: per-system risk assessments and the critical-infrastructure protection plan."
+    },
+    {
+      "date": "2027-03-19",
+      "text_ja": "暫定予算の期限。",
+      "text_en": "Expiry of the continuing resolution."
+    },
+    {
+      "date": "2027-09-30",
+      "text_ja": "暫定予算で延長された国防生産法の期限。",
+      "text_en": "Expiry of the Defense Production Act extension under the CR."
+    },
+    {
+      "date": "2027-10-01",
+      "text_ja": "自律戦コマンドの初期運用能力の目標日（実施覚書）。",
+      "text_en": "Target date for AUTOWARCOM initial operational capability (implementation memo)."
+    },
+    {
+      "date": "2027-11-30",
+      "text_ja": "英国がG20議長国としてマンチェスターで開く首脳会議（11月）。AI安全に関する「マンチェスター協約」の合意を目指す。",
+      "text_en": "UK-hosted G20 summit in Manchester (November), where Britain aims to agree a 'Manchester Compact' on AI safety."
+    },
+    {
+      "date": "2028-11-06",
+      "text_ja": "第17回中国航展（珠海、11月6〜12日）。",
+      "text_en": "17th Airshow China in Zhuhai (6–12 November)."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（G20マイアミ関連の首脳・企業首脳の動き、NDAAの規則否決後の経過と規則委員会の14日会合、失業保険ポータル攻撃の続報、Lockheed Martinの群制御実証〔10日付、遅れて確認〕、Army AiTR中央軍試験は12月9日号で既報、国防総省の基礎AI研修は12月9日号で既報）、中国（珠海航展の閉幕集計。習近平主席のマイアミ到着は報道のみで新規の政策発表なし）、日本（首相の訪米出発。防衛省の更新情報一覧と記者会見一覧は12月分の掲載を確認できず、防衛装備庁・経産省・外務省・内閣府に新規発表なし。NHK12日記事は冒頭のみ閲覧可）、韓国（アジア経済の13日付はK-DEX総括の特集で、12月9日号の既報範囲）、台湾（海軍の280機入札は11月17日公示で、開札日を予定欄に反映）、欧州・NATO（該当なし：独軍のリトアニア試験は11月22日、EUのAI法オムニバスは旧報）、英国（バーナム首相のG20方針はReuters12日付を主要動向1に統合）、ロシア・ウクライナ（空軍の13日朝集計、参謀本部の週次集計、情報総局の2027年計画、EuronewsのBARS記事。14日朝の集計は執筆時点で未公表）、イスラエル（該当なし：CyberDome演習は12月3日の旧報）、インド（国防相のIITカンプール拠点開設）、豪州（首相のAmodei氏との会談）、ASEAN（該当なし）。国連（12月3日の総会本会議の採択を本号で確認し、遅れて主要動向4として扱った）。",
+      "japan": "首相官邸（12月11日の会見が最新）、防衛省の更新情報一覧・記者会見一覧（12月分の掲載を確認できず）、防衛装備庁、経済産業省、外務省、内閣府（いずれも新規発表なし）。報道はKAB（ANN）、北海道新聞（冒頭のみ）、時事（取得不可）、NHK（冒頭のみ）。"
+    },
+    "dropped": [
+      {
+        "title": "Army tests AI targeting system to down drones in CENTCOM (Breaking Defense)",
+        "url": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/",
+        "reason": "12月9日号で既報（AiTRの中央軍試験）。本文は取得できなかった。"
+      },
+      {
+        "title": "Pentagon is developing baseline AI training for personnel (Nextgov/FCW, Dec 7)",
+        "url": "https://www.nextgov.com/artificial-intelligence/2026/12/pentagon-developing-baseline-ai-training-personnel/417617/",
+        "reason": "12月9日号で既報。"
+      },
+      {
+        "title": "Germany tests kamikaze drones and AI targeting technology in Lithuania (Euronews, Nov 22)",
+        "url": "https://uk.news.yahoo.com/germany-tests-kamikaze-drones-ai-200757973.html",
+        "reason": "11月22日の旧報で、対象期間外。"
+      },
+      {
+        "title": "K방산의 명운 가를 AI·무인체계… 한화·LIG·대한항공·KAI·현대로템 각축전 (아시아투데이, Dec 13)",
+        "url": "https://asiatoday.co.kr/kn/view.php?key=20261213010005008",
+        "reason": "K-DEX（12月8〜11日）の総括特集で、12月9日号の既報範囲。新規の契約・予算の発表は含まない。"
+      },
+      {
+        "title": "IDF cmdr. says Israel, US joint cyber drill focused on combating Iranian AI hacks (Jerusalem Post, Dec 3)",
+        "url": "https://www.jpost.com/israel-news/defense-news/article-917046",
+        "reason": "12月3日の旧報。"
+      },
+      {
+        "title": "Taiwan Navy opens NT$36 billion tender for 280 advanced drones (Taiwan News, Nov 17)",
+        "url": "https://www.taiwannews.com.tw/news/6477261",
+        "reason": "11月17日の公示で対象期間外。12月15日の開札を予定欄に反映した。"
+      },
+      {
+        "title": "Pentagon memo sets Autonomous Warfare Command to reach initial capability by October 2027 (DefenseScoop経由、Dec 2)",
+        "url": "https://dailyaibrief.com/news/pentagon-autonomous-warfare-command-deadlines-HDbLCsbY",
+        "reason": "12月2日の旧報。実施覚書の期限（12月31日、1月7日、2027年10月1日）を予定欄に反映した。"
+      },
+      {
+        "title": "Ukrainian ground robots ran a 17-hour route and a 20 km one, both with AI at the wheel (Euromaidan Press, Dec 13)",
+        "url": "https://euromaidanpress.com/2026/12/13/ukrainian-ground-robots-ran-a-17-hour-route-and-a-20-km-one-both-with-ai-at-the-wheel-ukraines-defense-ministry-says/",
+        "reason": "12月13日号の主要動向（国防省の無人地上車両の自律化発表）の再報で、新しい事実が乏しい。"
+      },
+      {
+        "title": "Xi Jinping lands in Miami for G20 as fourth Trump meeting takes centre stage (SCMP)",
+        "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+        "reason": "到着の報道のみで、AI・半導体に関する新規の事実がない。予定欄に反映した。"
+      },
+      {
+        "title": "Ukrainian air defence downs 80 Russian drones overnight (Ukrainska Pravda)",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/13/8067512/",
+        "reason": "本文を取得できず、同じ空軍集計を伝えるUNNを出典とした。"
+      }
+    ],
+    "notes_for_editor": [
+      "cl-20261214-01：OpenAIのエージェントによるメディケア統計サイト侵入の発生月は、AAP系の報道が6月、ABCが7月としており、本文では両論を併記した。Amodei氏との会談の場所は報道に示されていない。Altman・Pichai両氏との会談は執筆時点で未了で、成果は未確認。",
+      "cl-20261214-02：空軍の一次発表（Telegram）は開けず、UNNの07時30分時点の暫定値に依拠した。UNNの記述では105機がシャヘド型のみの数か囮を含むかが曖昧で、本文は「シャヘド型105機に加えて囮」と読んだ。参謀本部の週次集計はKyiv Independent経由で、撃墜と制圧の内訳は示されていない。信頼度B3はウクライナ当局の公式発表で独立の検証がないことによる。",
+      "cl-20261214-03：インド国防省（PIB）の発表文は検索で見つからず、国防相の公式サイトの発表文を一次資料として扱った。Operation Sindoorへの言及は各出典になく、本文でも触れていない。",
+      "cl-20261214-04：12月3日の総会本会議の採択は12月5日・8日号で本文を開けず不採用としていたが、本号でUN Pressの本文を確認できたため、公表日（12月3日）で記録し、当日の新規動向の下に置いた。第1委員会（10月29日）との賛成票差は11月1日号の数字（163）との比較。決議番号（A/RES/81/–）は未確認。日本の投票は「反対・棄権の一覧に含まれない」ことのみ確認でき、賛成国名の一覧は報道発表にない。",
+      "cl-20261214-05：DroneXLは規則否決の票数を197対224とする一方、点呼投票の内訳を共和党196対14、民主党0対210と記し、合計が一致しない。本文はリードの197対224を採用した。規則委員会の14日会合の目的は示されていない。",
+      "cl-20261214-07：新華社は国営通信のため kind は media とした。契約額2,980億元は主催者発表で、軍用と民生の内訳はない。",
+      "cl-20261214-09：Euronewsの情報源は匿名の企業担当者1名で、Geran-4迎撃の主張を含むため battlefield_claim を true、信頼度を C3 とした。記事のメタ記述にある「ドイツの秘密拠点」は本文で確認されておらず、本文では触れていない。",
+      "検証の WARN：主要動向4は出典が国連報道発表1件のみだが、一次資料として採択日と票数を直接確認できたため採用した。"
+    ]
+  }
+}
