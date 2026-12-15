@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-15",
-  "generated_at": "2026-12-15T06:15:00+09:00",
+  "generated_at": "2026-12-15T11:45:00+09:00",
   "window_from": "2026-12-14T06:30:00+09:00",
   "edition_title_ja": "数時間で核施設に届くAI侵入と、百万機・二千セットで数える無人機調達",
   "edition_title_en": "AI Intrusions That Reach Nuclear Sites in Hours, and Drone Buys Counted in Millions and Sets",
@@ -553,16 +553,32 @@
       "rank": 6,
       "tier": "brief",
       "importance": 1,
-      "title_ja": "下院規則委員会、NDAAとFISA702条の再採決へ延長を3年から2年に短縮　トランプ大統領はイラン制限なら拒否権を示唆",
-      "title_en": "House Rules Committee Moves to Re-Vote the NDAA and FISA 702 With the Extension Cut From Three Years to Two; Trump Hints at a Veto Over Iran-War Limits",
-      "brief_text_ja": "Punchbowl Newsによれば、下院規則委員会は12月14日16時（東部時間）に、10日に197対224で否決された規則を修正し、FISA702条の延長を3年から2年に短縮して再提出する。前日には議会指導部8人とクレイトン国家情報長官らが702条再承認のための電話協議を行い、ベセント財務長官は「議会は直ちに再承認すべきだ」と書簡で求めた。トランプ大統領は14日、イランでの戦争権限を制限する条項が入ればNDAAに拒否権を行使しうると述べ、スーン上院院内総務は下院が送る法案を取り上げるとしつつ、議事妨害を越えるには超党派の大票が要ると語った。",
-      "brief_text_en": "According to Punchbowl News, the House Rules Committee meets at 4 p.m. ET on 14 December to revise the rule defeated 197–224 on the 10th, shortening the FISA Section 702 extension from three years to two before a second attempt. The Gang of Eight and DNI Jay Clayton held a call the previous night on reauthorising 702, and Treasury Secretary Scott Bessent wrote that 'Congress must act immediately to reauthorize these authorities'. Trump said on the 14th he could veto the NDAA if it limits his war powers in Iran, and Majority Leader Thune said he would take up whatever the House sends but that overcoming a filibuster needs big bipartisan votes.",
+      "title_ja": "下院規則委員会、NDAAを8対3で前進　15日に本会議で規則採決、イラン戦費停止の修正は否決",
+      "title_en": "House Rules Committee Advances the NDAA 8–3 Ahead of a 15 December Floor Rule Vote; Iran Funding Cut-off Amendment Rejected",
+      "brief_text_ja": "米下院規則委員会は12月14日（東部時間）、10日に197対224で否決された規則を修正し、27年度NDAAを党派別の8対3で前進させた。FISA702条の再承認は延長を3年から2年に短縮して同じ規則に載せ、米国人の検索に令状を求めるマクガバン議員の修正は5対6で、イラン戦争への軍事資金を止めるクロウ議員の修正は7対3で否決された。本会議の規則採決は15日に予定され、通過すれば最終採決に進むが、トランプ大統領は13日にイランでの戦争権限を制限する条項が入ればNDAAに拒否権を行使しうると示唆している。",
+      "brief_text_en": "On 14 December (ET) the House Rules Committee revised the rule defeated 197–224 on the 10th and advanced the FY2027 NDAA on a party-line 8–3 vote. FISA Section 702 reauthorisation rides on the same rule with the extension cut from three years to two; Rep. McGovern's amendment requiring a warrant to query U.S. persons failed 5–6, and Rep. Crow's amendment to cut off military funding for the Iran war failed 7–3. The floor vote on the rule is set for 15 December, with final passage to follow if it succeeds, though Trump signalled on the 13th that he could veto the NDAA if it limits his war powers in Iran.",
       "japan_relevance": false,
       "date": "2026-12-14",
       "stage": "",
-      "publisher": "下院規則委員会、Punchbowl News",
-      "publisher_en": "House Rules Committee; Punchbowl News",
+      "publisher": "米下院規則委員会",
+      "publisher_en": "House Rules Committee",
       "sources": [
+        {
+          "title": "House Rules Committee advances NDAA, sets up rule for final passage",
+          "url": "https://www.yahoo.com/news/politics/articles/house-rules-committee-advances-ndaa-223721899.html",
+          "publisher": "The Hill（Yahoo News経由）",
+          "date": "2026-12-14",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "House Rules tees up full vote on NDAA, FISA renewal",
+          "url": "https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/",
+          "publisher": "CyberScoop",
+          "date": "2026-12-14",
+          "kind": "media",
+          "accessed": true
+        },
         {
           "title": "Meeting Announcement for December 14, 2026",
           "url": "https://rules.house.gov/media/announcement/meeting-announcement-december-14-2026",
@@ -786,13 +802,70 @@
       "battlefield_claim": false,
       "reliability": "",
       "continuation_of": ""
+    },
+    {
+      "id": "cl-20261215-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "韓国の未来国防戦略委員会、AI基盤の指揮統制への転換と自爆無人機の大量確保を提示　姜国防相「AIは核を凌ぐ抑止力に」",
+      "title_en": "South Korea's Future Defense Strategy Committee Lays Out a Shift to AI-Based Command and Control and Mass Procurement of Suicide Drones; Defence Minister Says AI Will Be 'a Deterrent Exceeding Nuclear Weapons'",
+      "brief_text_ja": "聯合ニュースによれば、韓国の大統領直属の未来国防戦略委員会は12月8日、高陽市のKINTEXで第2回全体会議を開き、国防部は指揮官中心の意思決定をAI基盤の指揮統制体系へ転換し、精鋭兵力と大規模な無人体系を組み合わせる構想を示した。長距離自爆無人機「K-ルーカス」、FPV・攻撃型無人機の迅速な大量確保と対無人機能力の強化を掲げ、防衛事業庁は2040年までの国防半導体の完全自立などを目標に挙げた。姜信哲国防相はAIの決心速度が「人間の想像を超えた」とし、AIが「核を凌ぐ抑止力になる」と述べたが、数量、予算、日程は示されていない。",
+      "brief_text_en": "According to Yonhap, South Korea's presidential Future Defense Strategy Committee held its second plenary at KINTEX in Goyang on 8 December, where the defence ministry presented a plan to convert commander-centred decision-making into an AI-based command-and-control system that pairs elite troops with large-scale unmanned systems. It called for rapid mass acquisition of the long-range suicide drone 'K-LUCAS' and FPV and attack drones plus stronger counter-drone capabilities, and DAPA set 2040 targets including full self-reliance in defence semiconductors. Defence Minister Kang Shin-chul said AI's decision speed has 'surpassed what humans imagine' and that AI 'will become a deterrent exceeding nuclear weapons', but no quantities, budgets or timelines were given.",
+      "japan_relevance": false,
+      "date": "2026-12-08",
+      "stage": "announced",
+      "publisher": "韓国未来国防戦略委員会・国防部",
+      "publisher_en": "ROK Future Defense Strategy Committee / Ministry of National Defense",
+      "sources": [
+        {
+          "title": "軍, AI·우주·유무인체계 청사진…강신철 \"AI, 핵 능가 억제력\"(종합)",
+          "url": "https://supple.kr/news/cmxei0fxzzd56dgw07nd7t9sq",
+          "publisher": "聯合ニュース（Supple経由）",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "제2회 미래국방전략위원회…AI 기반 지휘통제, 자폭드론 신속·대량 확충 추진",
+          "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451189",
+          "publisher": "コリアンセンター（聯合ニュース配信）",
+          "date": "2026-12-08",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "South Korean military aims for AI deterrent 'more powerful than nuclear weapons'",
+          "url": "https://scmp.com/week-asia/politics/article/3377359/south-korean-military-aims-ai-deterrent-more-powerful-nuclear-weapons",
+          "publisher": "South China Morning Post",
+          "date": "2026-12-09",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "c2-decision",
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "KR"
+      ],
+      "doc_type": "strategy",
+      "forums": [],
+      "kill_chain": [
+        "decide"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
     }
   ],
   "upcoming": [
     {
       "date": "2026-12-15",
-      "text_ja": "G20首脳会議の最終日と首脳宣言の採択の有無。トランプ大統領と習近平国家主席の夕食会（ドラール）。アルバニージー豪首相とカーニー加首相の会談。下院のNDAA・FISA規則の再採決の見込み。台湾海軍の「知能型」垂直離着陸無人機280機の入札開札。",
-      "text_en": "Final day of the G20 and whether a leaders' declaration is adopted; Trump–Xi dinner at Doral; Albanese–Carney meeting; expected House re-vote on the NDAA/FISA rule; bid opening for Taiwan's navy tender for 280 'intelligent' VTOL drones."
+      "text_ja": "G20首脳会議の最終日と首脳宣言の採択の有無。トランプ大統領と習近平国家主席の夕食会（ドラール）。アルバニージー豪首相とカーニー加首相の会談。下院本会議でのNDAA・FISA規則の採決（規則委員会は14日に8対3で前進）。台湾海軍の「知能型」垂直離着陸無人機280機の入札開札。",
+      "text_en": "Final day of the G20 and whether a leaders' declaration is adopted; Trump–Xi dinner at Doral; Albanese–Carney meeting; House floor vote on the NDAA/FISA rule (advanced 8–3 in the Rules Committee on the 14th); bid opening for Taiwan's navy tender for 280 'intelligent' VTOL drones."
     },
     {
       "date": "2026-12-17",
@@ -882,7 +955,7 @@
   ],
   "internal": {
     "scan": {
-      "regions": "米国（Reutersの連邦機関侵入報道、SocRadarの集計更新、APの社会保障庁接続遮断、G20初日のAP報道、下院規則委員会の14日会合告知とPunchbowl・Daily Callerの週明け見通し、Axiosの暗号研究者声明とNSA調整、Nextgovの国防総省ソフトウェア工場停止〔10日付、遅れて確認〕、DHS監察総監のCDM報告〔9日付、遅れて確認〕。CNNによる軍用地19基地のデータセンター供用の集計は陸軍・空軍の既存RFPの再集計で一次資料を確認できず不採用。国防保健庁の「SI年次報告」は12月4〜7日の旧報）、中国（SCMPのPLAパイロット適性審査AI、習主席のG20演説は供給網中心でAIの新規発言は報道の「リスクを分散」のみ。米中AI対話の停滞はPolitical.orgの間接報道）、日本（高市首相は14日朝にマイアミ到着、G20セッションで重要鉱物の輸出規制を「世界の供給網を脅かす」と発言〔日経・共同、本文取得不可〕、トランプ大統領との接触は執筆時点で未確認。防衛省の報道発表一覧は11月30日が最新、防衛装備庁・経産省・外務省・内閣府に新規発表なし）、韓国（国防半導体法は12月10日施行で12月1日の旧報、14日付のネイト記事は取得不可）、台湾（国防部の5機種調達公告を主要動向3に。海軍の280機入札は15日開札を予定欄に維持）、欧州・NATO（該当なし：フィンランドのスタッブ大統領の発言は主要動向2に統合）、英国（バーナム首相のG20発言を主要動向2に統合。国防省の新規契約なし）、ロシア・ウクライナ（空軍の14日朝集計を短信に。プーチン大統領のG20ビデオ演説は主要動向2に統合。Geran-5Kの外国部品分析は10〜11月の旧報の再構成で不採用）、イスラエル（Calcalistの100万機計画を主要動向5に）、インド（Drogo Aerospaceの群制御技術公開は本文を取得できず不採用。IITカンプール拠点は14日号で既報）、豪州（首相の3社首脳会談の結果を主要動向2に統合）、ASEAN（シンガポールのウォン首相のG20発言のみ）。国連（該当なし）。",
+      "regions": "米国（Reutersの連邦機関侵入報道、SocRadarの集計更新、APの社会保障庁接続遮断、G20初日のAP報道、下院規則委員会の14日会合告知とPunchbowl・Daily Callerの週明け見通し、Axiosの暗号研究者声明とNSA調整、Nextgovの国防総省ソフトウェア工場停止〔10日付、遅れて確認〕、DHS監察総監のCDM報告〔9日付、遅れて確認〕。CNNによる軍用地19基地のデータセンター供用の集計は陸軍・空軍の既存RFPの再集計で一次資料を確認できず不採用。国防保健庁の「SI年次報告」は12月4〜7日の旧報）、中国（SCMPのPLAパイロット適性審査AI、習主席のG20演説は供給網中心でAIの新規発言は報道の「リスクを分散」のみ。米中AI対話の停滞はPolitical.orgの間接報道）、日本（高市首相は14日朝にマイアミ到着、G20セッションで重要鉱物の輸出規制を「世界の供給網を脅かす」と発言〔日経・共同、本文取得不可〕、トランプ大統領との接触は執筆時点で未確認。防衛省の報道発表一覧は11月30日が最新、防衛装備庁・経産省・外務省・内閣府に新規発表なし）、韓国（国防半導体法は12月10日施行で12月1日の旧報、14日付のネイト記事は取得不可）、台湾（国防部の5機種調達公告を主要動向3に。海軍の280機入札は15日開札を予定欄に維持）、欧州・NATO（該当なし：フィンランドのスタッブ大統領の発言は主要動向2に統合）、英国（バーナム首相のG20発言を主要動向2に統合。国防省の新規契約なし）、ロシア・ウクライナ（空軍の14日朝集計を短信に。プーチン大統領のG20ビデオ演説は主要動向2に統合。Geran-5Kの外国部品分析は10〜11月の旧報の再構成で不採用）、イスラエル（Calcalistの100万機計画を主要動向5に）、インド（Drogo Aerospaceの群制御技術公開は本文を取得できず不採用。IITカンプール拠点は14日号で既報）、豪州（首相の3社首脳会談の結果を主要動向2に統合）、ASEAN（シンガポールのウォン首相のG20発言のみ）。国連（該当なし）。 【11時45分の更新で追加確認】米国（下院規則委員会の14日の結果をThe Hill・CyberScoopで確認。G20初日の夜の報道〔AFP、Reuters、Euronews〕は主要動向2の内容と重なり新規の事実なし。連邦機関へのAI侵入の続報〔Insurance Business〕は主要動向1と重なる）、韓国（12月8日の未来国防戦略委員会を未報として追加）、台湾（海軍280機の開札結果は執筆時点で未公表）、日本（防衛省・外務省に新規発表なし）、ロシア・ウクライナ（空軍の15日朝集計は執筆時点で未公表）。",
       "japan": "首相官邸（12月分の動静ページは取得不可）、外務省のG20ページ（マイアミ分は未掲載）、防衛省の報道発表一覧（11月30日が最新）、防衛装備庁、経済産業省、内閣府（新規発表なし）。報道はKSB（ANN）配信の到着記事のみ本文を確認、FNN・読売・産経・日経・共同・毎日のYahoo配信は取得不可。"
     },
     "dropped": [
@@ -925,6 +998,26 @@
         "title": "House fails to advance rule on NDAA, FISA Section 702 renewal (The Hill)",
         "url": "https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/",
         "reason": "本文を取得できず、10日の否決は14日号で既報。14日の規則委員会の結果は執筆時点（東部時間14日午後）で未了。"
+      },
+      {
+        "title": "Gold, golf and a grilling for Putin: Takeaways from Trump's G20 summit in Florida (Reuters via AOL)",
+        "url": "https://www.aol.com/articles/gold-golf-grilling-putin-takeaways-202955000.html",
+        "reason": "AIに関する記述（スタッブ大統領の半年の警告、用語の不一致）は主要動向2で既報。"
+      },
+      {
+        "title": "G20 leaders press Trump to rein in AI (AFP via Yahoo)",
+        "url": "https://www.yahoo.com/news/politics/articles/g20-leaders-press-trump-rein-203302942.html",
+        "reason": "各国首脳の発言とバーナム首相の協定構想は主要動向2で既報。"
+      },
+      {
+        "title": "テラドローン、防衛装備庁向け国産迎撃ドローン「Terra B1」を納品",
+        "url": "https://drone-journal.impress.co.jp/docs/news/1189113.html",
+        "reason": "11月26日の発表で対象期間外。"
+      },
+      {
+        "title": "世紀民生搶下國防部無人機標案（中華新聞雲）",
+        "url": "https://tw.news.yahoo.com/%E4%B8%96%E7%B4%80%E6%B0%91%E7%94%9F%E6%90%B6%E4%B8%8B%E5%9C%8B%E9%98%B2%E9%83%A8%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%A8%99%E6%A1%88-104638100.html",
+        "reason": "行政用途の無人機2億4,720万台湾ドルの決標で、AI・安全保障との関わりが薄い。"
       }
     ],
     "notes_for_editor": [
@@ -937,7 +1030,8 @@
       "cl-20261215-07：空軍の一次発表（Telegram）は開けず、LB.ua、UNN、ZMINAの転載に依拠した。信頼度B3はウクライナ当局の公式発表で独立の検証がないことによる。「機数は最多水準」は本誌の過去号（12月11日の105機中87機、10日夜の158機中107機）との比較で、107機を下回る。",
       "cl-20261215-08：人材選抜へのAI導入はタグ体系に直接の概念がなく、意思決定支援として c2-decision を付した。SCMPの本文は途中で切れており、開発主体と採用段階は未確認。",
       "cl-20261215-09・10：いずれも対象期間前（12月9〜11日）の公表で遅れて確認した。サイバー軍への侵入報道（10日）は本誌で未報のため、国防総省の11日の説明と合わせて短信とした。監察総監報告の原文PDFは検索で見つからず、Nextgov と The Record に依拠した。",
-      "検証の WARN：主要動向1は本文が約1,850字で目安（1,000〜1,600字）を超えるが、脆弱性の時系列、被害範囲、AIエージェントの痕跡、社会保障庁の対応という四つの論点を一つの事案として扱う必要があると判断して残した。主要動向2は約1,200字で、豪州の会談結果、各首脳の発言、米中夕食会の三つを統合したことによる。主要動向5は2出典がともに報道で、JNSがCalcalistを引用するため独立性に欠けるが、計画の内容が具体的で続報の価値があるため採用した。"
+      "検証の WARN：主要動向1は本文が約1,850字で目安（1,000〜1,600字）を超えるが、脆弱性の時系列、被害範囲、AIエージェントの痕跡、社会保障庁の対応という四つの論点を一つの事案として扱う必要があると判断して残した。主要動向2は約1,200字で、豪州の会談結果、各首脳の発言、米中夕食会の三つを統合したことによる。主要動向5は2出典がともに報道で、JNSがCalcalistを引用するため独立性に欠けるが、計画の内容が具体的で続報の価値があるため採用した。",
+      "11時45分の更新（編集者の指示による同日追記）：短信6を規則委員会の結果（8対3、修正案の否決、15日の本会議採決）に差し替え、遅れて確認した韓国の未来国防戦略委員会（12月8日）を短信11に追加した。トランプ大統領の拒否権示唆は13日の発言とThe Hillが記しており、日付を13日に改めた。規則委員会の公式な採決記録は未確認で、票数はThe Hillに、修正案の票数はCyberScoopに依拠した。韓国の件は聯合ニュースの転載2件とSCMPに依拠し、国防部・大統領府の一次資料は見つけられなかった。"
     ]
   }
 }
