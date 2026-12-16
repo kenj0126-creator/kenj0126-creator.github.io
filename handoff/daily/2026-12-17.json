@@ -1,0 +1,1030 @@
+{
+  "edition_date": "2026-12-17",
+  "generated_at": "2026-12-17T06:55:00+09:00",
+  "window_from": "2026-12-16T06:10:00+09:00",
+  "edition_title_ja": "一方だけが語る首脳夕食会と、議会で止まる自律戦の前提",
+  "edition_title_en": "A dinner narrated by one side, and autonomous-warfare plans stalled in Congress",
+  "edition_dek_ja": "中国側の読み上げだけが伝えるチップ協力、要求段階にとどまる無人システムと計算資源、AI企業が示した悪用と攻撃の実相。",
+  "edition_dek_en": "Chip cooperation reported only by Beijing, unmanned systems and compute still at the request stage, and AI firms' own accounts of misuse and offence.",
+  "lead_points_ja": [
+    "米中首脳の夕食会は、中国側の読み上げだけがチップ協力と台湾への言及を伝え、米側が沈黙する構図となった。同じ日に国防総省は無人システム8製品群と自律戦コマンドの要員計画を示し、AI計算資源への約500億ドルの要求が報じられたが、その前提となるNDAAは下院で再び止まった。AI企業側では、ロシア軍の外国人勧誘に使われたAIの遮断と、実行中に自らを書き換える攻撃技術の公表が、悪用と攻撃能力の両面を同じ日に示した。",
+    "新華社は12月16日、トランプ大統領が習主席に「より多くのチップを輸出する用意がある」と述べ、台湾の指導者の考えと行動を「支持しない」と語ったと報じた。ホワイトハウスは読み上げを出しておらず、台湾外交部は「認知操作」と反論した。大統領は夕食会前に「彼らが安全装置を設けるなら、われわれも設ける」と述べていた。",
+    "下院は15日、NDAAの規則案を212対216で再び否決し、共和党4議員が民主党とともに反対した。ヘグセス長官は同日、無人機支配計画を対無人機49億ドルを含む8製品群（計約117億ドルの要求）へ広げ、12月9日付の覚書で自律戦コマンドの要員計画を3月31日までに求めた。Washington Postは国防総省がAI計算資源に約500億ドルの追加を求めていると報じた。",
+    "Anthropic、OpenAI、Metaは15日、モスクワのSkala Technologiesがロシア軍向けに外国人を勧誘する工程にAIを使っていたとして関連アカウントを遮断した。記録上は61人がビザ手続きに入り15人が渡航、1人が入隊した。OpenAIは同日、GPT-6 Cyberが実行中に攻撃手順を書き換える手法でNGINXの脆弱性を毎回悪用できたと公表し、CVSSの見直しを提起した。",
+    "日本では安保3文書の原案が無人機・AIの新たな戦い方に対処する能力を5年以内に確保すると明記し、与党は17日にも合意、18日の閣議決定を目指す。テラドローンはインドNewSpaceと防衛省向けスウォームドローンの独占協業契約を結んだ。"
+  ],
+  "lead_points_en": [
+    "The US–China dinner is known only through Beijing's readout, which reports chip cooperation and remarks on Taiwan while Washington stays silent. The same day the Pentagon laid out eight unmanned product lines and a staffing plan for the Autonomous Warfare Command, and a roughly $50 billion request for AI compute was reported, while the NDAA on which both depend stalled again in the House. On the industry side, the takedown of AI used to recruit foreigners for the Russian army and the publication of a self-rewriting exploit technique showed misuse and offensive capability on the same day.",
+    "Xinhua reported on 16 December that Trump told Xi the US is 'willing to export more chips' and that he does 'not support' the ideas and actions of Taiwan's leader. The White House has issued no readout, and Taiwan's foreign ministry called the account 'cognitive operations'. Before the dinner Trump had said, 'If they're going to do guardrails, we're going to do guardrails.'",
+    "The House rejected the NDAA rule 212–216 on the 15th, with four Republicans joining Democrats. The same day Hegseth expanded Drone Dominance to eight product lines totalling about $11.7 billion in the FY2027 request, $4.9 billion of it for counter-drone systems, and a 9 December memo requires service staffing plans for the Autonomous Warfare Command by 31 March. The Washington Post reported a Pentagon request for about $50 billion more for AI compute.",
+    "Anthropic, OpenAI and Meta on the 15th banned accounts tied to Moscow-based Skala Technologies, which used AI across its pipeline for recruiting foreigners into the Russian army; records show 61 processed for visas, 15 travelling and one enlisted. OpenAI the same day published a technique in which GPT-6 Cyber rewrites an exploit as it runs, reaching code execution every time against an NGINX bug, and called for CVSS practice to be revisited.",
+    "In Japan, the draft of the three security documents commits to securing within five years the capability for drone- and AI-based warfare, with ruling-party agreement expected on the 17th and cabinet approval on the 18th. Terra Drone signed an exclusive agreement with India's NewSpace to develop swarm drones for the Ministry of Defense."
+  ],
+  "items": [
+    {
+      "id": "cl-20261217-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "習主席との夕食会でトランプ大統領が「より多くのチップ輸出」に言及と新華社　台湾の指導者は「支持しない」、米側の説明は未公表",
+      "title_en": "Xinhua: Trump told Xi at Doral dinner the US is 'willing to export more chips'; said he does 'not support' Taiwan leader's ideas; no US readout",
+      "lead_ja": "新華社は12月16日、トランプ大統領と習近平国家主席が15日夜にドラールで開いた夕食会について、大統領が「米国はより多くのチップを中国に輸出する用意がある」と述べ、双方が「チップ分野で協力し互恵を実現する」ことで一致したと報じた。読み上げはさらに、大統領が台湾政策は変わらないとした上で「台湾地区の指導者の考えと行動を支持しない」と述べたとする。ホワイトハウスは16日時点で独自の読み上げを出しておらず、夕食会前の記者会見で大統領は「彼らが安全装置を設けるなら、われわれも設ける」と述べていた。",
+      "lead_en": "Xinhua reported on 16 December that at the dinner Donald Trump hosted for Xi Jinping at Doral on the evening of the 15th, the president said the United States is 'willing to export more chips to China' and that the two sides 'agreed to cooperate in the chip sector for mutual benefit'. The readout adds that Trump said US policy on Taiwan is unchanged and that Washington 'does not support the ideas and actions of the leader of the Taiwan region'. As of the 16th the White House had issued no readout of its own; at his news conference before the dinner Trump had said, 'If they're going to do guardrails, we're going to do guardrails.'",
+      "sections": [
+        {
+          "heading_ja": "中国側の読み上げだけが伝えるチップ協力",
+          "heading_en": "Chip cooperation reported only by the Chinese side",
+          "paragraphs_ja": [
+            "新華社の記事はマイアミ15日発で、16日12時7分に掲載された。夕食会は18時24分ごろから21時ごろまで2時間36分続き、今年4度目、11月19日の深圳での会談以来の対面となった。中国側は蔡奇、王毅、何立峰の各氏が同席した。習主席は2026年を両国関係の「歴史的な年」と呼び、尊重・公平・互恵に基づく「建設的な戦略的安定」を求めたとされ、大統領は習主席を「非常に尊敬している」と応じたという。チップに関する文言は「双方同意在芯片領域開展合作、実現互利共贏」の一文で、協力の形態や輸出管理の変更には触れていない。記事はAI、超知能、貿易休戦の延長、レアアースにも言及していない。",
+            "米側の説明は16日の時点で出ていない。夕食会の前に米政府高官は「輸出管理は国内問題で議題に上らない」と述べ、Anna Kelly首席副報道官も深圳と同様に発表はないと予告していた。大統領は記者の質問を受けずに会場を離れ、ABC Newsは中国側の記述を独自に確認できていないと明記した。背景には、Reutersが伝えたNvidiaの対中適合品4製品の出荷停止、NDAA最終案のチップ輸出3法案、17日（米東部時間）のラトニック商務長官の上院銀行委員会証言がある。したがって「より多くのチップ」の一言が許可方針の変更を意味するのかは、米側の説明が出るまで判断できない。"
+          ],
+          "paragraphs_en": [
+            "The Xinhua dispatch is datelined Miami, 15 December, and was posted at 12:07 on the 16th. The dinner ran for 2 hours 36 minutes, from about 6:24 p.m. to 9 p.m., the leaders' fourth meeting this year and their first in person since Shenzhen on 19 November. Cai Qi, Wang Yi and He Lifeng attended on the Chinese side. Xi is said to have called 2026 a 'historic year' for relations and to have urged 'constructive strategic stability' built on respect, fairness and reciprocity; Trump reportedly replied that he respects Xi 'very much'. The chip language is a single sentence, that the two sides 'agreed to cooperate in the chip sector to achieve mutual benefit', with no description of the form of cooperation or any change to export controls. The article makes no mention of AI, superintelligence, an extension of the trade truce or rare earths.",
+            "No US account had appeared by the 16th. Before the dinner a senior US official had said no major announcements were expected and that export controls were a domestic matter unlikely to come up, and principal deputy press secretary Anna Kelly had said, as at Shenzhen, that no announcements were planned. The president left without taking questions, and ABC News noted it could not independently verify the Chinese account. The report landed amid Reuters' account of Nvidia halting four export-compliant chips for China, the three chip-export bills folded into Title I of the NDAA conference text, and Commerce Secretary Howard Lutnick's Senate Banking Committee testimony on the 17th (US Eastern time). Whether 'more chips' signals any change in licensing policy therefore cannot be judged until Washington speaks."
+          ]
+        },
+        {
+          "heading_ja": "「相互の安全装置」と記者会見の言葉",
+          "heading_en": "'Reciprocal guardrails' and the news-conference wording",
+          "paragraphs_ja": [
+            "夕食会に先立つ15日の記者会見で、大統領は「彼らが安全装置を設けるなら、われわれも安全装置を設ける」と述べ、中国が同じ制限を受け入れる場合に限って米国もAIの安全装置を設けるという相互性の条件を示した。Breitbartによれば、大統領は安全装置を設けない場合に中国が「大きな優位」を得ると述べ、超知能も議題に含まれるとした上で、相互の制限か無制限かの二択として問題を整理した。前日の本会議では「超知能を制限し過剰に規制する地球規模の体制を構築しようとするいかなる試みも全面的に拒否する」と述べており、15日の発言は拒否の対象を多国間の枠組みに限定し、米中二国間の相互措置には余地を残す形になった。",
+            "新華社の読み上げはAIに触れていないため、夕食会で安全装置が実際に話し合われたかは確認できない。英国のバーナム首相が2027年初めの安全装置合意と11月のマンチェスター首脳会議での批准を掲げる中で、米側が「相互」を条件とする限り、合意の形は多国間の規範よりも米中の了解に近づく。Bloombergは大統領が中国との安全装置の協議に前向きである一方、地球規模の規制枠組みを拒否していると整理しており、この二層構造が年明けの交渉の出発点となる。"
+          ],
+          "paragraphs_en": [
+            "At his 15 December news conference before the dinner, Trump said, 'If they're going to do guardrails, we're going to do guardrails,' framing US AI safeguards as conditional on China accepting the same limits. According to Breitbart he said China would gain 'a big advantage' if none were set, said superintelligence was on the table, and presented the choice as mutual limits or none. The previous day he had told the plenary that the United States 'totally rejects any attempt to construct a globalist regime to restrict or over-regulate superintelligence'; the 15 December remarks narrowed that rejection to multilateral frameworks while leaving room for reciprocal US–China measures.",
+            "Because the Xinhua readout is silent on AI, it cannot be confirmed that safeguards were discussed at the dinner. With UK prime minister Andy Burnham seeking a safeguards agreement in early 2027 and ratification at the Manchester summit in November, a US position conditioned on reciprocity pushes any deal toward a US–China understanding rather than a multilateral norm. Bloomberg summarised the president as open to discussing safeguards with China while rejecting a global regulatory framework; that two-tier structure is the starting point for next year's talks."
+          ]
+        },
+        {
+          "heading_ja": "台湾外交部の「認知操作」反論と日本への言及",
+          "heading_en": "Taipei's 'cognitive operations' rebuttal and the references to Japan and the Korean Peninsula",
+          "paragraphs_ja": [
+            "読み上げは、習主席が台湾問題に関する立場を説明し、大統領が「米国の台湾政策は変わっていない」と述べた上で「台湾地区の指導者の考えと行動を支持しない」と語ったとする。台湾外交部は16日の報道資料で「北京の従来どおりの認知操作に留意している」とし、米国の対台湾政策について国際社会を誤導する事実の歪曲であると反論した。外交部は米側と「終始緊密な連絡を保っている」と述べ、大統領とルビオ国務長官らが長年の台湾政策の不変と台湾海峡の平和と安定の重視を繰り返し確認してきたと強調した。大陸委員会も同日、台湾海峡の現状は「中共の誤った虚偽の叙述」で変わらないと表明した。",
+            "読み上げは両首脳が日本と朝鮮半島の問題についても意見を交わしたと記すが、内容は示していない。台湾の国防安全研究院のBryce Barros氏はNBCに対し、米国が「あまりに多くの余地を与える」ことへの懸念を語った。米側の読み上げが出るまで、台湾と日本に関する発言の有無と文言は中国側の記述に依拠するしかなく、各当事者がそれぞれの国内向けに最も都合のよい解釈を提示する局面が続く。"
+          ],
+          "paragraphs_en": [
+            "The readout says Xi set out China's position on Taiwan and that Trump said US policy on Taiwan 'has not changed' and that Washington 'does not support the ideas and actions of the leader of the Taiwan region'. In a 16 December press release Taiwan's foreign ministry said it had 'noted Beijing's usual cognitive operations' and called the account a distortion intended to mislead the international community about US policy. The ministry said it remains in close contact with the US side and that Trump, Secretary of State Marco Rubio and other officials have repeatedly affirmed that long-standing US policy is unchanged and that they value peace and stability in the Strait. The Mainland Affairs Council said the same day that the status quo would not be changed by 'the CCP's false narratives'.",
+            "The readout records that the two leaders also exchanged views on Japan and the Korean Peninsula but gives no content. Bryce Barros of Taiwan's Institute for National Defense and Security Research told NBC he was concerned about Washington 'giving way too much space'. Until a US readout appears, what was said about Taiwan and Japan, and in what words, rests on the Chinese account alone, and each party is presenting the reading most useful to its own audience."
+          ]
+        }
+      ],
+      "watch_next_ja": "ホワイトハウスの読み上げまたは大統領の追加発言。17日（米東部時間）のラトニック商務長官の上院銀行委員会証言におけるチップ輸出許可の方針。1月10日の米中貿易休戦の期限。台湾側が米国から得る説明と、日本に関する発言内容の確認。",
+      "watch_next_en": "Any White House readout or further presidential remarks; Commerce Secretary Lutnick's Senate Banking testimony on the 17th (US Eastern) and what it says about chip licensing; the 10 January expiry of the US–China trade truce; what Taipei learns from Washington and whether the remarks on Japan are clarified.",
+      "japan_relevance": true,
+      "date": "2026-12-16",
+      "stage": "",
+      "publisher": "新華社／ホワイトハウス",
+      "publisher_en": "Xinhua / The White House",
+      "sources": [
+        {
+          "title": "习近平出席美国总统特朗普举行的晚宴",
+          "url": "https://www.news.cn/politics/leaders/20261216/b51109534d244e708bb92932a5710b8e/c.html",
+          "publisher": "新華社",
+          "date": "2026-12-16",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Trump, Xi hold 2-hour-36-minute dinner summit; semiconductor cooperation discussed, trade truce extension absent",
+          "url": "https://mbiz.heraldcorp.com/article/10971406",
+          "publisher": "The Herald Business",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Trump tells Xi that US is willing to export more chips to China: Chinese state media",
+          "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735",
+          "publisher": "ABC News",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Trump Hosts Xi for Private Dinner, Ties AI Limits to Chinese Action",
+          "url": "https://www.breitbart.com/politics/2026/12/15/trump-hosts-xi-private-dinner-ties-ai-limits-chinese-action/",
+          "publisher": "Breitbart",
+          "date": "2026-12-15",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Trump Ties US AI Safeguards to China's Moves at G20",
+          "url": "https://photonews.com.pk/trump-china-ai-safeguards-g20-doral/",
+          "publisher": "PhotoNews Pakistan",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
+          "url": "https://www.yahoo.com/news/politics/articles/chips-taiwan-china-says-trump-141919396.html",
+          "publisher": "NBC News（Yahoo News経由）",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "川習4會 外交部：北京誤導國際有關美國對台政策認知",
+          "url": "https://www.cna.com.tw/news/aipl/202612160278.aspx",
+          "publisher": "中央社",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Trump-Xi Dinner: Key Takeaways on US-China Trade, AI and Chips",
+          "url": "https://www.outlookindia.com/international/trump-xi-dinner-us-china-trade-ai-chip-tensions",
+          "publisher": "Outlook India",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export",
+        "governance-norms"
+      ],
+      "actors": [
+        "US",
+        "CN",
+        "TW",
+        "JP"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [
+        "bilateral"
+      ],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261216-01"
+    },
+    {
+      "id": "cl-20261217-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "下院、NDAAの規則案を212対216で再び否決　共和4議員が反対、議長は「65年で初めて成立しない」と民主党を非難",
+      "title_en": "House rejects NDAA rule again, 212–216; four Republicans join Democrats, Speaker says the bill will fail 'for the first time in 65 years'",
+      "lead_ja": "下院は12月15日、2027会計年度国防授権法（H.R.11244）の審議規則（H.Res.1699）を212対216で否決した。10日に続く5日間で2度目の否決で、マッシー、デービッドソン、バーチェット、スパルツの共和党4議員が出席した民主党全員とともに反対した。同法案は自律戦コマンドの新設とチップ輸出3法案を含み、現行の授権は12月31日に失効する。",
+      "lead_en": "On 15 December the House voted 212–216 against H.Res.1699, the rule for the FY2027 National Defense Authorization Act (H.R.11244), the second failed NDAA rule in five days after the 10 December vote. Republicans Thomas Massie, Warren Davidson, Tim Burchett and Victoria Spartz voted no with every Democrat present. The bill carries the new Autonomous Warfare Command and the three chip-export bills, and the current authorization expires on 31 December.",
+      "sections": [
+        {
+          "heading_ja": "4人の反対理由とイラン条項をめぐる膠着",
+          "heading_en": "Four Republican objections and the Iran-language impasse",
+          "paragraphs_ja": [
+            "採決は点呼359で、否決の構図は10日と同じく共和党の少数の造反と民主党の一致した反対の組み合わせである。マッシー議員は自身の十数件の修正案が採決されず、イスラエル向け2,000ポンド爆弾の資金停止が論点だと述べた。バーチェット議員は「あまりに多くの金」と「12時間で読めと言われる4,000ページ」を理由に挙げ、スパルツ議員は旧Delphi従業員の年金回復条項の削除に反発した。デービッドソン議員は理由を示していない。民主党側は、政権によるイランでの攻撃作戦に軍事予算を使うことを制限する文言がない限り賛成しない立場で、スミス筆頭委員は「意味のあるイラン条項」なしには投票しないと明言した。",
+            "共和党のロジャーズ軍事委員長は「民主党の票を得るには何らかの制限文言が必要だ」と認める一方、クリスマス休会の前後に再挑戦はあり得るが「そうせずに済むべきだ」と述べた。大統領はイラン条項が入れば拒否権を行使すると表明しており、下院多数派は民主党の条件と大統領の拒否権の間で動けない。ジョンソン議長は「65年で初めて国防授権法が成立しない」と述べて民主党を非難したが、採決の算術は共和党内の4票で決まった。"
+          ],
+          "paragraphs_en": [
+            "The vote was roll call 359, and the arithmetic matched the 10 December defeat: a handful of Republican defectors plus unified Democratic opposition. Massie said none of his roughly dozen amendments was made in order and cited 'defunding the 2,000-pound bombs to Israel'. Burchett objected to 'too much daggum money' and '4,000 pages we're expected to read in 12 hours'; Spartz opposed the bill after a provision restoring pensions for former Delphi employees was stripped; Davidson gave no public reason. Democrats are withholding support until the bill limits the use of military funds for offensive operations in Iran, and ranking member Adam Smith said he would not vote for it without 'meaningful' Iran language.",
+            "Armed Services chair Mike Rogers conceded that 'there's got to be some limiting language for us to get any Democrat', while saying Congress could try again before or after the Christmas recess but 'we shouldn't have to'. The president has said he would veto a bill carrying an Iran provision, leaving the majority caught between Democratic conditions and a veto threat. Speaker Mike Johnson said that 'for the first time in what, 65 years, the National Defense Authorization Act will not be passed' and blamed Democrats, but the margin was decided by four Republican votes."
+          ]
+        },
+        {
+          "heading_ja": "1月の新議会への先送りと自律戦コマンドの前提",
+          "heading_en": "A slide into the new Congress, and what it leaves hanging",
+          "paragraphs_ja": [
+            "下院の会期は木曜日までで、議長は上院が下院の対応を要する法案を可決した場合に備えて72時間前の召集通知を出した。スーン上院院内総務は下院が可決すれば「願わくは」上院も取り上げると述べたにとどまり、リード上院軍事委筆頭委員は1月に出直すしかないとの見方を示した。Punchbowlは1月への先送りか、新議会での「スキニーNDAA」が選択肢として検討されていると伝えた。1月3日に民主党が両院の多数派となれば、両院の法案は失効し、12月10日に公表された最終案の内容は再交渉の対象となる。",
+            "国防総省の支出は3月19日までの暫定予算で続くため、否決の直接の影響は授権側に集中する。ヘグセス長官が同じ日に産業界へ示した自律戦コマンドの設立は、軍種類似の権限を含めてNDAAの条文を前提とし、Military Timesは「Elite 8」製品群の資金も議会次第で、無人機支配計画の536億ドルの要求は未成立の調整法案を前提にしていると指摘した。軍人の給与引き上げや新規事業の着手も授権を欠いたまま年を越す。FISA第702条の再授権（H.Res.1700）も同日、自由議連の反対で採決が取り下げられ、6月13日に失効した権限は2027年3月17日までの裁判所の認証に支えられている。"
+          ],
+          "paragraphs_en": [
+            "The House is scheduled to sit only through Thursday, and the Speaker put members on 72-hour notice to return should the Senate pass a bill requiring House action. Majority Leader John Thune said the Senate would 'hopefully' take up the NDAA if the House passed it, and Senator Jack Reed said the bill would have to come back in January. Punchbowl reported that options under discussion include punting to January or a 'skinny' NDAA in the new Congress. Once Democrats take both chambers on 3 January, the pending bills die and the conference text released on 10 December becomes a basis for renegotiation.",
+            "Pentagon spending continues under the stopgap through 19 March, so the immediate damage falls on authorizations. The Autonomous Warfare Command that Secretary Hegseth presented to industry the same day depends on NDAA language, including service-like authorities; Military Times noted that funding for the 'Elite 8' product lines also rests with Congress and that the $53.6 billion Drone Dominance request assumes a reconciliation bill that has not passed. Troop pay raises and new starts also cross into the new year without authorization. The FISA Section 702 rule (H.Res.1700) was pulled the same day over Freedom Caucus objections; the authority lapsed on 13 June and surveillance continues under court certifications that run to 17 March 2027."
+          ]
+        }
+      ],
+      "watch_next_ja": "木曜日までの下院会期中の再採決の有無。上院によるNDAA独自審議の動き。12月31日の授権失効と1月3日の新議会。自律戦コマンドの権限条項と第103編のチップ輸出条項の扱い。FISA第702条の3月17日の認証期限。",
+      "watch_next_en": "Whether the House tries again before Thursday; any Senate move to take up the NDAA on its own; the 31 December lapse and the 3 January Congress; the fate of the Autonomous Warfare Command authorities and the Title I chip-export provisions; the 17 March 2027 FISA 702 certification deadline.",
+      "japan_relevance": false,
+      "date": "2026-12-15",
+      "stage": "",
+      "publisher": "米国下院",
+      "publisher_en": "US House of Representatives",
+      "sources": [
+        {
+          "title": "NDAA Update Dec 15: House rejects NDAA rule 212-216",
+          "url": "https://ndaa.ai/updates/2026-12-15",
+          "publisher": "ndaa.ai",
+          "date": "2026-12-15",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "House again fails to advance crucial defense spending bill",
+          "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136",
+          "publisher": "ABC News",
+          "date": "2026-12-15",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Hegseth's 'Elite 8' to expand Pentagon 'Drone Dominance' program",
+          "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+          "publisher": "Military Times",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "c2-decision"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261216-07"
+    },
+    {
+      "id": "cl-20261217-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "ヘグセス長官、無人システム「Elite 8」製品群と27年度要求約117億ドルを提示　自律戦コマンドの要員計画は3月31日まで",
+      "title_en": "Hegseth unveils eight 'Elite 8' unmanned product lines worth about $11.7 billion in the FY2027 request; services must file Autonomous Warfare Command staffing plans by 31 March",
+      "lead_ja": "国防総省は12月15日、北バージニアで「Project Agincourt産業説明会」を開き、ヘグセス国防長官が無人機支配計画を8つの製品群に広げると表明した。27年度予算要求に基づく各製品群の額は、対無人機システムの49億ドルから低価格ISR無人機の3.6億ドルまで計約117億ドルである。12月9日付の長官覚書は自律戦コマンドの要員確保を3本の取り組みに分け、各軍省に2027年3月31日までの実施計画の提出を求めている。",
+      "lead_en": "At the Project Agincourt Industry Day in northern Virginia on 15 December, Defense Secretary Pete Hegseth said the Drone Dominance program would expand into eight product lines. Their projected amounts, drawn from the FY2027 budget request, run from $4.9 billion for counter-unmanned systems to $360 million for low-cost ISR drones, about $11.7 billion in all. A 9 December memorandum from the secretary sets three lines of effort for staffing the Autonomous Warfare Command and requires the military departments to submit implementation plans by 31 March 2027.",
+      "sections": [
+        {
+          "heading_ja": "8製品群の内訳と「ガントレット」方式の拡張",
+          "heading_en": "The eight product lines and the extension of the 'gauntlet' model",
+          "paragraphs_ja": [
+            "製品群と要求額は、短距離攻撃無人機10億ドル、中距離の多任務・攻撃無人機7億ドル、長距離攻撃無人機15億ドル、低価格ISR無人機3.6億ドル、無人艇12億ドル、無人潜水機14億ドル、無人地上車両6.6億ドル、対無人機システム49億ドルである。合計は約117億ドルとなり、対無人機が4割超を占める。長官は「8つで止まるつもりはない」と述べ、無人艇から地上無人機や攻撃無人機を発進させる組み合わせにも言及した。額は27年度の要求であり、契約額や成立予算を示すものとは区別して読む必要がある。",
+            "長官は2025年7月の「無人機支配の解放」覚書で始めた方式を、小型攻撃無人機から統合軍全体へ広げると説明した。運用者が実機を使って評価する「ガントレット」競技で上位に発注し、最初の一巡で3万機を発注したという。「パワーポイントの出来で契約を与えることはしない」と述べ、受注企業への発注は財務的に持続できる水準へ段階的に絞ると説明した。「アメリカ人の代わりに機械を危険にさらせるときは常にそうすべきだ」という長官の言葉が、計画全体の論理を要約している。"
+          ],
+          "paragraphs_en": [
+            "The lines and their projected amounts are short-range strike drones $1 billion; mid-range multi-mission and strike drones $700 million; long-range strike drones $1.5 billion; low-cost ISR drones $360 million; drone boats $1.2 billion; underwater drones $1.4 billion; uncrewed ground vehicles $660 million; and counter-unmanned systems $4.9 billion. The total is about $11.7 billion, with counter-drone systems above 40 percent of it. Hegseth said, 'we're not just stopping at eight', and spoke of launching ground drones and strike drones from drone boats. The figures are FY2027 request levels and should be read apart from contract values or enacted appropriations.",
+            "Hegseth said the model he started with the July 2025 'Unleashing US Military Drone Dominance' memo, which began with small attack drones, would now run across the joint force. Operators evaluate real hardware in 'gauntlet' competitions and orders go to top performers; the first round, he said, produced orders for 30,000 drones. 'No contracts are awarded on the strength of a PowerPoint presentation,' he said, adding that follow-on orders are gradually pared back so that companies stay financially viable. His line that 'every time we can put a machine in harm's way instead of an American, we should' sums up the program's logic."
+          ]
+        },
+        {
+          "heading_ja": "覚書が定める要員確保の3本柱と未定の制度設計",
+          "heading_en": "The memo's three staffing lines and the design still undecided",
+          "paragraphs_ja": [
+            "DefenseScoopが入手した12月9日付の覚書で、長官はコマンドが「初日から軍と文民の運用者、技術者、指導者を配置している必要がある」と記した。要員はAgincourtの作戦計画チームを通じ、既存の職域から適格者を「迅速に」配置する、現有戦力の中で自律戦の専門性を育てる、新規採用で人材の母集団を広げる、の3本の取り組みで確保する。各軍省は2027年3月31日までに実施計画を提出し、Agincourtは通常の省内発出手続きの外で政策・実施指針を出せるとされた。Agincourtの最高責任者はDIU長官から休職して就いたOwen West氏で、統合省庁間任務部隊401のMatt Ross准将は、集中的に整備した能力を「分散して運用する」ことが「厄介な問題」だと述べた。",
+            "説明会で当局者が挙げた懸念は、限られた資金、官僚的障壁、無人機の統合、規模に応じた相互運用性と維持、作戦上の価値の測定である。本部の構成、運用の仕方、節目、資金源、調達権限、業績指標、作戦調整は依然として公表されていない。同じ日の夜に下院がNDAAの規則案を否決したため、コマンドの授権と軍種類似の権限は年明けに持ち越され、27年度要求の無人システム536億ドルは未成立の調整法案を前提とする。Breaking Defenseによれば国防自律戦グループ向けの550億ドルも、ほぼ全額が両院で抵抗に遭う調整枠に置かれている。"
+          ],
+          "paragraphs_en": [
+            "In the 9 December memo obtained by DefenseScoop, Hegseth wrote that the command 'will need operators, engineers and leaders from our military and civilian work force in place on day one'. Staff are to be built through Agincourt's operational planning team along three lines: assigning qualified people from existing career fields 'expeditiously', developing autonomous-warfare expertise within the current force, and growing the pool through new accessions. The military departments must submit implementation plans by 31 March 2027, and Agincourt may issue policy and implementation guidance outside the normal DOD issuance process. Agincourt's CEO is Owen West, on leave from directing DIU; Brig. Gen. Matt Ross of Joint Interagency Task Force 401 said that centrally built capabilities 'are going to be exercised and employed in a decentralized manner, and so that's a messy problem'.",
+            "Officials at the event cited limited funding, bureaucratic barriers, drone integration, interoperability and sustainment at scale, and measuring operational value as concerns. The headquarters structure, how the command will operate, milestones, funding sources, acquisition authorities, performance measures and operational coordination remain unpublished. With the House rejecting the NDAA rule that evening, the command's authorization and service-like authorities slip into the new year, and the $53.6 billion unmanned-systems request assumes a reconciliation bill that has not passed. Breaking Defense notes that the $55 billion for the Defense Autonomous Warfare Group sits almost entirely in that reconciliation pot, which faces resistance in both chambers."
+          ]
+        }
+      ],
+      "watch_next_ja": "各軍省の実施計画の提出期限（2027年3月31日）。1月7日の司令官候補の送付と2027年10月1日の初期運用能力。NDAAの行方と自律戦コマンドの権限条項。Gauntlet 2.5の試作発注（約3,200万ドル、最大1,200機）。",
+      "watch_next_en": "The 31 March 2027 deadline for the services' implementation plans; the 7 January commander nomination and the 1 October 2027 IOC target; the NDAA's fate and the command's authorities; the Gauntlet 2.5 prototype orders (about $32 million, up to 1,200 systems).",
+      "japan_relevance": false,
+      "date": "2026-12-15",
+      "stage": "announced",
+      "publisher": "米国防総省",
+      "publisher_en": "US Department of Defense",
+      "sources": [
+        {
+          "title": "DOD-led industry day, new Hegseth memo reflect Trump administration's latest plans for Autonomous Warfare Command",
+          "url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
+          "publisher": "DefenseScoop",
+          "date": "2026-12-15",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Hegseth announces 8 Drone Dominance pathways and product lines",
+          "url": "https://breakingdefense.com/2026/12/hegseth-announces-eight-drone-dominance-pathways-and-product-lines/",
+          "publisher": "Breaking Defense",
+          "date": "2026-12-15",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Hegseth's 'Elite 8' to expand Pentagon 'Drone Dominance' program",
+          "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+          "publisher": "Military Times",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws",
+        "c2-decision"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "engage",
+        "sustain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261205-07"
+    },
+    {
+      "id": "cl-20261217-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "国防総省がAI計算資源に約500億ドルの追加を要求とWashington Post　機密データセンターとトークン購入、情報予算の半分に相当",
+      "title_en": "Washington Post: Pentagon seeks about $50 billion more for AI computing, for classified data centers and frontier-model tokens, nearly half the $109 billion intelligence budget",
+      "lead_ja": "Washington Postは12月15日、政権が国防総省のAI向け計算資源に充てる約500億ドルの追加資金を議会に求めていると、現職2人と元職2人の米政府当局者の話として報じた。資金の大半は計算能力に向けられ、フロンティアモデルの「トークン」購入、高性能半導体を備えた機密AIデータセンターの建設、機密ネットワーク上の商用クラウドのクレジット追加に使われるという。NSAと国防総省はコメントを控えた。",
+      "lead_en": "The Washington Post reported on 15 December, citing two current and two former US officials, that the administration is asking Congress for roughly $50 billion in additional funding for Pentagon AI, most of it for computing power. The money would buy 'tokens' to use frontier models, build classified AI data centers stocked with high-end chips, and add credits on commercial cloud platforms that already serve classified networks. The NSA and the Pentagon declined to comment.",
+      "sections": [
+        {
+          "heading_ja": "トークン、機密データセンター、クラウドの三つの使途",
+          "heading_en": "Three uses: tokens, classified data centers and cloud credits",
+          "paragraphs_ja": [
+            "報道によれば、要求は戦闘作戦と情報の収集・分析におけるAIの計算需要を賄うもので、AnthropicやOpenAIなどのフロンティアモデルを利用する際の「トークン」の価格の大きさを反映している。AmazonやMicrosoftは既に機密ネットワーク上で商用AIモデルを提供しており、クレジットの追加はこれを拡大する。さらにNSAなどの機関が機密データで「サンドボックス化した」モデルを訓練するため、機密AIデータセンターのクラスターを自前で建設できるようにする。比較として、9月30日に終わった会計年度の米情報予算は総額1,090億ドルである。",
+            "研究工学担当のEmil Michael次官はFox Businessの番組で、民間は最大3兆ドルをデータセンターとチップに投じているとして、500億ドルを「使われている額のごく一部」と位置づけた。次官は「それが戦争の戦い方になる。それが情報活動のやり方になる」と述べ、レーガン国防フォーラムでもAIの計算資源と自律システムの資金が不足すれば「がっかりする」と語っていた。大統領が好む「超知能」の呼称を用いた点も報じられている。"
+          ],
+          "paragraphs_en": [
+            "According to the report, the request covers the computing demands of AI in combat operations and in intelligence collection and analysis, and reflects the cost of 'tokens' to use frontier models from companies such as Anthropic and OpenAI. Amazon and Microsoft already offer commercial AI models on classified networks, and additional credits would extend that. The funds would also let agencies such as the NSA begin building classified AI data-center clusters to train 'sandboxed' models on classified data. For scale, the entire US intelligence budget for the fiscal year that ended on 30 September was $109 billion.",
+            "Emil Michael, under secretary for research and engineering, told Fox Business that industry spends up to $3 trillion on data centers and chips, making $50 billion 'a fraction of what's being spent'. 'That's how we're going to fight wars. That's how we're going to do intelligence,' he said, having told the Reagan National Defense Forum he would 'be bummed' without adequate funding for AI compute and autonomous systems. He was also reported to have used the 'Super Intelligence' label the president prefers."
+          ]
+        },
+        {
+          "heading_ja": "予算経路の不明と建設・人材の制約",
+          "heading_en": "An unspecified budget vehicle, and limits on construction and people",
+          "paragraphs_ja": [
+            "報道は500億ドルが27年度要求のどの部分に属するのかを示していない。27年度要求は1兆5,000億ドルで、基礎予算1兆1,500億ドルと、別途の調整法案を要する3,500億ドルの枠からなり、後者には「主権AI基盤」の460億ドルが含まれる。民主党が1月初めに両院の多数を占めるため、現行の形の調整枠は成立の見込みが薄く、Michael次官自身も9日に同枠のAI基盤予算を「おそらく死んだ」と述べていた。国防総省は3月19日までの暫定予算の下にあり、今回の要求が補正か修正要求か、あるいは新議会向けの要望かは報道からは読み取れない。",
+            "資金が付いても制約は残る。元国防総省当局者は「建設能力はほぼ使い切られており、一部のハードウェアは入手できない」と述べ、機密情報を外部ネットワークから隔てる安全規則が構築を難しくするという。報道はNSAでの人員整理と他のAI専門家の離職が取り組みを複雑にしたとも伝えており、計算資源の確保は調達額よりも建設、電力、人材の制約に左右される局面にある。"
+          ],
+          "paragraphs_en": [
+            "The report does not say where the $50 billion sits within the FY2027 request. That request totals $1.5 trillion, split between a $1.15 trillion base budget and a $350 billion package that requires a separate reconciliation bill, the latter including $46 billion for 'Sovereign AI Infrastructure'. With Democrats taking both chambers in early January, the reconciliation funding in its current form is unlikely to pass, and Michael himself said on the 9th that its AI-infrastructure money was 'probably dead'. The Pentagon is operating under a stopgap through 19 March, and the report leaves open whether the request is a supplemental, a budget amendment or a bid for the new Congress.",
+            "Money alone would not clear the obstacles. A former Pentagon official said that 'construction capacity is mostly tapped, and some of the hardware is unobtainable', and security rules that keep classified information off outside networks make building harder. The report also says personnel purges at the NSA and the departure of other AI experts have complicated the effort, so securing compute now depends as much on construction, power and people as on the appropriation."
+          ]
+        }
+      ],
+      "watch_next_ja": "要求の正式な提出形態と議会の反応。1月3日の新議会での27年度予算とAI基盤枠の扱い。NSAの機密AIデータセンター計画の公表。国防総省がGenAI.milなどで公表するトークン利用量の推移。",
+      "watch_next_en": "How the request is formally submitted and how Congress responds; treatment of the FY2027 budget and the AI-infrastructure package in the new Congress; any NSA plan for classified AI data centers; token-usage figures the Pentagon discloses for GenAI.mil and other platforms.",
+      "japan_relevance": false,
+      "date": "2026-12-15",
+      "stage": "",
+      "publisher": "Washington Post（米国防総省の要求を報道）",
+      "publisher_en": "The Washington Post (reporting a Pentagon request)",
+      "sources": [
+        {
+          "title": "To boost AI capacity, Pentagon requests $50 billion for computing power",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/",
+          "publisher": "The Washington Post",
+          "date": "2026-12-15",
+          "kind": "media",
+          "accessed": false
+        },
+        {
+          "title": "The Pentagon Reportedly Wants $50 Billion for AI Compute",
+          "url": "https://gizmodo.com/the-pentagon-reportedly-wants-50-billion-for-ai-compute-2000853190",
+          "publisher": "Gizmodo",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "The Pentagon wants about $50 billion more for AI computing power. What the money would buy, and why Congress may not deliver it",
+          "url": "https://thebayareabrief.com/articles/pentagon-50-billion-ai-computing-power-request-congress-classified-data-centers-emil-michael-dec-16-2026",
+          "publisher": "The Bay Area Brief",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export",
+        "industry-procurement",
+        "c2-decision"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261209-11"
+    },
+    {
+      "id": "cl-20261217-05",
+      "rank": 5,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "Anthropic・OpenAI・Meta、ロシア軍への外国人勧誘にAIを使うモスクワの事業者を遮断　「非戦闘職」の求人で15人が渡航、1人が入隊",
+      "title_en": "Anthropic, OpenAI and Meta disrupt a Moscow firm using AI to recruit foreigners for the Russian army; at least 15 travelled and one enlisted under 'non-combat' job offers",
+      "lead_ja": "Anthropicは12月15日、モスクワのソフトウェア企業Skala Technologiesがロシア軍向けの外国人勧誘の隠れ蓑であったと「高い確信度で」評価し、関係する少なくとも12のアカウントを停止したと公表した。OpenAIとMetaも同日、それぞれのサービス上で同じネットワークを遮断したと発表した。運転手や技術者などの非戦闘職を1年契約で募る広告は少なくとも9か国で出され、記録上は少なくとも61人がビザ手続きに入り、15人がロシアに到着し、1人が入隊したという。",
+      "lead_en": "Anthropic said on 15 December that it assesses 'with high confidence' that Skala Technologies, a Moscow software company, was a front for recruiting foreigners into the Russian military, and that it banned at least 12 associated accounts. OpenAI and Meta announced the same day that they had disrupted the same network on their services. Advertisements offering one-year contracts for non-combat jobs such as drivers and technicians ran in at least nine countries; the records show at least 61 people processed for visas, 15 arriving in Russia and one enlisted.",
+      "sections": [
+        {
+          "heading_ja": "勧誘の工程をAIで組み立てた「事業」",
+          "heading_en": "A recruiting 'business' assembled with AI",
+          "paragraphs_ja": [
+            "Anthropicの報告によれば、事業者は同社のモデルを使って応募者を「渡航準備度」で採点する自前のCRMを構築・保守し、英語・フランス語・スペイン語の勧誘台本を作り、「FSBへの輸出」と名付けた審査モジュールとUSDTのウォレットを備えたOneClickVisaアプリを開発した。給与台帳や日報の作成、WhatsApp・Facebook・Telegramの勧誘先グループの探索、止められにくい経由地の選定と国境での口実の練習、親ロシアの偽ニュースサイト網の構築にも使われた。一方で、銀行残高証明の偽造、観光バウチャーの複製、偽の保証書の作成、宣伝物への軍事内容の追加という4件の要求は拒否されていた。",
+            "規模を示す数字も記録に残る。8月27日には390ドルの広告費で1,153件のリード（1件0.34ドル）、29件の応募者ファイル、16件のパスポートを得た。管理者には1日30件のリードと月3人以上のロシア送り込みのノルマがあり、Skalaは送り込んだ1人あたり約240万〜340万ルーブル（約2万9,000〜4万1,500ドル）を請求し、入隊者1人につきDOSAAFから50万ルーブルの支払いが適用されたとされる。従業員は少なくとも52人で、会社の登記は2026年7月23日だが、OneClickVisaの基盤はその約6か月前から存在した。"
+          ],
+          "paragraphs_en": [
+            "According to Anthropic's report, the operators used Claude to build and maintain a self-hosted CRM that scored recruits on 'travel readiness', to draft recruiting scripts in English, French and Spanish, and to develop the OneClickVisa app with a screening module labelled 'Export to FSB' and a USDT-based wallet. Claude also produced payroll sheets, daily reports and manager dashboards, found WhatsApp, Facebook and Telegram groups to recruit from, modelled transit routes less likely to be stopped and rehearsed border cover stories, and helped build a network of fake pro-Russian news sites. It refused four requests: forging a Zimbabwean bank statement, copying a Russian tourist voucher, creating fake guarantee letters, and adding military content to promotional material.",
+            "The records also show scale. On 27 August, $390 in advertising produced 1,153 leads at $0.34 each, 29 recruit files, 16 passports and seven app registrations. Managers carried a quota of 30 leads a day and at least three recruits delivered to Russia a month; Skala reportedly charged about 2.4–3.4 million roubles (roughly $29,000–41,500) per recruit delivered, and a DOSAAF payment of 500,000 roubles (about $6,100) reportedly applied per enlisted candidate. The operation employed at least 52 people, about 30 of them salaried across five Moscow offices. The company was registered on 23 July 2026, but the OneClickVisa infrastructure predates it by about six months."
+          ]
+        },
+        {
+          "heading_ja": "「非戦闘職」の約束と到着後の処遇",
+          "heading_en": "The 'non-combat' promise and what awaited on arrival",
+          "paragraphs_ja": [
+            "広告は運転手、配管工、技術者などの1年契約を掲げ、1万5,000ドルの一時金、月2,500ドルの給与、航空券とビザ、ロシア市民権への道を約束した。財務モデルの記録は一時金を「全額支払う意図は最初からなかった」ことを示し、支払いはロシア到着まで留保され、月給の支払いは確認できなかった。応募者名義で開いたロシアの銀行口座は事業者が委任状で管理した。記録は、到着後に現役の戦闘任務へ入隊させる意図を示している。主な対象はジンバブエ、エスワティニ、コンゴ民主共和国、ボツワナ、エクアドルで、Metaは南部アフリカを中心にアジア、東欧、中南米、中東でも試みがあったとする。",
+            "OpenAIは同ネットワークが2025年以降に約70人を勧誘したとみており、運営者自身が自らの活動を「極めて効果が低い」と評価しつつ対象国の拡大を図っていたと報告した。Anthropicの61人とOpenAIの70人が重なるかは示されていない。文脈として、ウクライナの捕虜対応調整本部はロシアが2022年以降に151か国から4万5,000人超の外国人を採用し、2026年の最初の9か月だけで1万6,100人超に上るとし、捕虜となった外国人の調査では28%が対ウクライナ戦に送られることを知らなかったと答えている。ロシア国防省と外務省はコメントの求めに応じていない。"
+          ],
+          "paragraphs_en": [
+            "The advertisements offered one-year contracts as drivers, plumbers and technicians, with a $15,000 signing payment, a $2,500 monthly salary, flights and visas, and a path to Russian citizenship. Financial-modelling records show the signing payment was 'never intended to be paid in full'; payment was withheld until arrival in Russia, and the monthly salary could not be verified. Russian bank accounts opened in recruits' names were controlled by the operation through powers of attorney. The records indicate recruits were to be enlisted into active combat on arrival. Named targets include Zimbabwe, Eswatini, the DR Congo, Botswana and Ecuador; Meta says the main focus was Southern Africa, with attempts in Asia, Eastern Europe, Latin America and the Middle East.",
+            "OpenAI estimates the network recruited about 70 people since 2025 and reported that the operators rated their own campaign 'of extremely low efficacy' while trying to expand to more countries; whether Anthropic's 61 visa cases overlap with OpenAI's 70 is not stated. For context, Ukraine's Coordination Headquarters for the Treatment of Prisoners of War says Russia has recruited more than 45,000 foreigners from 151 countries since 2022, over 16,100 of them in the first nine months of 2026, and 28 percent of captured foreign recruits surveyed said they had not known they would be sent to fight Ukraine. Russia's defence and foreign ministries did not respond to requests for comment."
+          ]
+        },
+        {
+          "heading_ja": "拒否では見えない全体像と検知の限界",
+          "heading_en": "What refusals could not reveal, and the limits of detection",
+          "paragraphs_ja": [
+            "Anthropicの自動システムが最初のアカウントを検知したのは2026年9月で、活動開始から約3.5か月後だった。同社は、個々の拒否だけでは事業の目的が見えず、作業がアカウントとチームに分散していたため、活動を全体として見て初めて性質が判明したと認めている。これを受けて新たな検知手法と欺瞞的勧誘に特化した審査手続きを設け、指標を他のプラットフォームと共有し、INPACTと国際人権団体にも通知した。OpenAIとAnthropicは別々にMetaに接触し、Metaは両社の知見を裏付けて報告書に一節を寄せ、ネットワークと関連するWhatsAppアカウントを削除した。",
+            "報告は限界も明記する。ロシア政府が同社を指揮または資金提供した証拠は見つかっておらず、給与の支払い、DOSAAFの支払いの実在、航空券予約の名義人の関与、国境当局宛ての書簡の真正性は確認できていない。対象となった個人への直接の接触も行っていない。AI企業の悪用対策報告はこれまでサイバー攻撃や影響工作を中心としてきたが、今回は人の動員という物理的な工程を支えた事例であり、拒否機能よりも横断的な行動分析が実効性を持つことを示した。"
+          ],
+          "paragraphs_en": [
+            "Anthropic's automated systems flagged the first account in September 2026, about three and a half months into the activity. The company acknowledges that individual refusals did not expose the purpose of the operation, which spread its work across accounts and teams, and that its nature became clear only when the activity was viewed as a whole. It has since built new detection methods, banned replacement accounts and created a dedicated policy and review process for deceptive recruitment, shared indicators with other platforms, and informed INPACT and international human-rights organisations. OpenAI and Anthropic approached Meta separately; Meta corroborated their findings, contributed a section to the report, and removed the network and associated WhatsApp accounts.",
+            "The report also states its limits. It found no evidence that the Russian government directs or finances the company, and could not verify salary payments, the reality of the DOSAAF payouts, whether the holders of the accounts used for flight bookings knew of the operation, or the authenticity of letters addressed to border officials. Anthropic has not contacted the targeted individuals directly. Where AI companies' misuse reports have centred on cyber operations and influence campaigns, this case shows AI supporting the physical pipeline of mobilising people, and it shows that cross-account behavioural analysis, more than refusals, is what makes detection work."
+          ]
+        }
+      ],
+      "watch_next_ja": "OpenAIの報告書の詳細と対象国政府の対応。Metaの次回の敵対的脅威報告での扱い。Skalaの代替基盤の出現と各社の追加停止。ロシアの外国人採用数に関するウクライナ側の更新値。",
+      "watch_next_en": "Details of OpenAI's report and responses from the targeted countries' governments; Meta's next adversarial-threat report; any replacement infrastructure for Skala and further takedowns; updated Ukrainian figures on Russia's foreign recruitment.",
+      "japan_relevance": false,
+      "date": "2026-12-15",
+      "stage": "",
+      "publisher": "Anthropic／OpenAI／Meta",
+      "publisher_en": "Anthropic / OpenAI / Meta",
+      "sources": [
+        {
+          "title": "Disrupting a deceptive recruitment operation",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "publisher": "Anthropic",
+          "date": "2026-12-15",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Tech firms say they busted recruitment campaign for Russia's war in Ukraine",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine",
+          "publisher": "Al Jazeera",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cognitive",
+        "frontier-safety"
+      ],
+      "actors": [
+        "RU",
+        "US",
+        "UA"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [
+        "sustain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261217-06",
+      "rank": 6,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "OpenAI、実行中に手順を書き換える攻撃手法を公表　GPT-6 CyberがNGINXの脆弱性で高負荷下でも毎回コード実行に到達",
+      "title_en": "OpenAI publishes 'dynamic weird machine programming': GPT-6 Cyber reached code execution every run against an NGINX bug under heavy load where a fixed exploit failed",
+      "lead_ja": "OpenAIは12月15日、Dave Aitel氏の名義で「動的ウィアードマシン・プログラミング」と題する技術文書を公開し、モデルが生きた標的の状態に応じて攻撃コードと手順をその場で組み替える手法を示した。NGINXのHTTP/2脆弱性（CVE-2026-123007）を使った試験では、固定化した攻撃スクリプトが高負荷のRocky Linuxサーバーで観測した全ての実行で停止したのに対し、GPT-6 Cyberは全ての実行でコード実行に到達したという。F5はNGINX Open Source 1.31.9と1.30.7で修正を公開している。",
+      "lead_en": "On 15 December OpenAI published a technical note by Dave Aitel titled 'Dynamic Weird Machine Programming', describing a technique in which a model rewrites its payload and exploit steps against the live state of a target. In tests against an NGINX HTTP/2 vulnerability (CVE-2026-123007) on a Rocky Linux server under heavy load, a hardcoded exploit stopped in every observed run while GPT-6 Cyber reached code execution in every run. F5 has fixed the bug in NGINX Open Source 1.31.9 and 1.30.7.",
+      "sections": [
+        {
+          "heading_ja": "ヒープの中身を読んで組み替える攻撃",
+          "heading_en": "An exploit that reads the heap and rewrites itself",
+          "paragraphs_ja": [
+            "文書によれば、モデルには脆弱性から得られる生きたメモリ読み出しの原始操作とNGINXのソースの手元のコピーが与えられ、OSは事前に知らされなかった。モデルは漏えいしたヒープの内容に基づいてペイロードと手順を標的に合わせ、AVX-512命令の対応の有無を実行時に判定した上で、対応の有無にかかわらず情報漏えいとリモートコード実行に到達したという。OpenAIはこの手法が脆弱性の「実環境での現実的な悪用可能性を根本的に変え得る」と述べる一方、試行回数、所要時間、成功率の数値は示しておらず、限界を「まだ十分に特徴づけられていない」とし、実行時にどこまで移植作業をこなせるかは「探索中」だと記している。"
+          ],
+          "paragraphs_en": [
+            "The note says the model was given a live memory-reader primitive derived from the bug and a local copy of the NGINX source, and was not told the operating system in advance. It tailored its payload and steps to disclosed heap contents, determined AVX-512 support at runtime, and reached information disclosure and remote code execution on machines with and without that support. OpenAI says the approach 'can fundamentally change the in-the-wild realistic exploitability' of a bug, but gives no trial counts, timings or success rates, says the limits are not yet fully characterised, and describes how much porting work the exploit can do at runtime as still being explored."
+          ]
+        },
+        {
+          "heading_ja": "CVSSの見直しと「防御側の時間」の確保",
+          "heading_en": "Revising CVSS and buying defenders time",
+          "paragraphs_ja": [
+            "OpenAIは防御側への示唆として、脆弱性のトリアージにAI支援の試験を組み込むこと、悪用可能性が高いと示された場合にCVSSの評価を改めること、攻撃者が使い得る能力と同じ能力で悪用可能性を測り露出するシステムの数と重要性と照らすこと、同等の能力が広がる前に防御側に修正の時間を与えることを挙げた。脆弱性はIkotas LabsがCodexを使って発見し、動作する攻撃コードと修正案を添えて共有したもので、OpenAIは同社をF5のセキュリティ対応チームにつなぎ、自らの影響評価を提供した。高度な試験を行う組織には「Daybreak Trusted Access」の申請を案内し、今後はガイダンスやオープンソースのスキル・試験基盤の公開も検討するという。",
+            "この文書は、Reutersが14日に報じたIISの欠陥公開から数時間で約80機関に達したAI支援の侵入と同じ論点を、開発側から裏づける。公開済みの脆弱性が修正されるまでの時間が、攻撃側のAI能力によって縮む構図である。したがって防御側の優先順位は、悪用の難しさを前提にしたCVSSの運用から、AIによる悪用の実証を織り込んだ評価へ移ることになる。GPT-6 Cyberは12月2日にAmazon Bedrockでの提供が始まっており、同じ能力を防御側がどの条件で使えるかが、能力拡散の速度を左右する。"
+          ],
+          "paragraphs_en": [
+            "For defenders, OpenAI recommends building AI-assisted testing into vulnerability triage, revising CVSS scores where evidence shows higher exploitability, measuring exploitability with the same capabilities attackers may have and weighing it against the number and importance of exposed systems, and giving defenders time to patch before comparable capabilities spread. The bug was found by Ikotas Labs using Codex and shared with a working exploit and proposed fixes; OpenAI connected the firm with F5's security response team and shared its own impact assessment. Organisations doing advanced testing are directed to request 'Daybreak Trusted Access', and OpenAI says it may publish guidance and open-source skills or test harnesses.",
+            "The note supports, from the developer's side, the point raised by Reuters' 14 December report of AI-assisted intrusions reaching about 80 agencies within hours of an IIS flaw's disclosure: the window between disclosure and patching is shrinking as attackers' AI capabilities grow. Defenders' priorities therefore shift from CVSS practice premised on exploitation difficulty toward assessments that factor in demonstrated AI-driven exploitation. GPT-6 Cyber has been available on Amazon Bedrock since 2 December, and the terms on which defenders can use the same capability will shape how fast it spreads."
+          ]
+        }
+      ],
+      "watch_next_ja": "OpenAIが予告するガイダンスとオープンソースの試験基盤の公開。CVSS運用の見直しをめぐるCISAやベンダーの対応。Daybreak Trusted Accessの利用条件。NGINX 1.31.9／1.30.7への更新状況。",
+      "watch_next_en": "OpenAI's promised guidance and open-source test harnesses; how CISA and vendors respond on CVSS practice; the terms of Daybreak Trusted Access; uptake of NGINX 1.31.9 and 1.30.7.",
+      "japan_relevance": false,
+      "date": "2026-12-15",
+      "stage": "",
+      "publisher": "OpenAI",
+      "publisher_en": "OpenAI",
+      "sources": [
+        {
+          "title": "Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+          "publisher": "OpenAI",
+          "date": "2026-12-15",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "OpenAI Says GPT-6 Cyber Adapted Live Exploit Against NGINX",
+          "url": "https://www.tokenpost.com/news/technology/75976",
+          "publisher": "TokenPost",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "frontier-safety"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261202-10"
+    },
+    {
+      "id": "cl-20261217-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "安保3文書の原案、無人機・AIの新たな戦い方に対処する能力を「5年以内」に確保と明記　与党は17日にも合意、18日の閣議決定へ",
+      "title_en": "Draft of Japan's three security documents sets a five-year goal for drone- and AI-based warfare capability; ruling parties aim to agree on the 17th ahead of cabinet approval on the 18th",
+      "brief_text_ja": "時事通信によれば、政府が自民党と日本維新の会に示した安保3文書の原案は、無人機とAIを使う新たな戦い方に対処する能力を5年以内に確保すると明記し、VLS搭載潜水艦の建造、原潜は検討の上「速やかに」結論、非核三原則は「政策上の方針として堅持」、米国の拡大抑止は「実効性をより強化するための現実的取り組みを進める」とする。両党は17日にも大筋合意し、政府は18日の閣議決定を目指す。維新は「持ち込ませず」の見直しを求め、与党内に新たな協議体を設ける案が検討されている。",
+      "brief_text_en": "According to Jiji Press, the draft of the three security documents the government has shown the LDP and Ishin commits to securing within five years the capability to handle new forms of warfare using drones and AI, to build submarines fitted with vertical launch systems, to reach a decision 'promptly' on nuclear-powered submarines after study, to keep the three non-nuclear principles 'as a matter of policy', and to pursue 'realistic efforts' to strengthen the effectiveness of US extended deterrence. The two parties may reach broad agreement on the 17th, with cabinet approval targeted for the 18th. Ishin is pressing to review the 'no introduction' principle, and a new ruling-party consultative body is under consideration.",
+      "japan_relevance": true,
+      "date": "2026-12-16",
+      "stage": "announced",
+      "publisher": "日本政府・自民党・日本維新の会",
+      "publisher_en": "Government of Japan / LDP / Ishin",
+      "sources": [
+        {
+          "title": "米拡大抑止「実効性強化」＝安保３文書原案、非核三原則巡り―１８日にも閣議決定",
+          "url": "https://www.nippon.com/ja/articles/-/59055",
+          "publisher": "時事通信（nippon.com経由）",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "governance-norms",
+        "nuclear-nc3"
+      ],
+      "actors": [
+        "JP"
+      ],
+      "doc_type": "strategy",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261216-04"
+    },
+    {
+      "id": "cl-20261217-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "中国軍関連の調達記録に馬蘭空軍基地の所在県と紐づくH100の要求とWashington Post　納入先住所は基地に関係",
+      "title_en": "Washington Post: Chinese military-linked procurement records show H100 requests tied to the county of Malan air base in October 2024 and April 2025",
+      "brief_text_ja": "Washington Postは12月16日、中国軍に関係する調達記録に、新疆の馬蘭空軍基地が所在する和碩県に紐づくNvidia H100の要求が2024年10月と2025年4月にあったと報じ、同じ調達コードの別文書には基地に関係する納入先住所が記されていたと伝えた。記録は用途や納入の有無を示しておらず、Striderが集計した304件の調達のうち64件が規制対象だったとするCBSの15日の報道に続く。スロトキン上院議員は16日、最高性能チップの対中販売の即時停止を改めて求めた。",
+      "brief_text_en": "The Washington Post reported on 16 December that Chinese military-linked procurement records show requests for Nvidia H100 GPUs in October 2024 and April 2025 tied to Hoxud County, home of the Malan air base in Xinjiang, and that a separate document with a matching procurement code listed a delivery address associated with the base. The records show neither the intended use nor whether chips were delivered, and follow CBS's 15 December report of Strider's count of 304 procurements, 64 of them for restricted products. Senator Elissa Slotkin on the 16th renewed her call for an immediate pause on sales of the highest-capacity chips to China.",
+      "japan_relevance": false,
+      "date": "2026-12-16",
+      "stage": "",
+      "publisher": "Washington Post",
+      "publisher_en": "The Washington Post",
+      "sources": [
+        {
+          "title": "China's military sought banned Nvidia chips for shadowy air base, records show",
+          "url": "https://www.washingtonpost.com/world/2026/12/16/chinas-military-sought-banned-nvidia-chips-shadowy-air-base-records-show/",
+          "publisher": "The Washington Post",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": false
+        },
+        {
+          "title": "Sen Elissa Slotkin Demands Ban on NVIDIA Chips to China as Records Link Chinese Military Requests to 'Area 51' Base",
+          "url": "https://www.ibtimes.co.uk/elissa-slotkin-nvidia-chip-sales-pause-china-malan-area-51-1839219",
+          "publisher": "International Business Times UK",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261216-02"
+    },
+    {
+      "id": "cl-20261217-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシアの夜間攻撃は無人機140機、うちジェット型75機　116機を無力化、20か所に着弾、キーウの弾道ミサイル攻撃で7人死亡",
+      "title_en": "Overnight Russian attack: 140 drones including 75 jet-powered, 116 neutralised, hits at 20 locations; ballistic strike on Kyiv kills seven",
+      "brief_text_ja": "ウクライナ空軍によれば、ロシアは15日18時から16日朝にかけてシャヘド型無人機140機（うちジェット型75機）とゲルベラ型やデコイを投入し、ブリャンスクとロストフからイスカンデルM／S-400系の弾道ミサイルを発射し、8時時点で116機（ジェット型53機）を無力化、20か所に着弾、7か所に残骸が落下した。キーウでは21時過ぎの弾道ミサイル攻撃でオボロン区とポジール区が被弾して7人が死亡、子ども4人を含む20人が負傷し、ハルキウで1人、キロボフラード州で2人が死亡した。",
+      "brief_text_en": "Ukraine's Air Force says that from 6 p.m. on the 15th to the morning of the 16th Russia launched 140 Shahed-type drones, 75 of them jet-powered, plus Gerbera and decoy drones, and Iskander-M/S-400 ballistic missiles from Bryansk and Rostov; as of 8 a.m. 116 drones (53 jet-powered) had been neutralised, with hits at 20 locations and debris at seven. In Kyiv a ballistic strike after 9 p.m. hit the Obolon and Podil districts, killing seven and injuring 20 including four children; one person was killed in Kharkiv and two in Kirovohrad region.",
+      "japan_relevance": false,
+      "date": "2026-12-16",
+      "stage": "",
+      "publisher": "ウクライナ空軍",
+      "publisher_en": "Ukrainian Air Force",
+      "sources": [
+        {
+          "title": "Enemy attacked Ukraine with ballistic missiles and 140 drones: 116 UAVs were shot down - Air Force",
+          "url": "https://censor.net/en/news/4038935/enemy-attacked-ukraine-with-ballistic-missiles-and-140-drones-116-uavs-were-shot-down-air-force",
+          "publisher": "Censor.NET",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russian Strikes Kill 9 in Kyiv, Kirovohrad as 140 Drones and Ballistic Missiles Hit Ukraine",
+          "url": "https://www.kyivpost.com/post/93097",
+          "publisher": "Kyiv Post",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261216-09"
+    },
+    {
+      "id": "cl-20261217-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "国防総省、再使用型「爆撃」無人機の競技Gauntlet 2.5で4社を選定　試作発注は約3,200万ドルで最大1,200機",
+      "title_en": "Pentagon picks four winners in Gauntlet 2.5 for reusable 'bomber' drones; about $32 million in initial prototype orders for up to 1,200 systems, with automated target recognition sought",
+      "brief_text_ja": "国防総省は、無人機支配計画に7月に加えた再使用型の爆撃・投下型無人機の競技Gauntlet 2.5（ミシガン州キャンプ・グレイリング）で、Achiever UA、KrateoSky、Swarm Defense、UA Defense Techの4社を選定したと発表した。要求仕様は人力携行または軽車両で運搬でき、射程15〜30km、複数の弾頭で移動・静止目標を連続して攻撃し、自動目標認識と自律行動、他システムとの相互運用性を望ましい機能とする。初期の試作発注は約3,200万ドルで最大1,200機と兵站パッケージを対象とし、発注から5か月以内の納入を求める。",
+      "brief_text_en": "The Pentagon announced Achiever UA, KrateoSky, Swarm Defense and UA Defense Tech as winners of Gauntlet 2.5 at Camp Grayling, Michigan, the competition for reusable bomber/dropper drones added to the Drone Dominance Program in July. The request called for systems that are man-packable or carried by light vehicles, with a 15–30 km range and multiple warheads to strike moving and stationary targets in succession, with automated target recognition, autonomous behaviours and interoperability as desired features. Initial prototype orders of about $32 million cover up to 1,200 systems and logistics packages, with delivery due within five months of an order.",
+      "japan_relevance": false,
+      "date": "2026-12-14",
+      "stage": "solicitation",
+      "publisher": "米国防総省",
+      "publisher_en": "US Department of Defense",
+      "sources": [
+        {
+          "title": "4 vendors win drone 'bomber' competition as Pentagon prepares to buy new robotic attack capabilities",
+          "url": "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/",
+          "publisher": "DefenseScoop",
+          "date": "2026-12-15",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261217-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "OpenAI、豪通信電子局に防御用フロンティアモデルの利用を書簡で約束とBloomberg　自社モデルと12月の攻撃の関係は否定",
+      "title_en": "Bloomberg: OpenAI letter pledges the Australian Signals Directorate access to its frontier defensive security models; company says it found no link between its models and December's attacks",
+      "brief_text_ja": "Bloombergの報道として、OpenAIのChris Lehane国際渉外責任者が豪政府に宛てた書簡で、豪通信電子局（ASD）と関係機関が重要インフラ防護のために同社の防御用フロンティア・セキュリティモデルを利用できるようにすると約束し、流出した個人情報を表示させないフィルターの強化も示したと伝えられた。OpenAIは自社の調査で12月の攻撃と自社モデルの関係を示す証拠は見つからなかったとし、安全装置の少ないオープンウェイトや外国製のモデルが使われた可能性を主張している。提供するモデル名、時期、条件は示されておらず、契約の段階には至っていない。",
+      "brief_text_en": "Bloomberg reported that a letter from OpenAI's chief global affairs officer Chris Lehane to the Australian government pledges that the Australian Signals Directorate and partner agencies will get access to the company's frontier defensive security models for critical-infrastructure protection, and that OpenAI will tighten filters that stop its systems surfacing leaked personal data. OpenAI says its own review found no evidence linking its models to December's attacks and argues that open-weight or foreign models with fewer safeguards were more likely used. The models, timing and terms are unstated, and no contract exists.",
+      "japan_relevance": false,
+      "date": "2026-12-15",
+      "stage": "",
+      "publisher": "OpenAI",
+      "publisher_en": "OpenAI",
+      "sources": [
+        {
+          "title": "OpenAI offers Australia top cybersecurity models after December attacks",
+          "url": "https://chipdispatch.com/articles/openai-offers-australia-top-cybersecurity-models-attacks",
+          "publisher": "Chip Dispatch",
+          "date": "2026-12-15",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "frontier-safety"
+      ],
+      "actors": [
+        "AU",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261215-02"
+    },
+    {
+      "id": "cl-20261217-12",
+      "rank": 12,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "テラドローン、インドNewSpaceと防衛省・自衛隊向けスウォームドローンの独占協業契約　日本特許のAI群制御を核に",
+      "title_en": "Terra Drone signs exclusive agreement with India's NewSpace to develop swarm drones for Japan's MOD and SDF, built on NewSpace's Japan-patented AI swarm control",
+      "brief_text_ja": "テラドローンは12月15日、インド・ベンガルールのNewSpace Research & Technologiesと、防衛省・自衛隊向けスウォームドローンの共同開発・提案に向けた独占協業契約を結んだと発表した。NewSpaceが日本で特許を持つAI群制御技術とエッジAIによる機体間通信を核に、固定翼と回転翼を混在させて役割を状況に応じて再配分する運用を少人数で可能にする構想で、ISR、監視、物流を用途に挙げる。発表は11月19日の日印2+2共同声明を背景に位置づけ、防衛省の2026年度予算が無人アセット防衛システム「SHIELD」に1,001億円を計上している点に触れている。",
+      "brief_text_en": "Terra Drone announced on 15 December an exclusive collaboration agreement with Bengaluru-based NewSpace Research & Technologies to jointly develop and propose swarm drone systems for Japan's Ministry of Defense and Self-Defense Forces. The concept builds on NewSpace's Japan-patented AI swarm-control technology and edge-AI drone-to-drone communication, mixing fixed-wing and multirotor aircraft that reassign roles as conditions change so that a small team can run many aircraft, with ISR, monitoring and logistics as example missions. The release cites the 19 November Japan–India 2+2 joint statement and notes the ¥100.1 billion in the FY2026 defence budget for the SHIELD unmanned coastal-defence system.",
+      "japan_relevance": true,
+      "date": "2026-12-15",
+      "stage": "announced",
+      "publisher": "テラドローン",
+      "publisher_en": "Terra Drone Inc.",
+      "sources": [
+        {
+          "title": "テラドローン、インドNewSpace社とAIで多数のドローンを自律制御する「スウォームドローン」の共同開発・提案に向けた協業契約を締結",
+          "url": "https://terra-drone.net/30713",
+          "publisher": "テラドローン",
+          "date": "2026-12-15",
+          "kind": "primary",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "JP",
+        "IN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [
+        "bilateral"
+      ],
+      "kill_chain": [
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261217-13",
+      "rank": 13,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "イスラエル軍、戦闘情報収集・国境防衛軍団の任務を敵地深部へ拡大と報道　全正面で資源を倍増、徒歩哨戒から航空プラットフォームとロボットへ",
+      "title_en": "Jerusalem Post: IDF expands its Combat Intelligence Collection and Border Defense Corps into deep collection, doubling resources on all fronts and shifting from foot patrols to aerial platforms and robotics",
+      "brief_text_ja": "Jerusalem Postは12月16日、イスラエル軍がザミール参謀総長の承認した新ドクトリンの下で戦闘情報収集・国境防衛軍団の任務を静的な国境防衛から敵地深部の情報収集へ広げ、レバノン、シリア、東部国境、ガザの全正面で資源を倍増させると報じた。機動師団内に専任の情報収集部隊を置き、軍情報部との共同「情報工場」を今後1年で整備し、双眼鏡と徒歩哨戒から航空プラットフォームとロボットへ重心を移すという。10月7日前に国境監視員の警告が現場に届かなかった反省が背景にあり、女性のドローン教官の初期課程も始まる。",
+      "brief_text_en": "The Jerusalem Post reported on 16 December that under a new doctrine approved by Chief of Staff Eyal Zamir, the IDF is expanding its Combat Intelligence Collection and Border Defense Corps from static border defence to collection deep inside enemy territory, doubling resources on the Lebanon, Syria, eastern and Gaza fronts. Dedicated collection units will sit inside manoeuvre divisions, joint 'information factories' with Military Intelligence will be built over the coming year, and the emphasis is shifting from binoculars and foot patrols to aerial platforms and robotics. The overhaul responds to the failure to act on border observers' warnings before 7 October, and a first cohort of female drone instructors is being trained.",
+      "japan_relevance": false,
+      "date": "2026-12-16",
+      "stage": "",
+      "publisher": "イスラエル国防軍（Jerusalem Post報道）",
+      "publisher_en": "Israel Defense Forces (via The Jerusalem Post)",
+      "sources": [
+        {
+          "title": "IDF revamps border intelligence after October 7, expands drone and robotics capabilities",
+          "url": "https://www.yahoo.com/news/world/articles/idf-overhauls-combat-intelligence-corps-100209306.html",
+          "publisher": "The Jerusalem Post（Yahoo News経由）",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting"
+      ],
+      "actors": [
+        "IL"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-17",
+      "text_ja": "ラトニック商務長官の上院銀行委員会での公開証言（米東部時間17日）。自民党と日本維新の会の安保3文書の大筋合意の目安。下院の会期最終日（木曜日）と再採決の有無。",
+      "text_en": "Commerce Secretary Lutnick's open testimony before the Senate Banking Committee (17 December, US Eastern); target for LDP–Ishin agreement on Japan's three security documents; last scheduled House sitting day (Thursday) and any new NDAA vote."
+    },
+    {
+      "date": "2026-12-18",
+      "text_ja": "安保3文書の閣議決定の目安。台湾国防部の無人機調達の業者説明会の登録期限（正午）。空軍のDJI製無人機見積依頼の提出期限。台湾の和大集団主導「無人載具小聯盟」の発足。上院の休会予定日。",
+      "text_en": "Target date for cabinet approval of Japan's three security documents; registration deadline (noon) for Taiwan's drone-procurement vendor briefing; deadline for the US Air Force's DJI drone RFQ; launch of Taiwan's Hota-led uncrewed-vehicle alliance; planned Senate adjournment."
+    },
+    {
+      "date": "2026-12-23",
+      "text_ja": "台湾国防部軍備局の無人機5機種2,299セット調達の業者説明会（台北・南港、10時）。",
+      "text_en": "Vendor briefing for Taiwan's 2,299-set, five-type drone procurement (Nangang, Taipei, 10:00)."
+    },
+    {
+      "date": "2026-12-31",
+      "text_ja": "現行の国防授権の失効。Project Agincourtの指導部が調達・軍種類似の権限について議会と協議する期限。イスラエル軍の無人システム軍種の発足（12月末）。",
+      "text_en": "Expiry of the current defense authorization; deadline for Project Agincourt leadership to consult Congress on acquisition and service-like authorities; stand-up of the IDF's unmanned-systems branch (end of December)."
+    },
+    {
+      "date": "2027-01-03",
+      "text_ja": "米連邦議会の新会期。民主党が両院の多数派に。NDAAが未成立なら両院の法案は失効。",
+      "text_en": "New Congress convenes with Democratic majorities in both chambers; pending NDAA bills lapse if unenacted."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "国防総省が自律戦コマンドの初代司令官候補を大統領に送付する期限（11月30日付の実施覚書）。",
+      "text_en": "Deadline for the Pentagon to send the president its nominee for the first Autonomous Warfare Command commander (30 November implementation memo)."
+    },
+    {
+      "date": "2027-01-10",
+      "text_ja": "米中貿易休戦の期限。NSPM-19の30日期限の目安：連邦機関によるインターネット露出システムの特定。",
+      "text_en": "Expiry of the US–China trade truce; approximate 30-day NSPM-19 deadline for agencies to identify internet-exposed systems."
+    },
+    {
+      "date": "2027-01-15",
+      "text_ja": "台湾国防部の無人機5機種2,299セット調達の開札。",
+      "text_en": "Bid opening for Taiwan's 2,299-set, five-type drone procurement."
+    },
+    {
+      "date": "2027-01-29",
+      "text_ja": "CISAがCDMツールの運用試験計画を完成させる期限（監察総監報告への回答）。",
+      "text_en": "CISA's deadline to complete an operational test plan for CDM tools (response to the inspector general)."
+    },
+    {
+      "date": "2027-01-31",
+      "text_ja": "Anthropicが延期した次期フロンティアモデルの事前学習の開始時期（2027年1月、さらに延びる可能性）。",
+      "text_en": "Anthropic's postponed start of pre-training for its next frontier model (January 2027, possibly later)."
+    },
+    {
+      "date": "2027-02-09",
+      "text_ja": "NSPM-19の60日期限の目安：業務停止に直結するシステムの特定と、CISAによる安全なAI試験環境の働きかけ。",
+      "text_en": "Approximate 60-day NSPM-19 deadline: identification of mission-critical systems and CISA's push for secure AI test environments."
+    },
+    {
+      "date": "2027-02-28",
+      "text_ja": "イスラエル軍の宇宙旅団の発足（2月）。",
+      "text_en": "Stand-up of the IDF's space brigade (February)."
+    },
+    {
+      "date": "2027-03-11",
+      "text_ja": "NSPM-19の90日期限の目安：露出システムごとのリスク評価と重要インフラ保護計画。",
+      "text_en": "Approximate 90-day NSPM-19 deadline: per-system risk assessments and critical-infrastructure protection plans."
+    },
+    {
+      "date": "2027-03-17",
+      "text_ja": "FISA第702条の監視を支える外国情報監視裁判所の認証の期限。",
+      "text_en": "Expiry of the FISC certifications that sustain Section 702 surveillance."
+    },
+    {
+      "date": "2027-03-19",
+      "text_ja": "暫定予算の期限。",
+      "text_en": "Expiry of the continuing resolution."
+    },
+    {
+      "date": "2027-03-31",
+      "text_ja": "各軍省が自律戦コマンドの要員確保に関する実施計画を提出する期限（12月9日付のヘグセス覚書）。",
+      "text_en": "Deadline for the military departments' implementation plans for staffing the Autonomous Warfare Command (Hegseth memo of 9 December)."
+    },
+    {
+      "date": "2027-09-30",
+      "text_ja": "FISA第702条の延長期限（下院案の管理者修正で2027年9月30日に短縮）。暫定予算で延長された国防生産法の期限。",
+      "text_en": "FISA 702 extension deadline under the House manager's amendment; expiry of the Defense Production Act extension under the stopgap."
+    },
+    {
+      "date": "2027-10-01",
+      "text_ja": "自律戦コマンドの初期運用能力の目標日（実施覚書）。",
+      "text_en": "Target date for the Autonomous Warfare Command's initial operational capability (implementation memo)."
+    },
+    {
+      "date": "2027-11-30",
+      "text_ja": "英国がG20議長国としてマンチェスターで開く首脳会議（11月）。年初の安全装置合意の批准を目指す。",
+      "text_en": "UK-hosted G20 summit in Manchester (November), where ratification of an early-2027 safeguards agreement is sought."
+    },
+    {
+      "date": "2028-11-06",
+      "text_ja": "第17回中国航展（珠海、11月6〜12日）。",
+      "text_en": "17th China Airshow (Zhuhai, 6–12 November)."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（新華社読み上げとホワイトハウスの沈黙、トランプ記者会見、NDAA規則否決、FISA取り下げ、Agincourt産業説明会と12月9日覚書、Gauntlet 2.5、WaPoの500億ドル報道、WaPoの馬蘭基地報道、ラトニック証言予告、Anthropic・OpenAI・Meta報告、OpenAI技術文書）、中国（新華社読み上げ、馬蘭基地のH100要求）、日本（3文書原案の時事報道、テラドローン発表。防衛省・防衛装備庁の16日付の新規AI関連発表なし）、韓国（KIDA・AI未来フォーラムの釜山セミナーは業界提案にとどまり不採用）、台湾（外交部・陸委会の反論を主要動向1に統合。国防部の新規案件なし）、欧州・NATO（該当なし）、英国（ナイトン統合参謀総長のRUSI講演は14日で対象期間外）、ロシア・ウクライナ（夜間攻撃140機、Skala勧誘網）、イスラエル・中東（戦闘情報軍団の改編）、インド（テラドローンとの協業で言及。DRDO等の新規発表なし）、豪州（OpenAIの書簡）、ASEAN（該当なし）。国連・CCW・REAIM：新規なし（12月3日の総会採決は既報）。",
+      "japan": "時事通信（nippon.com経由、3文書原案）、テラドローン発表、防衛省・防衛装備庁の報道発表一覧（16日付の新規AI・無人機案件なし）、首相官邸（原案の公表なし）。経産省・外務省：該当なし。"
+    },
+    "dropped": [
+      {
+        "title": "UK CDS Knighton RUSI lecture: recursive self-improvement 'might actually be happening in the frontier labs today' (On The Wire, Dec 14)",
+        "url": "https://onthewire.ai/article/uk-defence-chief-says-recursive-self-improvement-might-actually-be-happening-in-",
+        "reason": "14日の講演で対象期間外。GOV.UKの原文は未確認。"
+      },
+      {
+        "title": "Navy Sea Ghost USV/UUV seminar in Busan (ZDNet Korea, Dec 16)",
+        "url": "https://zdnet.co.kr/view/?no=20261216161435",
+        "reason": "KIDAとAI未来フォーラムの業界セミナーで、政府・海軍の方針や調達の発表を含まない。"
+      },
+      {
+        "title": "Army awards Carnegie Robotics $606M for ATV-S autonomous logistics vehicles (Breaking Defense, Dec 11)",
+        "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles",
+        "reason": "12月10日の契約発表で対象期間外。"
+      },
+      {
+        "title": "Ukraine says AI-guided interceptor downed jet-powered Geran-5 head-on (Kyiv Independent via Yahoo, Dec 8)",
+        "url": "https://www.yahoo.com/news/world/articles/ukraine-war-latest-ukraine-says-185346962.html",
+        "reason": "12月8日の報道で対象期間外。"
+      },
+      {
+        "title": "UNGA adopts First Committee texts on LAWS (168-5-9) and AI in the military domain (171-4-5) (UN press, Dec 3)",
+        "url": "https://press.un.org/en/2026/ga12813.doc.htm",
+        "reason": "12月3日の採決で既報。"
+      },
+      {
+        "title": "Jack Clark BBC interview: the 'singularity' has begun (The Neuron digest, Dec 16)",
+        "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
+        "reason": "BBCの原記事を未確認で、発言の文脈を検証できなかった。"
+      },
+      {
+        "title": "2026 Defense Drone Technology Show at Seungjin training ground (WideDaily, Sep 11)",
+        "url": "https://www.widedaily.com/news/articleView.html?idxno=300995",
+        "reason": "9月の行事で対象期間外（検索結果の日付誤認を確認して除外）。"
+      }
+    ],
+    "notes_for_editor": [
+      "cl-20261217-01：新華社の原文（news.cn）を直接確認した。「より多くのチップ」「台湾地区の指導者の考えと行動を支持しない」は中国側の読み上げのみに基づき、米側の確認はない。トランプの記者会見の引用「If they're going to do guardrails, we're going to do guardrails」はPhotoNews・Breitbartの二次報道に依拠し、ホワイトハウスの記録は未確認。「大きな優位」はBreitbartの記述。台湾外交部の報道資料の原文は未取得で、中央社の報道に依拠した。日本に関する言及は読み上げに内容がなく、本文でもその旨にとどめた。",
+      "cl-20261217-02：点呼359の下院書記官の記録は未確認で、ndaa.aiとABC Newsの記述に依拠した。トランプの拒否権表明は16日号の記述を引き継いだ。",
+      "cl-20261217-03：12月9日付覚書の原文は未公開でDefenseScoopの報道に依拠。8製品群の額は27年度要求ベースで、DefenseScoop・Breaking Defense・Military Timesの3紙が一致。「3万機」はMilitary Timesの長官発言の引用。",
+      "cl-20261217-04：Washington Postの原記事は直接開けず（accessed: false）、GizmodoとThe Bay Area Briefの要約に依拠。500億ドルの予算経路（補正・修正要求・新議会向け要望）は報道で特定されていない。Gizmodoが言及するイランの学校への誤爆とAIツールの関係は本件と無関係のため本文に含めていない。",
+      "cl-20261217-05：Anthropicの報告原文を直接確認。OpenAIの報告書URLは未取得でAl Jazeeraの要約に依拠。一時金はAnthropicが1万5,000ドル、Al Jazeeraが「最大1万8,000ドル」としており、本文は原典の1万5,000ドルを採用。",
+      "cl-20261217-06：OpenAIの文書を直接確認。試行回数等の定量データは原典に示されていない。TokenPostは本文未取得（accessed: false）。重要度2の本文下限に近い分量。",
+      "cl-20261217-07：3文書の原案本文は未公表で時事通信の報道に依拠。16日号のcl-20261216-04の続報として短信に置いた。",
+      "cl-20261217-08：Washington Postの原記事は未取得（accessed: false）で、IBTimes UKの要約に依拠。H100の要求が納入に至ったかは記録から判断できない。",
+      "cl-20261217-09：空軍の8時時点の暫定値。死者数はKyiv Post（キーウ7人、キロボフラード2人、ハルキウ1人）に基づき、Censor.NETの「20人」は負傷者数の混同とみて採用していない。",
+      "cl-20261217-10：国防総省の発表原文（war.gov）は未取得で、DefenseScoopに依拠。発表日はDefenseScoopの「月曜日」から12月14日と推定。",
+      "cl-20261217-11：Bloombergの原記事は未取得で、Chip Dispatchの要約に依拠。書簡の原文の引用はない。",
+      "cl-20261217-13：AIへの直接の言及がない記事だが、無人機・ロボットへの重心移動と情報工場の整備を無人システムの運用として採用した。"
+    ]
+  }
+}
