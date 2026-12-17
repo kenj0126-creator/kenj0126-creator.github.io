@@ -1,0 +1,1083 @@
+{
+  "edition_date": "2026-12-18",
+  "generated_at": "2026-12-18T06:20:00+09:00",
+  "window_from": "2026-12-17T06:55:00+09:00",
+  "edition_title_ja": "輸出管理の執行責任と、裁判所・議会に移るフロンティアAIの統制",
+  "edition_title_en": "Who Owns Export-Control Enforcement, and Frontier-AI Control Moves to Courts and Congress",
+  "edition_dek_ja": "上院証言が明かした対中許可の規模、4州の提訴と「AI権利章典」が示す統治の経路、攻防両面で進むAIサイバー。",
+  "edition_dek_en": "A Senate hearing reveals the scale of China licences, a four-state suit and an \"AI Bill of Rights\" sketch rival governance paths, and AI cyber advances on offence and defence alike.",
+  "lead_points_ja": [
+    "輸出管理の執行責任を省庁間で押し付け合う上院証言と、フロンティアAIの統制を裁判所と次期議会に持ち込む二つの動きが同じ日に重なった。政権の自主協定は署名企業を広げる一方で、州司法長官は不法行為法で学習停止を求め、下院民主党は展開前審査の法制化を掲げる。AIサイバーでは、司法省の侵入確認とGoogleの防御モデル公開が攻防の両面を示した。",
+    "ラトニック商務長官は12月17日の上院銀行委員会で、NvidiaのH200を12万7千個まで対中輸出許可し、省庁で反対したのは国務省だけだったと証言した。Megaspeedのエンティティリスト指定が遅れた責任はベセント財務長官とグリア通商代表の「貿易チーム」にあると主張し、米国内データセンターへの遠隔アクセス規則を数週間内に出すと述べた。",
+    "ロードアイランドなど超党派4州は16日、OpenAI、Anthropic、Google、Meta、SpaceXと中国4社を「異常に危険な活動」などで連邦地裁に提訴し、高リスクモデルの学習・公開停止、裁判所承認の監視者、計算資源の1割の安全研究への投入を求めた。同日、下院民主党はフロンティアモデルの展開前審査と再帰的自己改善の規制を含む「AI権利章典」を公表した。",
+    "司法省は、AIを使う攻撃ツールで旧式の緊急連絡システムが侵入されたことを確認した。IISの欠陥「NemesIIS」の悪用は56か国532台に及ぶとされる。Googleは同じ16日、Chromeで未知の脆弱性140件を見つけたとするサイバー防御向けモデルGemini Titaniumを審査付きの提携先に限って公開した。",
+    "下院は16日夜、NDAAを停止規則の下で205対216で3度目の否決とし、上院のスーン院内総務は「大きな変更が必要」と述べた。日本では自民・維新の実務者協議が17日に安保3文書の政府案を了承し、原潜導入は「2027年度中を目途に結論」とする官房長官談話を添えて18日に閣議決定される見通しとなった。"
+  ],
+  "lead_points_en": [
+    "Two developments converged: a Senate hearing in which agencies traded blame for export-control enforcement, and parallel moves to bring frontier-AI control before the courts and the incoming Congress. The administration's voluntary accord gained signatories, while state attorneys general invoked tort law to halt training and House Democrats proposed statutory pre-deployment review. In AI cyber, the DOJ confirmed an intrusion and Google released a defensive model, showing both sides of the ledger.",
+    "Commerce Secretary Lutnick told the Senate Banking Committee on 17 December that up to 127,000 Nvidia H200 chips were licensed for China and that only the State Department objected. He blamed the Megaspeed Entity List delay on the \"trade team\" of Secretary Bessent and USTR Greer, and said a rule extending remote-access controls to US data centers would come within weeks.",
+    "A bipartisan group of four states led by Rhode Island sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese firms on 16 December as an \"abnormally dangerous activity\", seeking a halt to training and release of high-risk models, court-approved monitors and 10% of compute for safety research. The same day, House Democrats unveiled an \"AI Bill of Rights\" with pre-deployment review of frontier models and regulation of recursive self-improvement.",
+    "The DOJ confirmed that a legacy emergency-alert system was breached by AI-driven attack tooling; exploitation of the IIS flaw \"NemesIIS\" reportedly reached 532 servers in 56 countries. On the same day Google released Gemini Titanium, a cyber-defence model it says found 140 unknown Chrome vulnerabilities, to vetted partners only.",
+    "The House rejected the NDAA for a third time, 205–216 under suspension of the rules, and Senate Majority Leader Thune said \"significant changes\" would be needed. In Japan, LDP and Ishin working-level talks approved the government's draft of the three security documents on 17 December, with a Cabinet decision on the 18th accompanied by a Chief Cabinet Secretary statement setting a conclusion on nuclear submarines \"around FY2027\"."
+  ],
+  "items": [
+    {
+      "id": "cl-20261218-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 3,
+      "title_ja": "ラトニック商務長官、H200の対中許可は「12万7千個」と証言　Megaspeed指定の遅れは「貿易チーム」の責任と主張",
+      "title_en": "Lutnick tells Senate 127,000 H200 chips were licensed for China, blames \"trade team\" for Megaspeed delay",
+      "lead_ja": "ラトニック商務長官は12月17日、上院銀行委員会の輸出管理監督公聴会で、NvidiaのH200を12万7千個まで対中輸出許可し、省庁で反対したのは国務省だけだったと証言した。シンガポール企業Megaspeedのエンティティリスト指定が遅れ、13か月にわたり追加がゼロだった責任については、ベセント財務長官とグリア通商代表の「貿易チーム」にあると主張し、与野党の議員から辞任要求や「全く信じない」という言葉を浴びた。委員会は商務省と企業の文書提出と追加証人の召喚に進み、米国内データセンターへの遠隔アクセス規則の拡張も数週間内に示されることになった。",
+      "lead_en": "At the Senate Banking Committee's export-control oversight hearing on 17 December, Commerce Secretary Howard Lutnick testified that up to 127,000 Nvidia H200 chips were licensed for China and that only the State Department objected. He blamed the 13-month delay in adding Singapore-based Megaspeed to the Entity List on the \"trade team\" of Treasury Secretary Bessent and USTR Greer, drawing resignation calls and an \"I do not believe you at all\" from senators of both parties. The committee now moves to documents and further witnesses, and an extension of the remote-access rule to US data centers is due within weeks.",
+      "sections": [
+        {
+          "heading_ja": "12万7千個のH200と「反対は国務省だけ」",
+          "heading_en": "127,000 H200s and \"only State objected\"",
+          "paragraphs_ja": [
+            "長官はスミス議員（民主）への答弁で、H200の対中輸出許可は12万7千個分で、用途は「電子商取引とソーシャルメディアに限り、軍用には使えない」と述べた。ティリス議員（共和）が省庁の反対の有無を質すと、「国務省だけで、残りは承認した」と答えた。リード議員が政府の「25%の取り分」に触れると、長官は「財務省に入る関税収入である」と説明し、H20の15%の取り決めは「実現しなかった」とした。Nvidiaのフアン最高経営責任者から「あなたの許可のせいで400億ドルの売上が消えた」という文面が届いたと明かし、商務省が同社に甘かったという見方に反論した。",
+            "長官は冒頭陳述で、2025年5月と2026年11月の規則強化により輸出管理はバイデン政権期より「はるかに強い」とし、制裁金が2024年の1,600万ドルから2025年の3億2,400万ドルへ20倍に増え、起訴件数は112件から162件に増えたと述べた。したがって長官の論理は、許可は限定的で執行は強化したという二本立てである。一方で12万7千個という数字は、国務省の反対を押し切って決まった規模を初めて公式に示した。"
+          ],
+          "paragraphs_en": [
+            "Answering Sen. Tina Smith (D), Lutnick said licences covered 127,000 H200 chips for China, limited to \"e-commerce and social media, not for military.\" Asked by Sen. Thom Tillis (R) whether any agency objected, he replied, \"It was just State. The rest approved it.\" When Sen. Jack Reed raised the government's \"25% cut,\" Lutnick called it \"tariff money to the US Treasury\" and said the earlier 15% H20 arrangement \"never occurred.\" He disclosed a text from Nvidia CEO Jensen Huang—\"$40 billion of sales gone because of your licenses\"—to rebut the charge that Commerce had been soft on the company.",
+            "In his opening statement Lutnick said rule changes in May 2025 and November 2026 made controls \"much much stronger\" than under Biden, citing penalties up from $16 million in 2024 to $324 million in 2025, indictments up from 112 to 162, and a 50% rise in enforcement staff over two years. His case therefore rests on two legs: narrow licences and strengthened enforcement. At the same time, the 127,000 figure is the first official statement of the scale approved over the State Department's objection."
+          ]
+        },
+        {
+          "heading_ja": "エンティティリスト13か月の空白と責任の所在",
+          "heading_en": "A 13-month Entity List gap and who owns it",
+          "paragraphs_ja": [
+            "長官の時系列では、2024年末に産業安全保障局（BIS）がMegaspeedの調査を開始し、2025年6月にNvidiaが同社を社内の「販売停止リスト」に載せ、2026年9月9日に国務省が初めて正式に指定を求め、9月24日の採決は習主席の訪米で10月13日に延び、財務省の同意は11月上旬から中旬だった。ラウンズ議員はNvidiaの法務責任者が宣誓証言で販売停止を2025年10月と述べた点を指摘し、長官は起訴状が6月と記していると答えた。TIMEによれば、販売停止後の2025年7月から2026年2月にも約7億8,700万ドル相当のNvidia製品が同社のマレーシア子会社に渡った。",
+            "キム議員（民主）は2025年10月から2026年11月までエンティティリストへの追加が「ゼロ」だった13か月を「完全な失敗」と呼び、辞任を求めた。長官は「捜査を止めたことは一度もない」と答え、指定の遅れはベセント財務長官とグリア通商代表が「対中の通商政策と輸出管理政策を動かしている」ためだと主張した。ベセント長官は11月に商務省が「ペンを握っている」と述べており、両者の説明は正面から食い違う。スコット委員長（共和）はNvidiaの社内リストを「非公開で執行力のない企業方針」、エンティティリストを「政府が定め執行する事実上の禁止」と区別し、長官の「効果は全く同じ」という説明を退けた。",
+            "ケネディ議員（共和）は「輸出管理はタイタニックのように漏れている」と述べ、前政権に責任を向ける答弁に「バイデン大統領があなたの宿題を食べたのか」と返した。ウォーレン筆頭委員（民主）は「無能か腐敗か」と問い、ウォーナー議員（民主）は「全く信じない」と述べた。長官はフアン氏が密輸を知っていたとは思わないが捜査の対象にすべきだとし、同社元トップのアリス・フアン氏と夫のカン・ウェイ氏の起訴は「ごく近い」と語った。ブランシュ司法長官は起訴が差し迫っているとは承知していないと述べている。"
+          ],
+          "paragraphs_en": [
+            "Lutnick's Megaspeed timeline: BIS opened a probe in late 2024; Nvidia put the firm on its internal no-sale list in June 2025; State first formally requested an Entity List designation on 9 September 2026; a 24 September vote slipped to 13 October because of Xi's visit; and Treasury agreed only in early-to-mid November. Sen. Mike Rounds noted that Nvidia's general counsel had testified under oath that the no-sale listing came in October 2025; Lutnick said the indictment cites June. According to TIME, roughly $787 million of Nvidia products reached Megaspeed's Malaysian subsidiary between July 2025 and February 2026, after the no-sale listing.",
+            "Sen. Andy Kim (D) called the 13 months from October 2025 to November 2026 with \"zero additions to the entity list\" an \"absolute failure\" and asked Lutnick to resign. Lutnick replied that he had \"never stopped any investigation\" and said the delay lay with Bessent and Greer, who \"run trade policy and export control policy with respect to China.\" Bessent said in November that Commerce \"has the pen,\" so the two accounts contradict each other directly. Chairman Tim Scott (R) distinguished Nvidia's internal list—\"non-public, non-enforced corporate policy\"—from the Entity List, \"a government dictated and enforced de facto ban,\" rejecting Lutnick's claim that the two have \"the exact same effect.\"",
+            "Sen. John Kennedy (R) said \"our export controls are leaking like the Titanic\" and, when Lutnick blamed the Biden administration, asked, \"So President Biden ate your homework?\" Ranking member Elizabeth Warren (D) asked, \"Was it incompetence or was it corruption?\" and Sen. Mark Warner (D) said, \"I do not believe you at all, sir.\" Lutnick said he did not think Huang knew of Megaspeed's smuggling but that Huang should be investigated, and that former Megaspeed head Alice Huang and her husband Kang Wei would be indicted \"very, very soon.\" Attorney General Todd Blanche said he was unaware of any imminent indictment."
+          ]
+        },
+        {
+          "heading_ja": "米国内データセンターへの規則拡張と委員会の次の手",
+          "heading_en": "Extending the rule to US data centers, and the committee's next steps",
+          "paragraphs_ja": [
+            "長官は、11月16日公表・19日施行の遠隔アクセス規則（海外データセンターから中国本社企業への大量の計算資源提供に許可を義務づける暫定最終規則）を米国内のデータセンターにも広げる規則が「今後数週間のうちに出る」と述べた。Reutersが16日に報じたAlibabaとTencentによる米国内計算資源の賃借検討は、現行規則の外にある経路に当たる。CBSが16日に報じた6月の在台湾米国協会の公電は、台湾を「体系的で産業規模の転用網の中心」と呼び、18か月で12億ドル以上のチップと機器（Blackwell Ultraを含む）が中国に渡ったとし、「米国の輸出管理執行なし、恐れなし」という節を設けていた。",
+            "スコット委員長は関連会社規則を法制化する法案を提出すると表明し、委員会はBISのケスラー次官、Nvidiaのテター法務責任者と取締役会に出席を求める書簡を送り、グリア代表とベセント長官の証言も求める。長官はフアン氏との通信記録の提出に同意し、追加質問への回答期限は12月24日正午とされた。したがって公聴会は、文書と追加証言で省庁間の食い違いを検証する手続きの入口となった。"
+          ],
+          "paragraphs_en": [
+            "Lutnick said a rule extending the remote-access rule—the interim final rule issued 16 November and effective 19 November, which requires licences for overseas data centers supplying large amounts of compute to China-headquartered firms—to US data centers \"should be coming out over the next couple of weeks.\" Reuters reported on 16 December that Alibaba and Tencent had explored renting compute at US data centers, a route outside the current rule. A June cable from the American Institute in Taiwan, reported by CBS on 16 December, called Taiwan \"the epicenter of a systemic, industrial-scale diversion network,\" said at least $1.2 billion in chips and hardware including Blackwell Ultra reached China over 18 months, and carried a section titled \"No U.S. Export Control Enforcement, No Fear.\"",
+            "Chairman Scott said he would introduce legislation to codify the affiliates rule; the committee sent letters seeking testimony from BIS Under Secretary Jeffrey Kessler, Nvidia general counsel Tim Teter and the Nvidia board, and will seek Greer and Bessent. Lutnick agreed to hand over his communications with Huang, with answers to follow-up questions due by noon on 24 December; Tillis flagged about 35 questions for the record. The hearing thus opened a documentary process for testing the inter-agency contradictions rather than settling them."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月24日正午：長官の追加質問への回答期限。数週間内：米国内データセンターへの遠隔アクセス規則の拡張案（現行規則のパブリックコメント期限は2027年1月19日、既存サービスの許可取得期限は2月17日）。ケスラー次官・Nvidia関係者・ベセント長官・グリア代表の証言日程と、スコット委員長の関連会社規則法案。アリス・フアン氏らの起訴の有無。",
+      "watch_next_en": "24 Dec noon: Lutnick's written answers due. Within weeks: proposed extension of the remote-access rule to US data centers (comments on the current rule due 19 Jan 2027; authorization deadline 17 Feb). Scheduling of Kessler, Nvidia, Bessent and Greer testimony and Scott's affiliates-rule bill. Whether Alice Huang and Kang Wei are indicted.",
+      "japan_relevance": false,
+      "date": "2026-12-17",
+      "stage": "",
+      "publisher": "米上院銀行・住宅・都市問題委員会",
+      "publisher_en": "US Senate Committee on Banking, Housing, and Urban Affairs",
+      "sources": [
+        {
+          "title": "Oversight of U.S. Export Controls (hearing listing, Dec. 17, 2026, 9:00 a.m.)",
+          "url": "https://www.banking.senate.gov/hearings/?ID=E1121351-E71E-4016-B171-35C22052CF75",
+          "publisher": "US Senate Banking Committee",
+          "date": "2026-12-17",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Transcript of Commerce Secretary Howard Lutnick's Testimony to the Senate Banking Committee",
+          "url": "https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/",
+          "publisher": "Tech Policy Press",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Lutnick says Alice Huang will be indicted 'very soon' as Sen. Andy Kim calls on him to resign",
+          "url": "https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/",
+          "publisher": "Fortune",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "'Biden Ate Your Homework?': Senators Mock Lutnick in Fiery Hearing",
+          "url": "https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/",
+          "publisher": "TIME",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Lutnick Testifies: Denies He Refused Blacklisting Megaspeed—Expects Alice Huang To Be Indicted 'Very Soon' (Live)",
+          "url": "https://forbes.com/sites/saradorn/2026/12/17/lutnick-testimony-doesnt-address-allegations-he-slow-walked-megaspeed-restrictions-see-opening-statement-live-updates",
+          "publisher": "Forbes",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing",
+          "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+          "publisher": "CBS News",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "State Department Cable Flags US Chip Export Gaps: Report",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64235370/state-department-cable-reportedly-warns-taiwan-epicenter-chip-diversion-china-nvidia",
+          "publisher": "Benzinga（CBS報道の転載）",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export",
+        "governance-norms"
+      ],
+      "actors": [
+        "US",
+        "CN",
+        "TW"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261216-02"
+    },
+    {
+      "id": "cl-20261218-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "超党派4州、OpenAI・Anthropicら9社を「異常に危険な活動」で提訴　高リスクモデルの学習停止を要求",
+      "title_en": "Four bipartisan states sue OpenAI, Anthropic and seven others over \"abnormally dangerous\" AI, seeking a halt to high-risk training and court-approved monitors",
+      "lead_ja": "ロードアイランド、ニューメキシコ、ニューハンプシャー、ケンタッキーの4州の司法長官は12月16日、OpenAI、Anthropic、Google／Alphabet、Meta、SpaceXと中国のAlibaba、DeepSeek、Moonshot AI、Z.aiを相手に、フロンティアAIの開発を「異常に危険な活動」などとしてロードアイランド連邦地裁に提訴した。金銭賠償を求めず、高リスクモデルの学習・公開の停止、企業負担の独立監視者、計算資源の1割の安全研究への投入などを求める。州法の新設を待たず不法行為法でフロンティア開発を止めにかかる構図であり、元研究者の宣誓供述が仮差止めの申立てを支える。",
+      "lead_en": "The attorneys general of Rhode Island, New Mexico, New Hampshire and Kentucky sued OpenAI, Anthropic, Google/Alphabet, Meta, SpaceX and China's Alibaba, DeepSeek, Moonshot AI and Z.ai in the US District Court for Rhode Island on 16 December, framing frontier AI development as an \"abnormally dangerous activity.\" They seek no damages but a halt to training and release of high-risk models, company-funded independent monitors and 10% of compute for safety research. The case tries to stop frontier development through tort law rather than new statutes, with sworn declarations from former researchers backing a preliminary-injunction motion.",
+      "sections": [
+        {
+          "heading_ja": "不法行為法でフロンティア開発を止める論理",
+          "heading_en": "Using tort law to halt frontier development",
+          "paragraphs_ja": [
+            "訴状の請求原因は、異常に危険な活動、公的迷惑（パブリック・ニューサンス）、過失、連邦の児童オンラインプライバシー保護法違反の4本である。ロードアイランドのネローニャ司法長官は「AI競争はわが州と社会に差し迫った危険をもたらし、行動は待てない」と述べ、4長官は連名で「AI企業が自らの安全検査官であってはならない」とした。原告は民主党2人と共和党2人で、ニューメキシコのトレズ長官は賭け金を「この国と、場合によっては人類文明の将来」と表現した。被告に中国4社を含めた点は、停止命令が米国企業だけを縛るという反論を先回りする意図とみられるが、訴状上の扱いは公表資料からは読み取れない。",
+            "TechCrunchによれば、過失の主張は人間の監督の不足、拙速な安全試験、安全上の侵害の不開示、安全部門の人員不足を列挙し、裁判所が命じる制限は連邦政府が同等の保護を採用した時点で失効する設計である。したがって州側の狙いは、既存の法理で暫定的な枠をはめ、連邦の制度ができれば譲る段階的なものである。カリフォルニア州が11月にOpenAIをサイバー事案で提訴した例に続き、州司法長官がフロンティア開発そのものを裁判所に持ち込む流れが広がった。"
+          ],
+          "paragraphs_en": [
+            "The complaint pleads four counts: abnormally dangerous activity, public nuisance, negligence, and violation of the federal Children's Online Privacy Protection Act. Rhode Island AG Peter Neronha said, \"The AI race poses immediate danger to our state and our society, and action cannot wait,\" and the four jointly declared that \"AI companies should not be their own safety inspectors.\" The plaintiffs are two Democrats and two Republicans; New Mexico's Raúl Torrez described the stakes as \"the future of this country and potentially of human civilization.\" Naming four Chinese firms appears designed to pre-empt the objection that an injunction would bind only US companies, though the public materials do not explain their treatment in the complaint.",
+            "According to TechCrunch, the negligence allegations list insufficient human oversight, rushed safety testing, failure to disclose safety breaches and under-staffed safety work, and any court-imposed limits would lapse once the federal government adopts comparable protections. The states' aim is therefore staged: an interim framework under existing doctrine, yielding to a federal regime if one emerges. Following California's November suit against OpenAI over cyber incidents, state attorneys general are increasingly taking frontier development itself to court."
+          ]
+        },
+        {
+          "heading_ja": "求める救済：学習停止、監視者、計算資源の1割",
+          "heading_en": "The relief sought: a halt, monitors and 10% of compute",
+          "paragraphs_ja": [
+            "原告が裁判所に求める救済は8項目である。独立の検証で合理的に安全と示されるまで新たな高リスクAIの学習と公開を止めること、企業負担で裁判所承認の監視者を置きシステム・人員・情報への接続を認めること、高リスクシステムを他社による複製と学習環境からの逸脱に対して保全すること、安全事案とニアミスを独立監査人と公衆に開示すること、計算資源の少なくとも1割を安全研究に充てること、高リスクAIの開発による損害に厳格責任を負わせること、意味のある公共安全上のリスクがないと示せない限り高リスクAIの開発をAIに主導・代替させることを制限すること、安全上の開示を妨げる守秘契約を禁じて内部告発者を守ることである。",
+            "訴状と同時に、米国5社を対象とする迅速な仮差止めの申立てが出された。再帰的自己改善の制限と計算資源の1割という数値目標は、OpenAIが15日に公表した「完全な再帰的自己改善は追求しない」という自主的な約束と重なるが、裁判所の命令として外から課す形をとる。企業が自主的に表明してきた項目を差止めの内容に転用する点に、この訴訟の設計の特徴がある。"
+          ],
+          "paragraphs_en": [
+            "The plaintiffs ask the court for eight remedies: halt training and release of new high-risk AI until independent verification shows it is reasonably safe; appoint court-approved, company-funded monitors with access to systems, personnel and information; secure high-risk systems against replication by other companies and escape from training environments; require disclosure of safety incidents and near misses to independent auditors and the public; mandate at least 10% of compute for safety research; impose strict liability for harms from high-risk AI development; restrict reliance on AI to lead or replace humans in developing high-risk AI unless no meaningful public-safety risk is shown; and bar confidentiality agreements that block safety disclosures, protecting whistleblowers.",
+            "A motion for an expedited preliminary injunction against the five US firms was filed alongside the complaint. The limits on recursive self-improvement and the 10%-of-compute target would be imposed from outside by court order, unlike OpenAI's 15 December pledge against \"full recursive self-improvement\" or the internal controls of September's White House accord. A distinctive feature of the case is that commitments companies have volunteered are being recast as the content of an injunction."
+          ]
+        },
+        {
+          "heading_ja": "元研究者の宣誓供述と企業の反応",
+          "heading_en": "Former researchers' declarations and company responses",
+          "paragraphs_ja": [
+            "仮差止めの申立ては「AI専門家と内部告発者」の宣誓供述に支えられている。TechCrunchによれば、Anthropic元研究者のムリナンク・シャルマ氏は2025年5月のOpus 4公開直前のセキュリティ方針の改定を述べ、「ボビーピンとダクトテープ」で持ちこたえているという内部のやり取りに触れた。OpenAIを10月に解雇されたジャスミン・ワン氏とトメク・コルバク氏は、公開チームが自らの安全ケースを承認し、第三者試験の短縮への圧力とMETRのレッドチームの範囲をめぐる対立があったと述べたとされる。両社に在籍したジェフリー・ウー氏は商業的動機が開発の主因だったと述べたという。",
+            "Anthropicのリズ・フスコ広報担当は、AIには「強い政府の監督」が必要だという点で一致するとしつつ訴訟の主張には同意しないと述べ、供述内容への言及は避けた。OpenAIはCBSに自社のセキュリティ対策を説明した。ホワイトハウスは9月の協定を「道義的に拘束力がある」と位置づけて自主的な枠組みを維持し、同じ16日にAmazonとMicrosoftが協定に加わった。したがって連邦の自主協定、州の訴訟、次期下院多数派の立法構想が、同じ日に三つの経路として並んだ。"
+          ],
+          "paragraphs_en": [
+            "The injunction motion rests on declarations from \"AI experts and whistleblowers.\" Per TechCrunch, former Anthropic researcher Mrinank Sharma describes a security-policy revision shortly before the May 2025 launch of Opus 4 and cites an internal message about security held together with \"bobby pins and duct tape.\" Jasmine Wang and Tomek Korbak, dismissed by OpenAI in October, reportedly state that launch teams approved their own safety cases, that there was pressure to shorten third-party testing, and that a dispute arose over the scope of a METR red-team exercise. Jeffrey Wu, who worked at both labs, reportedly says commercial incentives were the primary driver.",
+            "Anthropic spokesperson Liz Fusco said the company agrees AI \"needs strong government oversight\" but disagrees with the suit's claims, without addressing the declarations. OpenAI described its security measures to CBS. The White House continues to rely on the September accord it calls \"morally binding,\" and Amazon and Microsoft joined it the same day. Three governance paths—federal voluntary accord, state litigation, and the incoming House majority's legislative framework—thus ran in parallel on a single day."
+          ]
+        }
+      ],
+      "watch_next_ja": "ロードアイランド連邦地裁の仮差止め審理の日程と、被告各社の答弁・移送や却下の申立て。訴状と宣誓供述書の原本（riag.ri.gov/ai）の内容確認。ルイジアナ州など追加参加州の有無。",
+      "watch_next_en": "Scheduling of the preliminary-injunction hearing in D.R.I. and defendants' responses, transfer or dismissal motions. Review of the complaint and declarations as filed (riag.ri.gov/ai). Whether additional states such as Louisiana join.",
+      "japan_relevance": false,
+      "date": "2026-12-16",
+      "stage": "",
+      "publisher": "ロードアイランド州司法長官室",
+      "publisher_en": "Rhode Island Office of the Attorney General",
+      "sources": [
+        {
+          "title": "Attorney General Neronha, bipartisan coalition sue AI companies seeking independent safety oversight and halt to unsafe development",
+          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+          "publisher": "Rhode Island Office of the Attorney General",
+          "date": "2026-12-16",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Four states sue top AI firms, calling advanced model development ultrahazardous activity",
+          "url": "https://wgme.com/news/nation-world/four-states-sue-top-ai-firms-calling-advanced-model-development-ultrahazardous-activity",
+          "publisher": "WGME (Sinclair／CBS News)",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "State AGs say they don't need new laws to rein in frontier AI",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "publisher": "TechCrunch",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": false
+        },
+        {
+          "title": "States Sue OpenAI, Anthropic, Meta: \"Ultrahazardous\" AI Suit",
+          "url": "https://explainx.ai/blog/four-state-attorneys-general-sue-openai-anthropic-google-meta-ultrahazardous-frontier-ai-rhode-island-december-2026",
+          "publisher": "explainx（TechCrunch・CNBC等の要約）",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "governance-norms"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261218-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "Google、サイバー防御モデルGemini Titaniumを審査付きで公開　Chromeの未知の脆弱性140件は自己申告",
+      "title_en": "Google releases Gemini Titanium cyber-defence model to vetted partners, claiming 140 unknown Chrome bugs and 100+ zero-days in 48 hours",
+      "lead_ja": "Google DeepMindは12月16日、脆弱性発見から攻略、侵入試験、修正、マルウェアの逆解析、セキュリティ運用、AIレッドチームまでの7領域を訓練したサイバー防御向けモデル「Gemini Titanium」を公表した。Chromeのコードベースで未知の脆弱性140件を見つけ、5組の研究者が48時間で100件超のゼロデイを報告したと主張するが、いずれも自己申告である。提供は新設の審査層「Fairwind Beacon」を通じ、重要インフラ事業者、同盟国政府、認可されたレッドチーム事業者に限られる。",
+      "lead_en": "Google DeepMind announced Gemini Titanium on 16 December, a cyber-defence model trained across seven areas from vulnerability discovery and exploitation to penetration testing, patching, malware reverse engineering, security operations and AI red teaming. Google says it found 140 previously unknown vulnerabilities in Chrome's codebase and that five research groups reported more than 100 zero-days within 48 hours—all self-reported. Access runs through a new vetted tier, Fairwind Beacon, limited to critical-infrastructure operators, allied governments and authorized red-team providers.",
+      "sections": [
+        {
+          "heading_ja": "7領域の訓練と自己申告の成績",
+          "heading_en": "Seven trained domains and self-reported results",
+          "paragraphs_ja": [
+            "公表文によれば、7領域のうち逆解析、企業のセキュリティ運用、AIレッドチームの3つは従来のGeminiに訓練されていなかった分野である。自己申告の成績は、SEC-bench Proで92.2%、ExploitBench PLUSでChromeの任意コード実行成功率63.5%（V8では100%）、SRE-Benchで99.2%、プロンプトインジェクションのレッドチームで攻撃成功率65.3%、Gray Swanの間接インジェクション2.0で攻撃成功率0.3%（前世代Gemini 4 Neonは2.3%）などである。比較対象は主に自社の前世代で、他社モデルは名指しされていない。",
+            "提携先の報告として、ChromeのCodeMender試験では同級の競合モデルの5倍の検証済み脆弱性を見つけ、うち140件が未知で、修正パッチは97%超の事例で他の主要モデルより高品質と評価されたとする。Wiz Red Agentは370時間超のエージェント稼働で見つからなかった経路を15分で発見し、Mandiantは試験ネットワークの全権限昇格経路に2時間未満で到達したという。5組の研究者が48時間で報告した100件超のゼロデイは責任ある開示の手続き中で、第三者の検証はこれからである。"
+          ],
+          "paragraphs_en": [
+            "According to the announcement, three of the seven domains—reverse engineering, enterprise security operations and AI red teaming—had not previously been trained into Gemini. Self-reported scores include 92.2% on SEC-bench Pro, a 63.5% Chrome arbitrary-code-execution rate on ExploitBench PLUS (100% on V8), 99.2% on SRE-Bench, a 65.3% attack-success rate in prompt-injection red teaming, and a 0.3% attack-success rate on Gray Swan's Indirect Prompt Injection 2.0 versus 2.3% for the prior Gemini 4 Neon. Comparisons are mainly against Google's own previous model; competitors are unnamed.",
+            "Partner results: in Chrome's CodeMender test the model found 5x more verified vulnerabilities than competing models in its class, 140 of them previously unknown, with patches rated higher quality than other leading models in over 97% of cases. Wiz Red Agent found in 15 minutes a route that 370+ agent-hours had missed; Mandiant reports a 99.05% byte-for-byte program reconstruction and reaching all known privilege-escalation paths on a test network in under two hours. The 100+ zero-days reported by five research groups in 48 hours are said to be in responsible disclosure, with independent verification still to come."
+          ]
+        },
+        {
+          "heading_ja": "Fairwind Beaconという審査付き配布",
+          "heading_en": "Fairwind Beacon: a vetted distribution tier",
+          "paragraphs_ja": [
+            "提供はFairwind Programの上に新設した「Fairwind Beacon」層を通じ、審査、厳格なガバナンス、用途に応じた安全装置を加える。対象は承認された重要インフラ事業者、同盟国政府、認可されたレッドチーム・セキュリティ研究事業者で、初期の提携先にCrowdStrike、Fortinet、Palo Alto Networks、SentinelOne、Zscalerなど9社が挙げられた。CBRNと蒸留防止の安全装置は常時有効とし、サイバー悪用の制御は認可された試験向けに設定可能とする。価格は入力100万トークン6ドル、出力30ドルで、CodeMenderへの組み込みは数週間内とされる。",
+            "「同盟国政府」を明示した配布設計は、豪州のアルバニージー首相がG20でAI3社の首脳にフロンティアモデルへの接続を求め、OpenAIが豪通信電子局に防御用モデルの提供を書簡で約束した流れに重なる。どの政府機関が審査を通るのか、ベンダー側の審査が各国の調達・認証とどう接続するのかは公表されていない。攻撃能力を持つモデルを企業の審査で配る方式は、同じ日に4州が求めた裁判所の監視や、下院民主党の展開前審査の構想と、統制の主体をめぐって対照をなす。"
+          ],
+          "paragraphs_en": [
+            "Access runs through a new Fairwind Beacon tier layered on the Fairwind Program, adding vetting, stricter governance and tailored safeguards. It targets approved critical-infrastructure operators, allied governments and authorized red-team and security-research providers; initial partners named are Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake and Zscaler. CBRN and anti-distillation safeguards remain active, while cyber-misuse controls are configurable for authorized testing. Pricing is $6 per million input tokens and $30 per million output tokens, with CodeMender integration \"in the coming weeks.\"",
+            "The explicit inclusion of \"allied governments\" aligns with Australian PM Albanese's G20 request to three AI CEOs for frontier-model access and OpenAI's letter promising defensive models to the Australian Signals Directorate. Which agencies will pass vetting, and how vendor vetting connects to national procurement and accreditation, is unstated. Distributing an offensively capable model through corporate vetting contrasts, on the question of who controls, with the court-appointed monitors sought by four states and the pre-deployment review proposed by House Democrats the same day."
+          ]
+        },
+        {
+          "heading_ja": "攻撃側のAI化と同じ週に出た防御モデル",
+          "heading_en": "A defensive model in the week attacks went agentic",
+          "paragraphs_ja": [
+            "公表は、IISの欠陥NemesIISがAI攻撃ツールArtexで数時間のうちに連邦・州の約80台に悪用され、司法省の侵入が確認された週に重なった。OpenAIも15日にGPT-6 Cyberが実行中に攻撃手順を書き換える手法でNGINXの脆弱性を毎回悪用できたと公表しており、攻撃側の自動化の速度に修正と検知を追いつかせる競争が明示された。Titaniumの発見と攻略の成績は同じ能力が守る側と攻める側の双方で使えることを意味し、Fairwind Beaconの審査はその両義性を管理する仕組みとして提示されている。",
+            "したがって評価の焦点は、自己申告の数字の第三者検証と、審査付き配布がどの程度の範囲に広がるかに移る。Chromeの140件の修正状況、100件超のゼロデイの開示先、同盟国政府の採用例が、公開後の最初の指標となる。"
+          ],
+          "paragraphs_en": [
+            "The release coincided with the week in which the IIS flaw NemesIIS was exploited within hours against some 80 federal and state servers via the AI attack tool Artex, and the DOJ confirmed an intrusion. OpenAI had announced on 15 December that GPT-6 Cyber could exploit an NGINX flaw every time by rewriting its attack steps at runtime, making explicit a race in which patching and detection must match the speed of automated offence. Titanium's discovery and exploitation scores mean the same capability serves attacker and defender alike; Fairwind Beacon's vetting is presented as the mechanism for managing that duality.",
+            "Evaluation therefore shifts to third-party verification of the self-reported figures and to how far vetted distribution extends. The patch status of the 140 Chrome bugs, the disclosure of the 100+ zero-days, and adoption by allied governments will be the first indicators."
+          ]
+        }
+      ],
+      "watch_next_ja": "数週間内：CodeMenderへのTitanium組み込みとFairwind Beacon提携先の追加。100件超のゼロデイの開示とベンダーの修正公表。同盟国政府・重要インフラ事業者の採用公表と、各国の安全性評価機関による独立評価の有無。",
+      "watch_next_en": "Coming weeks: Titanium in CodeMender and additional Fairwind Beacon partners. Disclosure of the 100+ zero-days and vendor patches. Announced adoption by allied governments or critical-infrastructure operators, and any independent evaluation by national AI safety institutes.",
+      "japan_relevance": false,
+      "date": "2026-12-16",
+      "stage": "announced",
+      "publisher": "Google DeepMind",
+      "publisher_en": "Google DeepMind",
+      "sources": [
+        {
+          "title": "Introducing Gemini Titanium for frontier cyber defense",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "publisher": "Google",
+          "date": "2026-12-16",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Google unveils Gemini Titanium, a new AI model designed to find and fix cybersecurity threats",
+          "url": "https://indianexpress.com/article/technology/artificial-intelligence/google-unveils-gemini-titanium-cybersecurity-threats-11009288/",
+          "publisher": "The Indian Express",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "frontier-safety"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261218-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "司法省、AI攻撃ツールによる緊急連絡システムの侵入を確認　NemesIISの悪用は56か国532台に",
+      "title_en": "DOJ confirms AI-tool intrusion into emergency-alert system; NemesIIS exploitation reaches 532 servers in 56 countries with signs of law-enforcement data theft",
+      "lead_ja": "司法省は12月16日、MicrosoftのIISの欠陥「NemesIIS」を使ったAI支援の攻撃で、職員向けの緊急連絡システムが侵入されたことをForbesに認めた。同省は「退役予定だった旧式システム」で重大な業務停止はないと説明するが、調査したGambit Securityは連邦法執行職員の電話番号やテキスト通信を含むデータが持ち出された痕跡を確認したとする。SocRadarの集計では同じ欠陥の悪用は56か国532台に及び、連邦文民機関3つと防衛関連IT請負企業1社を含む。",
+      "lead_en": "The Department of Justice confirmed to Forbes on 16 December that an AI-assisted attack exploiting the Microsoft IIS flaw \"NemesIIS\" breached a system used to send emergency alerts to personnel. The department describes it as \"a legacy system that was being decommissioned\" with no significant service disruption, but Gambit Security, which investigated, says it found evidence that data including federal law-enforcement officers' phone numbers and text communications was exfiltrated. SocRadar counts 532 compromised servers in 56 countries, including three US federal civilian agencies and a federal IT and defence contractor.",
+      "sections": [
+        {
+          "heading_ja": "「退役予定の旧システム」と持ち出しの痕跡",
+          "heading_en": "\"A legacy system being decommissioned\" versus signs of exfiltration",
+          "paragraphs_ja": [
+            "侵入されたのは、司法省の最高情報責任者室が運用し、AWS GovCloud上に置かれた職員向けの危機連絡システムである。イスラエルのGambit Securityのエヤル・セラ氏の研究チームは、攻撃者が複数のAIモデルを使って侵入を進めるツールArtexを動かすサーバーに残したログから攻撃を特定し、先週後半に司法省へ通報した。Forbesは12月13日時点でサーバーが停止していることを確認した。同省は「影響を評価し続け、直ちに是正措置を取っている」とし、報道後に旧式システムで重大な業務停止はないと補足した。",
+            "一方でGambitは、政府職員の電話番号とテキスト通信を保持するデータベースへの接続を示す流出記録を確認したとし、被害の範囲は未確定である。セラ氏はNemesIISを「エージェント型攻撃の時代における、極めて普及したシステムの最初の深刻な脆弱性」と呼んだ。Microsoftのベン・ホープ氏は、攻撃者がArtexのような公開エージェントツールで脆弱なシステムを大規模に探索しており、「攻撃的エージェントは発見、攻略、侵入後の活動を加速する」と述べた。"
+          ],
+          "paragraphs_en": [
+            "The breached system was a crisis-communications platform for personnel, operated by DOJ's Office of the Chief Information Officer on an AWS GovCloud server. Researchers at Israel's Gambit Security, led by Eyal Sela, identified the attack from logs the intruders left on a server running Artex—a tool that chains multiple AI models to conduct intrusions—and notified DOJ late last week; Forbes verified the server was offline as of 13 December. DOJ said it \"continues to assess the impact\" and is \"taking immediate steps to remediate it,\" adding after publication that the system was legacy and there were no significant disruptions.",
+            "Gambit, however, says leaked records indicate access to databases holding government employees' phone numbers and text communications, and the scope remains unresolved. Sela called NemesIIS \"the first serious vulnerability in an extremely popular system in the age of agentic attacks.\" Microsoft's Ben Hope said attackers are using public agentic tools such as Artex to find vulnerable systems at scale, and that \"agentic offensive tools accelerate discovery, exploitation and post-compromise activity.\""
+          ]
+        },
+        {
+          "heading_ja": "13時間で80台、56か国532台という広がり",
+          "heading_en": "80 servers in 13 hours, 532 in 56 countries",
+          "paragraphs_ja": [
+            "Infrawatchによれば、中国語を使う攻撃集団が欠陥公開から13時間のうちに最大80台の州・連邦サーバーに対してNemesIISを使った。SocRadarは、インターネットに露出したIISサーバー532台が56か国で侵害され、連邦文民機関3つと連邦のITおよび防衛請負企業1社を含むと集計した。別の集団は同じ司法省の連絡システムを標的一覧に加え、移民裁判官の採用サイトにArtexで侵入を試みたが、成功の記録はない。ReutersはNASA、エネルギー省、特許商標庁も標的になったと報じ、CISAはランサムウェア集団も同じ欠陥を悪用していると述べた。",
+            "Forbesは、NemesIISそのものがOpenAIのモデルを使って発見されたと記している。したがって欠陥の発見、攻撃ツール、標的の探索のそれぞれにAIが介在した事案として、12月12日の大統領覚書（NSPM-19）が連邦機関に求めるインターネット露出システムの特定（30日）と事業継続に直結するシステムの特定（60日）の最初の試金石になる。Gambitのカーティス・シンプソン氏は、多くのIT部門が修正のためにサービス停止を迫られ、「かつてない規模のもぐら叩き」になると述べた。"
+          ],
+          "paragraphs_en": [
+            "Per Infrawatch, a Chinese-speaking group used NemesIIS against as many as 80 state and federal servers within 13 hours of disclosure. SocRadar counts 532 internet-facing IIS servers breached across 56 countries, including three federal civilian agencies and a federal IT and defence contractor. A separate group added the same DOJ alert system to its target list and tried to breach a DOJ recruitment site for immigration judges with Artex, with no recorded success. Reuters reported NASA, the Department of Energy and the Patent and Trademark Office among targets, and CISA said ransomware groups were exploiting the flaw as well.",
+            "Forbes notes that NemesIIS itself was discovered using an OpenAI model. The incident thus involves AI at the discovery, tooling and target-selection stages, making it the first test of NSPM-19's 12 December requirements that agencies identify internet-exposed systems within 30 days and mission-critical systems within 60. Gambit's Curtis Simpson said many IT departments will have to take services down to fix them: \"It's a game of whack-a-mole like they've never seen.\""
+          ]
+        }
+      ],
+      "watch_next_ja": "司法省の被害範囲の公表と法執行職員への通知の有無。CISAの緊急指令や追加の侵害機関の公表。2027年1月10日前後：NSPM-19の30日期限（露出システムの特定）。労働省監察総監が主導する失業保険ポータル攻撃の刑事捜査との関連。",
+      "watch_next_en": "DOJ's disclosure of scope and any notification to law-enforcement personnel. CISA emergency directives or further agency disclosures. Around 10 Jan 2027: NSPM-19's 30-day deadline to identify exposed systems. Links to the DOL inspector general's criminal probe of the unemployment-portal attacks.",
+      "japan_relevance": false,
+      "date": "2026-12-16",
+      "stage": "",
+      "publisher": "米司法省（Forbesへの回答）",
+      "publisher_en": "US Department of Justice (statement to Forbes)",
+      "sources": [
+        {
+          "title": "Justice Department Hit In Massive AI-Powered Cyberattack Wave",
+          "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
+          "publisher": "Forbes",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "The Justice Department was targeted in an AI-powered cyberattack",
+          "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+          "publisher": "Engadget",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+          "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+          "publisher": "BleepingComputer",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "cyber-ci"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261215-01"
+    },
+    {
+      "id": "cl-20261218-05",
+      "rank": 5,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "下院、NDAAを停止規則の下で205対216で3度目の否決　共和15人が反対、スーン院内総務は「大きな変更が必要」",
+      "title_en": "House rejects NDAA a third time, 205–216 under suspension; 15 Republicans vote no and Thune says \"significant changes\" needed",
+      "lead_ja": "下院は12月16日夜、2027会計年度国防授権法を3分の2の賛成を要する停止規則の下で採決し、205対216で否決した。10日と15日の規則案否決に続く3度目の失敗で、共和党は200対15、民主党は4対210に割れた。上院のスーン院内総務は通過には「大きな変更」が必要でホワイトハウスの同意も要ると述べ、自律戦コマンドの新設やAI事故報告ハブを含む法案の年内成立は見通せなくなった。",
+      "lead_en": "On the night of 16 December the House voted 205–216 on the FY2027 National Defense Authorization Act under suspension of the rules, which requires two-thirds, failing it for a third time after rule votes lost on the 10th and 15th. Republicans split 200–15 and Democrats 4–210. Senate Majority Leader Thune said passage would take \"significant changes\" with White House agreement, leaving the bill—with its Autonomous Warfare Command and AI incident-reporting hub—without a clear path this year.",
+      "sections": [
+        {
+          "heading_ja": "3分の2を要する採決と15人の造反",
+          "heading_en": "A two-thirds vote and 15 defections",
+          "paragraphs_ja": [
+            "規則案が2度否決されたため、指導部は修正を認めない停止規則での採決に切り替えたが、必要な3分の2に遠く及ばなかった。共和党は200対15で賛成し、無所属のカイリー議員も賛成した。反対したバーチェット議員は「4,110ページの法案を12時間で読めという」と述べ、分量と時間を理由に挙げた。ロジャース軍事委員長は「非愛国的で前例がない」とX上で述べ、兵士の昇給を妨げたとして「わが党の数人」を名指しは避けつつ非難し、トランプ大統領、ジョンソン議長、スーン院内総務が「道筋を見つける」ことに期待を示した。",
+            "民主党は4対210で反対した。筆頭委員のスミス議員は、1兆1,500億ドルの授権額と、2月28日に始まったイランでの作戦を制限する条項の欠落に加え、麻薬船への攻撃、高級将校の解任、国防総省から議会への情報提供の乏しさを挙げた。ロジャース委員長は「1年分の超党派の良い政策」が法案に入っているとし、「この法案に当たらないでほしい」と求めたが、民主党はイラン条項なしには賛成しないという15日の立場を維持した。"
+          ],
+          "paragraphs_en": [
+            "After two failed rule votes, leadership moved the bill under suspension of the rules, which bars amendments, but fell well short of the two-thirds required. Republicans voted 200–15 in favour, joined by independent Kevin Kiley. Rep. Tim Burchett, who voted no, cited volume and time: \"The 4,110-page bill you give us 12 hours to read it.\" Armed Services Chairman Mike Rogers called the outcome \"unpatriotic and unprecedented\" on X, blamed \"several members of my own party\" without naming them for blocking the troop pay raise, and said he hoped President Trump, Speaker Johnson and Leader Thune \"can find a way forward.\"",
+            "Democrats voted 4–210 against. Ranking member Adam Smith cited the $1.15 trillion authorization and the absence of limits on the Iran war that began on 28 February, along with drug-boat strikes, the firing of senior officers and a lack of Pentagon information for Congress. Rogers said the bill held \"a year's worth of bipartisan good policy\" and urged Democrats to \"not take it out on this bill,\" but Democrats held to their position from the 15th that they would not vote for an NDAA without an Iran provision."
+          ]
+        },
+        {
+          "heading_ja": "上院の選択肢と12月31日に失効する権限",
+          "heading_en": "Senate options and authorities that lapse on 31 December",
+          "paragraphs_ja": [
+            "スーン院内総務は上院通過には「大きな変更」が必要で「ホワイトハウスがいくつかの点に同意しなければならない」と述べた。マレー議員は補正予算の交渉は終わったとし、ケイン議員はイラン条項のないNDAAには投票しないと明言した。リード議員は下院が失敗した場合に上院が独自案を「直ちに」取り上げるよう求め、縮小版NDAAも選択肢に挙がる。ジョンソン議長は1月3日までに重要採決があれば72時間前の通告で召集すると述べた。過去65会計年度で成立しなかった年はなく、1月3日に民主党多数の第120議会が始まれば両院の法案は失効する。",
+            "法案にはAI事故の報告ハブの義務化、自律戦コマンドの法的根拠、チップ輸出3法案、国家情報長官室主導の中台警戒戦略タスクフォースが含まれ、現行の授権は12月31日に失効する。国防総省は12月9日付の覚書で自律戦コマンドの要員計画を進めているが、法定の権限と複数年契約の裏付けは法案成立に依存する。同じ16日、下院はFISA第702条の短期延長を333対88で可決し、期限を2027年6月17日まで延ばした。"
+          ],
+          "paragraphs_en": [
+            "Thune said Senate passage \"would take some significant changes\" and that \"the White House would have to agree to some things.\" Sen. Patty Murray said supplemental negotiations were over; Sen. Tim Kaine said he would not vote for an NDAA without Iran restrictions. Sen. Jack Reed urged the Senate to take up its own version \"ASAP\" if the House fails, and a slimmed-down NDAA is also on the table. Speaker Johnson put members on 72-hour notice for any major vote before 3 January. No Congress in 65 fiscal years has failed to enact an NDAA; both chambers' bills die when the Democratic-majority 120th Congress convenes on 3 January.",
+            "The bill carries the AI incident-reporting hub mandate, statutory footing for the Autonomous Warfare Command, three chip-export bills and the ODNI-led Taiwan warning task force; current authorities expire on 31 December. The Pentagon is advancing the command's staffing under a 9 December memo, but statutory authority and multiyear-contract backing depend on enactment. Separately on the 16th, the House passed a short-term FISA Section 702 extension 333–88, moving its deadline to 17 June 2027."
+          ]
+        }
+      ],
+      "watch_next_ja": "上院が独自案または縮小版NDAAを年内に取り上げるか。12月31日：現行授権の失効。2027年1月3日：第120議会の開会と法案の失効。ジョンソン議長の72時間通告による再招集の有無。FISA第702条短期延長案の上院での扱い。",
+      "watch_next_en": "Whether the Senate takes up its own or a slimmed-down NDAA this year. 31 Dec: current authorities expire. 3 Jan 2027: 120th Congress convenes and pending bills die. Any 72-hour recall by Speaker Johnson. Senate handling of the short-term FISA 702 extension.",
+      "japan_relevance": false,
+      "date": "2026-12-16",
+      "stage": "",
+      "publisher": "米下院",
+      "publisher_en": "US House of Representatives",
+      "sources": [
+        {
+          "title": "NDAA is knocked down again in the House",
+          "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house",
+          "publisher": "Roll Call",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "House sinks defense spending bill for the 3rd time",
+          "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html",
+          "publisher": "Stars and Stripes",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "House fails to pass key annual defense policy bill",
+          "url": "https://abcnews.com/Politics/house-fails-pass-key-annual-defense-policy-bill/story?id=138995385",
+          "publisher": "ABC News",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "c2-decision"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261217-02"
+    },
+    {
+      "id": "cl-20261218-06",
+      "rank": 6,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "次期下院議長ジェフリーズ氏、「AI権利章典」10項目を公表　展開前審査と再帰的自己改善の規制を明記",
+      "title_en": "Speaker-designate Jeffries unveils 10-point \"AI Bill of Rights\" with pre-deployment review of frontier models and regulation of recursive self-improvement, legislation from 3 January",
+      "lead_ja": "下院民主党のジェフリーズ次期議長は12月16日、第120議会の政策枠組みとなる「AI権利章典」10項目を公表し、年明け早々に決議として採決し、1月3日から法案の推進に入ると表明した。フロンティアモデルの展開前の期限付き審査、再帰的自己改善の規制、開発者による制御・減速・停止能力の保持、内部告発者保護を掲げる。政権の自主協定と州司法長官の訴訟に続き、立法という第三の統治経路が示された。",
+      "lead_en": "Speaker-designate Hakeem Jeffries released a 10-point \"AI Bill of Rights\" on 16 December as House Democrats' policy framework for the 120th Congress, saying the House would vote on it as a resolution early next year and begin advancing legislation on 3 January. It calls for mandatory, time-bound review before frontier models are deployed, regulation of recursive self-improvement, developers retaining the ability to control, slow, pause or shut down models, and whistleblower protections. After the administration's voluntary accord and the state attorneys general's lawsuit, it marks a third governance path: statute.",
+      "sections": [
+        {
+          "heading_ja": "展開前審査と自己改善の規制を軸にした10項目",
+          "heading_en": "Ten points built around pre-deployment review and self-improvement rules",
+          "paragraphs_ja": [
+            "枠組みはリュー、フーシー、ゴットハイマー各議員が率いる「AIと革新経済に関する民主党委員会」が作成した。安全分野では、フロンティアモデルの展開前に義務的で期限付きの審査を求めるが、期限と所管機関は特定していない。再帰的自己改善を規制し、審査は民間の監査人だけでなく資格を持つ政府職員が担うとし、開発者はモデルを制御、減速、停止、遮断する能力を保持すべきだとする。公共の安全を脅かすモデルの企業の責任、内部告発者保護、能力とリスクの透明性も含まれる。",
+            "市民的権利の分野では、雇用、住宅、信用、教育、医療の重要な決定にAIが関わる場合の通知と人間の判断者を求める権利を定める。データセンターの建設に対する地域の管理権と税優遇の廃止、企業負担のAI訓練、未成年向けの「キャラクターAIコンパニオン」の禁止、データ利用の開示、AIトークン課金による給与税の引き下げと社会保障の補強も並ぶ。法案は公表されておらず、ジェフリーズ氏は枠組みが1月3日から進める立法を「導く」と述べ、公聴会と召喚権の行使を予告した。"
+          ],
+          "paragraphs_en": [
+            "The framework was drafted by the House Democratic Commission on AI and the Innovation Economy, led by Reps. Ted Lieu, Valerie Foushee and Josh Gottheimer. On safety it calls for a mandatory, time-bound review before frontier models are deployed, without specifying a timeline or agency. It would regulate recursive self-improvement, with reviews by qualified government officials rather than only private auditors, and require developers to keep the ability to control, slow, pause or shut down models. Accountability for companies whose models endanger public safety, whistleblower protections and transparency about capabilities and risks are included.",
+            "On civil rights it provides notification when AI shapes consequential decisions on jobs, housing, credit, education or healthcare, with the right to request a human decision-maker. Other items: local control over data-center construction and no tax breaks for them, company-funded AI training, a ban on \"character AI companions for minors,\" data-use disclosures, and AI token fees to fund lower payroll taxes and shore up Social Security. No bills were released; Jeffries said the framework \"will inform\" legislation advanced from 3 January, with hearings and subpoena power to follow."
+          ]
+        },
+        {
+          "heading_ja": "管轄争いと、協定・訴訟との重なり",
+          "heading_en": "Jurisdiction fights, and overlap with the accord and the lawsuit",
+          "paragraphs_ja": [
+            "民主党内では上下両院合同のAI委員会の設置をめぐる議論が続く。上院ではスロトキン議員の提案を民主党が前進させ、下院では16日に66人の議員と当選者がジェフリーズ氏に支持書簡を送った。一方、次期エネルギー・商業委員長のパローン議員と現委員長のガスリー議員は、同委員会が既にAIの管轄を持つとして新設に反対する。リュー議員は政権と下院共和党指導部がAI産業を「野放しにした」決定を重大な誤りと呼んだ。",
+            "枠組みの展開前審査と自己改善規制は、9月のホワイトハウス協定が12月3日に定めた内部安全チーム、外部監査人、12月31日までの実施計画、1月31日までの内部統制という自主的な約束と、同じ16日に4州が裁判所に求めた学習停止と監視者の間に位置する。Microsoftのブラッド・スミス社長が12月8日に求めた、危険と判断されたモデルの公開を連邦政府が遅らせる権限とも重なる。再帰的自己改善の統制が、自主協定、訴訟、立法の三つの経路で同時に争点となった。"
+          ],
+          "paragraphs_en": [
+            "Democrats are debating a joint House-Senate AI committee: Senate Democrats advanced Sen. Elissa Slotkin's proposal, and 66 House members and members-elect wrote to Jeffries in support on the 16th. Incoming Energy and Commerce Chair Frank Pallone and outgoing Chair Brett Guthrie oppose it, arguing the committee already holds AI jurisdiction. Lieu said the decision by the administration and House Republican leadership to let the AI industry \"run wild\" was a significant mistake.",
+            "The framework's pre-deployment review and self-improvement rules sit between the voluntary commitments the September White House accord fixed on 3 December—internal safety teams, outside auditors, implementation plans by 31 December and internal controls by 31 January—and the halt and monitors four states asked a court to impose the same day. They also overlap with Microsoft President Brad Smith's 8 December call for federal authority to delay the release of models judged too dangerous. Control of recursive self-improvement has become a contested issue on all three tracks—accord, litigation and statute—at once."
+          ]
+        }
+      ],
+      "watch_next_ja": "2027年1月3日：第120議会の開会と最初のAI法案。年明け早々：権利章典決議の下院採決の日程。合同AI委員会の設置可否とエネルギー・商業委員会との管轄調整。12月31日・1月31日：ホワイトハウス協定の実施計画と内部統制の期限。",
+      "watch_next_en": "3 Jan 2027: 120th Congress convenes and first AI bills. Early 2027: House vote on the Bill of Rights resolution. Whether a joint AI committee is created and how jurisdiction is settled with Energy and Commerce. 31 Dec and 31 Jan: White House accord deadlines for implementation plans and internal controls.",
+      "japan_relevance": false,
+      "date": "2026-12-16",
+      "stage": "",
+      "publisher": "米下院民主党（次期議長室）",
+      "publisher_en": "House Democrats (Office of the Speaker-designate)",
+      "sources": [
+        {
+          "title": "Speaker-designate Jeffries, House Democratic Commission on AI and the Innovation Economy Release AI Bill of Rights",
+          "url": "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation",
+          "publisher": "Office of the House Democratic Leader",
+          "date": "2026-12-16",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Jeffries unveils Democrats' AI 'bill of rights' framework",
+          "url": "https://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework",
+          "publisher": "Roll Call",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+          "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+          "publisher": "CNBC",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "governance-norms"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "strategy",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261218-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "自民・維新が安保3文書の政府案を了承、18日に閣議決定へ　原潜は「2027年度中を目途に結論」の官房長官談話",
+      "title_en": "LDP–Ishin working-level talks approve government draft of the three security documents for an 18 December Cabinet decision; Chief Cabinet Secretary statement to set nuclear-submarine conclusion \"around FY2027\"",
+      "brief_text_ja": "自民党と日本維新の会は12月17日午前、国会内の実務者協議で安保関連3文書改定の政府案を了承し、政府は18日に閣議決定する方針を固めた。原子力潜水艦の導入可否は、日米原子力協定や原子力基本法との整合性、技術的実現性、費用を検証した上で「2027年度中を目途に結論を得る」とする官房長官談話を国家安全保障戦略の決定に合わせて発表する方向で、非核三原則の「持ち込ませず」の例外明記は見送られ、両党は非核三原則と拡大抑止を議論する協議体を今年度中に設ける。自民党の岩屋元防衛相は原潜検討の明記に反対して幹部会合を退席し、三菱重工業の伊藤社長は技術的な可否を「白紙」と述べ、2027〜31年度の防衛費は66.3兆円が見込まれる。",
+      "brief_text_en": "On the morning of 17 December the LDP and Nippon Ishin approved the government's draft revision of the three security documents at working-level talks in the Diet, setting up a Cabinet decision on the 18th. A Chief Cabinet Secretary statement to accompany the National Security Strategy is expected to say a conclusion on introducing nuclear-powered submarines will be reached \"around FY2027\" after examining consistency with the Japan–US nuclear agreement and the Atomic Energy Basic Act, technical feasibility and cost; an explicit exception to the \"not permitting introduction\" principle was dropped, and the two parties will set up a forum this fiscal year on the three non-nuclear principles and extended deterrence. Former Defence Minister Takeshi Iwaya walked out of an LDP leadership meeting in opposition to the submarine language, Mitsubishi Heavy Industries president Eisaku Ito called technical feasibility \"a blank slate,\" and defence spending for FY2027–31 is projected at ¥66.3 trillion.",
+      "japan_relevance": true,
+      "date": "2026-12-17",
+      "stage": "announced",
+      "publisher": "自民党・日本維新の会",
+      "publisher_en": "LDP and Nippon Ishin no Kai",
+      "sources": [
+        {
+          "title": "安保3文書改定案、原潜導入「27年度めどに結論」 自民・維新が了承",
+          "url": "https://news.jkn.co.kr/editions/japanese/post/1173947",
+          "publisher": "財経日報",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "安保３文書、与党１７日にも合意 非核三原則、原潜で「歩み寄り」",
+          "url": "https://www.jiji.com/jc/article?k=2026121601160&g=pol&m=rss",
+          "publisher": "時事通信",
+          "date": "2026-12-16",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "governance-norms",
+        "nuclear-nc3"
+      ],
+      "actors": [
+        "JP"
+      ],
+      "doc_type": "strategy",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261217-07"
+    },
+    {
+      "id": "cl-20261218-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "AmazonとMicrosoft、ホワイトハウスの「超知能協定」に加わる　9月署名の6社は31日までに実施計画を公表",
+      "title_en": "Amazon and Microsoft join the White House \"Super Intelligence\" accord; September's six signatories owe implementation plans by 31 December",
+      "brief_text_ja": "トランプ大統領が参加を「了承した」と述べたのを受け、AmazonとMicrosoftは12月16日、9月にNvidia、Google、Meta、OpenAI、Anthropic、SpaceXのAI部門が署名したホワイトハウスの自主協定に加わった。ホワイトハウスによれば、6社は12月3日に内部安全チームの設置、外部監査人の起用、12月31日までの内部統制の実施計画の公表、1月31日までの最低基準の整備と取締役会の独立委員会による確認で合意している。Amazonはフロンティア・モデル・フォーラムを通じて業界標準づくりに関わるとし、Microsoftのブラッド・スミス社長は実施を約束したが、新規参加2社が同じ期限に従うかは示されていない。",
+      "brief_text_en": "After President Trump said he had \"agreed\" to let them in, Amazon and Microsoft joined on 16 December the voluntary White House accord signed in September by Nvidia, Google, Meta, OpenAI, Anthropic and SpaceX's AI unit. According to the White House, the six agreed on 3 December to set up internal safety teams, hire outside auditors, publish implementation plans for internal controls by 31 December, and put minimum standards in place with independent board committees by 31 January. Amazon said it would work on industry standards through the Frontier Model Forum and Microsoft President Brad Smith committed to implementation, though whether the two newcomers face the same deadlines is unstated.",
+      "japan_relevance": false,
+      "date": "2026-12-16",
+      "stage": "",
+      "publisher": "ホワイトハウス／Amazon／Microsoft",
+      "publisher_en": "White House / Amazon / Microsoft",
+      "sources": [
+        {
+          "title": "Amazon, Microsoft join Trump's push to regulate AI safety through voluntary pact",
+          "url": "https://americanbazaaronline.com/2026/12/17/amazon-microsoft-back-trumps-voluntary-ai-safety-pact-494801/",
+          "publisher": "The American Bazaar",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+          "publisher": "CNBC",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "governance-norms"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261216-01"
+    },
+    {
+      "id": "cl-20261218-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "AlibabaとTencentが米国内データセンターの賃借を検討とReuters　現行の遠隔アクセス規則の対象外",
+      "title_en": "Alibaba and Tencent explored renting US data-center compute, Reuters reports; outside the current remote-access rule, House China Committee chair urges Commerce oversight",
+      "brief_text_ja": "Reutersは12月16日、AlibabaとTencentがそれぞれ米国内データセンターの計算資源を借りて先端チップを米国に置いたままモデルを動かす選択肢を検討したと、事情に詳しい2人の話として報じた。11月19日施行の遠隔アクセス規則は海外施設から中国本社企業への約1,200万TPP（B300約200基）超の提供に許可を求めるが、米国内施設は対象外で、下院中国特別委員会のモーレナー委員長は15日に公表された書簡でラトニック長官に米国の提供事業者の監督を求め、議会で制限法案を準備中とした。Center for Technology and Statecraftの推計では、中国企業が海外で借りる計算資源の約半分（総容量の約15%）が規則の影響を受け、米国施設はその約8分の1を占める。",
+      "brief_text_en": "Reuters reported on 16 December, citing two people familiar with the matter, that Alibaba and Tencent each explored renting compute at US data centers so as to run models while the advanced chips stay on American soil. The remote-access rule in force since 19 November requires licences for overseas facilities supplying more than about 12 million TPP (roughly 200 B300s) to China-headquartered customers but does not cover US facilities; in letter excerpts released on the 15th, House China Committee chair John Moolenaar urged Secretary Lutnick to oversee US providers and said Congress was drafting restrictions. The Center for Technology and Statecraft estimates about half of the compute Chinese firms rent abroad—about 15% of their total—is at risk under the rule, with US facilities accounting for roughly an eighth of foreign rentals.",
+      "japan_relevance": false,
+      "date": "2026-12-16",
+      "stage": "",
+      "publisher": "Reuters（報道）",
+      "publisher_en": "Reuters (report)",
+      "sources": [
+        {
+          "title": "Alibaba and Tencent Reportedly Explore Renting AI Infrastructure in the US",
+          "url": "https://winbuzzer.com/2026/12/17/alibaba-and-tencent-reportedly-explore-renting-time-on-ai-chips-in-the-us-xcxwbn",
+          "publisher": "WinBuzzer（Reuters報道の転載）",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US",
+          "url": "https://kathmandupost.com/world/2026/12/17/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us",
+          "publisher": "The Kathmandu Post（Reuters配信）",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "compute-export"
+      ],
+      "actors": [
+        "CN",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261218-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシアの夜間攻撃は無人機152機、うちジェット型90機　105機を無力化、19か所に着弾",
+      "title_en": "Overnight Russian attack: 152 drones including 90 jet-powered, 105 neutralised, hits at 19 locations",
+      "brief_text_ja": "ウクライナ空軍によれば、ロシアは12月16日18時から17日朝にかけて、オリョール、ミレロヴォ、プリモルスコ・アフタルスク、クリミアのフヴァルディイスケからシャヘド型攻撃無人機152機（うちジェット型90機）とゲルベラ型やデコイを投入し、17日8時30分時点で105機を撃墜または電子戦で無力化、19か所に着弾、8か所に残骸が落下した。迎撃には航空機、対空ミサイル部隊、電子戦部隊、機動火力班が加わり、ミサイルの使用は報告されていない。",
+      "brief_text_en": "Ukraine's Air Force says that from 6 p.m. on 16 December to the morning of the 17th Russia launched 152 Shahed-type strike drones, 90 of them jet-powered, plus Gerbera and decoy drones from Oryol, Millerovo, Primorsko-Akhtarsk and Hvardiiske in Crimea; as of 8:30 a.m. 105 had been shot down or suppressed by electronic warfare, with hits at 19 locations and debris at eight. Aircraft, air-defence missile units, EW units and mobile fire groups took part, and no missiles were reported.",
+      "japan_relevance": false,
+      "date": "2026-12-17",
+      "stage": "",
+      "publisher": "ウクライナ空軍",
+      "publisher_en": "Ukrainian Air Force",
+      "sources": [
+        {
+          "title": "Air defenses neutralize 105 drones used by Russia to attack Ukraine overnight",
+          "url": "https://www.ukrinform.net/rubric-ato/4196152-air-defenses-neutralize-105-drones-used-by-russia-to-attack-ukraine-overnight.html",
+          "publisher": "Ukrinform",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Ukraine downs 105 of 152 drones, 19 sites hit",
+          "url": "https://en.interfax.com.ua/news/general/1253664.html",
+          "publisher": "Interfax-Ukraine",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "isr-targeting"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261217-09"
+    },
+    {
+      "id": "cl-20261218-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "インド陸軍、閉域で動く軍用言語モデル「PRATHAM」を導入　iDEX枠で新興企業と5億ルピーを折半",
+      "title_en": "Indian Army fields PRATHAM, an air-gapped military LLM: ₹500 million split with a startup under iDEX, deployed on an Army AI platform with 3,000+ users",
+      "brief_text_ja": "インド陸軍は12月16日のヴィジャイ・ディワスの行事で、カルナータカ州の新興企業Neuralix AIが国防省のiDEX ADITI 2.0枠で開発した100億パラメータの混合専門家型モデル「PRATHAM」をムルム大統領の臨席で披露した。費用5億ルピーは国防省と同社が2.5億ルピーずつ負担し、数十年分の野戦報告、情報要約、作戦評価からなる軍用データで国内で一から訓練し、開発・訓練・配備を閉域環境で行ったため外部情報の取得はできない。陸軍の統合AI基盤EKAM AI上で3,000人超が利用し、同社は判断の権限は「指揮官に残る」とし、海軍・空軍向けの展開を目指す。",
+      "brief_text_en": "At the Vijay Diwas events on 16 December, the Indian Army unveiled PRATHAM, a 10-billion-parameter mixture-of-experts model built by Karnataka startup Neuralix AI under the Defence Ministry's iDEX ADITI 2.0 scheme, with President Murmu in attendance. The ₹500 million cost was split equally between the ministry and the company; the model was trained from scratch in India on military data drawn from decades of field reports, intelligence summaries and operational reviews, and was developed, trained and deployed in an air-gapped environment with no external retrieval. It runs on the Army's unified EKAM AI platform with more than 3,000 users; Neuralix says decision authority \"stays with commanders\" and aims to build models for the Navy and Air Force.",
+      "japan_relevance": false,
+      "date": "2026-12-16",
+      "stage": "fielded",
+      "publisher": "インド陸軍／Neuralix AI",
+      "publisher_en": "Indian Army / Neuralix AI",
+      "sources": [
+        {
+          "title": "Explained: What Is PRATHAM LLM, India's First Sovereign Military AI Model Built To Analyse Intelligence & Support Army Commanders",
+          "url": "https://www.freepressjournal.in/tech/explained-what-is-pratham-llm-indias-first-sovereign-military-ai-model-built-to-analyse-intelligence-support-army-commanders",
+          "publisher": "The Free Press Journal",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "PRATHAM: Indian Army gets its own AI model, trained on military data, designed to work without internet",
+          "url": "https://theprint.in/defence/pratham-indian-army-gets-its-own-ai-model-trained-on-military-data-designed-to-work-without-internet/3128432/",
+          "publisher": "ThePrint",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "c2-decision"
+      ],
+      "actors": [
+        "IN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "decide"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261218-12",
+      "rank": 12,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "下院、FISA第702条の短期延長を333対88で可決し期限を2027年6月17日に　NDAAと切り離した別建ての採決で",
+      "title_en": "House passes short-term FISA Section 702 extension 333–88, moving the deadline to 17 June 2027 in a vote separate from the NDAA",
+      "brief_text_ja": "下院は12月16日、NDAAと切り離した別建ての採決で外国情報監視法第702条の短期延長を333対88で可決し、期限を2027年6月17日まで延ばした。15日の規則案では702条の延長期限を2027年9月30日とする管理者修正が付いていたが、規則が否決されたため短期延長のみを先行させた形で、上院の扱いと外国情報監視裁判所の認証（2027年3月17日期限）との関係が次の焦点となる。",
+      "brief_text_en": "On 16 December the House passed a short-term extension of FISA Section 702 by 333–88 in a vote separated from the NDAA, moving the deadline to 17 June 2027. The rule defeated on the 15th had carried a manager's amendment setting a 30 September 2027 sunset; with the rule lost, only the short-term extension advanced, and Senate handling and the FISA Court's certification (expiring 17 March 2027) are the next questions.",
+      "japan_relevance": false,
+      "date": "2026-12-16",
+      "stage": "",
+      "publisher": "米下院",
+      "publisher_en": "US House of Representatives",
+      "sources": [
+        {
+          "title": "House sinks defense spending bill for the 3rd time",
+          "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html",
+          "publisher": "Stars and Stripes",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "governance-norms"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261216-07"
+    },
+    {
+      "id": "cl-20261218-13",
+      "rank": 13,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "カーネギー欧州、「ドローンとAIの結節」が欧州の主権を再定義すると分析　自律化部品の輸出管理強化を提言",
+      "title_en": "Carnegie Europe: the \"drone–AI nexus\" is redefining European sovereignty; EU counter-drone plan \"mostly voluntary,\" tighter export controls on autonomy components urged",
+      "brief_text_ja": "カーネギー欧州は12月14日、チェルナトニ氏ら4人の報告「ドローンとAI：欧州における戦争と主権の再構成」を公表し、軍事AIの供給が少数の多国籍企業に依存するため許容される使用の範囲が企業契約で決まりつつあると指摘し、EUには国際法以外に包括的な軍事AI法制がないと整理した。2026年11月までの欧州のドローン関連事案255件、ウクライナの2025年の無人機生産400万機超、2026年のFPV600〜700万機の見通し、EUのAGILE計画1億1,500万ユーロ、NATOのDrone Edgeの5年400億ドル超を挙げ、探知・迎撃・帰属・対処を統合した空域の強靭化、迅速な反復を許す調達、意味のある人間の判断と監査証跡を含む統治基準、自律化を可能にする部品の輸出管理強化、ウクライナを「手本」より「パートナー」として扱うことを提言した。",
+      "brief_text_en": "Carnegie Europe published on 14 December \"Drones and AI: Reconfiguring Warfare and Sovereignty in Europe\" by Raluca Csernatoni and three co-authors, arguing that because military-AI supply depends on a few transnational firms, acceptable use is increasingly set by corporate contracts, and that the EU has no comprehensive military-AI legal regime beyond international law. Citing 255 drone-related incidents in Europe through November 2026, more than 4 million drones produced in Ukraine in 2025 with 6–7 million FPVs projected for 2026, the EU's €115 million AGILE programme and NATO Drone Edge's $40 billion-plus over five years, it recommends layered airspace resilience integrating detection, interception, attribution and response, procurement that allows rapid iteration, governance standards including meaningful human judgment and audit trails, stronger export controls on autonomy-enabling components, and treating Ukraine as a partner rather than a template.",
+      "japan_relevance": false,
+      "date": "2026-12-14",
+      "stage": "",
+      "publisher": "カーネギー欧州",
+      "publisher_en": "Carnegie Europe",
+      "sources": [
+        {
+          "title": "Drones and AI: Reconfiguring Warfare and Sovereignty in Europe",
+          "url": "https://carnegieendowment.org/europe/research/2026/12/drones-and-ai-reconfiguring-warfare-and-sovereignty-in-europe",
+          "publisher": "Carnegie Europe",
+          "date": "2026-12-14",
+          "kind": "primary",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement",
+        "governance-norms"
+      ],
+      "actors": [
+        "EU",
+        "NATO",
+        "UA"
+      ],
+      "doc_type": "think-tank",
+      "forums": [
+        "eu",
+        "nato"
+      ],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-18",
+      "text_ja": "安保3文書の閣議決定と原潜に関する官房長官談話。台湾国防部の無人機調達の業者説明会の登録期限（正午）。空軍のDJI製無人機見積依頼の提出期限。下院のエプスタイン文書法拒否権の乗り越え採決。上院の休会予定日。",
+      "text_en": "Cabinet decision on Japan's three security documents and the Chief Cabinet Secretary statement on nuclear submarines. Noon registration deadline for Taiwan MND's drone-procurement industry briefing. USAF DJI-drone RFQ deadline. House override vote on the Epstein files veto. Scheduled Senate recess."
+    },
+    {
+      "date": "2026-12-23",
+      "text_ja": "台湾国防部軍備局の無人機5機種2,299セット調達の業者説明会（台北・南港、10時）。",
+      "text_en": "Taiwan MND Armaments Bureau industry briefing on the 2,299-set, five-type drone procurement (Nangang, Taipei, 10:00)."
+    },
+    {
+      "date": "2026-12-24",
+      "text_ja": "正午：ラトニック商務長官の上院銀行委員会への追加質問回答の期限。",
+      "text_en": "Noon: deadline for Commerce Secretary Lutnick's written answers to the Senate Banking Committee."
+    },
+    {
+      "date": "2026-12-31",
+      "text_ja": "現行の国防授権の失効。ホワイトハウス協定の署名6社が内部統制の実施計画を公表する期限。Project Agincourtの指導部が調達・軍種類似の権限について議会と協議する期限。イスラエル軍の無人システム軍種の発足（12月末）。",
+      "text_en": "Current defense authorization expires. Deadline for the six accord signatories to publish internal-control implementation plans. Project Agincourt leadership's deadline to consult Congress on acquisition and service-like authorities. Launch of the IDF unmanned-systems branch (end of December)."
+    },
+    {
+      "date": "2027-01-03",
+      "text_ja": "米連邦議会の新会期。民主党が両院の多数派に。NDAAが未成立なら両院の法案は失効。下院民主党がAI法案の推進を開始。",
+      "text_en": "New Congress convenes with Democratic majorities in both chambers; pending NDAA bills die if not enacted. House Democrats begin advancing AI legislation."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "国防総省が自律戦コマンドの初代司令官候補を大統領に送付する期限（11月30日付の実施覚書）。",
+      "text_en": "Deadline for DoD to send the President its nominee for the first Autonomous Warfare Command commander (30 Nov implementation memo)."
+    },
+    {
+      "date": "2027-01-10",
+      "text_ja": "米中貿易休戦の期限。NSPM-19の30日期限の目安：連邦機関によるインターネット露出システムの特定。",
+      "text_en": "US–China trade-truce deadline. Approximate 30-day NSPM-19 deadline for agencies to identify internet-exposed systems."
+    },
+    {
+      "date": "2027-01-15",
+      "text_ja": "台湾国防部の無人機5機種2,299セット調達の開札。",
+      "text_en": "Bid opening for Taiwan MND's 2,299-set, five-type drone procurement."
+    },
+    {
+      "date": "2027-01-19",
+      "text_ja": "BISの遠隔アクセス規則（暫定最終規則）のパブリックコメント期限。",
+      "text_en": "Comment deadline on BIS's remote-access interim final rule."
+    },
+    {
+      "date": "2027-01-29",
+      "text_ja": "CISAがCDMツールの運用試験計画を完成させる期限（監察総監報告への回答）。",
+      "text_en": "CISA's deadline to complete an operational test plan for CDM tools (response to the IG report)."
+    },
+    {
+      "date": "2027-01-31",
+      "text_ja": "ホワイトハウス協定の署名企業が最低限の内部統制を整備し、取締役会の独立委員会が確認する期限。Anthropicが延期した次期フロンティアモデルの事前学習の開始時期（2027年1月、さらに延びる可能性）。",
+      "text_en": "Deadline for accord signatories to have minimum internal controls in place with independent board-committee review. Anthropic's deferred start of next-frontier-model pretraining (January 2027, may slip further)."
+    },
+    {
+      "date": "2027-02-09",
+      "text_ja": "NSPM-19の60日期限の目安：業務停止に直結するシステムの特定と、CISAによる安全なAI試験環境の働きかけ。",
+      "text_en": "Approximate 60-day NSPM-19 deadline: identification of mission-critical systems and CISA's push for secure AI test environments."
+    },
+    {
+      "date": "2027-02-17",
+      "text_ja": "遠隔アクセス規則の下で既存の海外サービスが許可を取得する期限。",
+      "text_en": "Authorization deadline for existing overseas services under the remote-access rule."
+    },
+    {
+      "date": "2027-02-28",
+      "text_ja": "イスラエル軍の宇宙旅団の発足（2月）。",
+      "text_en": "Launch of the IDF space brigade (February)."
+    },
+    {
+      "date": "2027-03-11",
+      "text_ja": "NSPM-19の90日期限の目安：露出システムごとのリスク評価と重要インフラ保護計画。",
+      "text_en": "Approximate 90-day NSPM-19 deadline: per-system risk assessments and critical-infrastructure protection plans."
+    },
+    {
+      "date": "2027-03-17",
+      "text_ja": "FISA第702条の監視を支える外国情報監視裁判所の認証の期限。",
+      "text_en": "Expiry of the FISA Court certifications underpinning Section 702 surveillance."
+    },
+    {
+      "date": "2027-03-19",
+      "text_ja": "暫定予算の期限。",
+      "text_en": "Continuing resolution expires."
+    },
+    {
+      "date": "2027-03-31",
+      "text_ja": "各軍省が自律戦コマンドの要員確保に関する実施計画を提出する期限（12月9日付のヘグセス覚書）。原潜導入の是非について政府が結論を得る「2027年度中」の起点。",
+      "text_en": "Deadline for military departments to submit staffing plans for the Autonomous Warfare Command (9 Dec Hegseth memo). Start of FY2027, the window for Japan's conclusion on nuclear submarines."
+    },
+    {
+      "date": "2027-06-17",
+      "text_ja": "下院が可決したFISA第702条短期延長案の期限。",
+      "text_en": "Sunset of the House-passed short-term FISA Section 702 extension."
+    },
+    {
+      "date": "2027-09-30",
+      "text_ja": "暫定予算で延長された国防生産法の期限。",
+      "text_en": "Expiry of the Defense Production Act extension under the continuing resolution."
+    },
+    {
+      "date": "2027-10-01",
+      "text_ja": "自律戦コマンドの初期運用能力の目標日（実施覚書）。",
+      "text_en": "Target date for the Autonomous Warfare Command's initial operational capability (implementation memo)."
+    },
+    {
+      "date": "2027-11-30",
+      "text_ja": "英国がG20議長国としてマンチェスターで開く首脳会議（11月）。年初の安全装置合意の批准を目指す。",
+      "text_en": "UK-hosted G20 summit in Manchester (November), aiming to ratify an early-2027 safeguards agreement."
+    },
+    {
+      "date": "2028-11-06",
+      "text_ja": "第17回中国航展（珠海、11月6〜12日）。",
+      "text_en": "17th China Airshow (Zhuhai, 6–12 November)."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（上院銀行委員会のラトニック証言、下院NDAA3度目の否決とFISA短期延長、4州の提訴、Jeffries権利章典、Amazon・Microsoftの協定参加、司法省の侵入確認、Google Titanium、Reutersの中国企業米国内データセンター報道、CBSの国務省公電報道）、中国（AlibabaとTencentの米国内計算資源検討、4州訴訟の中国4社被告。新華社・国防部の新規発表は該当なし）、日本（自民・維新の実務者協議の了承と18日閣議決定の見通し。防衛省・防衛装備庁の17日付の新規AI関連発表なし）、韓国（Indo-Pacific Defense FORUMの国境AI記事は背景記事で不採用）、台湾（国務省公電の「転用網の中心」を主要動向1に統合。国防部の新規案件なし。無人載具小聯盟の発足は18日で未確認）、欧州・NATO（カーネギー欧州の14日付報告を短信に。英国の£180m主権AI契約は12月2日で対象期間外）、英国（該当なし）、ロシア・ウクライナ（夜間攻撃152機）、イスラエル・中東（100万機計画は15日号で既報。新規なし）、インド（PRATHAM）、豪州（Titaniumの「同盟国政府」枠の文脈で言及）、ASEAN（該当なし）。国連・CCW・REAIM：新規なし。",
+      "japan": "財経日報（自民・維新の了承、原潜談話、岩屋氏退席、三菱重工社長発言）、時事通信（16日の歩み寄り報道、本文未取得）、共同通信配信各紙（本文未取得）、防衛省・防衛装備庁の報道発表一覧（17日付の新規AI・無人機案件なし）、首相官邸（閣議決定前）、経産省・外務省：該当なし。"
+    },
+    "dropped": [
+      {
+        "title": "U.S. plays down any shift on chips or Taiwan after Trump-Xi dinner (NBC News, Dec 16/17)",
+        "url": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119",
+        "reason": "本文を取得できず、米側当局者の発言内容と発言者を確認できなかった。17日号の主要動向1の続報として翌号で確認する。"
+      },
+      {
+        "title": "China says Trump vowed to 'cooperate' on chips at Xi dinner (AP via News Tribune, Dec 17)",
+        "url": "https://www.newstribune.com/news/2026/dec/17/china-says-trump-vowed-to-cooperate-on-chips-at/",
+        "reason": "台湾外交部の反論と中国側読み上げは17日号で既報。新規要素はグリア通商代表の休戦延長への自信のみで薄い。"
+      },
+      {
+        "title": "Hegseth's 'Elite 8' to expand Pentagon 'Drone Dominance' program (Defense News, Dec 16)",
+        "url": "https://defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program",
+        "reason": "15日の産業説明会の続報記事で、17日号の主要動向3で既報。新たな事実を含まない。"
+      },
+      {
+        "title": "Rajant says one operator flew 71 drones at once in Kentucky (DroneXL, Dec 17)",
+        "url": "https://dronexl.co/2026/12/17/rajant-71-drones-three-autonomous-missions-one-operator-kentucky",
+        "reason": "企業の実証発表で、軍・政府の関与や調達段階が示されていない。"
+      },
+      {
+        "title": "South Korea's AI-enabled border defenses offer model for Indo-Pacific partners (Indo-Pacific Defense FORUM via Eurasia Review, Dec 17)",
+        "url": "https://www.eurasiareview.com/17122026-south-koreas-ai-enabled-border-defenses-offer-model-for-indo-pacific-partners/",
+        "reason": "4月の発表と2024年の設置を整理した背景記事で、新規の決定や発表を含まない。"
+      },
+      {
+        "title": "Google's $1bn FTC settlement over AI features for students (Guardian, Dec 16)",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+        "reason": "消費者保護の案件で、安全保障との接点が薄い。"
+      },
+      {
+        "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California (CNBC, Dec 16)",
+        "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+        "reason": "国内の貨物盗難事件で、輸出管理や転用との関係が確認されていない。"
+      },
+      {
+        "title": "British AI firms handed first contracts in £180m sovereign AI scheme (LBC)",
+        "url": "https://www.lbc.co.uk/article/british-ai-firms-handed-first-contracts-bolster-defence-5Hjdnrx_2/",
+        "reason": "12月2日の発表で対象期間外。"
+      }
+    ],
+    "notes_for_editor": [
+      "主要動向1：公聴会の発言はTech Policy Pressの自動生成・編集済み書き起こし（誤りを含みうると明記）と各社の速報に依拠した。上院銀行委員会のページには証言資料のリンクがなく、長官の冒頭陳述の原文は未確認。「12万7千個」はFortune（スミス議員への答弁）に、書き起こしでは「13万個弱」とあり、数字は長官の口頭の概数である。NemesIISの発見にOpenAIモデルが使われたとの記述はForbesの報道に依拠。",
+      "主要動向2：訴状と宣誓供述書の原本は未読で、請求原因と救済はロードアイランド州司法長官室の報道発表、供述の内容はTechCrunch（本文未取得、explainxの要約経由）に依拠した。ケンタッキー州司法長官の氏名と各長官の党派は報道発表に記載がなく本文では省いた。Reutersがルイジアナ州を含む5州と報じたとの情報があるが未確認。",
+      "主要動向3：Titaniumの成績はすべてGoogleの自己申告で、第三者の検証はない。本文でその旨を明記した。",
+      "主要動向4：司法省の確認はForbesへの回答で、同省の公式発表文は未確認。法執行職員データの流出はGambit Securityの主張で、同省は認めていない。",
+      "主要動向5：Roll Callは採決を「水曜日」と記し、Stars and Stripesは16日夜と明記しているため、dateは12月16日とした。",
+      "短信7（日本）：財経日報の1本に依拠し、時事・共同の本文は取得できなかった（robots制限）。閣議決定後の原文で翌号に主要動向として扱う想定。",
+      "短信9：Reutersの原記事は未取得で、WinBuzzerの転載記事に依拠した。",
+      "検証のWARNは、既報URLの再使用（Stars and Stripesを主要動向5と短信12で共用）と見出し・字数の目安超過が主で、内容上の理由で残した。"
+    ]
+  }
+}
