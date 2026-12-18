@@ -1,7 +1,7 @@
 {
   "week": "2026-W51",
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T06:56:13+09:00",
+  "generated_at": "2026-12-19T06:56:41+09:00",
   "coverage_from": "2026-12-14",
   "coverage_to": "2026-12-18",
   "title_ja": "AI統制を各国に戻したG20の後、問われるのは国家の執行能力である",
@@ -56,13 +56,13 @@
       "claim_ja": "AI管理の実効は、指定や評価を担う機関の処理能力と、政治から距離を置いて判断できる手続きによって上限が決まる。",
       "claim_en": "The effectiveness of AI controls is capped by the throughput of the agencies that list and test, and by procedures that let them decide at a distance from politics.",
       "paragraphs_ja": [
-        "輸出管理の執行は、省庁間の調整で滞っていた。ラトニック商務長官は17日の上院銀行委員会で、NvidiaのH200を12万7千個まで対中許可し、反対した省庁は国務省だけだったと証言した。チップ転用が疑われるMegaspeedについては、商務省の調査開始が2024年末、Nvidiaの社内での販売停止が2025年6月とされる一方、エンティティリストへの指定は2026年11月まで遅れた。長官は遅れの責任を財務長官と通商代表の「貿易チーム」に帰した。産業安全保障局は27年度予算で448人を増員し1,077人とする要求を出しており、人員の不足は政権自身も認めている。",
+        "輸出管理の執行は、省庁間の調整で滞っていた。ラトニック商務長官は17日の上院銀行委員会で、NvidiaのH200を12万7千個まで対中許可し、反対した省庁は国務省だけだったと証言した。チップ転用が疑われるMegaspeedについては、商務省の調査開始が2024年末、Nvidiaの社内での販売停止が2025年6月とされる一方、エンティティリストへの指定は2026年11月まで遅れた。長官は遅れの責任を財務長官と通商代表の「貿易チーム」に帰した。産業安全保障局は27年度予算で448人を増員し1,077人とする要求を出しており、政権自身も体制の拡充を必要とみていることがうかがえる。",
         "モデルの評価でも事情は近い。NIST傘下の評価機関CAISSIの所長代行は17日、今年44件のモデルを評価したが、同時に扱えるのは3件だと上院で説明した。職員は1年余りで23人から47人に増えたものの、年間予算は1,100万ドルで、英国の同種機関の8,400万ドルと開きがある。民主党議員は評価を義務化する法案を次期議会の100日以内に出す構えである。審査が義務になれば対象は増え、処理能力がモデルの公開時期と審査の深さを左右することになる。評価の権限と資源は、同じ法案の中で設計する必要がある。",
         "この見方には有力な反論がある。商務省は公聴会の翌日、12の国・地域の47者を一括して指定した。それまでの空白と比べれば、停滞の主因は人員より政治判断にあったとみるのが自然であり、輸出管理についてこの指摘はかなりの程度当たっている。評価機関でも、職員がホワイトハウスに非公式の報告を求められたとする元当局者の証言をAPが11月に伝え、独立性への懸念が出ていた。したがって執行能力は、人数と予算に加え、通商交渉や政権の意向に左右されにくい指定と公表の手続きを含めて捉えるべきである。",
         "国家の不足を企業が埋める動きも始まった。Nvidiaは、チップを貸し出すクラウド事業者に対し、顧客の先の利用者まで継続して審査し、違反の疑いを報告するよう求めたと報じられた。商務長官は、チップに位置確認ソフトを義務づける規則を準備中だと述べた。もっとも、フアンCEOは3日の上院証言で、数層先の利用者を知ることは「ほぼ不可能」と認めている。元当局者のマクガイア氏も、追跡技術だけに頼ることを戒めた。民間の審査は入口の情報を増やすが、その真偽を確かめて処分する役割は国家に残る。"
       ],
       "paragraphs_en": [
-        "Export-control enforcement had stalled in interagency coordination. Commerce Secretary Lutnick told the Senate Banking Committee on December 17 that up to 127,000 Nvidia H200 chips had been licensed for China and that only the State Department objected. In the case of Megaspeed, suspected of diverting chips, the Commerce investigation is said to have opened in late 2024 and Nvidia's internal sales stop to date from June 2025, yet the Entity List designation came only in November 2026. He blamed the delay on the \"trade team\" of the Treasury Secretary and the Trade Representative. The Bureau of Industry and Security has asked in its FY2027 budget for 448 more staff, to reach 1,077, so the administration itself acknowledges a shortage of people.",
+        "Export-control enforcement had stalled in interagency coordination. Commerce Secretary Lutnick told the Senate Banking Committee on December 17 that up to 127,000 Nvidia H200 chips had been licensed for China and that only the State Department objected. In the case of Megaspeed, suspected of diverting chips, the Commerce investigation is said to have opened in late 2024 and Nvidia's internal sales stop to date from June 2025, yet the Entity List designation came only in November 2026. He blamed the delay on the \"trade team\" of the Treasury Secretary and the Trade Representative. The Bureau of Industry and Security has asked in its FY2027 budget for 448 more staff, to reach 1,077, which indicates that the administration itself sees a need for a larger force.",
         "Model testing looks similar. The acting head of CAISSI, the evaluation centre under NIST, told senators on December 17 that it had evaluated 44 models this year but can handle only three at a time. Staff rose from 23 to 47 in little over a year, but the annual budget is $11 million against $84 million for its British counterpart. Democrats plan a bill making evaluation mandatory within the first 100 days of the next Congress. If review becomes compulsory the caseload will grow, and throughput will shape both release dates and the depth of scrutiny. Authority and resources need to be designed in the same bill.",
         "There is a strong counter-argument. The day after the hearing, Commerce listed 47 parties in 12 destinations at a stroke. Set against the preceding gap, that suggests political judgement, more than headcount, caused the stall, and for export controls the point largely holds. At the testing centre too, AP reported in November that former officials said staff had been asked to report informally to the White House, raising concerns about independence. Enforcement capacity should therefore be understood to include, beyond people and money, listing and disclosure procedures that are less exposed to trade talks and the preferences of the administration.",
         "Companies have begun to fill the gap. Nvidia has reportedly asked cloud providers that rent out its chips to vet their customers' customers on a continuing basis and to report suspected violations. The Commerce Secretary said a rule requiring location-verification software on chips is being drafted. Yet Nvidia's chief executive told the Senate on December 3 that knowing users several layers down is \"almost impossible\", and former official Chris McGuire cautioned against relying on tracking alone. Private vetting adds information at the point of entry; verifying it and imposing penalties remains the task of the state."
@@ -93,12 +93,12 @@
       "claim_en": "The speed of AI-enabled attacks outran administrative procedures built on orders and deadlines, showing that enforcement capacity has a time dimension.",
       "paragraphs_ja": [
         "Microsoftが8日に修正したIISの欠陥「NemesIIS」は、速度の差を数字で示した。SocRadarの記録では、実証コードの投稿が9日7時58分（協定世界時）、ある攻撃者による最初の悪用が同日13時24分で、間隔は約5時間半である。米政府が連邦機関に命じた修正期限は12日だった。同社はコード実行を受けた組織を96と数え、Reutersは約80の政府機関が被害一覧に載ったと14日に報じた。司法省も16日、職員向け緊急連絡システムへの侵入を認めた。侵入の深さと持ち出しの範囲は、なお確定していない。",
-        "日本も同じ波の中にある。JPCERT/CCは14日、AIエージェントを使う攻撃の枠組みによる侵入事例を公表した。10日に観測された事例では、探索の開始から侵入後の痕跡の削除まで約4時間だった。国内組織の被害も確認され、15日に注意喚起が更新された。トレンドマイクロのパートナー向けサイトやアイネットの情報系システムなど、複数の企業が15日までに不正アクセスを公表している。個々の被害でAIが使われたかは、各社の発表に示されていない。それでも、休日や夜間をまたぐ承認手順では間に合わない事例が国内で記録された意味は大きい。",
+        "日本も同じ波の中にある。JPCERT/CCは14日、AIエージェントを使う攻撃の枠組みによる侵入事例を公表した。10日に観測された事例では、探索の開始から侵入後の痕跡の削除まで約4時間だった。国内組織の被害も確認され、15日に注意喚起が更新された。トレンドマイクロのパートナー向けサイトやアイネットの情報系システムなど、複数の企業が15日までに不正アクセスを公表している。個々の被害でAIが使われたかは、各社の発表に示されていない。それでも、休日や夜間をまたぐ承認手順では間に合わない速さの事例を、日本の調整機関が記録した意味は大きい。",
         "防御側にも同じ速さを与える手段は現れている。Googleは16日、脆弱性の発見から修正までを訓練した防御向けモデルを公表し、提供先を重要インフラ事業者や同盟国政府などに限った。性能は自己申告の段階にある。攻撃の多くは修正の適用と旧式システムの撤去で防げたとみれば、問題は速さより基礎的な資産管理にあるという反論も成り立つ。司法省の被害は退役予定の旧式システムで起きた。しかし、何が外部に露出しているかを平時に把握し、夜間でも止める権限を現場に与えることは、まさに行政の執行能力に属する。米国の大統領覚書は、露出システムの特定だけに30日を見込んでいる。"
       ],
       "paragraphs_en": [
         "\"NemesIIS\", the IIS flaw Microsoft patched on December 8, put numbers on the speed gap. SocRadar's records show a proof of concept posted at 07:58 UTC on December 9 and one operator's first logged exploitation at 13:24 the same day, about five and a half hours later. The federal deadline to patch was December 12. The firm counts 96 organizations with confirmed code execution, and Reuters reported on December 14 that about 80 government bodies appeared on a victim list. On December 16 the Justice Department confirmed a breach of an emergency-notification system for staff. The depth of the intrusions and the extent of data theft remain unsettled.",
-        "Japan is caught in the same wave. On December 14 JPCERT/CC published a case of intrusion using an AI-agent attack framework. In the incident, observed on December 10, about four hours passed from the start of reconnaissance to the deletion of traces. Damage at Japanese organizations was confirmed, and the alert was updated on December 15. Several companies, including Trend Micro for a partner portal and I-NET for an information system, had disclosed unauthorized access by that date. Their statements do not say whether AI was used in each case. Even so, a documented domestic case that approval chains spanning nights and weekends could not have matched is significant.",
+        "Japan is caught in the same wave. On December 14 JPCERT/CC published a case of intrusion using an AI-agent attack framework. In the incident, observed on December 10, about four hours passed from the start of reconnaissance to the deletion of traces. Damage at Japanese organizations was confirmed, and the alert was updated on December 15. Several companies, including Trend Micro for a partner portal and I-NET for an information system, had disclosed unauthorized access by that date. Their statements do not say whether AI was used in each case. Even so, it is significant that the Japanese coordination centre itself has documented an intrusion faster than approval chains spanning nights and weekends can handle.",
         "Tools that give defenders similar speed are appearing. On December 16 Google announced a defensive model trained on tasks from finding flaws to fixing them, limited to recipients such as critical-infrastructure operators and allied governments; its performance is so far self-reported. One can object that prompt patching and retirement of old systems would have stopped many attacks, so the problem is basic asset management more than speed. The Justice Department breach did hit a legacy system due for retirement. But knowing in peacetime what is exposed, and giving front-line staff authority to shut it down at night, is itself administrative capacity. The US presidential memorandum allows 30 days merely to identify exposed systems."
       ],
       "item_ids": [
@@ -107,14 +107,14 @@
         "cl-20261218-04"
       ],
       "source_ids": [
+        "W18",
+        "W20",
         "W19",
         "W21",
-        "W20",
         "W22",
+        "W23",
         "W24",
-        "W25",
-        "W26",
-        "W27"
+        "W25"
       ]
     },
     {
@@ -126,12 +126,12 @@
       "paragraphs_ja": [
         "ヘグセス国防長官は15日、無人機支配計画を8製品群に広げ、27年度に計約117億ドルを要求していると説明した。同日、Washington Postは国防総省がAI計算資源に約500億ドルの追加を求めていると報じた。いずれも要求の段階にある。同じ日に下院は国防授権法案の審議規則を212対216で退け、16日には法案自体を205対216で否決した。この法案には、自律戦コマンドの法的根拠と並んで、AI事故の報告制度とチップ輸出の3法案が入っている。推進と統制の条項が、同じ一つの法案とともに止まったことになる。",
         "戦場の側は、議会の日程を待たずに進んでいる。ウクライナ空軍は18日、夜間に192機の攻撃無人機が投入され、うち131機がジェット型だったと発表した（信頼度B2、当事者発表）。同国の情報総局は、ロシアが2027年にジェット型を1日200機以上投入する計画だとみる（同B3）。Reutersは、ロシアが一部の機体に目標を画像で照合するAIシーカーを載せていると報じ、専門家は誤認識を警告した。台湾は14日に5機種2,299セットの調達を公告し、1月15日に開札する。公告から開札までの約1か月は、需要側が執行の速さそのものを競い始めたことを示唆する。",
-        "もっとも、授権の停滞を直ちに戦力の低下とみるのは早計である。米国の国防支出は3月19日まで暫定予算で続き、無人機競技の最初の一巡では既に3万機が発注された。自律戦コマンドの要員計画も、長官の覚書に基づき3月31日を期限に進む。影響が先に表れるのは、複数年契約の権限と、事故報告のように法律で義務づける予定だった統制の側だと考えられる。行政の裁量で進められる調達が先行し、議会が課す監督が遅れるなら、両者の差は新議会の開会後にさらに広がりうる。"
+        "もっとも、授権の停滞を直ちに戦力の低下とみるのは早計である。米国の国防支出は3月19日まで暫定予算で続き、長官によれば無人機競技の最初の一巡で既に3万機が発注された。自律戦コマンドの要員計画も、長官の覚書に基づき3月31日を期限に進む。影響が先に表れるのは、複数年契約の権限と、事故報告のように法律で義務づける予定だった統制の側だと考えられる。行政の裁量で進められる調達が先行し、議会が課す監督が遅れるなら、両者の差は新議会の開会後にさらに広がりうる。"
       ],
       "paragraphs_en": [
         "On December 15 Defense Secretary Hegseth widened the Drone Dominance programme to eight product lines, for which the FY2027 request totals about $11.7 billion. The same day the Washington Post reported that the Pentagon wants roughly $50 billion more for AI computing. Both remain requests. Also on that day the House rejected the rule for the defence authorization bill, 212 to 216, and on December 16 it defeated the bill itself, 205 to 216. Alongside the legal basis for an Autonomous Warfare Command, the bill carries AI incident reporting and three chip-export measures. Provisions to accelerate and provisions to control were halted together with a single bill.",
         "The battlefield is not waiting for the congressional calendar. Ukraine's air force said on December 18 that 192 attack drones were launched overnight, 131 of them jet-powered (reliability B2, a party's own figures). Its military intelligence believes Russia plans to launch at least 200 jet types a day in 2027 (B3). Reuters reported that Russia has fitted some of them with an AI seeker that matches targets to imagery, and experts warned of misidentification. Taiwan announced a tender for 2,299 sets of five drone types on December 14, with bids to be opened on January 15. A gap of about a month suggests that buyers have begun to compete on the speed of execution itself.",
-        "It would be premature, though, to equate stalled authorization with weaker forces. US defence spending continues under a stopgap until March 19, and 30,000 drones have already been ordered in the first round of the drone competition. Staffing plans for the Autonomous Warfare Command are proceeding under a secretary's memo with a March 31 deadline. The effects are likely to appear first in multiyear contracting authority and in controls that were to be required by law, such as incident reporting. If procurement that can advance on executive discretion moves ahead while oversight imposed by Congress lags, the gap may widen further after the new Congress convenes."
+        "It would be premature, though, to equate stalled authorization with weaker forces. US defence spending continues under a stopgap until March 19, and Hegseth says 30,000 drones were already ordered in the first round of the drone competition. Staffing plans for the Autonomous Warfare Command are proceeding under a secretary's memo with a March 31 deadline. The effects are likely to appear first in multiyear contracting authority and in controls that were to be required by law, such as incident reporting. If procurement that can advance on executive discretion moves ahead while oversight imposed by Congress lags, the gap may widen further after the new Congress convenes."
       ],
       "item_ids": [
         "cl-20261217-02",
@@ -144,15 +144,15 @@
         "cl-20261215-03"
       ],
       "source_ids": [
-        "W29",
+        "W26",
+        "W27",
+        "W28",
         "W30",
+        "W29",
         "W31",
-        "W33",
         "W32",
-        "W34",
-        "W35",
-        "W36",
-        "W37"
+        "W33",
+        "W34"
       ]
     }
   ],
@@ -196,7 +196,7 @@
       "stage_ja": "入札公告",
       "stage_en": "Tender",
       "source_ids": [
-        "W37"
+        "W34"
       ],
       "confidence": "",
       "item_id": "cl-20261215-03"
@@ -210,8 +210,8 @@
       "stage_ja": "侵入（報道・分析）",
       "stage_en": "Intrusion (reported)",
       "source_ids": [
-        "W20",
-        "W19"
+        "W19",
+        "W18"
       ],
       "confidence": "",
       "item_id": "cl-20261215-01"
@@ -225,7 +225,7 @@
       "stage_ja": "首脳会議",
       "stage_en": "Summit",
       "source_ids": [
-        "W45"
+        "W42"
       ],
       "confidence": "",
       "item_id": "cl-20261215-02"
@@ -239,9 +239,9 @@
       "stage_ja": "調査結果の公表",
       "stage_en": "Findings published",
       "source_ids": [
-        "W24",
-        "W25",
-        "W26"
+        "W22",
+        "W23",
+        "W24"
       ],
       "confidence": ""
     },
@@ -269,7 +269,7 @@
       "stage_ja": "分析・報道",
       "stage_en": "Analysis / report",
       "source_ids": [
-        "W47"
+        "W44"
       ],
       "confidence": "",
       "item_id": "cl-20261216-02"
@@ -283,7 +283,7 @@
       "stage_ja": "方針表明",
       "stage_en": "Policy statement",
       "source_ids": [
-        "W48"
+        "W45"
       ],
       "confidence": "",
       "item_id": "cl-20261216-03"
@@ -297,7 +297,7 @@
       "stage_ja": "採決（規則否決）",
       "stage_en": "Vote (rule rejected)",
       "source_ids": [
-        "W33"
+        "W30"
       ],
       "confidence": "",
       "item_id": "cl-20261217-02"
@@ -311,8 +311,8 @@
       "stage_ja": "予算要求・計画",
       "stage_en": "Request / plan",
       "source_ids": [
-        "W29",
-        "W30"
+        "W26",
+        "W27"
       ],
       "confidence": "",
       "item_id": "cl-20261217-03"
@@ -326,7 +326,7 @@
       "stage_ja": "予算要求（報道）",
       "stage_en": "Request (reported)",
       "source_ids": [
-        "W31"
+        "W28"
       ],
       "confidence": "",
       "item_id": "cl-20261217-04"
@@ -340,7 +340,7 @@
       "stage_ja": "アカウント停止",
       "stage_en": "Accounts disabled",
       "source_ids": [
-        "W49"
+        "W46"
       ],
       "confidence": "",
       "item_id": "cl-20261217-05"
@@ -354,21 +354,21 @@
       "stage_ja": "技術文書",
       "stage_en": "Technical paper",
       "source_ids": [
-        "W50"
+        "W47"
       ],
       "confidence": "",
       "item_id": "cl-20261217-06"
     },
     {
       "date": "2026-12-16",
-      "title_ja": "習主席との夕食会でトランプ大統領が「より多くのチップ輸出」に言及と新華社　台湾の指導者は「支持しない」、米側の説明は未公表",
-      "title_en": "Xinhua: Trump told Xi at Doral dinner the US is 'willing to export more chips'",
+      "title_ja": "新華社、米中首脳がチップ協力で一致と報道　米当局者は輸出政策に変更なしと説明",
+      "title_en": "Xinhua Says Trump and Xi Agreed to Cooperate on Chips, While a US Official Says Export Policy Is Unchanged",
       "actor_ja": "新華社、米政府当局者",
       "actor_en": "Xinhua, US officials",
       "stage_ja": "会談（説明は不一致）",
       "stage_en": "Meeting (accounts differ)",
       "source_ids": [
-        "W46",
+        "W43",
         "W5",
         "W4"
       ],
@@ -426,7 +426,7 @@
       "stage_ja": "侵入の確認",
       "stage_en": "Breach confirmed",
       "source_ids": [
-        "W22"
+        "W21"
       ],
       "confidence": "",
       "item_id": "cl-20261218-04"
@@ -440,7 +440,7 @@
       "stage_ja": "限定公開",
       "stage_en": "Limited release",
       "source_ids": [
-        "W27"
+        "W25"
       ],
       "confidence": "",
       "item_id": "cl-20261218-03"
@@ -454,7 +454,7 @@
       "stage_ja": "採決（否決）",
       "stage_en": "Vote (failed)",
       "source_ids": [
-        "W32"
+        "W29"
       ],
       "confidence": "",
       "item_id": "cl-20261218-05"
@@ -498,7 +498,7 @@
       "stage_ja": "発注（報道）",
       "stage_en": "Order (reported)",
       "source_ids": [
-        "W51"
+        "W48"
       ],
       "confidence": "C3",
       "item_id": "cl-20261219-04"
@@ -512,8 +512,8 @@
       "stage_ja": "閣議決定",
       "stage_en": "Cabinet decision",
       "source_ids": [
-        "W38",
-        "W39"
+        "W35",
+        "W36"
       ],
       "confidence": "",
       "item_id": "cl-20261219-01"
@@ -541,7 +541,7 @@
       "stage_ja": "戦況発表（主張）",
       "stage_en": "Battlefield claim",
       "source_ids": [
-        "W34"
+        "W31"
       ],
       "confidence": "B2",
       "item_id": "cl-20261219-05"
@@ -555,7 +555,7 @@
       "stage_ja": "発足",
       "stage_en": "Launch",
       "source_ids": [
-        "W52"
+        "W49"
       ],
       "confidence": "",
       "item_id": "cl-20261219-06"
@@ -563,7 +563,7 @@
   ],
   "reading": [
     {
-      "source_id": "W24",
+      "source_id": "W22",
       "reason_ja": "AIエージェントによる侵入を分単位の時系列で示し、日本の組織が判断に使える時間の短さを具体的に把握できる。",
       "reason_en": "A minute-by-minute account of an AI-agent intrusion that shows how little time Japanese organizations have to decide."
     },
@@ -583,7 +583,7 @@
       "reason_en": "The original wording on sovereignty and voluntary cooperation, from which the remaining scope for agreement can be gauged."
     },
     {
-      "source_id": "W40",
+      "source_id": "W37",
       "reason_ja": "人間の責任と継続的な保証の原則、別途定めるとされた事項の双方が読み取れ、3文書の実施を評価する基準になる。",
       "reason_en": "Sets out principles of human responsibility and continuous assurance as well as what is left undecided, a yardstick for implementing the three documents."
     }
@@ -695,7 +695,7 @@
       "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
       "date": "2026-12-18",
       "kind": "primary",
-      "accessed": false
+      "accessed": true
     },
     {
       "id": "W13",
@@ -744,15 +744,6 @@
     },
     {
       "id": "W18",
-      "title": "CISA did not adequately test cybersecurity tools across 96 agencies, watchdog finds",
-      "publisher": "Nextgov/FCW",
-      "url": "https://www.nextgov.com/cybersecurity/2026/12/cisa-did-not-adequately-test-cybersecurity-tools-across-96-agencies-watchdog-finds/417763/",
-      "date": "2026-12-14",
-      "kind": "media",
-      "accessed": true
-    },
-    {
-      "id": "W19",
       "title": "U.S. Government Hit by NemesIIS (CVE-2026-142748) Hours After PoC",
       "publisher": "SocRadar",
       "url": "https://socradar.io/blog/us-government-exploitation-nemesiis-cve-2026-142748/",
@@ -761,7 +752,7 @@
       "accessed": true
     },
     {
-      "id": "W20",
+      "id": "W19",
       "title": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
       "publisher": "Reuters（KELO経由）",
       "url": "https://kelo.com/2026/12/14/exclusive-us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/",
@@ -770,7 +761,7 @@
       "accessed": true
     },
     {
-      "id": "W21",
+      "id": "W20",
       "title": "Critical Microsoft IIS/ASP.NET flaw under mass attack; CISA orders emergency patching",
       "publisher": "CEO Economy",
       "url": "https://ceoeconomy.com/article/critical-microsoft-iis-asp-net-flaw-under-mass-attack-cisa-orders-emer",
@@ -779,7 +770,7 @@
       "accessed": true
     },
     {
-      "id": "W22",
+      "id": "W21",
       "title": "Justice Department Hit In Massive AI-Powered Cyberattack Wave",
       "publisher": "Forbes",
       "url": "https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/",
@@ -788,16 +779,7 @@
       "accessed": true
     },
     {
-      "id": "W23",
-      "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
-      "publisher": "AP（PBS NewsHour経由）",
-      "url": "https://www.pbs.org/newshour/nation/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks",
-      "date": "2026-12-12",
-      "kind": "media",
-      "accessed": true
-    },
-    {
-      "id": "W24",
+      "id": "W22",
       "title": "AIエージェントを用いた.NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例",
       "publisher": "JPCERT/CC",
       "url": "https://blogs.jpcert.or.jp/ja/2026/12/ai_using_nemesiis.html",
@@ -806,7 +788,7 @@
       "accessed": true
     },
     {
-      "id": "W25",
+      "id": "W23",
       "title": ".NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起",
       "publisher": "JPCERT/CC",
       "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
@@ -815,7 +797,7 @@
       "accessed": true
     },
     {
-      "id": "W26",
+      "id": "W24",
       "title": "Microsoftの重大な脆弱性「NemesIIS（CVE-2026-142748）」が日本国内でも公開2日でサイバー攻撃に悪用、被害企業・影響先まとめ",
       "publisher": "セキュリティ対策Lab",
       "url": "https://rocket-boys.co.jp/security-measures-lab/nemesiis-cve-2026-142748-japan-exploitation-cases-20261215/",
@@ -824,7 +806,7 @@
       "accessed": true
     },
     {
-      "id": "W27",
+      "id": "W25",
       "title": "Introducing Gemini Titanium for frontier cyber defense",
       "publisher": "Google",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
@@ -833,16 +815,7 @@
       "accessed": true
     },
     {
-      "id": "W28",
-      "title": "A Statement from Cryptography Researchers",
-      "publisher": "署名者有志",
-      "url": "https://cryptography-letter.ai/",
-      "date": "2026-12-11",
-      "kind": "primary",
-      "accessed": false
-    },
-    {
-      "id": "W29",
+      "id": "W26",
       "title": "Hegseth's 'Elite 8' to expand Pentagon 'Drone Dominance' program",
       "publisher": "Military Times",
       "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
@@ -851,7 +824,7 @@
       "accessed": true
     },
     {
-      "id": "W30",
+      "id": "W27",
       "title": "DOD-led industry day, new Hegseth memo reflect Trump administration's latest plans for Autonomous Warfare Command",
       "publisher": "DefenseScoop",
       "url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
@@ -860,7 +833,7 @@
       "accessed": true
     },
     {
-      "id": "W31",
+      "id": "W28",
       "title": "To boost AI capacity, Pentagon requests $50 billion for computing power",
       "publisher": "The Washington Post",
       "url": "https://www.washingtonpost.com/national-security/2026/12/15/boost-ai-capacity-pentagon-requests-50-billion-computing-power/",
@@ -869,7 +842,7 @@
       "accessed": false
     },
     {
-      "id": "W32",
+      "id": "W29",
       "title": "NDAA is knocked down again in the House",
       "publisher": "Roll Call",
       "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house",
@@ -878,7 +851,7 @@
       "accessed": true
     },
     {
-      "id": "W33",
+      "id": "W30",
       "title": "NDAA Update Dec 15: House rejects NDAA rule 212-216",
       "publisher": "ndaa.ai",
       "url": "https://ndaa.ai/updates/2026-12-15",
@@ -887,7 +860,7 @@
       "accessed": true
     },
     {
-      "id": "W34",
+      "id": "W31",
       "title": "Air defenses down 153 of 192 Russian drones launched against Ukraine overnight",
       "publisher": "Ukrinform",
       "url": "https://www.ukrinform.net/rubric-ato/4196563-air-defenses-down-153-of-192-russian-drones-launched-against-ukraine-overnight.html",
@@ -896,7 +869,7 @@
       "accessed": true
     },
     {
-      "id": "W35",
+      "id": "W32",
       "title": "Russia plans to launch at least 200 jet-powered drones daily against Ukraine in 2027, intelligence official says",
       "publisher": "Kyiv Independent",
       "url": "https://kyivindependent.com/russia-plans-to-launch-at-least-200-jet-powered-drones-daily-against-ukraine-in-2027-intelligence-official-says/",
@@ -905,7 +878,7 @@
       "accessed": true
     },
     {
-      "id": "W36",
+      "id": "W33",
       "title": "AI targeting by Russian drones puts Ukrainians in greater peril, experts warn",
       "publisher": "Reuters (via The Star)",
       "url": "https://www.thestar.com.my/news/world/2026/12/11/ai-targeting-by-russian-drones-puts-ukrainians-in-greater-peril-experts-warn",
@@ -914,7 +887,7 @@
       "accessed": true
     },
     {
-      "id": "W37",
+      "id": "W34",
       "title": "Taiwan to spend NT$32bn on drones",
       "publisher": "Taipei Times",
       "url": "https://www.taipeitimes.com/News/front/archives/2026/12/15/2003869476",
@@ -923,7 +896,7 @@
       "accessed": true
     },
     {
-      "id": "W38",
+      "id": "W35",
       "title": "「国家安全保障戦略」を始めとする「三文書」の策定について（外務大臣メッセージ）",
       "publisher": "外務省",
       "url": "https://www.mofa.go.jp/mofaj/fp/nsp/pageit_000001_03415.html",
@@ -932,7 +905,7 @@
       "accessed": true
     },
     {
-      "id": "W39",
+      "id": "W36",
       "title": "原潜検討、初の明記＝ＡＩ・無人機強化、継戦能力重視―防衛費５年で６６兆円―「歴史的変革期」・新安保３文書",
       "publisher": "時事通信（nippon.com）",
       "url": "https://www.nippon.com/ja/articles/-/59199",
@@ -941,7 +914,7 @@
       "accessed": true
     },
     {
-      "id": "W40",
+      "id": "W37",
       "title": "Defense AI Vision 変わる戦い、変わらぬ使命",
       "publisher": "防衛省",
       "url": "https://www.mod.go.jp/j/press/news/2026/11/27b.pdf",
@@ -950,7 +923,7 @@
       "accessed": true
     },
     {
-      "id": "W41",
+      "id": "W38",
       "title": "防衛省・自衛隊の人員構成",
       "publisher": "防衛省",
       "url": "https://www.mod.go.jp/j/profile/mod_sdf/kousei/index.html",
@@ -959,7 +932,7 @@
       "accessed": true
     },
     {
-      "id": "W42",
+      "id": "W39",
       "title": "Ubitus Receives Major METI Investment Grant, Investing JPY 17 Billion to Build Japan’s Top AI GPU Center",
       "publisher": "Ubitus K.K.",
       "url": "https://ubitus.ai/2025-meti-ai-gpu-investment-en/",
@@ -968,7 +941,7 @@
       "accessed": true
     },
     {
-      "id": "W43",
+      "id": "W40",
       "title": "AISI機能強化の方向性（案）",
       "publisher": "内閣府人工知能政策推進室",
       "url": "https://www8.cao.go.jp/cstp/ai/aisi/3kai/renrakukaigi_manager/shiryo1_1.pdf",
@@ -977,7 +950,7 @@
       "accessed": true
     },
     {
-      "id": "W44",
+      "id": "W41",
       "title": "能動的サイバー防御とは？2026年の施行状況と制度の概要、企業の義務を解説",
       "publisher": "ニュートン・コンサルティング",
       "url": "https://www.newton-consulting.co.jp/itilnavi/glossary/active_defense.html",
@@ -986,7 +959,7 @@
       "accessed": true
     },
     {
-      "id": "W45",
+      "id": "W42",
       "title": "The need for AI guardrails brings some early consensus among world leaders at the G20 summit",
       "publisher": "AP（MPR News経由）",
       "url": "https://www.mprnews.org/story/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit",
@@ -995,7 +968,7 @@
       "accessed": true
     },
     {
-      "id": "W46",
+      "id": "W43",
       "title": "习近平出席美国总统特朗普举行的晚宴",
       "publisher": "新華社",
       "url": "https://www.news.cn/politics/leaders/20261216/b51109534d244e708bb92932a5710b8e/c.html",
@@ -1004,7 +977,7 @@
       "accessed": true
     },
     {
-      "id": "W47",
+      "id": "W44",
       "title": "As Nvidia chips grew in strength, China's military emerged as an eager buyer, records show",
       "publisher": "CBS News",
       "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
@@ -1013,7 +986,7 @@
       "accessed": true
     },
     {
-      "id": "W48",
+      "id": "W45",
       "title": "Preserving human understanding in the age of superintelligence",
       "publisher": "OpenAI",
       "url": "https://openai.com/index/preserving-human-understanding",
@@ -1022,7 +995,7 @@
       "accessed": false
     },
     {
-      "id": "W49",
+      "id": "W46",
       "title": "Disrupting a deceptive recruitment operation",
       "publisher": "Anthropic",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
@@ -1031,7 +1004,7 @@
       "accessed": true
     },
     {
-      "id": "W50",
+      "id": "W47",
       "title": "Dynamic Weird Machine Programming",
       "publisher": "OpenAI",
       "url": "https://openai.com/index/dynamic-weird-machine-programming/",
@@ -1040,7 +1013,7 @@
       "accessed": true
     },
     {
-      "id": "W51",
+      "id": "W48",
       "title": "Germany's Helsing to supply Ukraine with 6,000 drones",
       "publisher": "Reuters（Cyprus Mail転載）",
       "url": "https://cyprus-mail.com/2026/12/17/germanys-helsing-to-supply-ukraine-with-6000-drones",
@@ -1049,7 +1022,7 @@
       "accessed": true
     },
     {
-      "id": "W52",
+      "id": "W49",
       "title": "和大「無人載具」聯盟成軍 目標年產20萬架",
       "publisher": "NOWNEWS（Yahoo奇摩転載）",
       "url": "https://tw.news.yahoo.com/%E5%92%8C%E5%A4%A7-%E7%84%A1%E4%BA%BA%E8%BC%89%E5%85%B7-%E8%81%AF%E7%9B%9F%E6%88%90%E8%BB%8D-%E7%9B%AE%E6%A8%99%E5%B9%B4%E7%94%A220%E8%90%AC%E6%9E%B6-061438347.html",
