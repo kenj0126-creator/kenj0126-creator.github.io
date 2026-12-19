@@ -1,0 +1,1099 @@
+{
+  "edition_date": "2026-12-20",
+  "generated_at": "2026-12-20T06:40:00+09:00",
+  "window_from": "2026-12-19T06:45:00+09:00",
+  "edition_title_ja": "整備計画本文が示す無人化の規模と、公開モデルに線を引くフロンティア企業",
+  "edition_title_en": "The Buildup Program's unmanned scale, and a frontier lab drawing a line around public models",
+  "edition_dek_ja": "無人アセット4兆円と群管制、事前学習研究の遮断、台湾の転用捜査、中国主導の協力機構の始動。",
+  "edition_dek_en": "¥4 trillion for unmanned assets and swarm control, a block on pretraining research, Taiwan's diversion probe, and the start of a China-led AI body.",
+  "lead_points_ja": [
+    "防衛省が公開した防衛力整備計画の本文は、無人アセットに契約額で約4兆円、AI・指揮統制・情報関連に約4兆円を充て、AIによる群管制とCCAで航空作戦の「量」を確保する構想を示した。同じ日に米国ではAnthropicが次期Opusで事前学習研究を遮断すると発表し、台湾は実体リストに載った自国企業10社の捜査に入り、中国は上海でAI協力機構を始動させた。実装の規模を決める文書と、能力の拡散を抑える制度の両方が同時に動いている。",
+    "整備計画は海自に無人機部隊3個隊、陸自に多用途無人航空機部隊を置き、おおむね10年後の作戦用航空機約500機のうち戦闘機とCCAで約410機とする。共同通信によれば2027年度防衛省予算案は米軍再編経費を含め13兆円超で、海自の無人機運用部隊を水上艦隊の下に新設する。人間の関与や自律運用の基準に関する明示的な規定は本文に確認できない。",
+    "Anthropicは「計算倍率」の拡散を防ぐため、次期Opusで事前学習データ・アーキテクチャ・最適化の研究を全利用者に対して遮断し、自社の内部研究モデルは対象外とした。米国の研究所が中国に対して「6〜12か月以上先行することはまれ」との認識が理由に挙げられた。",
+    "台湾経済部は、米商務省が18日に実体リストへ加えた台湾企業10社と個人2人の輸出記録を調査すると表明し、一部は既に台湾の検察が起訴済みだと明らかにした。王毅外相は世界AI協力機構の理事会初会合で「シリコンのカーテン」に反対し、国連主導の規則体系と途上国への主権モデル支援を打ち出した。",
+    "上院では給与引き上げと軍事建設に絞る「スキニーNDAA」が浮上したが、ウィッカー軍事委員長は完全版の採決を求めている。ジェームズタウン財団は、許可閾値を下回るNvidiaのJetsonモジュールが中国の軍用無人機とロボットの中核にあると分析し、エッジチップを対象とする規制設計を提言した。"
+  ],
+  "lead_points_en": [
+    "The full text of the Defense Buildup Program released by Japan's Ministry of Defense allocates about ¥4 trillion in contract value to unmanned assets and about ¥4 trillion to AI, command-and-control and intelligence, and relies on AI-enabled swarm control and collaborative combat aircraft to supply the \"mass\" of air operations. On the same day Anthropic said its next Opus model will block pretraining research, Taiwan opened an investigation into ten of its companies placed on the Entity List, and China launched its AI cooperation body in Shanghai. Documents that set the scale of implementation and institutions that limit the spread of capability are moving at once.",
+    "The program gives the MSDF three unmanned-aircraft units and the GSDF a multipurpose unmanned aircraft unit, and sets about 410 fighters and CCA among roughly 500 operational aircraft a decade out. Kyodo reports that the FY2027 defense budget request will exceed ¥13 trillion including US force realignment costs and will create an MSDF drone unit under the Surface Fleet. The text contains no explicit provision on human involvement or standards for autonomous operation.",
+    "To contain the spread of \"compute multipliers,\" Anthropic will block pretraining data, architecture and optimizer research for all users on its next Opus model while exempting its own internal research models. The company cites the view that US labs are \"rarely more than six to 12 months ahead\" of China.",
+    "Taiwan's Ministry of Economic Affairs said it will examine the export records of ten Taiwanese firms and two individuals added to the Entity List on 18 December, some of whom Taiwanese prosecutors have already indicted. Foreign Minister Wang Yi, at the first council plenary of the World AI Cooperation Organization, opposed a \"silicon curtain\" and offered sovereign-model support to developing countries under a UN-led rulebook.",
+    "A \"skinny NDAA\" limited to pay raises and military construction has surfaced in the Senate, while Armed Services Chairman Wicker insists on a vote on the full bill. The Jamestown Foundation finds that Nvidia Jetson modules below the licensing threshold sit at the core of China's military drones and robots, and proposes export rules that treat edge chips separately."
+  ],
+  "items": [
+    {
+      "id": "cl-20261220-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 3,
+      "title_ja": "整備計画本文で無人アセット4兆円・AI基盤4兆円が判明　27年度予算案は13兆円超、海自に無人機部隊",
+      "title_en": "Buildup Program text shows ¥4 trillion for unmanned assets and ¥4 trillion for AI infrastructure; FY2027 request tops ¥13 trillion with an MSDF drone unit",
+      "lead_ja": "防衛省は12月18日に閣議決定された国家防衛戦略と防衛力整備計画の本文と概要を公開し、19日には解説資料を追加した。本文は無人アセット防衛能力に契約額で約4兆円（旧計画約1兆円）、AI・指揮統制・情報関連に約4兆円（同約2兆円）を充て、おおむね10年後の作戦用航空機約500機のうち戦闘機と協調型戦闘無人機（CCA）で約410機とする。共同通信は19日、年内に編成する2027年度防衛省予算案が米軍再編経費を含め過去最大の13兆円超となり、海上自衛隊に無人機を専門に運用する部隊を新設すると報じた。",
+      "lead_en": "The Ministry of Defense has published the full text and outlines of the National Defense Strategy and Defense Buildup Program adopted by the Cabinet on 18 December, adding explanatory material on 19 December. The text allocates about ¥4 trillion in contract value to unmanned asset defense capability (about ¥1 trillion in the previous plan) and about ¥4 trillion to AI, command-and-control and intelligence (about ¥2 trillion), and sets fighters and collaborative combat aircraft (CCA) at about 410 of roughly 500 operational aircraft a decade from now. Kyodo reported on 19 December that the FY2027 defense budget request to be compiled this month will exceed ¥13 trillion including US force realignment costs, a record, and will create a Maritime Self-Defense Force unit dedicated to operating drones.",
+      "sections": [
+        {
+          "heading_ja": "群管制とCCAが示す無人化の到達点",
+          "heading_en": "Swarm control and CCA mark the reach of unmanned operations",
+          "paragraphs_ja": [
+            "防衛力整備計画は、無人化・省人化を進めて「無人アセットを中心とした防衛体制」と有人・無人のベストミックスを確立すると定め、安価で大量に運用するUAV・USV・UUV・UGVの整備を掲げた。概要の事業一覧には艦艇対処用UAV、艦載型UAV、哨戒用UAV、スタンド・オフ防衛用UAV、滞空型UAV（MQ-9B）、CCA、迎撃UAV、早期警戒UAV、哨戒用USV・UUV、汎用小型UGV、ヒューマノイドの研究開発までが並び、事業費は約4兆円である。",
+            "運用面では、AIとアルゴリズムで多数の無人機を少人数で運用する「群管制を含む無人機同時管制能力」の強化が明記された。装備の最適化では、陸自が戦闘ヘリと観測ヘリを多用途UAVで機能代替して用途廃止し、海自はMQ-9Bの活用でP-1の整備数量を61機から55機に見直し、空自は有人機の増勢によらずCCAの導入で航空作戦の「量」を確保する。おおむね10年後の作戦用航空機約500機のうち戦闘機とCCAが約410機とされ、CCAの内数は示されていない。"
+          ],
+          "paragraphs_en": [
+            "The Defense Buildup Program commits to unmanned and labor-saving operations, establishing \"a defense posture centered on unmanned assets\" and a best mix of crewed and uncrewed systems, and to fielding inexpensive UAVs, USVs, UUVs and UGVs in large numbers. The outline's project list runs from anti-ship UAVs, shipborne UAVs, patrol UAVs, stand-off defense UAVs and the MQ-9B through CCA, interceptor UAVs, early-warning UAVs, patrol USVs and UUVs and small general-purpose UGVs to research on humanoids, with project costs of about ¥4 trillion.",
+            "On the operational side, the plan specifies strengthening \"simultaneous drone control capability, including swarm control,\" so that a small number of personnel can operate many drones with AI and algorithms. In the equipment optimization chapter, the GSDF retires attack and observation helicopters as multipurpose UAVs take over their functions, the MSDF cuts the P-1 buy from 61 to 55 aircraft by using the MQ-9B, and the ASDF secures the \"mass\" of air operations by introducing CCA rather than adding crewed aircraft. Fighters and CCA account for about 410 of roughly 500 operational aircraft a decade out; the CCA share is not broken out."
+          ]
+        },
+        {
+          "heading_ja": "複数モデルを使い分けるAI意思決定基盤",
+          "heading_en": "An AI decision-support base that switches among several models",
+          "paragraphs_ja": [
+            "国家防衛戦略はAIを「安全保障上の優位性を左右する戦略的技術」と位置づけ、「意思決定の優勢」をAIによる情報処理で確保するとした。整備計画はAIを活用した意思決定支援システムと次世代AIプラットフォームの構築を掲げ、特定のAIモデルへの依存を避けるために複数モデルを用途に応じて使い分ける方針を示した。概要では指揮統制・情報関連の約4兆円のうち防衛省クラウドが1.25兆円、防衛情報通信基盤（DII）が0.4兆円を占め、意思決定支援システムとAIオーケストレーターは数百億円規模である。",
+            "一方で、本文には自律的な無人アセットの運用における人間の関与や、AIが関与する意思決定の権限配分を定める明示的な規定は確認できない。有人と無人を任務や脅威に応じて組み合わせ、陸自では「隊員及び有人アセットを中核としつつ無人アセットを効果的に活用」するとの記述にとどまる。したがって運用基準の具体化は、今後の防衛省の規則類と国会審議に委ねられる。"
+          ],
+          "paragraphs_en": [
+            "The National Defense Strategy calls AI \"a strategic technology that determines security advantage\" and seeks \"decision superiority\" through AI-enabled information processing. The Buildup Program commits to an AI decision-support system and a next-generation AI platform, and states that several models will be used for different purposes to avoid dependence on any one AI model. In the outline, the Defense Ministry cloud accounts for ¥1.25 trillion and the Defense Information Infrastructure (DII) for ¥0.4 trillion of the roughly ¥4 trillion for command-and-control and intelligence, while the decision-support system and an AI orchestrator are in the tens of billions of yen.",
+            "At the same time, the text contains no explicit provision on human involvement in operating autonomous unmanned assets or on how decision authority is allocated when AI is involved. It goes no further than combining crewed and uncrewed systems according to mission and threat, and, for the GSDF, \"using unmanned assets effectively while keeping personnel and crewed assets at the core.\" Concrete operating standards are therefore left to forthcoming ministry regulations and Diet deliberations."
+          ]
+        },
+        {
+          "heading_ja": "三自衛隊の無人機部隊新編と定員1万人減",
+          "heading_en": "New drone units in all three services and a 10,000 cut in GSDF strength",
+          "paragraphs_ja": [
+            "部隊編成では、陸自が全作戦基本部隊にUGV・UAVを増強配備し、多用途無人航空機部隊とスタンド・オフ防衛用UAVの運用部隊を新編する。海自は無人アセットの運用部隊を新編し、将来は運用・研究開発・整備を一元的に担う体制を目指す。別表Bはおおむね10年後の海自の無人機部隊を3個隊、陸自に1個多用途無人航空機部隊と記し、空自は2026年度中に宇宙作戦集団を新編して航空宇宙自衛隊に改編する。陸自の常備自衛官定数は約14.9万人から13.9万人へ1万人減る。",
+            "共同通信が19日に報じた2027年度予算案は、この計画の初年度分にあたる。海自の無人機運用部隊は護衛艦や掃海部隊を束ねる水上艦隊の下に置かれ、中国の海洋進出への抑止力向上と省人化が狙いとされる。予算案はVLS搭載潜水艦の建造に向けた基盤整備と潜水艦発射型の極超音速ミサイルの開発に着手し、2026年度当初予算の約9兆円から米軍再編経費などを含めて13兆円超に増える見通しである。無人機の機数や金額の内訳は報道の範囲では示されていない。"
+          ],
+          "paragraphs_en": [
+            "On force structure, the GSDF adds UGVs and UAVs to every basic operational unit and forms a multipurpose unmanned aircraft unit and a unit operating stand-off defense UAVs. The MSDF forms units to operate unmanned assets and aims eventually at a single organization for their operation, R&D and maintenance. Annex B lists three MSDF unmanned-aircraft units and one GSDF multipurpose unmanned aircraft unit a decade out, and the ASDF stands up a Space Operations Group and becomes the Air and Space Self-Defense Force within FY2026. The GSDF's regular personnel ceiling falls by 10,000, from about 149,000 to 139,000.",
+            "The FY2027 budget request Kyodo reported on 19 December is the first-year installment of this program. The MSDF drone unit will sit under the Surface Fleet, which groups destroyers and mine-countermeasure forces, with deterrence of China's maritime expansion and labor saving cited as the aims. The request begins groundwork for building VLS-equipped submarines and development of a submarine-launched hypersonic missile, and rises from about ¥9 trillion in the FY2026 initial budget to more than ¥13 trillion including US force realignment costs. The reporting gives no breakdown of drone numbers or amounts."
+          ]
+        },
+        {
+          "heading_ja": "66.3兆円と契約額70兆円の内訳",
+          "heading_en": "Inside ¥66.3 trillion and ¥70 trillion in contracts",
+          "paragraphs_ja": [
+            "所要経費の章は、2027〜2031年度の防衛力整備の水準を66.3兆円程度とし、これは契約額とは異なると明記した。契約額（物件費）は70兆円程度で、期間内の歳出36.8兆円と期間外の歳出33.2兆円に分かれ、新たな独立行政法人を通じた財政投融資等が5年間で2〜3兆円程度加わる。2031年度の防衛関係費は13.5兆円程度である。",
+            "契約額の配分は、スタンド・オフ防衛能力が約5兆円から約8兆円台半ば、統合防空ミサイル防衛能力が約3兆円から約6兆円台半ば、無人アセット防衛能力が約1兆円から約4兆円、維持整備費・可動確保が約9兆円から約15兆円に増え、宇宙とサイバーはそれぞれ約1兆円で据え置かれた。その結果、増分の多くは打撃・防空・無人化と稼働率に向かい、サイバーと宇宙は人材と基盤整備が中心となる構成である。"
+          ],
+          "paragraphs_en": [
+            "The chapter on required expenditure sets the level of defense buildup for FY2027–2031 at about ¥66.3 trillion and states that this differs from the contract amount. Contracts (materiel costs) come to about ¥70 trillion, split into ¥36.8 trillion of outlays within the period and ¥33.2 trillion beyond it, with ¥2–3 trillion in fiscal investment and loans through a new incorporated administrative agency over five years. Defense-related spending in FY2031 is about ¥13.5 trillion.",
+            "By contract value, stand-off defense rises from about ¥5 trillion to the mid-¥8 trillions, integrated air and missile defense from about ¥3 trillion to the mid-¥6 trillions, unmanned asset defense from about ¥1 trillion to about ¥4 trillion and maintenance and availability from about ¥9 trillion to about ¥15 trillion, while space and cyber stay at about ¥1 trillion each. Most of the increase therefore goes to strike, air defense, unmanned systems and readiness, with cyber and space built mainly around personnel and infrastructure."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月下旬の2027年度予算案の閣議決定と、無人アセット・AI関連の初年度配分。概要p.9–10の事業ごとの機数・金額の対応関係。2027年1月の通常国会での三文書審議と、人間の関与・自律運用の基準に関する質疑。",
+      "watch_next_en": "Cabinet approval of the FY2027 budget in late December and the first-year allocation for unmanned assets and AI. The mapping of quantities and amounts to individual projects on pp. 9–10 of the outline. Diet deliberation on the three documents from January 2027, including questions on human involvement and standards for autonomous operation.",
+      "japan_relevance": true,
+      "date": "2026-12-19",
+      "stage": "announced",
+      "publisher": "防衛省／共同通信",
+      "publisher_en": "Ministry of Defense (Japan) / Kyodo News",
+      "sources": [
+        {
+          "title": "防衛力整備計画（令和8年12月18日閣議決定）本文",
+          "url": "https://www.mod.go.jp/j/policy/agenda/guideline/plan/pdf/plan.pdf",
+          "publisher": "防衛省",
+          "date": "2026-12-18",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "国家防衛戦略（令和8年12月18日閣議決定）本文",
+          "url": "https://www.mod.go.jp/j/policy/agenda/guideline/strategy/pdf/strategy.pdf",
+          "publisher": "防衛省",
+          "date": "2026-12-18",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "防衛力整備計画の概要",
+          "url": "https://www.mod.go.jp/j/policy/agenda/guideline/plan/pdf/plan_outline.pdf",
+          "publisher": "防衛省",
+          "date": "2026-12-18",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "「国家安全保障戦略」・「国家防衛戦略」・「防衛力整備計画」（令和８年１２月１８日閣議決定）",
+          "url": "https://www.mod.go.jp/j/policy/agenda/guideline/index.html",
+          "publisher": "防衛省",
+          "date": "2026-12-19",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "海自、無人機運用隊を新設へ",
+          "url": "https://daily.co.jp/society/main/2026/12/19/0021153679.shtml",
+          "publisher": "共同通信（デイリースポーツ転載）",
+          "date": "2026-12-19",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "27年度の防衛省予算案 全容が判明",
+          "url": "https://www.beloud.com/news/153282239",
+          "publisher": "共同通信（Yahoo!ニュース経由、Beloud転載）",
+          "date": "2026-12-19",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "c2-decision",
+        "industry-procurement"
+      ],
+      "actors": [
+        "JP",
+        "CN"
+      ],
+      "doc_type": "strategy",
+      "forums": [],
+      "kill_chain": [
+        "decide",
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261219-01"
+    },
+    {
+      "id": "cl-20261220-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "Anthropic、次期Opusで事前学習研究を遮断　「計算倍率」の拡散を防ぐと説明、内部モデルは対象外",
+      "title_en": "Anthropic to block pretraining research on its next Opus, citing the spread of \"compute multipliers\"; internal models exempt",
+      "lead_ja": "Anthropicは12月18日、次期Opusモデルから大規模言語モデルの事前学習に関する研究を遮断すると発表した。責任あるスケーリング責任者サム・マカンディッシュ氏名義の文書は、学習に必要な計算量を減らす「計算倍率」が一度発見されると封じ込めが難しいとし、公開モデルの能力をこの分野でOpus 5.5から大きく進めない方針を示した。遮断は全利用者に既定で適用され、自社の内部研究モデルは対象外である。",
+      "lead_en": "On 18 December Anthropic announced that, starting with its next Opus model, it will block research on large-language-model pretraining. The post, under the name of Responsible Scaling Officer Sam McCandlish, argues that \"compute multipliers\"—algorithmic improvements that cut the compute needed for training—are hard to contain once discovered, and sets a policy of not advancing released models substantially beyond Claude Opus 5.5 in this area. The blocks apply to all users by default; the company's internal research models are exempt.",
+      "sections": [
+        {
+          "heading_ja": "遮断の範囲と実装：データ・アーキテクチャ・最適化",
+          "heading_en": "Scope and implementation: data, architectures, optimizers",
+          "paragraphs_ja": [
+            "遮断の対象は、事前学習データ、トークナイザー、モデルアーキテクチャ、最適化手法、スケーリングに関する作業で、モデル規模を問わない。強化学習とカーネル（GPU向け低レベルコード）の多くは当面対象外とし、将来は強化学習を含めて拡大する可能性があるとした。金融モデルや推薦システム、不正検知など大規模言語モデル以外の機械学習は対象外である。",
+            "遮断は利用者に見える形で行われ、アプリでは自動的に旧モデルに切り替わり、API開発者はオプトインで同じ挙動を選べる。これとは別に、Fable 5.2以降は学習段階で事前学習手法・アーキテクチャ・カーネルの能力向上を意図的に抑える調整を加えている。この調整はモデルの知識の範囲を狭めるもので振る舞いを変えない設計だと説明され、同社は6月に導入した安全策が利用者に知らせずに回答の質を下げていたことを認め、誤った選択だったと述べた。"
+          ],
+          "paragraphs_en": [
+            "The blocks cover work on pretraining data, tokenizers, model architectures, optimizers and scaling, at all model sizes. Most reinforcement learning and kernel work (low-level GPU code) is left outside the blocks for now, with a possible later extension that could include RL. Machine learning outside large language models—financial models, recommendation systems, fraud detection—is not targeted.",
+            "The blocks are visible: in Anthropic's apps the request falls back automatically to an earlier model, and API developers can opt in to the same behavior. Separately, since Fable 5.2 the company has made training changes that deliberately slow improvement in pretraining methods, architectures and kernels. These changes narrow what the model knows rather than altering how it behaves, the post says; the company also acknowledged that a safeguard introduced in June had degraded responses without telling users, calling that the wrong choice."
+          ]
+        },
+        {
+          "heading_ja": "中国との距離と「人間の統制」を理由に",
+          "heading_en": "Distance from China and \"human control\" as the rationale",
+          "paragraphs_ja": [
+            "文書は三つのリスクを挙げる。危険なモデルの拡散、進歩が人間の統制を追い越すこと、そして中国の追い上げである。米国の研究所は最良の中国製モデルに対し「6〜12か月以上先行することはまれ」とし、中程度の計算倍率でも必要なチップが半減し、倍率は複合的に効くと説明した。チップの輸出管理は重要であり続けるが、アルゴリズムは封じ込めが難しいとの認識が、遮断を全利用者に及ぼす理由とされた。",
+            "併せて、次期の大規模な事前学習の開始をモデル重みの保全とアラインメントのために少なくとも6週間遅らせたこと、新しいフロンティアモデルを能力研究に用いる前に14日間の待機期間を試行していること、外部評価者に従業員並みのアクセスを与えていることを挙げた。立法面では、全てのフロンティア開発者に60〜90日程度の待機期間を課し、政府が学習や公開を止める権限を持つ法律を支持すると明記した。"
+          ],
+          "paragraphs_en": [
+            "The post names three risks: the spread of dangerous models, progress outpacing human control, and China catching up. It says US labs are \"rarely more than six to 12 months ahead\" of the best Chinese models, that a medium compute multiplier might halve chip requirements, and that multipliers compound. Export controls on chips remain important, it argues, but algorithms are harder to contain—which is why the blocks apply to everyone.",
+            "It also notes that the company delayed its next major pretraining run by at least six weeks, mainly for model-weight security and alignment; that it is testing a 14-day waiting period before new frontier models are used for capabilities research; and that external evaluators receive employee-like access. On legislation, it states support for laws applying to all frontier developers with waiting periods of about 60–90 days and government authority to halt training runs or releases."
+          ]
+        },
+        {
+          "heading_ja": "自社の内部モデルは対象外という非対称",
+          "heading_en": "The asymmetry of exempting its own internal models",
+          "paragraphs_ja": [
+            "遮断は公開モデルに限られ、Anthropic内部の研究モデルには適用されない。同社は12月初めにAI研究開発リスクを「不確実」に引き上げ、OpenAIは12月15日に「完全な再帰的自己改善は追求しない」と定義付きで宣言しており、今回の措置はフロンティア企業が自社の研究加速と外部への能力提供を切り分ける流れの中にある。",
+            "一方で、4州の司法長官は高リスクモデルの学習停止を求めて提訴し、ジェフリーズ次期下院議長は再帰的自己改善の規制を掲げており、公開モデルだけを制限する設計がこれらの要求にどこまで応えるかは定まっていない。同社は正当な研究や無関係な作業が誤って遮断される場合があると認めており、12月に暗号研究の制限撤回を求めた研究者の書簡に続く学術側の反応が予想される。"
+          ],
+          "paragraphs_en": [
+            "The blocks apply only to released models; Anthropic's internal research models are exempt. The company raised its AI R&D risk assessment to \"uncertain\" in early December, and OpenAI declared on 15 December, with a definition attached, that it is \"not pursuing full recursive self-improvement.\" The new measure fits a pattern in which frontier labs separate acceleration of their own research from the capability they provide to others.",
+            "At the same time, four state attorneys general are suing to halt training of high-risk models and incoming Speaker Jeffries has called for regulation of recursive self-improvement, and it remains unsettled how far restricting only public models answers those demands. The company concedes that legitimate research and unrelated work may be blocked by mistake, and an academic response is likely to follow the December researchers' letter that sought reversal of the cryptography restrictions."
+          ]
+        }
+      ],
+      "watch_next_ja": "次期Opusモデルの公開時の遮断の実装と誤検知の報告。1月とされる次期事前学習の開始の有無。次期議会でのAI安全法案における60〜90日の待機期間条項の扱い。",
+      "watch_next_en": "Implementation of the blocks and reports of false positives when the next Opus model ships. Whether the next pretraining run starts in January as planned. Treatment of 60–90-day waiting periods in AI safety bills in the next Congress.",
+      "japan_relevance": false,
+      "date": "2026-12-18",
+      "stage": "",
+      "publisher": "Anthropic",
+      "publisher_en": "Anthropic",
+      "sources": [
+        {
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "publisher": "Anthropic",
+          "date": "2026-12-18",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Sam McCandlish on X: We're expanding our safeguards on the use of Claude for AI research",
+          "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+          "publisher": "X（Sam McCandlish）",
+          "date": "2026-12-18",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "Anthropic expands Claude safeguards on AI research",
+          "url": "https://www.cnbc.com/2026/12/19/anthropic-expands-claude-safeguards-on-ai-research.html",
+          "publisher": "CNBC",
+          "date": "2026-12-19",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "compute-export",
+        "governance-norms"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261213-03"
+    },
+    {
+      "id": "cl-20261220-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "台湾経済部、米実体リスト入りの10社・2人を調査へ　一部は起訴済み、転用経路の中心は物流業者",
+      "title_en": "Taiwan's MOEA to investigate ten firms and two individuals on the US Entity List; some already indicted, logistics firms at the center",
+      "lead_ja": "台湾の経済部は12月19日、米商務省産業安全保障局（BIS）が18日に実体リストへ追加した47者のうち台湾の企業10社と個人2人について、輸出記録の分析と業者への訪問調査を行い、米側と協力して違法な積み替えを取り締まると表明した。対象の一部は既に台湾の地方検察署が起訴している。追加された台湾企業のうち8社は先端半導体とサーバーの「超知能」開発向け無許可転用、2社はエンドユース確認での「遅延・回避・誤導」が理由とされた。",
+      "lead_en": "On 19 December Taiwan's Ministry of Economic Affairs said it will analyze export records and visit the ten Taiwanese companies and two individuals among the 47 parties the US Bureau of Industry and Security added to the Entity List on 18 December, and will work with the United States against illegal transshipment. Some of those listed have already been indicted by Taiwanese district prosecutors. Eight of the Taiwanese companies were cited for diverting advanced semiconductors and servers to unauthorized end users for \"superintelligence\" development, and two for \"dilatory, evasive or misleading\" conduct during end-use checks.",
+      "sections": [
+        {
+          "heading_ja": "10社の内訳：Ubitusと物流4社",
+          "heading_en": "The ten firms: Ubitus and four logistics companies",
+          "paragraphs_ja": [
+            "台北タイムズによれば、転用関与を理由とする8社は德晉科技（Skardin）、優必達台湾（Ubitus Taiwan）、台湾天虎国際物流、飛虎智能、華運国際物流、長頴国際貿易（Long Wins）、商富、塞席爾商速朋科技（Super Pendl）で、物流・貿易業者が半数を占める。個人2人は速朋科技台湾支店のマネージャー彭志龍氏と長頴に関係する王凱平氏である。瑞仕通科技（Redstone）とAlprotekは「転用の受け入れ難いリスク」を理由に脚注4の対象ともなり、Alprotekは中国（香港住所）でも重複して指定された。",
+            "47者は12の国・地域にまたがり、台湾のほかブラジル、中国、フランス、インドネシア、日本、マレーシア、パキスタン、シンガポール、韓国、タイ、UAEが含まれる。規則は18日に発効し、連邦官報への正式掲載は22日の予定である。Skardinは関与を元従業員の個人的行為だと説明していると台湾メディアが伝えている。"
+          ],
+          "paragraphs_en": [
+            "According to the Taipei Times, the eight companies cited for diversion are Skardin Industrial, Ubitus Taiwan, Air Tiger Express Logistics (Taiwan), Flying Tiger Technology, Fortune Global Logistics, Long Wins, Shang Fu and Super Pendl Technology—half of them logistics or trading firms. The two individuals are Peng Zhi-long, a manager at Super Pendl's Taiwan branch, and Wang Kai-ping, associated with Long Wins. Redstone Auto Electrics and Alprotek Technology were listed for posing an \"unacceptable risk of diversion\" and also designated under footnote 4; Alprotek appears a second time under China with a Hong Kong address.",
+            "The 47 parties span 12 countries and territories: besides Taiwan, Brazil, China, France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Thailand and the UAE. The rule took effect on 18 December, with formal Federal Register publication scheduled for 22 December. Taiwanese media report that Skardin attributes its involvement to the personal conduct of a former employee."
+          ]
+        },
+        {
+          "heading_ja": "経済部の三点対応と起訴済み案件",
+          "heading_en": "The ministry's three-point response and existing indictments",
+          "paragraphs_ja": [
+            "経済部は三点を示した。第一に、これまで検察・調査機関の捜査に協力して資料を提供してきており、今後も米側と協力して不法行為を取り締まる。第二に、関係企業の輸出資料を分析し業者を訪問する。第三に、法規の基礎を強化して執法を徹底し、業界団体を通じた周知で違法な積み替えを防ぐ。関係する業界団体に文書を送って法令遵守を促し、今年度は説明会を18回開いたとし、「暴利を図って法を試すな」と警告した。",
+            "対象の一部が既に起訴済みである点は、台湾の捜査が米側の指定に先行していたことを示す。一方で、どの企業・個人が起訴されたか、またUbitusの指定が台湾本社と日本法人の双方に及ぶ経緯は、19日時点の経済部の説明では明らかにされていない。したがって今後の焦点は、台湾側の起訴内容と米側の指定理由の対応関係、および台湾の輸出管理法規の改正の有無に移る。"
+          ],
+          "paragraphs_en": [
+            "The ministry set out three points. First, it has repeatedly cooperated with prosecutors and investigators and provided information, and will keep working with the United States against illegal activity. Second, it will analyze the export data of the companies involved and visit them. Third, it will strengthen the legal basis, enforce the rules and work through trade associations to prevent illegal transshipment. It said it is writing to the relevant associations to urge compliance, has held 18 outreach sessions this year, and warned businesses against \"testing the law for windfall profits.\"",
+            "That some of those listed have already been indicted shows that Taiwan's investigations preceded the US designations. What the ministry's 19 December statement leaves open is which companies and individuals were indicted, and how Ubitus came to be designated in both its Taiwan headquarters and its Japanese subsidiary. The focus therefore shifts to how Taiwan's indictments correspond to the US grounds for listing, and to whether Taiwan amends its export-control rules."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月22日の連邦官報掲載と規則本文の指定理由。台湾検察の起訴内容の公表。経済部の輸出資料分析と業者訪問の結果。2027年1月19日の経過措置の終了。",
+      "watch_next_en": "Federal Register publication on 22 December and the grounds stated in the rule text. Disclosure of the Taiwanese indictments. Results of the ministry's export-data analysis and company visits. End of the transition period on 19 January 2027.",
+      "japan_relevance": false,
+      "date": "2026-12-19",
+      "stage": "",
+      "publisher": "台湾経済部",
+      "publisher_en": "Ministry of Economic Affairs (Taiwan)",
+      "sources": [
+        {
+          "title": "Taiwan vows to fight illegal chip transshipments",
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869774",
+          "publisher": "Taipei Times",
+          "date": "2026-12-20",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "美擴大出口管制！台灣10家企業、2個人遭列實體清單 經濟部三點回應",
+          "url": "https://newtalk.tw/news/view/2026-12-19/1077845",
+          "publisher": "Newtalk新聞",
+          "date": "2026-12-19",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+          "publisher": "Bloomberg",
+          "date": "2026-12-19",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "compute-export"
+      ],
+      "actors": [
+        "TW",
+        "US",
+        "CN",
+        "JP"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261219-02"
+    },
+    {
+      "id": "cl-20261220-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "中国主導のWAICOが理事会初会合で始動　王毅外相は「シリコンのカーテン」に反対し国連主導の規則を主張",
+      "title_en": "China-led WAICO starts work at its first council plenary; Wang Yi opposes a \"silicon curtain\" and backs UN-led rules",
+      "lead_ja": "中国が主導する世界人工知能協力機構（WAICO）は12月19日、上海で理事会の初めての全体会合を開き、議事規則と事務局規程を採択して初代事務局長を任命した。王毅外相は演説で、AIを「シリコンのカーテン」の構築に使うことに反対し、国連主導のコンセンサスに基づく規則体系を支持すると述べた。軍事利用と輸出管理への直接の言及はなく、「無制限の開発と競争」を避けるための監視・警報・緊急対応の共同枠組みを提案した。",
+      "lead_en": "The China-led World Artificial Intelligence Cooperation Organization (WAICO) held the first plenary of its council in Shanghai on 19 December, adopting rules of procedure and secretariat regulations and appointing its first secretary-general. Foreign Minister Wang Yi said China opposes using AI to build a \"silicon curtain\" and supports a UN-led, consensus-based system of rules. The speech made no direct reference to military use or export controls, and proposed joint frameworks for monitoring, early warning and emergency response to avoid \"unrestrained development and competition.\"",
+      "sections": [
+        {
+          "heading_ja": "四つの提案と「シリコンのカーテン」",
+          "heading_en": "Four proposals and the \"silicon curtain\"",
+          "paragraphs_ja": [
+            "王外相は、世界のAIガバナンスが「断片化したまま」で先進国と途上国の優先順位が分かれていると診断し、四つの提案を示した。第一に連帯で、WAICOと国連のAIガバナンス過程を相互に補強し、強靱な産業・供給網を築く。第二に互恵で、需給の整合とオープンソース生態系の発展を図る。第三に安全と制御可能性で、監視・リスク警報・緊急対応を強化し、共同の政策枠組みと技術的な安全装置を構築する。第四に能力構築で、技術の普及と参入障壁の引き下げを進める。",
+            "「シリコンのカーテン」の語は米国の輸出管理と計算資源の囲い込みを念頭に置いたものと読めるが、演説は輸出管理も軍事AIも名指ししていない。王外相はAIを「人間の制御下」に置くべきだとし、7月の世界AI大会での習近平主席の発言を引いて「開放とウィンウィン」の原則を強調した。したがって中国の立場は、安全保障上の規制を批判しつつ、安全性の文言では米欧と重なる部分を残す構成である。"
+          ],
+          "paragraphs_en": [
+            "Wang diagnosed global AI governance as \"fragmented,\" with developed and developing countries holding divergent priorities, and offered four proposals. First, solidarity: WAICO and the UN's AI governance process should reinforce each other, and industrial and supply chains should be made resilient. Second, mutual benefit: align supply and demand and develop open-source ecosystems. Third, security and controllability: strengthen monitoring, risk warning and emergency response, and build joint policy frameworks and technical guardrails. Fourth, capacity building: spread technology and lower barriers to entry.",
+            "The \"silicon curtain\" reads as a reference to US export controls and the fencing-off of compute, but the speech named neither export controls nor military AI. Wang said AI should be kept \"under human control\" and, citing Xi Jinping's remarks at the World AI Conference in July, stressed \"openness and win-win.\" China's position thus criticizes security-driven restrictions while keeping language on safety that overlaps with that of the United States and Europe."
+          ]
+        },
+        {
+          "heading_ja": "主権モデル支援とグローバルサウスへの提供",
+          "heading_en": "Sovereign-model support and offers to the Global South",
+          "paragraphs_ja": [
+            "中国は主催国として、加盟国に対しAI戦略・法規制の経験共有、主権大規模モデルの展開・学習と高品質コーパスの整備、オープンソース生態系への資金・支援、専門研修枠の優先配分、AI気象早期警報システム「媽祖（MAZU）」の優先適用、AI関連の安全リスクへの対処支援を約束した。新華社によれば会合は2027年の優先事項について「幅広い合意」に達したが、加盟国数、事務局長の氏名、優先事項の中身は公表されていない。",
+            "WAICOは「AI分野で初の政府間国際機構」と位置づけられ、国連のグローバル・デジタル・コンパクト、AIガバナンスに関するグローバル対話、独立国際科学パネル、中国が推進したAI能力構築に関する総会決議を足場に据える。米国が中国との間に「AI事故」の二国間連絡経路を持ちつつ国連の枠組みから距離を置く中、中国は途上国向けの計算資源とモデルの提供を通じて規範形成の場を広げる構えである。"
+          ],
+          "paragraphs_en": [
+            "As host, China promised members experience-sharing on AI strategies, laws and regulations; support for deploying and training sovereign large models and building high-quality corpora; financing and assistance for an open-source ecosystem; priority places in specialized AI training; priority deployment of the MAZU AI meteorological early-warning system; and help in addressing AI-related security risks. Xinhua reports \"broad consensus\" on priorities for 2027, but the number of members, the secretary-general's name and the content of those priorities were not disclosed.",
+            "WAICO is presented as \"the first intergovernmental international organization in the AI field,\" building on the UN Global Digital Compact, the Global Dialogue on AI Governance, the Independent International Scientific Panel and a General Assembly resolution on AI capacity building that China promoted. While the United States maintains a bilateral channel with China for \"AI incidents\" but keeps its distance from UN frameworks, China is widening the venues for norm-setting by offering compute and models to developing countries."
+          ]
+        }
+      ],
+      "watch_next_ja": "WAICO事務局長の氏名と加盟国リストの公表。2027年の優先事項の具体化。国連「AIガバナンスに関するグローバル対話」の次回会合での中国提案。",
+      "watch_next_en": "Disclosure of the secretary-general's name and the member list. Specification of the 2027 priorities. China's proposals at the next meeting of the UN Global Dialogue on AI Governance.",
+      "japan_relevance": false,
+      "date": "2026-12-19",
+      "stage": "",
+      "publisher": "中国外交部",
+      "publisher_en": "Ministry of Foreign Affairs (China)",
+      "sources": [
+        {
+          "title": "Working Relentlessly for Our Shared Cause (Remarks by Wang Yi at the Plenary Session of the WAICO Council)",
+          "url": "https://www.fmprc.gov.cn/mfa_eng/wjbzhd/202612/t20261219_12082985.html",
+          "publisher": "中国外交部",
+          "date": "2026-12-19",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "World AI Cooperation Organization enters new phase of substantive operation",
+          "url": "https://english.news.cn/20261219/8c2cd948f2f4474781e727424aa20aea/c.html",
+          "publisher": "新華社",
+          "date": "2026-12-19",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "governance-norms",
+        "compute-export"
+      ],
+      "actors": [
+        "CN",
+        "UN",
+        "US"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261220-05",
+      "rank": 5,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "上院で「スキニーNDAA」が浮上　給与引き上げと軍事建設に限定、ウィッカー委員長は完全版を要求",
+      "title_en": "A \"skinny NDAA\" surfaces in the Senate, limited to pay raises and military construction; Wicker demands the full bill",
+      "lead_ja": "下院が2027会計年度国防授権法案（NDAA）の規則案を3度否決したことを受け、上院では給与引き上げと軍事建設など最低限の項目に絞る「スキニーNDAA」が選択肢として浮上した。ザ・ヒルが12月18日に報じたところでは、ラウンズ、クレイマー両共和党議員とスロットキン、ダックワース両民主党議員が条件付きで検討に前向きな一方、ウィッカー軍事委員長は1兆1,500億ドルの完全版の採決を求めている。1月3日には民主党が両院の多数派となり、未成立の法案は失効する。",
+      "lead_en": "After the House rejected the rule for the FY2027 National Defense Authorization Act three times, a \"skinny NDAA\" limited to essentials such as pay raises and military construction has emerged as an option in the Senate. The Hill reported on 18 December that Republicans Mike Rounds and Kevin Cramer and Democrats Elissa Slotkin and Tammy Duckworth are open to it with conditions, while Armed Services Chairman Roger Wicker is pressing for a vote on the full $1.15 trillion bill. Democrats take majorities in both chambers on 3 January, when any unpassed bill lapses.",
+      "sections": [
+        {
+          "heading_ja": "縮小版に残るものと落ちるもの",
+          "heading_en": "What a slimmed bill keeps and what it drops",
+          "paragraphs_ja": [
+            "縮小版はアダム・スミス下院軍事委員会筆頭委員が支持し、兵士の5％の給与引き上げと軍事建設の継続を中心とする。完全版に含まれるチップ輸出管理、ゴールデンドーム、四つ星の自律戦コマンドの新設などの政策条項は、縮小版の内容が定まっていないため扱いが未定である。クレイマー議員は「何もしないよりましなもの」なら支持するとし、リック・スコット議員は「中身次第」と留保した。",
+            "反対側では、ウィッカー委員長が完全版の採決に向けて「時間枠を実際に協議している」と述べ、ホーベン議員は縮小版を「十分」とは言えないとした。ケネディ議員は本会議の時間が乏しくスーン院内総務が上程しないとみる。したがって縮小版は、イラン問題で完全版が動かない場合の保険として位置づけられている。"
+          ],
+          "paragraphs_en": [
+            "The slimmed bill, backed by House Armed Services ranking member Adam Smith, centers on a 5 percent pay raise and continued military construction. The fate of policy provisions in the full bill—chip export controls, Golden Dome, a four-star Autonomous Warfare Command—is undetermined because the slim bill's contents are not yet fixed. Cramer would back \"anything that's better than doing nothing\"; Rick Scott said it \"depends what's in it.\"",
+            "On the other side, Wicker said senators are \"actually talking about a time frame\" for a vote on the full bill, and John Hoeven would not call a skinny bill \"good enough.\" John Kennedy doubts Majority Leader Thune will bring it up given scarce floor time. The slimmed bill therefore functions as insurance in case the Iran dispute keeps the full bill stuck."
+          ]
+        },
+        {
+          "heading_ja": "イラン条項と1,000億ドル補正が結ぶ膠着",
+          "heading_en": "The deadlock tying Iran language to a $100 billion supplemental",
+          "paragraphs_ja": [
+            "民主党はイランに対する将来の攻撃作戦を制限する文言を求め、ダックワース議員が交渉した条項が焦点である。同議員はホワイトハウスとの1,000億ドルの国防補正要求が妨げになっていると述べ、民主党は同額の非国防費の相殺も求める。ケイン議員は「違法な戦争」の授権に反対し、トランプ大統領はイラン制限を含むNDAAに拒否権を示唆している。",
+            "ジョンソン下院議長は1月3日までの72時間前招集の態勢を敷き、下院民主党は上院が成立させられない場合の代替案を準備している。NDAAが65年ぶりに成立しない事態と、縮小版で自律戦コマンドやAI関連条項が次期議会に先送りされる事態の両方が、12月末までの現実的な見通しとして残る。"
+          ],
+          "paragraphs_en": [
+            "Democrats want language restricting future offensive operations against Iran, and the provision negotiated by Duckworth is the crux. She says the White House's $100 billion defense supplemental request is the obstacle, and Democrats also want $100 billion in non-defense offsets. Tim Kaine refuses to authorize \"an illegal war,\" and President Trump has signaled a veto of any NDAA with Iran restrictions.",
+            "Speaker Johnson has put members on 72 hours' notice to return before 3 January, and House Democrats are preparing a fallback in case the Senate cannot pass a bill. Both a first failure to enact an NDAA in 65 years and a slimmed bill that defers the Autonomous Warfare Command and AI provisions to the next Congress remain realistic outcomes through the end of December."
+          ]
+        }
+      ],
+      "watch_next_ja": "年内の上院採決日程の有無。縮小版の条文公表と自律戦コマンド・輸出管理条項の扱い。1月3日の新議会での再提出。",
+      "watch_next_en": "Whether a Senate vote is scheduled before year-end. Publication of the slimmed text and the treatment of the Autonomous Warfare Command and export-control provisions. Reintroduction in the new Congress on 3 January.",
+      "japan_relevance": false,
+      "date": "2026-12-18",
+      "stage": "",
+      "publisher": "米上院",
+      "publisher_en": "US Senate",
+      "sources": [
+        {
+          "title": "'Skinny NDAA' gains traction, but key senators demand vote on full $1.15T defense bill",
+          "url": "https://www.yahoo.com/news/politics/articles/skinny-ndaa-gains-traction-key-004649531.html",
+          "publisher": "The Hill（Yahoo転載）",
+          "date": "2026-12-18",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Senate Tries to Rescue NDAA",
+          "url": "https://thebostonreport.com/2026/12/18/senate-scrambles-to-save-ndaa-after-third-house-defeat/",
+          "publisher": "The Boston Report",
+          "date": "2026-12-18",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "GOP chairman: Trump needs to accept Iran restrictions in NDAA",
+          "url": "http://www.rollcall.com/2026/12/17/gop-chairman-trump-needs-to-accept-iran-restrictions-in-ndaa",
+          "publisher": "Roll Call",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "compute-export",
+        "governance-norms"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261218-05"
+    },
+    {
+      "id": "cl-20261220-06",
+      "rank": 6,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "Jetsonが中国軍のエッジAIを支えるとジェームズタウン財団　許可閾値未満のチップが無人機・ロボットへ",
+      "title_en": "Jamestown: Nvidia Jetson powers the PLA's edge AI, with below-threshold chips flowing into drones and robots",
+      "lead_ja": "米ジェームズタウン財団は12月17日付の『チャイナ・ブリーフ』で、Nvidiaの組込み向けAIモジュールJetsonが中国の軍用無人機、ロボット、ミサイル開発の中核にあると分析した。著者のサニー・チャン氏は2021年から2026年12月までの中国語論文5,000本超と調達記録を調べ、現行の米輸出管理がデータセンター向けGPUに集中し、許可閾値を下回るエッジチップを見落としていると指摘した。",
+      "lead_en": "In a 17 December China Brief, the Jamestown Foundation finds that Nvidia's embedded Jetson AI modules sit at the core of China's development of military drones, robots and missiles. Author Sunny Cheung reviewed more than 5,000 Chinese-language papers and procurement records from 2021 through December 2026 and argues that current US export controls focus on data-center GPUs and overlook edge chips that fall below the licensing threshold.",
+      "sections": [
+        {
+          "heading_ja": "兵器産業集団の調達記録が示す依存",
+          "heading_en": "Procurement records of the defense conglomerates show the dependence",
+          "paragraphs_ja": [
+            "報告は、12月3日に中国中央テレビが放映した「人型兵士」と武装ロボット犬の開発元である五八智能科技から始まる。同社は北方工業（NORINCO）系で、2026年8月にJetson Orinを「知能体コントローラ」用に調達し、12月にJetson ThorとOrinを発注した。NORINCO第214研究所、中国船舶集団の4研究所、中国航空工業集団の製造技術研究所、中国電子科技集団第11研究所、北京航空航天大学などが2023年から2026年11月にかけてJetsonを調達した記録が示された。",
+            "購入主体の多くは商務省のエンティティリストや国防総省の1260Hリストに載るが、Jetsonモジュール自体は許可を要する性能閾値を下回る。著者は、中国国内で合法的に買える品目ほど転用が容易であり、軍事エンドユーザー向けの許可要件には執行の隙間が残ると論じる。調達記録はサンプルであり企業名の一部が欠けている点は、報告自身が留保している。"
+          ],
+          "paragraphs_en": [
+            "The report opens with Wuba Intelligent Technology, developer of the \"humanoid soldier\" and armed robot wolves shown on CCTV on 3 December. A NORINCO affiliate, Wuba sought Jetson Orin boards for an \"intelligent agent controller\" in August 2026 and ordered Jetson Thor and Orin boards in December. Records show Jetson purchases from 2023 to November 2026 by NORINCO's 214th Research Institute, four CSSC institutes, AVIC's Manufacturing Technology Institute, CETC's 11th Institute and Beihang University, among others.",
+            "Many of the buyers appear on the Commerce Entity List or the Pentagon's 1260H list, yet Jetson modules themselves fall below the performance threshold that requires a license. The author argues that items legally purchasable inside China are the easiest to divert and that enforcement gaps remain in licensing requirements for military end users. The report itself notes that the procurement records are a sample and that some company names are truncated."
+          ]
+        },
+        {
+          "heading_ja": "国産代替の遅れを示す中国側の比較試験",
+          "heading_en": "Chinese benchmark tests show the lag in domestic substitutes",
+          "paragraphs_ja": [
+            "報告は中国側の評価を引く。2021年の国防科技大学の研究はJetson AGX Xavierを基準とし、華為のAtlas 200を「最高水準から遠い」と評価した。2026年12月の西北工業大学の研究では、Jetson Orin NXが毎秒48.6フレーム・精度55.7％に対し、Atlas 200Iは31.5フレーム・51.5％、RK3588は28.6フレーム・49.4％にとどまった。2025年のロボット用プロセッサ市場でNvidiaは約70％、中国企業は約5％のシェアと南方都市報が報じている。",
+            "用途は偵察（スペクトル画像）、電子戦（数秒で再学習するスペクトル感知）、追尾・照準（戦車・ヘリの認識）、兵器制御（ロケット飛行制御）に及ぶ。政策提言として著者は、エッジチップをデータセンター向けと分けて扱う規制設計を求める。この指摘は、Megaspeedをめぐるデータセンター級GPUの転用追及や、商務長官が予告した位置追跡規則が、組込み用途を対象外に置いたままである点を浮かび上がらせる。"
+          ],
+          "paragraphs_en": [
+            "The report cites Chinese assessments. A 2021 National University of Defense Technology study took the Jetson AGX Xavier as its benchmark and judged Huawei's Atlas 200 \"far from the top level.\" A December 2026 Northwestern Polytechnical University study recorded 48.6 frames per second at 55.7% accuracy for the Jetson Orin NX, against 31.5 fps and 51.5% for the Atlas 200I and 28.6 fps and 49.4% for the RK3588. Southern Metropolis Daily reports Nvidia held about 70% of the 2025 robot-processor market and Chinese firms about 5%.",
+            "Applications span reconnaissance (spectral imaging), electronic warfare (spectrum sensing that retrains in seconds), tracking and targeting (recognition of tanks and helicopters) and weapons control (rocket flight controllers). The author's policy recommendation is an export regime that treats edge chips separately from data-center parts. The point throws into relief that the pursuit of diverted data-center GPUs in the Megaspeed case, and the location-tracking rule the Commerce Secretary has promised, still leave embedded uses outside their scope."
+          ]
+        }
+      ],
+      "watch_next_ja": "商務長官が「1か月以内」とした位置追跡規則の対象範囲にエッジチップが含まれるか。次期議会での中国製AI利用規制とあわせた組込みチップ条項の有無。",
+      "watch_next_en": "Whether the location-tracking rule promised \"within a month\" by the Commerce Secretary covers edge chips. Whether the next Congress pairs restrictions on Chinese AI with provisions on embedded chips.",
+      "japan_relevance": false,
+      "date": "2026-12-17",
+      "stage": "",
+      "publisher": "ジェームズタウン財団",
+      "publisher_en": "The Jamestown Foundation",
+      "sources": [
+        {
+          "title": "Nvidia Powers PLA Edge AI in Emerging Era of Autonomy",
+          "url": "https://jamestown.substack.com/p/nvidia-powers-pla-edge-ai-in-emerging",
+          "publisher": "The Jamestown Foundation（China Brief）",
+          "date": "2026-12-17",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Nvidia Powers PLA Edge AI in Emerging Era of Autonomy",
+          "url": "https://www.realcleardefense.com/china/links/nvidia-powers-pla-edge-ai-in-emerging-era-of-autonomy-2026-12-19",
+          "publisher": "RealClearDefense",
+          "date": "2026-12-19",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "compute-export",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "think-tank",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261220-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "Nvidia取締役会、フアンCEO復帰前に国家情報長官・財務長官と協議と議会に説明　ブッカー議員は「大統領への言及がない」",
+      "title_en": "Nvidia board tells Congress it consulted the DNI and Treasury Secretary before reinstating Huang; Booker notes the letter omits the President",
+      "brief_text_ja": "Nvidia取締役会は議会宛ての書簡で、ジェンスン・フアンCEOが11月11日に辞任した翌日から政権高官と協議を始め、12〜16日にクレイトン国家情報長官やベセント財務長官と同社の国家・経済安全保障上の役割を話し合い、22日にヴァンス副大統領の安全保障顧問シムズ氏から復帰は安全保障上のリスクにならないとの見解を得たと説明した。ブッカー上院議員は、大統領が「直接・間接に話した」と述べているのに書簡が大統領に触れていないとして追加回答を求めた。上院銀行委員会のスコット委員長とウォーレン筆頭委員は、Nvidia法務責任者と取締役会、ケスラー商務次官に出席を求める書簡を送った。",
+      "brief_text_en": "In a letter to Congress, Nvidia's board said it began talks with senior administration officials the day after Jensen Huang resigned on 11 November, discussed the company's role in national and economic security with DNI Jay Clayton and Treasury Secretary Scott Bessent on 12–16 November, and on 22 November was told by Cliff Sims, national security adviser to Vice President Vance, that reinstating Huang posed no national security risk. Sen. Cory Booker demanded a further response, noting that the letter omits the President even though Trump has said he spoke to the board \"directly and indirectly.\" Senate Banking Chairman Tim Scott and ranking member Elizabeth Warren have written to Nvidia's general counsel, its board and Under Secretary Jeffrey Kessler asking them to appear.",
+      "japan_relevance": false,
+      "date": "2026-12-18",
+      "stage": "",
+      "publisher": "Nvidia取締役会／米上院",
+      "publisher_en": "Nvidia board / US Senate",
+      "sources": [
+        {
+          "title": "Nvidia board says it spoke to Clayton and Bessent after Huang resigned",
+          "url": "https://abcnews.com/Politics/nvidia-board-spoke-clayton-bessent-after-huang-resigned/story?id=139049233",
+          "publisher": "ABC News",
+          "date": "2026-12-18",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Bessent Spoke to Nvidia Board on Security, Company Tells Senator",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/bessent-spoke-to-nvidia-board-on-security-company-tells-senator",
+          "publisher": "Bloomberg Law",
+          "date": "2026-12-18",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "compute-export",
+        "industry-procurement"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261218-01"
+    },
+    {
+      "id": "cl-20261220-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシアの夜間攻撃は弾道ミサイル3発と無人機155機、うちジェット型127機　126機を無力化、14か所に着弾",
+      "title_en": "Russia's overnight attack: three ballistic missiles and 155 drones, 127 of them jet-powered; 126 neutralized, hits at 14 locations",
+      "brief_text_ja": "ウクライナ空軍は12月19日、18日18時からの夜間攻撃でロシアが弾道ミサイル3発と無人機155機（うちジェット推進型シャヘド127機）を投入し、7時30分時点で126機（ジェット型100機を含む）を撃墜または電子的に無力化したと発表した。着弾は14か所、残骸の落下は12か所で、弾道ミサイルはヴォロネジ州から発射された。ジェット型の比率は前日の192機中131機に続いて高水準にある。",
+      "brief_text_en": "Ukraine's Air Force said on 19 December that from 18:00 the previous evening Russia launched three ballistic missiles and 155 drones, 127 of them jet-powered Shaheds, and that 126 drones, including 100 jet-powered, had been shot down or electronically suppressed by 07:30. Impacts were recorded at 14 locations and debris at 12; the ballistic missiles came from Voronezh region. The jet-powered share remains high after 131 of 192 the previous night.",
+      "japan_relevance": false,
+      "date": "2026-12-19",
+      "stage": "",
+      "publisher": "ウクライナ空軍",
+      "publisher_en": "Air Force of Ukraine",
+      "sources": [
+        {
+          "title": "Russia Attacks Ukraine Overnight With Three Ballistic Missiles and 155 Drones",
+          "url": "https://en.lb.ua/news/2026/12/19/55260_russia_attacks_ukraine_overnight.html",
+          "publisher": "LB.ua",
+          "date": "2026-12-19",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Ukraine Daily — December 19, 2026",
+          "url": "https://thechrissampson.substack.com/p/ukraine-daily-december-19-2026-four",
+          "publisher": "Chris Sampson (Substack)",
+          "date": "2026-12-19",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Повітряні сили ЗС України (Telegram)",
+          "url": "https://t.me/kpszsu/106308",
+          "publisher": "ウクライナ空軍",
+          "date": "2026-12-19",
+          "kind": "primary",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261219-05"
+    },
+    {
+      "id": "cl-20261220-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ウクライナ大統領府顧問、ザポリージャの防空班を襲ったゲランは「機械視覚で目標ロック」と評価　映像は別の無人機が撮影",
+      "title_en": "Ukrainian presidential adviser assesses that the Geran which struck an air-defense team in Zaporizhzhia used \"machine-vision target lock\"; a second drone filmed it",
+      "brief_text_ja": "ウクライナ大統領府の防衛技術顧問セルヒー・ベスクレストノフ氏は12月18日、ザポリージャで機動防空班がロシアのゲラン無人機に攻撃された映像について、「メッシュ無線経路と機械視覚による目標ロックを使った攻撃であることは100％確実」と評価した。攻撃は別のロシア無人機から空撮され、数十のロシア側テレグラム・チャンネルが映像を公開したとし、防空部隊に映像の研究と空の常時監視を促した。機種、被害、発生日時は示されておらず、技術面の評価は同氏による映像の分析に基づく。",
+      "brief_text_en": "Serhii Beskrestnov, defense-technology adviser to Ukraine's president, said on 18 December of footage showing a Russian Geran drone attacking a mobile air-defense team in Zaporizhzhia that \"this is 100% a mesh radio channel and an attack with target lock using machine vision.\" A second Russian drone filmed the strike and dozens of Russian Telegram channels published it, he said, urging air-defense units to study the video and keep constant watch on the sky. The drone variant, casualties and timing were not given, and the technical assessment rests on his reading of the footage.",
+      "japan_relevance": false,
+      "date": "2026-12-18",
+      "stage": "",
+      "publisher": "ウクライナ大統領府（顧問の投稿）",
+      "publisher_en": "Office of the President of Ukraine (adviser's post)",
+      "sources": [
+        {
+          "title": "Russia Hits Mobile Air Defense Group in Zaporizhzhia With Auto-Homing Geran Drone",
+          "url": "https://www.kyivpost.com/post/93452",
+          "publisher": "Kyiv Post",
+          "date": "2026-12-19",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Ukraine Says Russian Geran Used Machine Vision to Strike Air Defense Team",
+          "url": "https://militaryai.ai/ukraine-says-russian-geran-used-machine-vision-to-strike-air-defense-team/",
+          "publisher": "Military AI",
+          "date": "2026-12-19",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261220-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "マイクロソフト、耐量子暗号への移行期限を2027年末に前倒し　AIモデルが現行暗号を突く可能性を理由に",
+      "title_en": "Microsoft pulls its post-quantum cryptography deadline forward to end-2027, citing the chance that AI models crack current encryption",
+      "brief_text_ja": "マイクロソフトは12月18日、主要製品とサービスをハイブリッド方式の耐量子暗号へ移行する期限を2029年から2027年末に前倒しすると発表した。Azure CTOのマーク・ルシノビッチ氏はブログで、量子計算機が実用化する前に新しいAIモデルが現行の暗号を突く可能性があるとし、ブルームバーグには「存亡に関わる」と述べた。OpenAIとAnthropicの未公開モデルが暗号の数学的弱点を見つけたとの公表と、AIが暗号系に「重大な脅威」をもたらすとのNSAの警告を受けた動きで、同社は暗号は破られていないとしつつ、6月に2033年から2029年へ前倒ししたばかりの期限をさらに縮めた。",
+      "brief_text_en": "On 18 December Microsoft said it is moving its deadline for migrating critical products and services to hybrid post-quantum cryptography from 2029 to the end of 2027. In a blog post, Azure CTO Mark Russinovich wrote that emerging AI models could exploit today's encryption before quantum computers become a practical threat, telling Bloomberg \"we view it as existential.\" The move follows disclosures by OpenAI and Anthropic that unreleased models found weaknesses in the mathematics behind some encryption, and an NSA warning that AI poses a \"significant threat\" to cryptographic systems; Microsoft says encryption has not been broken. The deadline had been moved from 2033 to 2029 only in June.",
+      "japan_relevance": false,
+      "date": "2026-12-18",
+      "stage": "",
+      "publisher": "マイクロソフト",
+      "publisher_en": "Microsoft",
+      "sources": [
+        {
+          "title": "Microsoft slashes quantum-safe deadline as encryption fears mount",
+          "url": "https://interestingengineering.com/ai-robotics/microsoft-post-quantum-cryptography-deadline",
+          "publisher": "Interesting Engineering",
+          "date": "2026-12-18",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+          "publisher": "CNBC",
+          "date": "2026-12-18",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "frontier-safety"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261220-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "楕円曲線暗号への攻撃法を示した清華大研究員、Codex経由で約10時間で構築後にアカウント停止とSCMP",
+      "title_en": "Tsinghua researcher behind the elliptic-curve attack says he built it via Codex in about 10 hours before his account was banned, SCMP reports",
+      "brief_text_ja": "楕円曲線暗号への理論的な攻撃法を発表した清華大学の博士研究員・張凱弈氏は、OpenAIのCodex経由でGPT-6.3 Astraを使い約10時間でアルゴリズムを構築した後、アカウントを突然停止されたとサウスチャイナ・モーニング・ポストに語った。手法は査読前のプレプリントで量子計算機を必要としないとされ、OpenAIは12月上旬に暗号研究に関する利用を制限する方針を示していた。停止の時期と理由についての同社の説明は報じられていない。",
+      "brief_text_en": "Zhang Kaiyi, the Tsinghua University postdoctoral researcher who published a theoretical attack on elliptic-curve cryptography, told the South China Morning Post that he built the algorithm in about 10 hours using GPT-6.3 Astra through OpenAI's Codex tool, after which his account was abruptly banned. The method, in a preprint that has not been peer-reviewed, is said to need no quantum computer; OpenAI had set out restrictions on cryptography-related use in early December. No explanation from the company of the timing or grounds for the ban was reported.",
+      "japan_relevance": false,
+      "date": "2026-12-19",
+      "stage": "",
+      "publisher": "South China Morning Post",
+      "publisher_en": "South China Morning Post",
+      "sources": [
+        {
+          "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned",
+          "publisher": "South China Morning Post",
+          "date": "2026-12-19",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "frontier-safety"
+      ],
+      "actors": [
+        "CN",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261219-08"
+    },
+    {
+      "id": "cl-20261220-12",
+      "rank": 12,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "NORINCOの「AI小銃」、可動銃身で自動ロックと中国中央テレビ　狙撃訓練の短縮を主張、試験データは未公表",
+      "title_en": "CCTV says NORINCO's \"AI rifle\" locks on with a movable barrel and claims sniper training can shrink to \"weeks, if not days\"; no test data released",
+      "brief_text_ja": "サウスチャイナ・モーニング・ポストは12月18日、中国兵器工業集団（NORINCO）が前週の珠海航空ショーで示した「AI搭載小銃」について、打撃・目標指示・感知・指揮の機能を一体化し、射手が概略の方向に向けて引き金を引くと可動銃身が自動で目標をロックすると報じた。中国中央テレビは視界に目標が入れば検知・識別・ロック・発射までを自動で行うと説明し、狙撃手の訓練期間を「数年から10年」から「数週間、あるいは数日」に短縮できるとする。試験データや配備時期は示されておらず、開発段階の構想である。",
+      "brief_text_en": "The South China Morning Post reported on 18 December that the \"AI-powered rifle\" NORINCO showed at the Zhuhai air show the previous week integrates strike, target designation, sensing and command functions: the shooter points roughly at the target and pulls the trigger, and a movable barrel locks on automatically. CCTV says that once a target is in view the rifle detects, identifies, locks on and fires on its own, and that sniper training could fall from \"years or even a decade\" to \"weeks, if not days.\" No test data or fielding timeline was given; the weapon is a concept under development.",
+      "japan_relevance": false,
+      "date": "2026-12-18",
+      "stage": "",
+      "publisher": "South China Morning Post",
+      "publisher_en": "South China Morning Post",
+      "sources": [
+        {
+          "title": "Will China's AI-powered smart rifle cut sniper training from a decade to days?",
+          "url": "https://www.scmp.com/news/china/military/article/3378558/chinas-coming-ai-powered-smart-rifle-could-cut-sniper-training-decade-days",
+          "publisher": "South China Morning Post",
+          "date": "2026-12-18",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws"
+      ],
+      "actors": [
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261220-13",
+      "rank": 13,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "欧州委、EDF2027年作業計画を採択　10億ユーロ・29テーマ、無人機スウォームの技術チャレンジを含む",
+      "title_en": "Commission adopts the EDF 2027 work programme: €1 billion across 29 topics, including a UAS-swarm technological challenge and AI-based multipurpose apertures",
+      "brief_text_ja": "欧州委員会は12月16日、欧州防衛基金（EDF）の2027年作業計画を採択した。10億ユーロで研究12・開発17の計29テーマを公募し、主要能力にAIを用いた多目的アパーチャ・送受信機、無人機を用いた安価な大量弾薬、海上の協調監視・交戦を含め、EU防衛イノベーション計画（EUDIS）の枠では無人航空機の群（スウォーム）に関する技術チャレンジを設ける。10月21日採択の防衛即応オムニバスに基づき中小企業への上乗せ率を5％から10％に引き上げ、試験・認証費用を最大100％補助するもので、2021年以降の採択は288件・約50億ユーロである。",
+      "brief_text_en": "On 16 December the European Commission adopted the European Defence Fund work programme for 2027: €1 billion across 29 topics (12 research, 17 development), with major capabilities including AI-based multipurpose apertures and transceivers, affordable drone-based mass munitions and naval collaborative surveillance and engagement, and a technological challenge on swarms of uncrewed aerial systems under the EU Defence Innovation Scheme. Under the Defence Readiness Omnibus adopted on 21 October, the SME bonus rises from 5% to 10% and testing, qualification and certification can be funded at up to 100%. Since 2021 the fund has supported 288 projects worth about €5 billion.",
+      "japan_relevance": false,
+      "date": "2026-12-16",
+      "stage": "solicitation",
+      "publisher": "欧州委員会",
+      "publisher_en": "European Commission",
+      "sources": [
+        {
+          "title": "Commission adopted the EDF Work Programme for 2027",
+          "url": "https://defence-industry-space.ec.europa.eu/commission-adopted-edf-work-programme-2027-2026-12-16_en",
+          "publisher": "欧州委員会（DG DEFIS）",
+          "date": "2026-12-16",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Commission adopted the EDF Work Programme for 2027",
+          "url": "https://www.eureporter.co/defence/2026/12/18/commission-adopted-the-edf-work-programme-for-2027/",
+          "publisher": "EU Reporter",
+          "date": "2026-12-18",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "EU"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [
+        "eu"
+      ],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-22",
+      "text_ja": "BISの47者追加規則の官報掲載。",
+      "text_en": "Federal Register publication of the BIS rule adding 47 parties."
+    },
+    {
+      "date": "2026-12-23",
+      "text_ja": "台湾国防部軍備局の無人機5機種2,299セット調達の業者説明会（台北・南港、10時）。",
+      "text_en": "Taiwan MND Armaments Bureau briefing for vendors on the 2,299-set, five-type drone procurement (Nangang, Taipei, 10:00)."
+    },
+    {
+      "date": "2026-12-24",
+      "text_ja": "正午：ラトニック商務長官の上院銀行委員会への追加質問回答の期限。",
+      "text_en": "Noon: deadline for Commerce Secretary Lutnick's answers to the Senate Banking Committee's follow-up questions."
+    },
+    {
+      "date": "2026-12-31",
+      "text_ja": "現行の国防授権の失効。ホワイトハウス協定の署名6社が内部統制の実施計画を公表する期限。Project Agincourtの指導部が調達・軍種類似の権限について議会と協議する期限。イスラエル軍の無人システム軍種の発足（12月末）。2027年度予算案の閣議決定（12月下旬の目安、防衛省予算案は13兆円超との報道）。",
+      "text_en": "Expiry of the current defense authorization. Deadline for the six signatories of the White House compact to publish implementation plans for internal controls. Deadline for Project Agincourt leadership to consult Congress on acquisition and service-like authorities. Stand-up of the IDF's unmanned-systems branch (end of December). Cabinet approval of Japan's FY2027 budget (late December; the MOD request is reported at over ¥13 trillion)."
+    },
+    {
+      "date": "2027-01-03",
+      "text_ja": "米連邦議会の新会期。民主党が両院の多数派に。NDAAと702条延長案が未成立なら両院の法案は失効。下院民主党がAI法案の推進を開始。バンホーレン議員のAI安全法案は100日以内。",
+      "text_en": "New US Congress convenes with Democratic majorities in both chambers. Unpassed NDAA and Section 702 bills lapse. House Democrats begin pushing AI legislation; Van Hollen's AI safety bill within 100 days."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "国防総省が自律戦コマンドの初代司令官候補を大統領に送付する期限（11月30日付の実施覚書）。",
+      "text_en": "Deadline for the Pentagon to send the President its nominee for the first commander of the Autonomous Warfare Command (30 November implementation memo)."
+    },
+    {
+      "date": "2027-01-10",
+      "text_ja": "米中貿易休戦の期限。NSPM-19の30日期限の目安：連邦機関によるインターネット露出システムの特定。",
+      "text_en": "Expiry of the US–China trade truce. Approximate 30-day NSPM-19 deadline: federal agencies identify internet-exposed systems."
+    },
+    {
+      "date": "2027-01-15",
+      "text_ja": "台湾国防部の無人機5機種2,299セット調達の開札。",
+      "text_en": "Bid opening for Taiwan MND's 2,299-set, five-type drone procurement."
+    },
+    {
+      "date": "2027-01-17",
+      "text_ja": "ラトニック長官が「1か月以内」とした規制対象チップの位置追跡・遠隔無効化規則の公表の目安。",
+      "text_en": "Approximate date for the chip location-tracking and remote-disablement rule Lutnick promised \"within a month.\""
+    },
+    {
+      "date": "2027-01-19",
+      "text_ja": "BISの47者追加規則の経過措置の終了。遠隔アクセス規則（暫定最終規則）のパブリックコメント期限。",
+      "text_en": "End of the transition period under the BIS 47-party rule. Comment deadline for the remote-access interim final rule."
+    },
+    {
+      "date": "2027-01-29",
+      "text_ja": "CISAがCDMツールの運用試験計画を完成させる期限（監察総監報告への回答）。",
+      "text_en": "Deadline for CISA to complete the CDM tool operational test plan (response to the inspector general)."
+    },
+    {
+      "date": "2027-01-31",
+      "text_ja": "ホワイトハウス協定の署名企業が最低限の内部統制を整備し、取締役会の独立委員会が確認する期限。Anthropicが延期した次期フロンティアモデルの事前学習の開始時期（2027年1月、さらに延びる可能性）。",
+      "text_en": "Deadline for compact signatories to put minimum internal controls in place, confirmed by independent board committees. Start of Anthropic's delayed next pretraining run (January 2027, possibly later)."
+    },
+    {
+      "date": "2027-02-09",
+      "text_ja": "NSPM-19の60日期限の目安：業務停止に直結するシステムの特定と、CISAによる安全なAI試験環境の働きかけ。",
+      "text_en": "Approximate 60-day NSPM-19 deadline: identification of systems whose failure halts operations, and CISA's push for secure AI test environments."
+    },
+    {
+      "date": "2027-02-17",
+      "text_ja": "遠隔アクセス規則の下で既存の海外サービスが許可を取得する期限。",
+      "text_en": "Deadline for existing overseas services to obtain licenses under the remote-access rule."
+    },
+    {
+      "date": "2027-02-28",
+      "text_ja": "イスラエル軍の宇宙旅団の発足（2月）。",
+      "text_en": "Stand-up of the IDF space brigade (February)."
+    },
+    {
+      "date": "2027-03-11",
+      "text_ja": "NSPM-19の90日期限の目安：露出システムごとのリスク評価と重要インフラ保護計画。",
+      "text_en": "Approximate 90-day NSPM-19 deadline: risk assessments per exposed system and critical-infrastructure protection plans."
+    },
+    {
+      "date": "2027-03-17",
+      "text_ja": "FISA第702条の監視を支える外国情報監視裁判所の認証の期限。",
+      "text_en": "Expiry of the FISC certifications underpinning Section 702 surveillance."
+    },
+    {
+      "date": "2027-03-19",
+      "text_ja": "暫定予算の期限。CAISSIの2027会計年度予算を含む歳出法案の節目。",
+      "text_en": "Expiry of the continuing resolution; milestone for appropriations including CAISSI's FY2027 budget."
+    },
+    {
+      "date": "2027-03-31",
+      "text_ja": "各軍省が自律戦コマンドの要員確保に関する実施計画を提出する期限（12月9日付のヘグセス覚書）。原潜導入の是非について政府が結論を得る「2027年度中」の起点。",
+      "text_en": "Deadline for the military departments' manning plans for the Autonomous Warfare Command (9 December Hegseth memo). Start of FY2027, the year by which Japan will decide on nuclear-powered submarines."
+    },
+    {
+      "date": "2027-06-17",
+      "text_ja": "下院が可決したFISA第702条短期延長案の期限。",
+      "text_en": "Expiry of the House-passed short-term Section 702 extension."
+    },
+    {
+      "date": "2027-09-30",
+      "text_ja": "暫定予算で延長された国防生産法の期限。",
+      "text_en": "Expiry of the Defense Production Act as extended by the continuing resolution."
+    },
+    {
+      "date": "2027-10-01",
+      "text_ja": "自律戦コマンドの初期運用能力の目標日（実施覚書）。",
+      "text_en": "Target date for initial operational capability of the Autonomous Warfare Command (implementation memo)."
+    },
+    {
+      "date": "2027-11-30",
+      "text_ja": "英国がG20議長国としてマンチェスターで開く首脳会議（11月）。年初の安全装置合意の批准を目指す。",
+      "text_en": "G20 summit in Manchester under the UK presidency (November), aiming to ratify the safeguards agreement reached early in the year."
+    },
+    {
+      "date": "2028-03-31",
+      "text_ja": "原潜導入の是非について「2027年度中をめどに」結論を得るとした期限の目安。",
+      "text_en": "Approximate deadline for Japan's decision on nuclear-powered submarines \"around FY2027.\""
+    },
+    {
+      "date": "2028-11-06",
+      "text_ja": "第17回中国航展（珠海、11月6〜12日）。",
+      "text_en": "17th China Airshow (Zhuhai, 6–12 November)."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（スキニーNDAA、Nvidia取締役会書簡、Anthropicの事前学習研究遮断、マイクロソフト耐量子暗号、ジェームズタウン報告。国防総省・各軍の新規契約発表は19日付で確認できず）、中国（WAICO理事会初会合と王毅演説、NORINCO AI小銃、中外合同軍事訓練条例はAI記述なし）、日本（三文書本文・概要の公開、27年度予算案の共同通信報道。防衛大臣会見・装備庁の19日付発表は確認できず）、韓国（該当なし：12月8日の未来国防戦略委の既報のみ）、台湾（経済部の実体リスト対応）、欧州・NATO（EDF2027年作業計画。NATOの新規発表なし）、英国（該当なし：9月のUK-Ukraine AI Partnershipは既報）、ロシア・ウクライナ（夜間攻撃の数字、ベスクレストノフ顧問の機械視覚評価）、イスラエル・中東（該当なし：エルビット5億ドル契約は12月14日で内容未公表）、インド（該当なし：ThePrintの2年計画報道は一次本文未確認）、豪州（該当なし）、ASEAN（該当なし：インドネシア・マレーシア・シンガポール・タイは実体リストの指定先として台湾項目に含む）。国連・CCW（新規なし）。",
+      "japan": "防衛省（三文書ページ、国家防衛戦略本文、防衛力整備計画本文・概要。更新情報一覧は11月30日以降の掲載を確認できず）、内閣官房（国家安全保障戦略ページは未取得）、共同通信（デイリースポーツ・Beloud・琉球新報の転載。原文のYahoo!ニュースは取得失敗）、NHK（19日4時50分の記事は冒頭のみ）、J-Defense News（19日付の装備庁発表は2025年の記事と判明し不採用）。外務省・経産省・国会審議・政党提言は対象期間に該当なし。"
+    },
+    "dropped": [
+      {
+        "title": "China issues first rules for joint military training with foreign forces (SCMP, Dec 19)",
+        "url": "https://www.scmp.com/news/china/military/article/3378715/china-issues-first-rules-joint-military-training-foreign-forces",
+        "reason": "習主席が19日に署名し2027年1月1日施行の中外合同軍事訓練条例。AI・無人システムの記述が確認できない。"
+      },
+      {
+        "title": "Japan pledges $3.5 billion World Bank 2027 budget support to Ukraine (Kyiv Independent, Dec 19)",
+        "url": "https://kyivindependent.com/japan-pledges-3-5-billion-world-bank-2027-budget-support-to-ukraine-zelensky-says/",
+        "reason": "財政支援であり、AI・無人システムとの直接の接点がない。"
+      },
+      {
+        "title": "India puts drones, long-range missiles and AI at top of procurement priorities (Indian Defence News citing ThePrint, Dec 18)",
+        "url": "https://www.indiandefensenews.in/2026/12/india-puts-drones-long-range-missiles.html",
+        "reason": "ThePrintの原文を取得できず、内容の多くは既報（Vision 2047、12月3日の通常ミサイル部隊セル）の整理。"
+      },
+      {
+        "title": "Selling the skinny NDAA (Punchbowl News, Dec 17)",
+        "url": "https://punchbowl.news/article/defense/selling-skinny-ndaa/",
+        "reason": "有料記事で冒頭のみ閲覧可能。ザ・ヒルとBoston Reportで代替した。"
+      },
+      {
+        "title": "CISA responding to 'numerous' AI-driven cyber incidents (Federal News Network)",
+        "url": "https://federalnewsnetwork.com/technology-main/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/",
+        "reason": "12月14日の警報とFBIのCountershiftに関する記事で対象期間外。"
+      },
+      {
+        "title": "Alibaba faces four-state lawsuit over advanced AI models (Yahoo Finance, Dec 19)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-baba-faces-four-state-032125018.html",
+        "reason": "12月16日の提訴（cl-20261218-02）の既報で新規の動きを含まない。"
+      },
+      {
+        "title": "OpenAI, Anthropic aim to set limits on self-improving AI (Bloomberg newsletter, Dec 18)",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai",
+        "reason": "有料で本文未確認。Anthropicの一次発表を主要動向で扱った。"
+      },
+      {
+        "title": "Whistleblower alleges new FAA AI tool jeopardizes flight safety (Bloomberg, Dec 18)",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
+        "reason": "民間航空の安全に関する話題で本誌の範囲外。"
+      },
+      {
+        "title": "Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will 'be bummed' (Breaking Defense, Dec 8)",
+        "url": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
+        "reason": "12月8日付で対象期間外。"
+      },
+      {
+        "title": "Hackers post fake GitHub fixes in Codex and Claude Code issues to push malware (Bleeping Computer, Dec 19)",
+        "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+        "reason": "開発者を狙うサイバー犯罪で、安全保障政策との接点が薄い。"
+      }
+    ],
+    "notes_for_editor": [
+      "cl-20261220-01：防衛力整備計画の本文・概要PDFを直接確認した。概要p.9–10の無人アセット事業の機数・金額（17機0.4兆円、80機0.6兆円、13機0.3兆円、4機0.2兆円、12隻0.3兆円など）はテキスト抽出で事業名との対応が崩れていたため本文に記載せず、総額約4兆円のみ記した。意思決定支援システムとAIオーケストレーターの金額も対応が不確実なため「数百億円規模」とした。別表Bの海自「無人機部隊3個隊」は表の列が詰まっており対応関係に若干の不確実さがある。共同通信の予算案記事はYahoo!ニュース原文を取得できず、デイリースポーツとBeloudの転載に依拠した。「13兆円超」は米軍再編経費などを含む数字で、12月15日報道の「10兆円超」（防衛費本体）と区別して書いた。",
+      "cl-20261220-02：Anthropicの一次文書を直接確認した。CNBC等の報道は本文未取得（accessed: false）。反応（研究者・政府）は19日時点で一次情報を確認できず、12月の暗号研究書簡からの推測として書いた。",
+      "cl-20261220-03：経済部の声明原文（経済部サイト）は取得できず、Newtalkの引用（三点の中国語原文）と台北タイムズに依拠した。BIS規則本文は官報掲載前で未確認。Ubitus日本法人の指定経緯は12月19日号（cl-20261219-02）のノートのとおり未確認。",
+      "cl-20261220-04：王毅演説は外交部英文版を直接確認した。WAICOの加盟国数と事務局長の氏名は新華社・外交部のいずれにも記載がない。",
+      "cl-20261220-05：ザ・ヒルの原文はYahoo転載で確認。Roll Callは未取得。縮小版の条文は未公表のため、自律戦コマンドやAI条項の扱いは「未定」と書いた。",
+      "cl-20261220-06：ジェームズタウン報告は12月17日付で対象期間より前の公表だが、RealClearDefenseの12月19日付転載で確認したため、公表日で記録し主要動向の最下位に置いた。",
+      "cl-20261220-09：ベスクレストノフ氏の評価は同氏の映像分析に基づく当事者側の主張で、独立の確認はない。信頼度はB3とした。",
+      "cl-20261220-13：EDF作業計画は欧州委員会のページ（URLの日付は12月16日、EU Reporterは18日付）で確認。作業計画PDF本文はネットワーク制限で取得できず、AI関連テーマの予算額は未確認。",
+      "検証のWARNについて：出典URLの再使用の警告が出た場合は続報（continuation_of を設定済み）であることを確認した。"
+    ]
+  }
+}
