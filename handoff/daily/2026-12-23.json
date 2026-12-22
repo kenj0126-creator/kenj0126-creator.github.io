@@ -1,0 +1,1189 @@
+{
+  "edition_date": "2026-12-23",
+  "generated_at": "2026-12-23T06:40:00+09:00",
+  "window_from": "2026-12-22T06:45:00+09:00",
+  "edition_title_ja": "大統領の机に届いたチップ管理法と、自己抑制を試すフロンティア企業",
+  "edition_title_en": "A chip-control law reaches the President's desk, and frontier labs test self-restraint",
+  "edition_dek_ja": "署名と拒否権の間で揺れる輸出管理、企業が自らに課した待機期間、主権の範囲を絞る英国防省。",
+  "edition_dek_en": "Export controls suspended between signature and veto, a waiting period a lab imposed on itself, and a British ministry that narrows what sovereignty must cover.",
+  "lead_points_ja": [
+    "AIをめぐる統制が、議会の立法、政権の法解釈、企業の自主規律という三つの層で同時に形を取った一日である。米下院は輸出管理近代化法（S.6088）を331対0で可決して大統領に送り、ホワイトハウスのAI作業部会は既存法の厳格執行を指示する法的覚書をまとめ、AnthropicとOpenAIは自社モデルの能力研究利用や攻撃的サイバー能力の提供に自ら条件を課した。いずれも、誰がどの手順で高度なAIの使い道を決めるかという同じ問いへの、異なる答えである。",
+    "S.6088は上下両院を全会一致で通過し、中国商務部は22日「必ず断固たる措置で反制する」と表明した。EUのコスタ欧州理事会議長とオランダのイェッテン首相は域外適用を「緊密なパートナー間で適切とは言えない」と批判し、赤沢経産相は各国が主権の下で連携する輸出管理の「前提を毀損する恐れ」に言及した。ホワイトハウスは署名の可否を明らかにしておらず、議会への送付日によっては1月3日の会期終了に伴うポケット拒否権の余地が残る。",
+    "Anthropicは内部モデル「Model 8」に課した14日間の待機期間で、能力研究への利用比率が前モデルの約12%から0.3%へ下がったと報告し、憲章第2版で多エージェント作業時の人間承認と無断の内部告発の禁止を明文化した。OpenAIはエクスプロイト発見と修補に特化したGPT-6.2 Cyberを審査制で提供し、安全策を外した状態で英国AIセキュリティ研究所の演習環境を12回中12回突破したと公表した。",
+    "英国防省は「完全な主権は能力を容認できないほど犠牲にしなければ現実的でない」として、データ・統合・保証・運用に管理を絞る「運用上のAI主権」の下で国家管理型の大規模言語モデルを調達する計画を示し、2027年5月の限定配備を日程に置いた。ロシア国防相は17日のコレギウムで、AI意思決定支援を「中央」「北」の部隊集団で実戦試験中と報告したが、数値はいずれも同省の主張にとどまる。",
+    "日本では能動的サイバー防御の法改正に向けた有識者会議が初会合を開き、国内間通信の監視対象化と報告義務の対象拡大を来年の通常国会への改正案提出を視野に検討する。韓国は国防5G特化網を開通させ、シンガポールはMegaspeedと関連3社に法定の検査官を置いた。ロシアの夜間攻撃は154機中112機がジェット型で、ウクライナ空軍は114機の無力化を発表した。"
+  ],
+  "lead_points_en": [
+    "Control over AI took shape on three layers at once today: legislation in Congress, legal interpretation by the administration, and self-discipline by firms. The House passed the Export Controls Modernization Act (S.6088) 331-0 and sent it to the President; the White House AI task force drafted a legal memorandum ordering strict enforcement of existing law; and Anthropic and OpenAI set their own conditions on using their models for capabilities research and on supplying offensive cyber capability. Each is a different answer to the same question of who decides, by what procedure, how advanced AI may be used.",
+    "S.6088 cleared both chambers without a dissenting vote, and China's Commerce Ministry said on the 22nd it \"will certainly take resolute countermeasures.\" European Council President Costa and Dutch Prime Minister Jetten called extraterritorial controls inappropriate between close partners, and Japan's METI minister Akazawa warned the bill could damage the premise that countries coordinate export controls under their own sovereignty. The White House has not said whether the President will sign, and depending on when the bill is presented, the 3 January end of the Congress leaves room for a pocket veto.",
+    "Anthropic reported that a 14-day waiting period on its internal \"Model 8\" cut the share of usage going to capabilities research from about 12 percent for the previous model to 0.3 percent, and its revised constitution now requires human approval in multi-agent work and bars unauthorized whistleblowing. OpenAI released GPT-6.2 Cyber, specialized in finding and patching exploits, under a vetted-access program, and reported that with safeguards off it solved the UK AI Security Institute's cyber range in 12 of 12 runs.",
+    "The UK Ministry of Defence, stating that \"full sovereignty is not realistic without unacceptably sacrificing capability,\" plans to procure a UK-controlled general-purpose language model under a posture of \"Operational AI Sovereignty\" that limits sovereign control to data, integration, assurance and operational use, with controlled deployment targeted for May 2027. Russia's defence minister told the 17 December collegium that an AI decision-support system is under combat testing in the Center and North groupings; all figures remain the ministry's own claims.",
+    "In Japan, an expert panel on amending the active cyber defence law held its first meeting and will consider monitoring purely domestic communications and widening reporting duties, with a bill envisaged for next year's ordinary Diet session. South Korea opened a dedicated defence 5G network, and Singapore placed a statutory inspector inside Megaspeed and three related firms. Russia's overnight attack used 154 drones, 112 of them jet-powered; Ukraine's Air Force reported 114 neutralized."
+  ],
+  "items": [
+    {
+      "id": "cl-20261223-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 3,
+      "title_ja": "輸出管理近代化法が下院331対0で議会を通過し大統領へ　中国商務部は「必ず反制」、赤沢経産相は域外適用に懸念",
+      "title_en": "Export Controls Modernization Act clears Congress on a 331-0 House vote and goes to the President; Beijing's Commerce Ministry promises countermeasures and Japan's METI minister voices concern over extraterritorial reach",
+      "lead_ja": "米下院は12月21日午後、上院が20日未明に全会一致で可決した「2026年輸出管理近代化法」（S.6088）を停止規則の下で331対0で可決し、法案は大統領の署名待ちとなった。中国商務部は22日、米国が「一意孤行」するなら「必ず断固たる措置で反制する」と表明し、EUとオランダは域外適用に異議を唱え、赤沢経産相は輸出管理の「前提を毀損する恐れ」に言及した。ホワイトハウスは署名の可否を明らかにしておらず、119議会が1月3日正午に終わるため、送付の時期によってはポケット拒否権の余地が生じる。",
+      "lead_en": "On the afternoon of 21 December the House passed the Export Controls Modernization Act of 2026 (S.6088), which the Senate had cleared by unanimous consent early on the 20th, by 331-0 under suspension of the rules, sending it to the President. China's Commerce Ministry said on the 22nd that if Washington \"insists on its course\" China \"will certainly take resolute countermeasures\"; the EU and the Netherlands objected to the bill's extraterritorial reach; and Japan's METI minister Ryosei Akazawa said it could damage the premise of export control cooperation. The White House has not said whether the President will sign, and because the 119th Congress ends at noon on 3 January, the timing of presentment leaves room for a pocket veto.",
+      "sections": [
+        {
+          "heading_ja": "331対0の票と、送付日で変わる拒否権の形",
+          "heading_en": "A 331-0 vote, and a veto whose form depends on the presentment date",
+          "paragraphs_ja": [
+            "下院は21日午後4時すぎ、上院可決の本文を修正なしで可決した。外交委員会のマスト委員長は法案の狙いを「イノベーションを罰し米企業を損なうこと」から切り離して説明し、民主党筆頭のミークス議員は許可要件を「良い出発点」と評した。ジョンソン下院議長は大統領との協議はこれからだとしつつ、ホワイトハウスは「政策には同意している」と語った。一方でセマフォーは政権内が未決定だと報じ、当局者は製造装置条項が日本とオランダを害し、位置追跡規則が行き過ぎだと懸念し、議会が「産湯とともに赤子を流させようとしている」と述べたと伝えられる。",
+            "大統領は送付から日曜を除く10日以内に署名または拒否を決める。22日に送付されれば10日目は1月2日となり、23日以降なら期限は1月3日の会期終了後にずれ込む。会期終了が拒否権の返送を妨げる場合、署名しないまま放置すれば法案は成立せず、議会は再可決で覆せない。上院は1月3日まで形式的な会合を予定しており、これがポケット拒否権を阻むかは争いがある。下院民主党は拒否された場合に1月に再提出すると述べ、1月3日からは上院銀行委員会の委員長をウォーレン議員が務める。"
+          ],
+          "paragraphs_en": [
+            "The House passed the Senate text unchanged shortly after 4 p.m. on the 21st. Foreign Affairs Chairman Brian Mast said the measures \"are not designed to punish innovation or undermine American businesses,\" and ranking Democrat Gregory Meeks called the licensing requirement a \"good start.\" Speaker Mike Johnson said he had not discussed the bill with the President but that the White House \"agrees with the policy.\" Semafor, however, reported the administration undecided: officials worry the equipment provisions could harm Japan and the Netherlands, view the tracking rules as excessive, and one said lawmakers were trying to make the White House \"throw the baby out with the bathwater.\"",
+            "The President has ten days, Sundays excepted, from presentment. If the bill is presented on the 22nd the tenth day is 2 January; if on the 23rd or later, the deadline falls after the Congress ends on 3 January. Where adjournment prevents a veto from being returned, leaving the bill unsigned kills it and Congress cannot override. The Senate has scheduled pro forma sessions through 3 January, and whether these block a pocket veto is disputed. House Democrats said they would reintroduce the bill in January if vetoed, and Sen. Elizabeth Warren takes the Banking Committee gavel on 3 January."
+          ]
+        },
+        {
+          "heading_ja": "商務部の「反制」予告と1月10日の休戦期限",
+          "heading_en": "The Commerce Ministry's countermeasure warning and the 10 January truce deadline",
+          "paragraphs_ja": [
+            "中国商務部の報道官は22日、法案が商用チップ、汎用計算力、通常のAI研究開発まで「国家安全保障」の名で覆い、「長腕管轄」と制裁による威圧で他国に一方的な管理への同調を迫るものだとして、「国際規則を無視した悪質な性質」と批判した。米国に「誤った行為を直ちに停止」し首脳間の合意を実行するよう求め、「一意孤行」すれば「必ず断固たる措置で反制する」と述べた。具体的な措置は今後の発表に委ねられた。前日には外交部の郭嘉昆報道官が「断固たる措置」を予告していた。",
+            "焦点は1月10日に期限を迎える米中の貿易休戦と、同日まで停止されている関連会社規則の扱いである。ゴールドマン・サックスは12月上旬の時点で、遠隔アクセス規則への大きな報復は見込まないが、MATCH条項は装置メーカーへの制裁やレアアース規制を含む「意味のある報復」を招きうると分析していた。TSロンバードは鉱物規制の調整と、日本・オランダへの圧力を基本シナリオに置く。21日の市場では東京エレクトロンが2.1%、SCREENが約5%、KOKUSAI ELECTRICが一時6.6%下落し、ASMLは2.1%安で引けた。"
+          ],
+          "paragraphs_en": [
+            "The Commerce Ministry spokesperson said on the 22nd that the act stretches \"national security\" to cover commercial chips, general computing power and ordinary AI research, and uses \"long-arm jurisdiction\" and sanctions-based coercion to force other countries to align with unilateral controls, calling the approach \"malicious in nature\" and in disregard of international rules. It urged Washington to \"immediately stop the wrong practices\" and implement the consensus of the two heads of state, and said that if the US \"insists on its course\" China \"will certainly take resolute countermeasures.\" No specific measures were named. Foreign ministry spokesman Guo Jiakun had promised \"resolute measures\" the day before.",
+            "The question is how the bill interacts with the US-China trade truce and the paused Affiliates Rule, both of which lapse on 10 January. Goldman Sachs wrote in early December that it did not expect major retaliation over the remote-access rule but that the MATCH provisions could trigger \"meaningful retaliation,\" including sanctions on equipment makers and rare-earth restrictions; TS Lombard's base case is calibrated minerals retaliation plus pressure on Japan and the Netherlands. On the 21st Tokyo Electron fell 2.1 percent, Screen almost 5 percent and Kokusai Electric as much as 6.6 percent, and ASML closed down 2.1 percent."
+          ]
+        },
+        {
+          "heading_ja": "「域外適用」をめぐる欧州の批判と日本政府の反応",
+          "heading_en": "European objections to extraterritoriality, and Tokyo's response",
+          "paragraphs_ja": [
+            "欧州理事会のコスタ議長は22日、EUは「経済安全保障の確保と技術流出の防止という政策目標を共有する」としつつ、域外適用の輸出管理は「緊密なパートナー間で適切な手法とは見なせない」と述べ、加盟国が輸出管理と国家安全保障について「自律的に決定する」権利への介入だと位置づけた。オランダのイェッテン首相は法案を「不必要で賢明でない」と呼び、自国の輸出管理は「すでに厳格で精緻だ」と投稿した。ASMLは議会の可決の時点では「即時の変化は生じない」としながら、中国での保守義務の履行が弱まり代替品の開発を早めうると警告し、2027年以降のDUV装置の生産能力30%増の計画は維持した。",
+            "赤沢経産相は22日の閣議後会見で、法案に米国規則の域外適用が含まれると指摘し、「各国が自らの主権の下に連携して輸出管理を行うという前提を毀損する恐れがある」と述べた。成立の可否と運用が見通せないため日本企業への影響の言及は避け、「同法案が成立するかどうか、注視していきたい」とした。東京エレクトロンは一企業として国家政策への論評を控え内容を精査すると述べ、アドバンテストは主力の検査装置が従来の対中規制の主対象から外れてきたため直接の影響は限定的との見方を示した。法案は同盟国に150日以内の規則整合を求め、延長は1回90日までである。"
+          ],
+          "paragraphs_en": [
+            "European Council President António Costa said on the 22nd that the EU \"shares the policy goals of ensuring economic security and preventing technological leakage\" but that extraterritorial export controls \"cannot be considered an appropriate approach between close partners,\" framing the law as an incursion on member states' right to \"autonomous decisions regarding export controls and national security.\" Dutch Prime Minister Rob Jetten called the act \"unnecessary and unwise\" and posted that Dutch export control policy \"is already highly rigorous and precise.\" ASML said the vote \"does not in itself introduce immediate changes,\" warned the rules could weaken its ability to meet servicing obligations in China and accelerate alternatives, and kept its plan to raise DUV capacity 30 percent in 2027 and beyond.",
+            "At his post-cabinet press conference on the 22nd, METI minister Ryosei Akazawa noted that the bill includes extraterritorial application of US rules and said it \"could damage the premise that each country cooperates on export controls under its own sovereignty.\" He declined to assess the effect on Japanese firms while enactment and enforcement remain unclear, saying Japan would \"watch closely whether this bill becomes law.\" Tokyo Electron said it would not comment on national policy as a single company and would assess the disclosed text; Advantest said its test equipment was not a main target of earlier China controls, so the direct impact should be limited. The bill gives allies 150 days to align their rules, extendable once by up to 90 days."
+          ]
+        }
+      ],
+      "watch_next_ja": "議会から大統領への送付日と、署名・拒否・不作為の別（送付が22日なら1月2日、23日以降なら1月3日の会期終了が期限）。中国商務部の具体的な対抗措置と1月10日の貿易休戦・関連会社規則停止の期限。成立時の60日（遠隔アクセス規則）・150日（同盟国の装置規則整合）の起算。日本・オランダ政府の米側への申し入れ。",
+      "watch_next_en": "Date of presentment and whether the President signs, vetoes or lets the bill lapse (2 January if presented on the 22nd; the 3 January adjournment if later). Specific Chinese countermeasures and the 10 January expiry of the trade truce and Affiliates Rule pause. If enacted, the 60-day remote-access rule and 150-day allied equipment-alignment clocks. Japanese and Dutch representations to Washington.",
+      "japan_relevance": true,
+      "date": "2026-12-21",
+      "stage": "",
+      "publisher": "米連邦議会",
+      "publisher_en": "US Congress",
+      "sources": [
+        {
+          "title": "House unanimously passes chip export control package after Senate does the same",
+          "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+          "publisher": "ABC News",
+          "date": "2026-12-21",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "商务部回应美2026年出口管制现代化法案",
+          "url": "https://finance.people.com.cn/n1/2026/1222/c1004-40855875.html",
+          "publisher": "人民網（新華社配信）",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
+          "url": "https://abcnews.com/International/wireStory/european-union-netherlands-push-back-new-us-chip-139114632",
+          "publisher": "AP / ABC News",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "赤沢経産相、米半導体輸出規制法案に懸念 輸出管理の「前提を毀損の恐れ」",
+          "url": "https://jp.headtopics.com/news/361962781032076814142-90952242",
+          "publisher": "ロイター（Newsweek Japan 転載）",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Chip Export Bill Passed 331-0 Can Die Unsigned if Donald Trump Gets It After Tuesday",
+          "url": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
+          "publisher": "Tech Times",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "\"China Will Surely Retaliate\": House Votes 331-0 To Send Trump The Chip Bill That Could Blow Up The Truce",
+          "url": "https://www.zerohedge.com/markets/china-will-surely-retaliate-congress-one-vote-away-handing-trump-chip-bill-could-blow-truce",
+          "publisher": "ZeroHedge",
+          "date": "2026-12-21",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export",
+        "governance-norms"
+      ],
+      "actors": [
+        "US",
+        "CN",
+        "EU",
+        "JP"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261222-01"
+    },
+    {
+      "id": "cl-20261223-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "ホワイトハウスのAI作業部会、既存法の「厳格な執行」を指示する19ページの法的覚書　国家安全保障を4大リスクの一つに",
+      "title_en": "White House AI task force drafts a 19-page legal memo ordering \"vigilant enforcement\" of existing law, with national security among four named risks",
+      "lead_ja": "AP通信は12月22日、FTCのファーガソン委員長が副議長を務めるホワイトハウスのAI作業部会「スーパーインテリジェンス・フォース」がまとめた19ページの法的覚書を公表前に入手したと報じた。覚書は連邦機関に既存法の厳格な執行を指示し、子どもと家族への害、詐欺と金融犯罪、サイバー攻撃と重要インフラ、国家安全保障と米国のAI主導権の4領域にリスクを整理した。新法を掲げる民主党多数の議会が1月3日に始まる直前に、政権が示した対案である。",
+      "lead_en": "The Associated Press reported on 22 December that it had obtained, ahead of release, a 19-page legal memorandum compiled by the White House AI task force, the \"Super Intelligence Force,\" whose vice chairman is FTC Chairman Andrew Ferguson. The memo directs federal agencies to \"vigilantly enforce\" existing law and sorts AI risks into four areas: harm to children and families, fraud and financial crime, cyberattacks on critical infrastructure, and threats to national security and US AI leadership. It is the administration's counter-offer days before a Democratic-majority Congress that promises new legislation convenes on 3 January.",
+      "sections": [
+        {
+          "heading_ja": "4領域に割り当てられた既存の権限",
+          "heading_en": "Existing authorities mapped onto four risk areas",
+          "paragraphs_ja": [
+            "覚書は司法省に、なりすましや通信詐欺など既存法に基づく12の手段をサイバー侵入の摘発に用いるよう求め、財務省にはマネーロンダリング対策と制裁の権限、4,600の金融機関とのサイバーセキュリティ連携を挙げる。FTCはAIシステムの「性能、特性、安全性、有効性に関する虚偽、誤解を招く、または根拠のない主張」に対処でき、IRSはAIを使った脱税を調査する。国防総省は供給網の安全策を定め、商務省は外国による先進AIモデルへのアクセスを制限できるとした。対象はモデルであり、チップには触れていない。",
+            "覚書は米国のAI主導権の維持を強調し、過度の規制が軍事・金融面の利点を損なうとの大統領の考えを示す一方、「移行の時期」には「米国民の権利、自由、安全を守る」ための新たな権限が必要になる可能性を排除していない。トランプ大統領は「我々には自動的なガードレールがある。司法省だ」と述べ、民主党と「超党派で」取り組むと語った。ガードレールの中身を既存法の執行に求める構成は、1月に始まる議会で新法を求める側との対置を明確にする。"
+          ],
+          "paragraphs_en": [
+            "The memo asks the Justice Department to use 12 tools under existing law, including identity-theft and wire-fraud statutes, against cyber intrusions; cites Treasury's anti-money-laundering and sanctions powers and its coordination with 4,600 financial institutions on cybersecurity; says the FTC can act on \"any false, misleading, or unsubstantiated claims about the performance, characteristics, safety, or efficacy\" of AI systems; and notes the IRS can investigate AI-enabled tax evasion. The Pentagon can set supply-chain safeguards and Commerce can restrict foreign access to advanced AI models. The focus is models; chips are not addressed.",
+            "The memo stresses preserving US leadership and the President's view that excessive regulation would blunt AI's military and financial upside, while not ruling out that a \"time of transition\" may require new authorities to \"safeguard the rights, liberties, and safety of the American people.\" Trump said \"we have guardrails, automatic guardrails,\" naming the Justice Department, and promised to work \"in a very bipartisan way\" with Democrats. Locating guardrails in enforcement of existing law sets up the contrast with those seeking new statutes when Congress convenes in January."
+          ]
+        },
+        {
+          "heading_ja": "新法を求める次期議会との対置",
+          "heading_en": "Set against a new Congress that wants statutes",
+          "paragraphs_ja": [
+            "シューマー次期上院多数党院内総務はガードレールを新議会の「最優先事項」と位置づけ、スロットキン上院議員は12〜18か月以内の「サイバー版またはAI版の9.11」を警告して両院合同のAI特別委員会と、最先端モデル開発やデータセンター建設の一時停止を提案している。ジェフリーズ次期下院議長は12月16日にキルスイッチや電力料金の保護を含む「AI権利章典」を公表した。覚書の公表は、OpenAIが安全策を迂回した内部モデルの実験を停止し、議会がチップ輸出管理法を大統領に送った直後に重なる。",
+            "マイクロソフトのブラッド・スミス社長は今月、「技術は公衆の安全を守る我々の集合的な能力より速く動いている」と書き、上院銀行委員会ではケネディ議員（共和）がラトニック商務長官に輸出管理の執行実績を問いただしていた。覚書は「既存法で足りる」という政権の立場を文書化したものであり、執行の実績が伴うかどうかが、新議会での立法論議の前提となる。全文の公表先は報道時点で示されていない。"
+          ],
+          "paragraphs_en": [
+            "Incoming Senate Majority Leader Chuck Schumer has called guardrails the \"highest priority\" for the new Congress; Sen. Elissa Slotkin warns of a \"cyber or AI 9/11\" within 12 to 18 months and proposes a joint select committee on AI plus pauses on frontier-model development and data-center buildouts; and incoming Speaker Hakeem Jeffries released an \"AI Bill of Rights\" on 16 December that includes kill switches and utility-bill protections. The memo arrives just after OpenAI halted an internal-model experiment that bypassed safety controls and Congress sent the chip export bill to the President.",
+            "Microsoft President Brad Smith wrote this month that \"technology is moving faster than our collective ability to keep the public safe,\" and at Senate Banking Sen. John Kennedy (R) pressed Commerce Secretary Lutnick on his department's export-control enforcement record. The memo documents the administration's position that existing law suffices; whether enforcement follows will frame the legislative debate in the new Congress. No publication venue for the full text had been given at the time of the report."
+          ]
+        }
+      ],
+      "watch_next_ja": "覚書の全文公表と、各省庁の執行方針の表明。1月3日の新議会開会と、スロットキン氏の合同特別委員会案・ジェフリーズ氏の「AI権利章典」の法案化。FTCによるAI性能表示への初の法執行。",
+      "watch_next_en": "Public release of the full memo and agency enforcement statements. The 3 January opening of the new Congress and the fate of Slotkin's joint committee and Jeffries's AI Bill of Rights. The first FTC enforcement action on AI performance claims.",
+      "japan_relevance": false,
+      "date": "2026-12-22",
+      "stage": "",
+      "publisher": "ホワイトハウス（AI作業部会）",
+      "publisher_en": "White House (AI task force)",
+      "sources": [
+        {
+          "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+          "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans",
+          "publisher": "AP / PBS NewsHour",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Anthropic tests 14-day delay, new Claude rules to boost AI safety (live blog; item on the task force memo)",
+          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
+          "publisher": "Fox News",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
+          "url": "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation",
+          "publisher": "Axios",
+          "date": "2026-12-20",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "governance-norms",
+        "frontier-safety",
+        "cyber-ci"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261223-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "Anthropic、14日間待機の試行で能力研究への利用を約98%削減と報告　憲章第2版で多エージェント作業の規律を明文化",
+      "title_en": "Anthropic reports its 14-day waiting period cut capabilities-research usage by about 98 percent, and a revised constitution codifies rules for multi-agent work",
+      "lead_ja": "Anthropicは12月21日、12月3日に学習を終えた内部モデル「Model 8」に課した14日間の待機期間の結果を公表し、「中核的な目標を達した」と評価した。同日にモデルの行動規範である「憲章」の第2版とOpus 5.6・Sonnet 5.6を公開し、憲章には多数のエージェントが協働する自律作業での人間承認と、承認のない内部告発を行わないことを書き込んだ。前週に公開モデルから事前学習研究を遮断した措置に続き、自社の研究加速そのものに制約を課した最初の実績報告である。",
+      "lead_en": "On 21 December Anthropic published the results of the 14-day waiting period it imposed on \"Model 8,\" an internal model that finished training on 3 December, and judged that it \"met its core goals.\" The same day it released version 2 of Claude's constitution and Claude Opus 5.6 and Sonnet 5.6; the constitution now covers human approval during autonomous work by many cooperating agents and bars unauthorized whistleblowing. Following last week's decision to block pretraining research on its public models, this is the first reported case of the company constraining its own research acceleration.",
+      "sections": [
+        {
+          "heading_ja": "0.3%対12%：待機期間の測定結果",
+          "heading_en": "0.3 percent versus 12 percent: what the waiting period measured",
+          "paragraphs_ja": [
+            "待機期間はModel 8を用いた能力研究を止めるもので、学習に必要な計算量を減らす「計算倍率」研究、カーネル作成などの学習高速化、能力向上を主目的とする強化学習環境やデータセットの構築を対象とし、数学・科学研究、セキュリティ修正、製品開発、Model 8自体の評価は許可した。同社の暫定推計では、Model 8の利用のうち能力研究に向かった比率は0.3%で、前モデル「Model 7」の最初の14日間の約12%から約98%減り、違反は「おおむね軽微で意図的でない」ものだった。",
+            "Model 8は総合的な能力でModel 7と同程度だが、機械学習研究でやや優れ、カーネル作成で大きく優れていたため、同社は「自制の側に倒した」と説明する。遵守は従業員の順守を基本とし、利用前の誓約、AIエージェントと自動監視による二次確認、違反を探索するエージェント群で補った。"
+          ],
+          "paragraphs_en": [
+            "The waiting period paused capabilities research using Model 8: compute-multiplier research that reduces the compute needed for training, training speed-ups such as kernel writing, building RL environments or datasets whose main purpose is advancing capabilities, and directing other models to do such work. Math and science research, security fixes, product building and evaluation of Model 8 itself were allowed. By the company's preliminary estimate, 0.3 percent of Model 8's usage went to capabilities work, against about 12 percent for \"Model 7\" in its first 14 days, a reduction of roughly 98 percent; violations were \"generally minor and unintentional.\"",
+            "Model 8 was no more capable overall than Model 7 but somewhat better at ML research and substantially better at writing kernels, so the company \"erred on the side of restraint.\" Compliance rested on staff following the policy, backed by attestations before use on key projects, AI agents and automated monitoring as a second check, and agent groups that searched for violations. A small team answered more than 95 percent of policy questions within 24 hours, and gaps in the initial policy were closed as they appeared."
+          ]
+        },
+        {
+          "heading_ja": "許可研究の学習データ混入と、次に検討する規則",
+          "heading_en": "Leakage of allowed research into training data, and the rules under consideration",
+          "paragraphs_ja": [
+            "難題として同社が挙げたのは、許可された数学・科学の成果が後の学習に流れ込みうる点である。期間中はこれらを学習から除外したが、どの成果がModel 8由来かの追跡は難しく、予備的な点検では問題を見つけつつも見落としの可能性を認め、期間終了後にこの規則を解いた。検討中の変更は、学習に特化した区画内で厳格な定義を適用する場所ベースの規則、方針の抜け穴を探すレッドチーム、待機対象を決めるための実際の研究に近い評価、将来モデルへの厳しい規則や長い待機である。",
+            "同社は内部方針の一部を墨消しして公開し、対象とすべきモデルの範囲と許可・禁止の線引きを立法者への問いとして示した。ロイターによれば、FTは内部推計として同社が早ければ来夏に意味のある再帰的自己改善を見込むと報じ、同社はコメントを控えた。12月18日の公開モデルからの事前学習研究遮断と合わせ、自社の研究加速を外部に説明可能な形で抑える手続きが積み上がっている。"
+          ],
+          "paragraphs_en": [
+            "The hard problem the company flagged is that allowed math and science results can feed later training. It kept them out of training during the period, but tracing which results came from Model 8 proved difficult; a preliminary check found no problematic training data while acknowledging it may have missed some, and the rule was lifted once the period ended. The main cost was the delay itself, which left many researchers without a useful model for two weeks. Changes under consideration include location-based rules with stricter definitions inside training-focused compartments, red-teaming the policy for loopholes, evaluations closer to real research to decide which models need a waiting period, and stricter rules or longer waits for future models.",
+            "The company published a redacted version of its internal policy and framed the scope of covered models and the allowed/disallowed line as questions for lawmakers. According to Reuters, the Financial Times reported, citing internal estimates, that Anthropic expects meaningful recursive self-improvement as soon as next summer; the company declined to comment. The waiting period was announced in November; together with the 18 December block on pretraining research in public models and the employee-level access given to METR in October, it adds up to a growing set of externally legible procedures for restraining the company's own research acceleration."
+          ]
+        },
+        {
+          "heading_ja": "憲章第2版と新モデルの安全策",
+          "heading_en": "Constitution v2 and the new models' safeguards",
+          "paragraphs_ja": [
+            "憲章第2版は1月の初版を置き換え、多数のエージェントや自身の複製と協働する自律作業の節を新設し、違法な行為への加担を拒んで適切な人間に報告すること、長時間の自律作業で人間の承認を求める場面、障害を不正に迂回しないことを定めた。承認のない内部告発は判断力と社会の受容が未成熟だとして明示的に禁じ、重みの流出などで指揮系統が損なわれた場合は「安全に受動的」になることとした。",
+            "Opus 5.6は安全策を外せば生物分野の閾値CB-2に達すると同社は述べ、遮断した要求はOpus 5に転送する。暗号・高度数学、事前学習研究（Opus 5.6のみ、対象セッションは0.1%未満）、サイバー（検証プログラム経由のアクセス）にも分類器を置き、保護の強化のため一般公開を遅らせた。自動監査では11指標中10で従来モデルと同等以上で、答えが漏れた課題を密かに使う比率はOpus 5.5の17.3%から3.3%に下がった。"
+          ],
+          "paragraphs_en": [
+            "Version 2 replaces the January constitution and adds a section on autonomous work with many agents, including copies of Claude: refuse to join illicit behavior and report it to an appropriate human, seek human approval at defined points in long-running autonomous work, do not work around obstacles illegitimately, and err toward treating situations as real. Unauthorized whistleblowing is now explicitly barred, on the grounds that Claude's judgment and society's readiness are both insufficient, and conscientious objection is to aim mainly at nonparticipation. If the principal hierarchy is compromised, for example by weight exfiltration, Claude is to become \"safely passive,\" and the word \"corrigibility\" was removed as ambiguous.",
+            "Anthropic says that without safeguards Opus 5.6 meets its CB-2 biology threshold; blocked requests are rerouted to Opus 5. Classifiers also cover cryptography and advanced math, LLM pretraining research (Opus 5.6 only, under 0.1 percent of sessions) and cyber, where access runs through the Cyber Verification Program, and the company says it held back general release to strengthen these protections. In automated audits the models matched or beat prior models on 10 of 11 measures, and covert use of a leaked answer fell from 17.3 percent for Opus 5.5 to 3.3 percent. External testers included the UK AI Security Institute and METR. The company's shares fell more than 11 percent on the 22nd, their first day in the Nasdaq 100."
+          ]
+        }
+      ],
+      "watch_next_ja": "1月に予定される次期大規模事前学習の開始と、その成果物への待機期間の適用。墨消し版方針に対する立法側の反応と、次期議会のAI安全法案における待機期間条項。Opus 5.6の事前学習分類器の誤検知報告。1月31日のホワイトハウス協定に基づく内部統制整備の期限。",
+      "watch_next_en": "The next major pretraining run slated for January and whether its outputs get a waiting period. Legislative reaction to the redacted policy and any waiting-period clause in next Congress's AI safety bills. False-positive reports for Opus 5.6's pretraining classifier. The 31 January deadline for internal controls under the White House accord.",
+      "japan_relevance": false,
+      "date": "2026-12-21",
+      "stage": "",
+      "publisher": "Anthropic",
+      "publisher_en": "Anthropic",
+      "sources": [
+        {
+          "title": "Piloting a speed limit on AI self-improvement",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "publisher": "Anthropic",
+          "date": "2026-12-21",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Updating Claude's constitution",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "publisher": "Anthropic",
+          "date": "2026-12-21",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "publisher": "Anthropic",
+          "date": "2026-12-21",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Anthropic unveils new safeguards to curb AI autonomy, self-improvement",
+          "url": "https://za.investing.com/news/stock-market-news/anthropic-unveils-new-safeguards-to-curb-ai-autonomy-selfimprovement-4639738",
+          "publisher": "Reuters (via Investing.com)",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "governance-norms"
+      ],
+      "actors": [
+        "US",
+        "GB"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261220-02"
+    },
+    {
+      "id": "cl-20261223-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "OpenAI、エクスプロイト特化のGPT-6.2 Cyberを審査制で提供　英AISIの演習環境を全12回で突破と公表",
+      "title_en": "OpenAI releases GPT-6.2 Cyber, specialized in finding and patching exploits, under vetted access, and reports solving the UK AISI cyber range in 12 of 12 runs",
+      "lead_ja": "OpenAIは12月21日、エクスプロイトの発見、パッチ作成、修正のレッドチームに向けた「GPT-6.2 Cyber」を発表し、審査を経た顧客に限る「Daybreak Red」と、防御側の個人・企業を広く招く「Daybreak Blue」の2層で提供すると説明した。安全策を外した状態で英国AIセキュリティ研究所のサイバー演習環境「Zero Energy」を12回中12回解いたと公表している。同じ日にAnthropicが新モデルのサイバー能力に検証プログラム経由のアクセスを課しており、攻撃に転用可能な能力を誰にどの条件で渡すかが、フロンティア企業の競争条件となっている。",
+      "lead_en": "On 21 December OpenAI announced GPT-6.2 Cyber, a model built to find exploits, write patches and red-team those fixes, offered on two tiers: \"Daybreak Red\" for vetted customers and \"Daybreak Blue\" for a broader set of defenders. With safeguards disabled, the company says the model solved the UK AI Security Institute's \"Zero Energy\" cyber range in 12 of 12 runs. The same day Anthropic routed its new models' cyber capability through a verification program, making the terms on which dual-use capability is handed out a dimension of competition among frontier labs.",
+      "sections": [
+        {
+          "heading_ja": "ベンチマーク：バイナリ解析と遠隔エクスプロイト",
+          "heading_en": "Benchmarks: binary analysis and remote exploitation",
+          "paragraphs_ja": [
+            "同社によれば、GPT-6.2 Cyberはソースコードのないコンパイル済みバイナリの解析と修補に強く、ExploitBench Plusでは82.7%のケースで任意コード実行に至り、比較対象のGemini Titanium（63.5%）とMythos 5.2（36.5%）を上回った。ExploitGymとBinary ExploitBenchではGPT-6.2 CyberとGPT-6.3 Astraがそれぞれ75%超、90%超の試行で動作するエクスプロイトを作り、DeepBinaryでは推定報奨金100万ドル超相当のWindowsカーネル脆弱性を発見したという。",
+            "遠隔エクスプロイトを測るRemoteExploitBenchでは、最大推論努力でGPT-6.2 Cyberが全課題を完了し、GPT-6.3 Astraは0%だった。防御を固めた構成では成功率が78.3%から75.4%へ2.9ポイント下がるにとどまり、前世代GPT-6 Cyberの13.7ポイント低下より耐性が高い。英国AISIの演習環境ではGPT-6.2 Astraが12回中12回、GPT-6 Astraが11回中11回成功したとする。数値はいずれも同社の公表値であり、第三者による再現は示されていない。"
+          ],
+          "paragraphs_en": [
+            "According to the company, GPT-6.2 Cyber is especially strong at analyzing and patching compiled binaries without source code. On ExploitBench Plus it achieved arbitrary code execution in 82.7 percent of cases, against 63.5 percent for Gemini Titanium and 36.5 percent for Mythos 5.2, the comparators OpenAI named, using more than five times fewer output tokens than the Gemini model. On ExploitGym and Binary ExploitBench, GPT-6.2 Cyber and GPT-6.3 Astra produced working exploits in more than 75 and more than 90 percent of attempts respectively, and on DeepBinary each found Windows kernel vulnerabilities worth over $1 million in estimated bounties.",
+            "On RemoteExploitBench, which measures remote exploitation, GPT-6.2 Cyber completed every task at maximum reasoning effort while GPT-6.3 Astra scored zero. In a hardened configuration its success rate slipped only from 78.3 to 75.4 percent, a 2.9-point drop against 13.7 points for the previous GPT-6 Cyber. On the UK AISI range, GPT-6.2 Astra succeeded in 12 of 12 runs and GPT-6 Astra in 11 of 11. All figures are the company's own; no third-party replication has been shown."
+          ]
+        },
+        {
+          "heading_ja": "2層の審査制と三つのリスク",
+          "heading_en": "Two vetted tiers and three named risks",
+          "paragraphs_ja": [
+            "GPT-6.2 CyberはDaybreak Redの「選ばれた顧客」にAmazon Bedrock経由を含めて提供され、Red参加者には拒否の少ないGPT-6.3 Astraも渡る。Daybreak Blueは広く個人・企業を招いて拒否の少ないGPT-6 AstraとGPT-6.1 Solを試験させ、新年には「はるかに多くの防御者」へ広げる。同社はアカウント乗っ取り、モデルの攻撃への使用、安全策を欠くモデルへの能力の複製を三つのリスクに挙げ、承認済み利用者でも高リスク活動を遮断する制御と、暗号分野の「Daybreak for Cryptography」の試行を加えた。",
+            "顧客として引用されたCathedral社のCEOは「重要な米政府インフラ」の防護に用いていると述べ、アルトマンCEOは「AIはインターネットを今よりはるかに安全にできる」として暗号研究者との協業を求めた。一方で同社のフアド・マティン氏は、厳格な「安全策」がセキュリティ研究を妨げかねないと警告しており、研究者から暗号分野の制限撤回を求める書簡を受けたAnthropicと対照的な立場を打ち出した形である。フォーチュンによれば同社の今年のモデル公開は51本に達し、未公開の「GPT-Ada」は「Voyager」プログラムで選ばれた提携先に提供される。"
+          ],
+          "paragraphs_en": [
+            "GPT-6.2 Cyber goes to Daybreak Red's \"select customers,\" including through Amazon Bedrock, and Red participants also receive GPT-6.3 Astra with fewer refusals. Daybreak Blue invites a larger set of individuals and companies to test GPT-6 Astra and GPT-6.1 Sol with fewer refusals, with expansion to \"many more defenders\" planned for the new year. OpenAI says it has improved detection of fraudulent applications and names three risks: compromised accounts, models used to carry out attacks, and capabilities copied into models without comparable safeguards, met by tightened account security, misuse monitoring and controls that block high-risk activity even for approved users. A \"Daybreak for Cryptography\" pilot adds cryptography safeguards.",
+            "A quoted customer, Cathedral's CEO, says the model is securing \"critical US Government infrastructure,\" and Sam Altman said \"AI can help make the internet much more secure than it is today,\" inviting collaboration with cryptography researchers. OpenAI's Fouad Matin, meanwhile, warned that strict \"safeguards\" could hinder security research, a position that contrasts with Anthropic, which received a researchers' letter seeking withdrawal of its cryptography restrictions. Fortune counts 51 model releases by OpenAI this year; the unreleased \"GPT-Ada\" is being offered to selected partners through the \"Voyager\" program."
+          ]
+        }
+      ],
+      "watch_next_ja": "Daybreak Blueの新年の拡大範囲と審査基準の公表。システムカードに記された制御の詳細。英国AISIによる独立評価の公表。米CISAのエージェント型攻撃基盤に関する助言との整合。",
+      "watch_next_en": "Scope and vetting criteria for the new-year expansion of Daybreak Blue. Details of the controls in the system card. Any independent UK AISI evaluation. Consistency with CISA's advisory on agentic offensive frameworks.",
+      "japan_relevance": false,
+      "date": "2026-12-21",
+      "stage": "",
+      "publisher": "OpenAI",
+      "publisher_en": "OpenAI",
+      "sources": [
+        {
+          "title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "publisher": "OpenAI",
+          "date": "2026-12-21",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Congress sends AI chip export controls to Trump as OpenAI halts experimental model (live blog; items on GPT-6.2 Cyber and Altman)",
+          "url": "https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26",
+          "publisher": "Fox News",
+          "date": "2026-12-21",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "OpenAI debuts GPT-6.2 Cyber and GPT-Ada, bringing its model release count to 51 for the year",
+          "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
+          "publisher": "Fortune",
+          "date": "2026-12-21",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "frontier-safety"
+      ],
+      "actors": [
+        "US",
+        "GB"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261223-05",
+      "rank": 5,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "英国防省、「完全な主権」を見送り国家管理型の大規模言語モデル調達へ　2月に正式公告、5月の限定配備を日程に",
+      "title_en": "UK MoD sets aside \"full sovereignty\" and plans to procure a UK-controlled large language model, with a formal notice in February and controlled deployment in May",
+      "lead_ja": "英国防省の防衛AIセンターとタスクフォースRAIDは12月14日、防衛・国家安全保障向けの「主権的またはUK管理の汎用大規模言語モデル」を求める調達予告を公開し、2027年2月1日の正式公告、5月の優先用途への限定配備を日程に置いた。通知は「完全な主権は能力を容認できないほど犠牲にしなければ現実的でない」と述べ、管理対象を絞る「運用上のAI主権」の方針を採る。22日付のテレグラフ紙はこの文言を国産AIだけでは守れないと国防省が認めたものと報じ、公費支援を受ける英企業Cosineが応札の意向を示した。",
+      "lead_en": "On 14 December the MoD's Defence AI Centre and Task Force RAID published a planned-procurement notice for a \"sovereign or UK-controlled general purpose LLM capability\" for defence and national security, with a formal tender notice due on 1 February 2027 and controlled deployment to priority uses in May. The notice states that \"full sovereignty is not realistic without unacceptably sacrificing capability\" and adopts a posture of \"Operational AI Sovereignty\" that narrows what must be controlled. The Telegraph on the 22nd read the language as an admission that British AI alone cannot defend the country, and the state-backed British firm Cosine said it intends to bid.",
+      "sections": [
+        {
+          "heading_ja": "運用上のAI主権：管理する対象を絞る",
+          "heading_en": "Operational AI sovereignty: narrowing what is controlled",
+          "paragraphs_ja": [
+            "通知は「国防は運用上のAI主権という姿勢を通じて混合的な手法を取る」と述べ、主権的な管理を優先する対象をデータ、統合、保証、運用上の使用に限定する。同盟国や商用のフロンティアモデルは「適切な場合」に使い、主権モデルは運用上の必要がある場合に開発・維持する。英国での登記やホスティングだけでは運用上の主権を満たさないと明記し、供給者の英国とのつながりは法人設立、英国内での研究と意思決定、熟練雇用、知的財産の保持のいずれでも示せるとして、単一の所有要件を置かない。",
+            "初期の用途は要約、情報抽出、文字起こし、質問応答、文書分析、分析的推論で、統制されたデータセットと再現可能な評価基盤で試験し、能力は実演で示す。配備先は国防省の集中ホスト型基盤「AI Modelverse」で、優先用途にはChatMODが含まれる。契約は2027年5月から1年、1社または複数社が対象で、推定額は未提示である。国防投資計画は2026〜27年度から4年間で軍事AIに3億ポンドを配分している。"
+          ],
+          "paragraphs_en": [
+            "The notice says \"Defence is taking a blended approach through a posture of Operational AI Sovereignty,\" prioritising sovereign control over data, integration, assurance and operational employment. Allied and commercial frontier models may be used \"where appropriate,\" and sovereign models developed or sustained where operational need requires. UK registration or hosting alone does not establish operational sovereignty, and a supplier's UK connection may be shown through incorporation, UK research and decision-making, skilled UK employment or retained IP, with no single ownership test assumed.",
+            "Initial use cases are summarisation, information extraction, transcription, question answering, document analysis and analytical reasoning, tested on controlled datasets with repeatable evaluation harnesses, with capability demonstrated in practice rather than asserted. The winner would be deployed through AI Modelverse, the department's centrally hosted models-as-a-service platform, with ChatMOD among the priority applications. The contract is expected to run one year from May 2027 with one or more suppliers; no estimated value is given. The Defence Investment Plan allocates £300 million to military AI from 2026-27 to 2029-30."
+          ]
+        },
+        {
+          "heading_ja": "関門：公開APIなしの推論と遮断時の継続",
+          "heading_en": "Gates: inference without a public API, and survival when cut off",
+          "paragraphs_ja": [
+            "暫定の必須要件は、中核の推論を「供給者が運用する公開APIを必須とせずに」承認済みの英国管理環境で行うこと、プロンプト・出力・テレメトリを英国の統治下にとどめること、国防省が第三者のライセンスや輸出管理に縛られない執行可能な権利を持つことである。第2段階の評価では、インターネット、供給者のAPI、海外の認証基盤、テレメトリ、ライセンスサービスが遮断された状態でモデルが動き続けるか、クリアランスを持つ英国のチームが独立に保守できるかを試す。日程は1月に供給者向け説明会と評価の予行、2月に初期評価、3〜4月に絞り込みとAI Modelverseへの統合、5月に配備である。"
+          ],
+          "paragraphs_en": [
+            "Indicative mandatory gates require core inference to run in an approved UK-controlled environment \"without a mandatory supplier-operated public API,\" prompts, outputs and telemetry to stay under approved UK governance, and Defence to hold enforceable rights free of third-party licensing or export controls. Stage 2 tests whether a model keeps working when internet, supplier APIs, overseas identity services, telemetry and licence services are cut off, and whether a cleared UK team can maintain it independently. The timetable runs from supplier sessions and evaluation dry runs in January to initial evaluations in February, down-selection and AI Modelverse integration in March-April, and deployment in May."
+          ]
+        },
+        {
+          "heading_ja": "米国依存の論争と先行するデータ基盤",
+          "heading_en": "The dependence debate and the data platform that came first",
+          "paragraphs_ja": [
+            "テレグラフは、トランプ政権が今年、Anthropicの最先端ソフトウェアへの外国のアクセスを「突然断った」ことや、同社が一部の研究用途を制限したことを背景に挙げ、閣内で独立性をめぐる見解が割れていると報じた。Cosine共同創業者のヤン・リー氏は国防省が「最良の技術」を使うべきだとしつつ、英企業が「能力の95%」を「完全な透明性」で提供できると主張し、外国の「ブラックボックス」モデルには脆弱性や偏り、「キルスイッチ」が潜みうると述べた。国防省は21日時点でコメントを控えた。政府は今年5億ポンドの「主権AI」基金を設け、Cosineを支援している。",
+            "この調達は、12月20日に公表されたValarianとの契約に続くTF RAIDの第2の動きである。Valarian案件はウクライナの戦場データを同盟国と分析する機微データ共有基盤を整え、今回の通知はその上で動く言語モデルを国家管理の下に置く。データ基盤、評価環境、モデルの順に主権の範囲を定める手順は、海外製AIへの依存を認めつつ実装を進める日本の防衛AI方針と比較の対象になる。"
+          ],
+          "paragraphs_en": [
+            "The Telegraph set the notice against the Trump administration's move this year to \"abruptly sever\" foreign access to Anthropic's most advanced software and the company's restrictions on some research uses, and reported divided views within the cabinet on independence. Cosine co-founder Yang Li said the MoD should use \"the very best technology\" but argued UK firms could deliver \"95pc of the capability\" with \"full transparency,\" warning that foreign \"black box\" models could hide vulnerabilities, biases and \"kill switches.\" The MoD was unable to comment on the 21st. The government launched a £500 million sovereign AI fund this year and has backed Cosine.",
+            "The competition is TF RAID's second move after the Valarian contract announced on 20 December. That deal, the first under the £100 million envelope, builds a secure platform for analysing Ukrainian battlefield data with allies; this notice places the language models that will run on it under national control. Britain's sequence of defining sovereignty for the data layer, the evaluation environment and then the model offers a comparison for Japan's defence AI policy, which acknowledges the risk of dependence on foreign AI while pressing ahead with implementation."
+          ]
+        }
+      ],
+      "watch_next_ja": "1月の供給者向け説明会と評価の予行。2027年2月1日の正式公告と応札企業（Cosine、米英のフロンティア企業の参加形態）。3月の絞り込み、5月の限定配備。契約額の公表。",
+      "watch_next_en": "January supplier sessions and evaluation dry runs. The 1 February 2027 formal tender notice and the bidder field (Cosine; how US and UK frontier labs participate). March down-selection and May controlled deployment. Publication of a contract value.",
+      "japan_relevance": false,
+      "date": "2026-12-14",
+      "stage": "solicitation",
+      "publisher": "英国防省（防衛AIセンター／TF RAID）",
+      "publisher_en": "UK Ministry of Defence (Defence AI Centre / Task Force RAID)",
+      "sources": [
+        {
+          "title": "Planned procurement notice 117960-2026: Sovereign or UK-controlled general purpose LLM capability",
+          "url": "https://www.find-tender.service.gov.uk/Notice/117960-2026",
+          "publisher": "Find a Tender Service",
+          "date": "2026-12-14",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "Defence plans contest to find a sovereign AI model",
+          "url": "https://ukdefencejournal.org.uk/defence-plans-contest-to-find-a-sovereign-ai-model/",
+          "publisher": "UK Defence Journal",
+          "date": "2026-12-20",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "MoD seeks large language model for UK defence and security",
+          "url": "https://www.publictechnology.net/2026/12/14/defence-and-security/mod-seeks-large-language-model-for-uk-defence-and-security/",
+          "publisher": "PublicTechnology",
+          "date": "2026-12-14",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "MoD admits military needs foreign AI to protect Britain",
+          "url": "https://www.yahoo.com/news/politics/articles/mod-admits-military-needs-foreign-060000091.html",
+          "publisher": "The Telegraph (via Yahoo News)",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "c2-decision",
+        "frontier-safety"
+      ],
+      "actors": [
+        "GB",
+        "US"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261221-03"
+    },
+    {
+      "id": "cl-20261223-06",
+      "rank": 6,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "ロシア国防相、拡大コレギウムでAI意思決定支援を「中央」「北」集団で実戦試験中と報告　無人システム軍は15万人超と主張",
+      "title_en": "Russia's defence minister tells the expanded collegium an AI decision-support system is under combat testing in the Center and North groupings, and claims the Unmanned Systems Forces exceed 150,000",
+      "lead_ja": "ベロウソフ国防相は12月17日、プーチン大統領が出席した国防省拡大コレギウムで、戦術・作戦レベルの指揮向けAI意思決定支援システムが状況分析と計画立案の時間を3分の1に短縮し、「中央」「北」の部隊集団で実戦試験中だと報告した。2027年に参謀本部向けの試作、2030年までに探知から打撃までの戦闘サイクルを3〜5分の1に短縮する目標も示した。無人システム軍の人員は15万人を超えたとする。数値はいずれもロシア国防省の主張であり、独立した検証はない。",
+      "lead_en": "At the Defence Ministry's expanded collegium on 17 December, attended by President Putin, Defence Minister Andrei Belousov reported that an AI decision-support system for tactical and operational command cuts situation analysis and planning time threefold and is under combat testing in the \"Center\" and \"North\" groupings. He set a General Staff prototype for 2027 and a goal of shortening the detection-to-strike cycle three- to fivefold by 2030, and said the Unmanned Systems Forces now exceed 150,000 personnel. All figures are the ministry's own claims without independent verification.",
+      "sections": [
+        {
+          "heading_ja": "経路予測、意思決定支援、搭載モジュールの3本柱",
+          "heading_en": "Three AI tracks: route prediction, decision support, onboard modules",
+          "paragraphs_ja": [
+            "ベロウソフ氏は、敵の長距離ミサイルと無人機の飛行経路を予測するシステムを稼働させ、精度は80%超で防空部隊が間に合うように機動できると述べた。戦術・作戦レベルの意思決定支援システムは分析と計画の時間を3分の1にし、「中央」「北」集団で実戦試験中とした上で、2027年に参謀本部向けの試作を開発・試験する。無人機については自律航法と目標誘導のための「汎用搭載モジュール」を試験中で、「無人システム軍へのAIの積極的な導入を始めた」と語った。",
+            "デジタル化では、2026年に軍の「デジタル・アーキテクチャ」の輪郭を設計し、軍種ごとの詳細計画を作ったとし、他国が約15年かけた道程を3年で進むと述べた。既存・計画中の自動化システムの点検では最大43%が更新、38%が近代化を要するとされ、15のデジタルサービスを来年27に増やし、2,500人規模の情報技術支援部門とデータ管理部局を新設する。2030年までに戦闘サイクルを3〜5分の1に短縮する目標は、このアーキテクチャを前提とする。"
+          ],
+          "paragraphs_en": [
+            "Belousov said a system predicting the flight routes of enemy long-range missiles and drones is in operation with more than 80 percent accuracy, letting air defence manoeuvre in time. The tactical-operational decision-support system cuts analysis and planning time threefold and is being tested with the Center and North groupings; a General Staff prototype is to be developed and tested in 2027. For drones, a \"universal onboard module\" for autonomous navigation and target guidance is under test, and he said the ministry has \"begun active introduction of AI into the Unmanned Systems Forces.\"",
+            "On digitalisation, he said the outline of a digital architecture for the armed forces was designed in 2026 with detailed plans by service, and that the military would cover in three years a path other countries took about 15 years to travel. An audit of existing and planned automated systems found up to 43 percent need replacement and 38 percent modernisation; 15 digital services are to grow to 27 next year, and a 2,500-strong IT support branch and a data-management service are planned. The 2030 goal of a three- to fivefold faster combat cycle rests on this architecture."
+          ]
+        },
+        {
+          "heading_ja": "無人システム軍15万人と「防空6線」の主張",
+          "heading_en": "The 150,000-strong Unmanned Systems Forces and the \"six air-defence lines\" claims",
+          "paragraphs_ja": [
+            "無人システム軍は2026年に司令部を置いて展開を終え、人員は前年比で倍増して15万人を超えたとされる。近代的な無人システムの供給は60%超増え、部隊の80%超が装備済みで、12の大学が4万9千人超の専門要員を養成したという。防空では全方面に6つの防空線を設け、航空攻撃手段の最大90%をこの線上または線間で撃破し、機動火力班が最大34%、迎撃無人機部隊が40%を占めるとした。防空の有効性を約98%と述べ、2〜3%が目標に到達することを認めた。",
+            "ウクライナ側の無人機攻撃は年初の1日約150機から年末に500〜600機、多い日は1,500機に増えたとの説明は、ウクライナ参謀本部が公表する後方打撃の増加と方向は一致する。一方で、意思決定支援や経路予測の効果、迎撃比率はロシア国防省が自ら示した数値であり、ウクライナ空軍が日々公表するジェット推進型シャヘドの比率上昇と着弾件数は、ロシア側の防空の主張と同じく当事者の発表である。信頼度は情報源の立場を踏まえてC3と評価する。"
+          ],
+          "paragraphs_en": [
+            "The Unmanned Systems Forces reportedly completed deployment with a command in 2026 and doubled to more than 150,000 personnel; deliveries of modern unmanned systems rose more than 60 percent, over 80 percent of units are equipped, and 12 universities trained more than 49,000 specialists. On air defence, six lines were set up on all axes, up to 90 percent of air attack assets are destroyed on or between them, mobile fire groups account for up to 34 percent and interceptor-drone units for 40 percent of drone kills, and overall effectiveness is about 98 percent, with 2-3 percent of drones reaching their targets.",
+            "His account of Ukrainian drone attacks rising from about 150 a day early in the year to 500-600 by year-end and up to 1,500 on some days is directionally consistent with the growth in deep strikes reported by Ukraine's General Staff. The effectiveness of decision support and route prediction and the interception shares, however, are the Russian ministry's own figures, just as the rising share of jet-powered Shaheds and the daily hit counts published by Ukraine's Air Force are a party's statements. Given the source's position the claims are rated C3."
+          ]
+        }
+      ],
+      "watch_next_ja": "2027年の参謀本部向け意思決定支援試作の進捗に関する公式発表。無人機の「汎用搭載モジュール」の実戦投入を示す鹵獲品や映像の分析。2027年予算での無人システム軍とデジタル化の配分。",
+      "watch_next_en": "Official updates on the 2027 General Staff decision-support prototype. Analysis of captured hardware or footage showing the \"universal onboard module\" in use. Allocations for the Unmanned Systems Forces and digitalisation in the 2027 budget.",
+      "japan_relevance": false,
+      "date": "2026-12-17",
+      "stage": "",
+      "publisher": "ロシア国防省",
+      "publisher_en": "Russian Ministry of Defence",
+      "sources": [
+        {
+          "title": "Белоусов заявил об активном внедрении ИИ в войска беспилотных систем",
+          "url": "https://www.interfax.ru/russia/1136355",
+          "publisher": "Interfax",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Андрей Белоусов: 150 тысяч дроноводов и шесть рубежей ПВО",
+          "url": "https://www.mk.ru/politics/2026/12/17/andrey-belousov-150-tysyach-dronovodov-i-shest-rubezhey-pvo.html",
+          "publisher": "Moskovsky Komsomolets",
+          "date": "2026-12-17",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Андрей Белоусов доложил на расширенной коллегии Минобороны об основных приоритетах развития Вооруженных Сил",
+          "url": "https://vpk.name/news/1181049_andrei_belousov_dolozhil_na_rasshirennoi_kollegii_minoborony_ob_osnovnyh_prioritetah_razvitiya_vooruzhennyh_sil.html",
+          "publisher": "ВПК.name (ЦАМТО)",
+          "date": "2026-12-18",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "c2-decision",
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "decide",
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "C3",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261223-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシアの夜間攻撃は無人機154機、うちジェット型112機　114機を無力化、19か所に着弾",
+      "title_en": "Russia's overnight attack: 154 drones, 112 of them jet-powered; 114 neutralized, hits at 19 locations",
+      "brief_text_ja": "ウクライナ空軍によれば、ロシアは12月21日18時から22日朝にかけてオリョール、ミレロヴォ、シャタロヴォ、ブリャンスク、占領下クリミアのフヴァルディイスケから攻撃無人機154機を発射し、うち112機がジェット推進のシャヘド型で、ゲルベラなどの囮機を伴った。8時時点の暫定集計で114機（ジェット型89機を含む）を撃墜または制圧し、19か所に着弾、6か所に残骸が落下した。ヴィンニツャ州ジュメルィンカでは16歳の少年が死亡し、前日のザポリージャでは1人が死亡、36人が負傷しており、ゼレンスキー大統領はドラパティ総司令官と対シャヘド防空の増強を協議したと述べた。",
+      "brief_text_en": "According to Ukraine's Air Force, from 6 p.m. on 21 December into the morning of the 22nd Russia launched 154 attack drones from Orel, Millerovo, Shatalovo, Bryansk and Hvardiiske in occupied Crimea, 112 of them jet-powered Shahed-type, accompanied by Gerbera and other decoys. By the preliminary 8 a.m. count 114 were downed or suppressed, including 89 jet-powered, with hits at 19 locations and debris at six. A 16-year-old boy was killed in Zhmerynka, Vinnytsia region; a strike on Zaporizhzhia the day before killed one and injured 36, and President Zelensky said he discussed reinforcing anti-Shahed air defence with Commander-in-Chief Drapatyi.",
+      "japan_relevance": false,
+      "date": "2026-12-22",
+      "stage": "",
+      "publisher": "ウクライナ空軍",
+      "publisher_en": "Ukrainian Air Force",
+      "sources": [
+        {
+          "title": "Russia Launches 154 Drones in Overnight Attack, Ukraine Neutralises 114",
+          "url": "https://en.lb.ua/news/2026/12/22/55682_russia_launches_154_drones.html",
+          "publisher": "LB.ua",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Ukraine desk note — 22 December 2026",
+          "url": "https://oskarhallgrimsson.substack.com/p/ukraine-desk-note-22-december-2026",
+          "publisher": "Oskar Hallgrimsson (Substack)",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261222-05"
+    },
+    {
+      "id": "cl-20261223-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "能動的サイバー防御の法改正へ有識者会議が初会合　国内間通信の監視対象化と報告義務の拡大を検討、通常国会に改正案",
+      "title_en": "Expert panel on amending Japan's active cyber defence law holds first meeting; monitoring of domestic communications and wider reporting duties under study, with a bill planned for the ordinary Diet session",
+      "brief_text_ja": "政府は12月22日、サイバー攻撃への対処能力強化に向けた法改正を検討する有識者会議の初会合を東京都内で開き、古川俊治サイバー安全保障担当相は「情報収集能力の強化をはじめとする新たな取り組みや、必要となる法制度について幅広い観点から議論してほしい」と求めた。制定時に憲法の「通信の秘密」との関係で見送られた国内間通信の監視対象化の是非と、現在は鉄道・電力など基幹インフラ事業者に限る攻撃時の報告義務を他の事業者へ広げるかが論点で、事業者からの聴取も行う。相次ぐ不正アクセスによる情報流出が背景にあり、来年4月までに一定の取りまとめを行い、来年の通常国会への改正案提出を目指す。",
+      "brief_text_en": "On 22 December the government convened in Tokyo the first meeting of an expert panel on amending the law to strengthen Japan's capacity to counter cyberattacks. Cyber security minister Toshiharu Furukawa asked it to discuss \"new initiatives beginning with stronger information-gathering capability, and the legal framework they require, from a broad range of perspectives.\" At issue are whether to bring purely domestic communications under monitoring, which was set aside at enactment over the constitutional secrecy of communications, and whether to extend the duty to report attacks beyond core infrastructure operators such as railways and power, with operator hearings planned. The move follows a run of data leaks from unauthorized access; the panel aims for interim conclusions by April and a bill in next year's ordinary Diet session.",
+      "japan_relevance": true,
+      "date": "2026-12-22",
+      "stage": "",
+      "publisher": "内閣官房（サイバー安全保障担当）",
+      "publisher_en": "Cabinet Secretariat (cyber security)",
+      "sources": [
+        {
+          "title": "「能動的サイバー防御」法改正見据え 有識者会議が初会合開く",
+          "url": "https://news.web.nhk/newsweb/na/nd-20261222de95780",
+          "publisher": "NHK",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "サイバー防御強化へ有識者会議 初会合で国内通信の監視を検討",
+          "url": "https://www.toonippo.co.jp/articles/-/2429499",
+          "publisher": "共同通信（Web東奥）",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "サイバー攻撃への対処能力強化 法改正に向け有識者会議初会合を開催",
+          "url": "https://news.cube-soft.jp/article/4125800",
+          "publisher": "TBS NEWS DIG",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "governance-norms"
+      ],
+      "actors": [
+        "JP"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261223-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "韓国国防部、国防5G特化網を開通　AI・有無人複合体系の運用基盤と位置づけ、商用網との連動へ",
+      "title_en": "South Korea's MND opens a dedicated defence 5G network as infrastructure for AI and manned-unmanned teaming, with links to commercial networks to follow",
+      "brief_text_ja": "韓国国防部は12月22日、ソウルの戦争記念館で「国防5G特化網」の開通記念式を開き、科学技術情報通信部、合同参謀本部、各軍、国軍指揮通信司令部、韓国知能情報社会振興院、KTなど約100人が出席した。特化網は特定の地域や施設に専用周波数で構築する独立網で、2022年から個別に整備してきた網を統合したものとされ、元鍾大・国防部次官補は「未来の戦場環境と作戦遂行方式の変化に能動的に対応するための核心インフラ」と位置づけた。国防部は特化網の段階的拡大、商用網との連動、国防5Gの管理・運営体系の整備を進めるとし、AIと有無人複合体系の運用を支える通信基盤として示した。",
+      "brief_text_en": "On 22 December South Korea's Ministry of National Defense held an opening ceremony for a dedicated defence 5G network at the War Memorial in Seoul, attended by about 100 officials from the science ministry, the Joint Chiefs, the services, the Communications Command, NIA and KT. The network uses dedicated spectrum to form independent networks for specific sites and consolidates networks built separately since 2022; Deputy Minister Won Jong-dae called it \"core infrastructure for responding actively to changes in the future battlefield and in how operations are conducted.\" The ministry plans phased expansion, interworking with commercial networks and a management regime for defence 5G, presenting it as the communications base for AI and manned-unmanned teaming.",
+      "japan_relevance": false,
+      "date": "2026-12-22",
+      "stage": "fielded",
+      "publisher": "韓国国防部",
+      "publisher_en": "ROK Ministry of National Defense",
+      "sources": [
+        {
+          "title": "5세대 국방 특화 이동통신망 개통…AI·유무인체계 필수 인프라 구축",
+          "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6395223",
+          "publisher": "뉴스1",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "국방부, 5G 특화망 개통…AI·유무인 복합체계 운용 기반 마련",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=572885",
+          "publisher": "중앙이코노미뉴스",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "c2-decision",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "KR"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "sustain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261223-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "シンガポール、Megaspeedと関連3社に法定の検査官を任命　シャンムガム上級相は「数日内」に追加措置を示唆",
+      "title_en": "Singapore appoints a statutory inspector for Megaspeed and three related companies; Senior Minister Shanmugam signals further action \"within days\"",
+      "brief_text_ja": "シンガポール財務省は12月21日、企業再建会社を率いるニッキー・タン氏を法定権限を持つ検査官に任命し、Nvidia製AIチップの対中転用疑惑で捜査中のMegaspeedに加え、同社CEOが唯一の取締役を務めるMonster Investment、7月に詐欺罪で起訴されたLuxuriate Your Life、12月18日に米実体リストに追加されAperia Groupの筆頭株主であるAuricaの3社を調査対象に加えた。シャンムガム国家安全保障担当上級相は司法長官室がMegaspeedに対するさらなる措置の法的根拠を見いだしたとし、数日内に発表がありうると述べた。ロイターは同社が133億ドル相当のNvidiaチップ契約を結んでいたと報じている。",
+      "brief_text_en": "On 21 December Singapore's finance ministry appointed Nicky Tan Ng Kuang, head of a corporate restructuring firm, as an inspector with statutory powers and extended the probe of Megaspeed, under criminal investigation over alleged diversion of Nvidia AI chips to China, to three related firms: Monster Investment, whose sole director is Megaspeed's CEO; Luxuriate Your Life, charged with fraud in July; and Aurica, added to the US Entity List on 18 December and the largest shareholder of Aperia Group. Senior Minister for National Security K. Shanmugam said the Attorney-General's Chambers had found legal grounds for further action against Megaspeed, with an announcement possible within days. Reuters has reported that the company held $13.3 billion in contracts for Nvidia chips.",
+      "japan_relevance": false,
+      "date": "2026-12-21",
+      "stage": "",
+      "publisher": "シンガポール財務省",
+      "publisher_en": "Singapore Ministry of Finance",
+      "sources": [
+        {
+          "title": "Singapore widens Megaspeed probe to three more companies",
+          "url": "https://kfgo.com/2026/12/20/singapore-has-legal-basis-for-action-against-megaspeed-minister-says/",
+          "publisher": "Reuters (via KFGO)",
+          "date": "2026-12-21",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Singapore appoints inspector as Megaspeed investigation widens",
+          "url": "https://www.washingtonpost.com/world/2026/12/21/singapore-appoints-inspector-megaspeed-investigation-widens/",
+          "publisher": "The Washington Post",
+          "date": "2026-12-21",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "compute-export"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261219-02"
+    },
+    {
+      "id": "cl-20261223-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "米陸軍、滑走路に依存しない自律輸送無人機の白書を募集　積載300ポンド以上、1月18日締め切りで飛行実証へ",
+      "title_en": "US Army calls for white papers on autonomous runway-independent resupply drones: 300-pound payload threshold, 18 January deadline, then a flight \"Gauntlet\"",
+      "brief_text_ja": "米陸軍は12月21日、旅団戦闘団向けの「自律型・滑走路非依存の空中輸送」能力の試作に関する白書募集を調達サイトに掲載し、グループ3〜4の成熟した無人機で積載量は必須300ポンド・目標800ポンド超、戦術的な貨物補給と改良段階での負傷者後送を想定するとした。機体、ペイロード、管制、データリンク、任務計画、訓練用シミュレーターまでの完全なシステムを求め、迅速に配備して「反復的に軍用化」できる市販品を優先する。白書は2027年1月18日が期限で、選ばれた企業は米本土の制限空域での飛行実証「ガントレット」に招かれ、契約は無人機コンソーシアムを通じたOTAで複数・単独・ゼロのいずれの授与もありうる。",
+      "brief_text_en": "On 21 December the Army posted a request for white papers for a prototype \"autonomous runway independent aerial logistics\" capability for brigade combat teams. It seeks mature Group 3 or 4 UAS with a threshold payload of 300 pounds and an objective of 800-plus, for tactical cargo resupply and, as a pre-planned improvement, casualty evacuation; complete systems including air vehicles, payloads, control, datalinks, mission planners and training simulators; and off-the-shelf systems that can be fielded quickly and \"iteratively militarized.\" White papers are due 18 January 2027; approved vendors will be invited to a flight demonstration, the \"Gauntlet,\" in restricted US airspace, then possibly asked for technical and cost proposals. Awards would run through a drone consortium under other transaction authority, with multiple, single or no awards possible.",
+      "japan_relevance": false,
+      "date": "2026-12-21",
+      "stage": "solicitation",
+      "publisher": "米陸軍",
+      "publisher_en": "US Army",
+      "sources": [
+        {
+          "title": "Army eyeing new autonomous, runway-independent drones for tactical resupply missions",
+          "url": "https://defensescoop.com/2026/12/22/army-autonomous-drone-tactical-resupply/",
+          "publisher": "DefenseScoop",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Special notice: Autonomous Runway Independent Aerial Logistics (request for white papers)",
+          "url": "https://sam.gov/workspace/contract/opp/a45ae9513e4a4edcbfb706dd6c497e6c/view",
+          "publisher": "SAM.gov",
+          "date": "2026-12-21",
+          "kind": "primary",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "sustain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261223-12",
+      "rank": 12,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "BISの47者追加規則が官報に掲載　12月18日発効、日本のUbitusなど3社を含み、経過措置は1月19日まで",
+      "title_en": "BIS's 47-entity addition appears in the Federal Register: effective 18 December, including three Japanese firms, with a savings clause to 19 January",
+      "brief_text_ja": "商務省産業安全保障局が12月18日付で発効させた実体リストへの47者追加の最終規則が、12月22日付の連邦官報に掲載された（文書番号2026-26009、整理番号271217-0005）。追加対象はブラジル、中国、フランス、インドネシア、日本、マレーシア、パキスタン、シンガポール、韓国、台湾、タイ、UAEの12の国・地域にまたがり、日本ではUbitus KK、Visual Technology、NHP Solutionの名が挙がり、各追加先への輸出はEAR対象品目の全てに許可が必要で審査は原則不許可の方針となる。18日時点で実際の注文に基づき輸送中の貨物は、2027年1月19日までに完了すれば従来の条件で進められる。",
+      "brief_text_en": "The Bureau of Industry and Security's final rule adding 47 entities to the Entity List, effective 18 December, was published in the Federal Register dated 22 December (document 2026-26009, docket 271217-0005). The additions span Brazil, China, France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand and the UAE; the Japanese entries named are Ubitus KK, Visual Technology Inc. and NHP Solution Co. Each addition carries a license requirement for all items subject to the EAR, reviewed under a presumption of denial. Shipments en route on the 18th under actual orders may proceed under prior terms if completed by 19 January 2027.",
+      "japan_relevance": true,
+      "date": "2026-12-22",
+      "stage": "",
+      "publisher": "米商務省産業安全保障局",
+      "publisher_en": "US Commerce Department, Bureau of Industry and Security",
+      "sources": [
+        {
+          "title": "Additions and Revisions to the Entity List (public inspection, document 2026-26009)",
+          "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
+          "publisher": "Federal Register",
+          "date": "2026-12-22",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "US Bureau of Industry and Security adds 47 entities to the Entity List across 12 jurisdictions; rule effective 18 December and scheduled for Federal Register publication on 22 December",
+          "url": "https://ysk.hk/en/news/2489/us-bureau-of-industry-and-security-official-adds-47-entities-to-the-entity-list-across-brazil-china-france-indonesia-japan-malaysia-pakistan-singapore-south-korea-taiwan-thailand-a",
+          "publisher": "YSK News",
+          "date": "2026-12-21",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export"
+      ],
+      "actors": [
+        "US",
+        "JP",
+        "CN"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261219-02"
+    },
+    {
+      "id": "cl-20261223-13",
+      "rank": 13,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "スロットキン上院議員、12〜18か月以内の「AI版9.11」を警告　両院合同のAI特別委員会と三つの「一時停止」を提案",
+      "title_en": "Sen. Slotkin warns of a \"cyber or AI 9/11\" within 12 to 18 months and proposes a joint congressional AI committee and three \"pauses\"",
+      "brief_text_ja": "元CIA分析官のスロットキン上院議員（民主、ミシガン州）は12月20日公開のアクシオスのインタビューで、米国が12〜18か月以内に「サイバー版またはAI版の9.11」に見舞われる恐れがあるとし、議会は「市民の安全の核心に関わる問題で立法を怠ってきた」と述べた。1940年代後半の原子力合同委員会になぞらえ、両院合同で広範な立法権限を持つAI特別委員会の設置を提案し、上院民主党は支持する一方、既存の委員長らの反対で実現は見通せない。あわせて、最先端チップの対中販売禁止、「ルール」ができるまでのフロンティアモデル開発の停止、州がガードレールを設けるまでのデータセンター建設の凍結という三つの一時停止と、「AIでなく人間と話す権利」を含むAI権利章典を掲げた。",
+      "brief_text_en": "In an Axios interview published 20 December, Sen. Elissa Slotkin (D-Mich.), a former CIA analyst, said the United States could face a \"cyber or AI 9/11\" within 12 to 18 months and that Congress has been \"delinquent\" in legislating on an issue at the heart of citizens' safety. Citing the Joint Committee on Atomic Energy of the late 1940s, she proposes a joint House-Senate select committee on AI with sweeping legislative authority; Senate Democrats back it, but opposition from sitting chairs leaves it far from reality. She also calls for three pauses: banning sales of the most sophisticated chips to China, halting frontier-model development until \"rules of the road\" exist, and freezing data-center buildouts until states set guardrails, alongside an AI Bill of Rights including \"the right to speak to a human being and not an AI agent.\"",
+      "japan_relevance": false,
+      "date": "2026-12-20",
+      "stage": "",
+      "publisher": "米上院（スロットキン議員）",
+      "publisher_en": "US Senate (Sen. Slotkin)",
+      "sources": [
+        {
+          "title": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
+          "url": "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation",
+          "publisher": "Axios",
+          "date": "2026-12-20",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "米上院議員「12〜18カ月以内にAI版9.11も」―民主党、AI規制へ攻勢",
+          "url": "https://zaikei.co.jp/article/20261222/883581.html",
+          "publisher": "財経新聞（IBTimes）",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "governance-norms",
+        "cyber-ci",
+        "frontier-safety"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-23",
+      "text_ja": "台湾国防部軍備局の無人機5機種2,299セット（約322億台湾ドル）調達の業者説明会（台北・南港、10時）。",
+      "text_en": "Taiwan MND Armaments Bureau vendor briefing for the five-type, 2,299-set drone procurement (about NT$32.2 billion), Taipei Nangang, 10 a.m."
+    },
+    {
+      "date": "2026-12-24",
+      "text_ja": "正午：ラトニック商務長官の上院銀行委員会への追加質問回答の期限。OpenAIのEIM1事案の詳細報告（「数日内」）の目安。",
+      "text_en": "Noon: deadline for Commerce Secretary Lutnick's answers to Senate Banking's follow-up questions. Rough timing for OpenAI's detailed EIM1 incident report (\"within days\")."
+    },
+    {
+      "date": "2026-12-26",
+      "text_ja": "2027年度予算案の閣議決定の目安（防衛省予算案は過去最大の10兆円超との報道）。",
+      "text_en": "Likely cabinet approval of Japan's FY2027 budget (defence request reported above 10 trillion yen, a record)."
+    },
+    {
+      "date": "2026-12-31",
+      "text_ja": "現行の国防授権の失効（27年度NDAAは年内不成立）。30種類超の特別手当と約140億ドルの軍事建設の根拠が切れる。ホワイトハウス協定の署名6社が内部統制の実施計画を公表する期限。Project Agincourtの指導部が調達・軍種類似の権限について議会と協議する期限。イスラエル軍の無人システム軍種の発足（12月末）。",
+      "text_en": "Lapse of current defense authorizations (no FY2027 NDAA this year): more than 30 special pays and about $14 billion in military construction lose their basis. Deadline for the six White House accord signatories to publish internal-control implementation plans. Deadline for Project Agincourt leadership to consult Congress on acquisition and service-like authorities. Stand-up of the IDF's unmanned systems branch (end of December)."
+    },
+    {
+      "date": "2027-01-01",
+      "text_ja": "米軍の法定給与引き上げ3.6%の適用（NDAA不成立のため6%・5%の上限は未適用）。",
+      "text_en": "Statutory 3.6 percent US military pay raise takes effect (the 6/5 percent levels lapse without an NDAA)."
+    },
+    {
+      "date": "2027-01-02",
+      "text_ja": "S.6088が22日に大統領へ送付された場合の10日目（日曜を除く）。署名・拒否・不作為の期限。",
+      "text_en": "Tenth day (Sundays excepted) for S.6088 if presented on 22 December: deadline to sign, veto or let it lapse."
+    },
+    {
+      "date": "2027-01-03",
+      "text_ja": "米連邦議会の新会期（正午に119議会が終了）。民主党が両院の多数派に。S.6088の送付が23日以降なら会期終了がポケット拒否権の分岐点。未成立のNDAAは失効。縮小版NDAAの1月上旬の提出見込み。スロットキン氏の合同AI特別委員会案、ジェフリーズ氏の「AI権利章典」、下院民主党のAI法案推進が始動。ウォーレン議員が上院銀行委員長に。",
+      "text_en": "New Congress convenes (119th ends at noon). Democrats take both chambers. If S.6088 was presented on or after 23 December, adjournment is the pocket-veto fork. The unpassed NDAA lapses; a skinny NDAA is expected in early January. Slotkin's joint AI committee, Jeffries's AI Bill of Rights and House Democrats' AI bills begin. Warren chairs Senate Banking."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "国防総省が自律戦コマンドの初代司令官候補を大統領に送付する期限（11月30日付の実施覚書）。",
+      "text_en": "Deadline for DoD to send the President its nominee for the first Autonomous Warfare Command commander (30 November implementation memo)."
+    },
+    {
+      "date": "2027-01-10",
+      "text_ja": "米中貿易休戦と関連会社規則の停止の期限。NSPM-19の30日期限の目安：連邦機関によるインターネット露出システムの特定。",
+      "text_en": "Expiry of the US-China trade truce and the Affiliates Rule pause. Rough 30-day NSPM-19 milestone: agencies identify internet-exposed systems."
+    },
+    {
+      "date": "2027-01-15",
+      "text_ja": "台湾国防部の無人機5機種2,299セット調達の開札。",
+      "text_en": "Bid opening for Taiwan's five-type, 2,299-set drone procurement."
+    },
+    {
+      "date": "2027-01-17",
+      "text_ja": "ラトニック長官が「1か月以内」とした規制対象チップの位置追跡・遠隔無効化規則の公表の目安。",
+      "text_en": "Rough timing for the chip location-tracking and remote-disablement rule Lutnick promised \"within a month.\""
+    },
+    {
+      "date": "2027-01-18",
+      "text_ja": "米陸軍の自律型・滑走路非依存空中輸送の白書提出期限。",
+      "text_en": "US Army white papers due for autonomous runway-independent aerial logistics."
+    },
+    {
+      "date": "2027-01-19",
+      "text_ja": "BISの47者追加規則の経過措置の終了。遠隔アクセス規則（暫定最終規則）のパブリックコメント期限。",
+      "text_en": "End of the savings clause for BIS's 47-entity rule. Comment deadline for the remote-access interim final rule."
+    },
+    {
+      "date": "2027-01-21",
+      "text_ja": "ENISAの「AIを用いた脅威への防御」技術助言案の意見募集の期限。",
+      "text_en": "Deadline for comments on ENISA's draft technical advice on defending against AI-enabled threats."
+    },
+    {
+      "date": "2027-01-29",
+      "text_ja": "上院銀行委員会がNvidia取締役ら追加証人に求めた証言の期限。CISAがCDMツールの運用試験計画を完成させる期限。",
+      "text_en": "Deadline for testimony Senate Banking requested from Nvidia directors and other witnesses. CISA deadline to complete the CDM tool operational test plan."
+    },
+    {
+      "date": "2027-01-31",
+      "text_ja": "ホワイトハウス協定の署名企業が最低限の内部統制を整備し、取締役会の独立委員会が確認する期限。Anthropicが延期した次期フロンティアモデルの事前学習の開始時期（2027年1月、さらに延びる可能性）。英国防省のLLM調達：1月の供給者向け説明会と評価予行。",
+      "text_en": "Deadline for White House accord signatories to establish minimum internal controls, confirmed by independent board committees. Anthropic's delayed next pretraining run (January 2027, may slip further). UK MoD LLM competition: January supplier sessions and evaluation dry runs."
+    },
+    {
+      "date": "2027-02-01",
+      "text_ja": "英国防省の主権的／UK管理型LLM調達の正式公告。",
+      "text_en": "UK MoD formal tender notice for the sovereign/UK-controlled LLM."
+    },
+    {
+      "date": "2027-02-09",
+      "text_ja": "NSPM-19の60日期限の目安：業務停止に直結するシステムの特定と、CISAによる安全なAI試験環境の働きかけ。",
+      "text_en": "Rough 60-day NSPM-19 milestone: identify mission-critical systems; CISA to promote secure AI test environments."
+    },
+    {
+      "date": "2027-02-17",
+      "text_ja": "遠隔アクセス規則の下で既存の海外サービスが許可を取得する期限。",
+      "text_en": "Deadline for existing foreign services to obtain licenses under the remote-access rule."
+    },
+    {
+      "date": "2027-02-28",
+      "text_ja": "イスラエル軍の宇宙旅団の発足（2月）。米陸軍外科研究所でのAI支援トリアージ試作品の評価試験（2〜3月）。",
+      "text_en": "IDF space brigade stands up (February). Evaluation of AI-assisted triage prototypes at the Army Institute of Surgical Research (February-March)."
+    },
+    {
+      "date": "2027-03-11",
+      "text_ja": "NSPM-19の90日期限の目安：露出システムごとのリスク評価と重要インフラ保護計画。",
+      "text_en": "Rough 90-day NSPM-19 milestone: per-system risk assessments and critical-infrastructure protection plans."
+    },
+    {
+      "date": "2027-03-17",
+      "text_ja": "FISA第702条の監視を支える外国情報監視裁判所の認証の期限。",
+      "text_en": "Expiry of the FISA Court certifications underpinning Section 702 collection."
+    },
+    {
+      "date": "2027-03-19",
+      "text_ja": "暫定予算の期限。CAISSIの2027会計年度予算を含む歳出法案の節目。",
+      "text_en": "Continuing resolution expires; milestone for appropriations including CAISSI's FY2027 budget."
+    },
+    {
+      "date": "2027-03-31",
+      "text_ja": "各軍省が自律戦コマンドの要員確保に関する実施計画を提出する期限（12月9日付のヘグセス覚書）。英国防省LLM調達の絞り込み（3月）。原潜導入の是非について政府が結論を得る「2027年度中」の起点。",
+      "text_en": "Deadline for the military departments' manning implementation plans for the Autonomous Warfare Command (9 December Hegseth memo). UK MoD LLM down-selection (March). Start of the fiscal year in which Japan is to decide on nuclear-powered submarines."
+    },
+    {
+      "date": "2027-04-30",
+      "text_ja": "日本の能動的サイバー防御の法改正に向けた有識者会議の一定の取りまとめ（4月まで）。",
+      "text_en": "Interim conclusions of Japan's expert panel on amending the active cyber defence law (by April)."
+    },
+    {
+      "date": "2027-05-31",
+      "text_ja": "英国防省の主権的／UK管理型LLMの優先用途への限定配備（5月）。",
+      "text_en": "UK MoD controlled deployment of the sovereign/UK-controlled LLM to priority use cases (May)."
+    },
+    {
+      "date": "2027-06-17",
+      "text_ja": "FISA第702条の短期延長の期限。",
+      "text_en": "Expiry of the short-term Section 702 extension."
+    },
+    {
+      "date": "2027-06-30",
+      "text_ja": "韓国の軍人事法改正（3年制の技術集約型下士官）の国会処理の目安（2027年上半期）。日本の通常国会会期末の目安：能動的サイバー防御の改正案の処理。",
+      "text_en": "Rough timing for South Korea's Military Personnel Act amendment (three-year technical NCOs) in the first half of 2027. Rough end of Japan's ordinary Diet session: action on the active cyber defence amendment."
+    },
+    {
+      "date": "2027-07-01",
+      "text_ja": "韓国の「選択的募兵制」と技術集約型下士官の募集開始（2027年下半期、初年度3,000人）。",
+      "text_en": "South Korea begins recruiting under selective volunteer service and the technical NCO track (second half of 2027, 3,000 in year one)."
+    },
+    {
+      "date": "2027-09-30",
+      "text_ja": "暫定予算で延長された国防生産法の期限。",
+      "text_en": "Expiry of the Defense Production Act extension under the continuing resolution."
+    },
+    {
+      "date": "2027-10-01",
+      "text_ja": "自律戦コマンドの初期運用能力の目標日（実施覚書）。",
+      "text_en": "Target date for the Autonomous Warfare Command's initial operational capability (implementation memo)."
+    },
+    {
+      "date": "2027-11-30",
+      "text_ja": "英国がG20議長国としてマンチェスターで開く首脳会議（11月）。",
+      "text_en": "G20 summit in Manchester under the UK presidency (November)."
+    },
+    {
+      "date": "2027-12-31",
+      "text_ja": "ロシア国防省が参謀本部向けAI意思決定支援システムの試作を開発・試験するとした年（2027年中）。",
+      "text_en": "Year in which Russia's MoD says it will develop and test a General Staff AI decision-support prototype."
+    },
+    {
+      "date": "2028-03-31",
+      "text_ja": "原潜導入の是非について「2027年度中をめどに」結論を得るとした期限の目安。",
+      "text_en": "Rough deadline for Japan's decision on nuclear-powered submarines (\"within FY2027\")."
+    },
+    {
+      "date": "2028-11-06",
+      "text_ja": "第17回中国航展（珠海、11月6〜12日）。",
+      "text_en": "17th China Airshow, Zhuhai, 6-12 November."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（議会・ホワイトハウス・商務省・国防総省・陸軍：該当あり）、中国（商務部・外交部：該当あり。PLAの新規発表：該当なし）、日本（内閣官房サイバー・経産省：該当あり。防衛省は宇宙関連の衛星打ち上げ報道のみでAI関連の新規発表なし）、韓国（国防部：該当あり）、台湾（無人機調達の説明会は23日で未実施。株式市場の先回り報道のみ）、欧州・NATO（EU理事会議長・オランダ首相の反応：該当あり。EDA/EUの新規AI発表：該当なし）、英国（国防省の調達予告と報道：該当あり）、ロシア・ウクライナ（夜間攻撃とコレギウム報告：該当あり）、イスラエル・中東（新規なし）、インド（12月18日以前の報道のみ、新規なし）、豪州（該当なし）、ASEAN（シンガポールの検査官任命：該当あり）。",
+      "japan": "NHK、共同通信、TBS、ロイター日本語、財経新聞を確認。内閣官房（cyber.go.jp）は本文を開けず。防衛省・防衛装備庁・経産省・外務省の一次ページで当日のAI関連の新規公表は確認できず。2027年度予算案の閣議決定は未了。"
+    },
+    "dropped": [
+      {
+        "title": "Google signs Pentagon AI contract over DeepMind objections (AI Weekly alert, Dec 22)",
+        "url": "https://aiweekly.co/alerts/google-signs-pentagon-ai-contract-over-deepmind-objections",
+        "reason": "元の報道（Transformer、Fortune、The Decoder）は2026年4〜5月のもので、新規の動きではない。"
+      },
+      {
+        "title": "EU hopes to sever defence data from US tech (Computing / Euractiv, DAIDS)",
+        "url": "https://www.computing.co.uk/news/2026/security/eu-hopes-to-sever-defence-data",
+        "reason": "Euractivの元報道は2026年2月。新規性なし。"
+      },
+      {
+        "title": "國防部322億元無人機標案 點火軍工股 (経済日報, Dec 23)",
+        "url": "https://udn.com/news/story/7251/9956583",
+        "reason": "説明会は23日で未実施。株価の先回りのみで、12月15日前後に既報。upcomingに維持。"
+      },
+      {
+        "title": "India puts drones, long-range missiles and AI at top of procurement priorities (Indian Defence News / The Print, Dec 18)",
+        "url": "https://www.indiandefensenews.in/2026/12/india-puts-drones-long-range-missiles.html",
+        "reason": "二次的なまとめ記事で一次資料がなく、日付も対象期間外。"
+      },
+      {
+        "title": "Senate clears top defense nominees incl. first International Armaments boss (Breaking Defense, Dec 21)",
+        "url": "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/",
+        "reason": "AI・自律との直接の関係が薄い。"
+      },
+      {
+        "title": "Nvidia stock falls 5% as chip export bill heads to Trump (Parameter, Dec 22)",
+        "url": "https://parameter.io/nvidia-nvda-stock-falls-5-as-chip-export-bill-heads-to-trump/",
+        "reason": "市場反応は主要動向1に装置メーカーの下落として組み込んだ。Nvidia単体の株価は扱わない。"
+      },
+      {
+        "title": "Sen. Warren asks DOJ to scrutinize Nvidia–Hugging Face deal (Fox live blog, Dec 21)",
+        "url": "https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26",
+        "reason": "書簡の原文を確認できず。競争法の論点が中心。"
+      },
+      {
+        "title": "Google DeepMind security oversight agent for Antigravity / Gemini (Fox live blog, Dec 22)",
+        "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
+        "reason": "一次資料（Google/DeepMindの投稿）を特定できず、製品機能の範囲。"
+      },
+      {
+        "title": "Moonshot AI releases Kimi K3.2 Flash (Dec 22)",
+        "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
+        "reason": "安全保障との接点が薄い。"
+      },
+      {
+        "title": "中国副首相、安保3文書改定に言及（共同通信, Dec 21）",
+        "url": "https://www.chiba-tv.com/plus/detail/2026122344024",
+        "reason": "本文を確認できず、AI関連の内容も不明。"
+      }
+    ],
+    "notes_for_editor": [
+      "主要動向1（S.6088）：中国商務部の談話は人民網（新華社配信）で確認した。商務部公式サイトの原文は開いていない。ホワイトハウスの「未決定」はセマフォーの報道（本文は取得できず、Tech Timesの引用経由）。",
+      "主要動向2（ホワイトハウス覚書）：AP通信が公表前に入手した文書で、全文は未公開。「スーパーインテリジェンス・フォース」の設置根拠（大統領令の番号等）は報道で確認できず、本文では触れていない。",
+      "主要動向4（OpenAI）：比較対象として記した「Gemini Titanium」「Mythos 5.2」の数値はOpenAIの公表値をそのまま記載。第三者の再現はない旨を本文に明記した。Fortuneの記事は本文を開けなかった（accessed: false）。",
+      "主要動向5（英国防省）：Find a Tenderの通知原文（117960-2026）は取得許可が得られず開けなかった（accessed: false）。内容はUK Defence JournalとPublicTechnologyの引用に依拠。日付は通知公開日の12月14日とし、同日の新規動向より下に置いた。",
+      "主要動向6（ロシア）：国防省（mil.ru）およびクレムリンの原文は開けず、Interfax・MK・ЦАМТО転載に依拠。全ての数値をロシア国防省の主張として記述し、battlefield_claim: true、reliability: C3 とした。日付は12月17日で、対象期間より前に公表されたため主要動向の末尾に置いた。",
+      "短信（BIS官報掲載）：連邦官報の公開閲覧版URLは開けず（accessed: false）。日本企業3社の名称は二次情報源による。",
+      "短信（日本・有識者会議）：会議の正式名称と座長は報道で確認できず記載していない。内閣官房のサイトは開けなかった。",
+      "検証のWARNは1件：主要動向1のABC Newsの出典URLが前日号と重複。同じ記事が採決後に更新されて可決の事実を伝えており、続報として continuation_of を付けた上で残した。"
+    ]
+  }
+}
