@@ -615,7 +615,7 @@
       "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model",
       "date": "2026-12-20",
       "kind": "primary",
-      "accessed": true
+      "accessed": false
     },
     {
       "id": "W3",
@@ -624,7 +624,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "date": "2026-12-22",
       "kind": "primary",
-      "accessed": true
+      "accessed": false
     },
     {
       "id": "W4",
@@ -696,7 +696,7 @@
       "url": "https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-eu",
       "date": "2026-12-18",
       "kind": "primary",
-      "accessed": true
+      "accessed": false
     },
     {
       "id": "W12",
@@ -705,7 +705,7 @@
       "url": "https://media.defense.gov/2026/Dec/24/2004050210/-1/-1/1/2026-CYBER-STRATEGY-UNCLASSIFIED-SUMMARY.PDF",
       "date": "2026-12-24",
       "kind": "primary",
-      "accessed": true
+      "accessed": false
     },
     {
       "id": "W13",
@@ -723,7 +723,7 @@
       "url": "https://zdnet.co.kr/view/?no=20261225215652",
       "date": "2026-12-25",
       "kind": "media",
-      "accessed": false
+      "accessed": true
     },
     {
       "id": "W15",
@@ -741,7 +741,7 @@
       "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
       "date": "2026-12-24",
       "kind": "media",
-      "accessed": true
+      "accessed": false
     },
     {
       "id": "W17",
@@ -813,7 +813,7 @@
       "url": "https://www.meti.go.jp/press/2026/12/20261222002.html",
       "date": "2026-12-22",
       "kind": "primary",
-      "accessed": true
+      "accessed": false
     },
     {
       "id": "W25",
@@ -849,7 +849,7 @@
       "url": "https://www.federalregister.gov/public-inspection/2026-26009/additions-and-revisions-to-the-entity-list",
       "date": "2026-12-22",
       "kind": "primary",
-      "accessed": true
+      "accessed": false
     },
     {
       "id": "W29",
@@ -932,7 +932,7 @@
     "notes_for_editor": [
       "S.6088は12月25日時点で署名未確認。公開時点で署名されていれば第3節第1段落の該当文の更新を勧める。",
       "意思決定支援AI290億円と海外製AIの導入はロイター・共同通信の報道に基づき、防衛省の予算案概要では未確認。",
-      "韓国関税庁の「AI利用が疑われる」は当局の推定であり、本文でもその扱いとした。W14（ZDNet Korea）とW32（Bloomberg）は本文を直接開けていないため accessed: false とした。",
+      "韓国関税庁の「AI利用が疑われる」は当局の推定であり、本文でもその扱いとした。出典の accessed は日次原稿の記録に合わせた（W2・W3・W11・W12・W16・W24・W28・W32 は本文を直接開けていない）。W33（NPR）は見出しのみの確認。",
       "第1節末尾の「行為そのものの危険度を独立に測る段が欠けていた」、第3節の「所在の統制が行為の監督へ広がる方向」、日本の節の報告義務と相互承認に関する記述は推論である。",
       "Thinking Machinesの比較では、他社公開モデルの違反率（0.0〜2.5%）に触れていない。"
     ]
