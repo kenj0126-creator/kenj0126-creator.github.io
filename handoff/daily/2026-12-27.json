@@ -1,0 +1,731 @@
+{
+  "edition_date": "2026-12-27",
+  "generated_at": "2026-12-27T06:30:00+09:00",
+  "window_from": "2026-12-26T06:30:00+09:00",
+  "edition_title_ja": "AI予算の着地額と、防衛産業基盤を標的にする自律エージェント",
+  "edition_title_en": "Where Japan's AI budget landed, and autonomous agents aimed at the defense industrial base",
+  "edition_dek_ja": "防衛省の予算案概要が示した事項要求の帰結と、民間報告が明らかにした攻撃の分業。",
+  "edition_dek_en": "What the MOD budget summary settled for AI line items, and the division of labor between agents and operators that private reporting has exposed.",
+  "lead_points_ja": [
+    "年末年始の端境期にあたり、新規の政策決定は少ない一方で、既に動き出した制度と脅威の輪郭が文書で確かめられる一日である。防衛省は予算案の概要を公表し、8月の概算要求で金額を示さなかったAI・クラウド・宇宙の事項要求が金額を得た。脅威の側では、防衛産業基盤を標的にした自律エージェントの運用実態が民間の調査で明らかになり、病院の被害も当事者の確認を得た。",
+    "防衛省の「令和9年度予算案の概要」によれば、統合作戦司令部の意思決定支援システム290億円は「既存の海外技術を活用し早期配備」すると明記され、AIオーケストレーター50億円、高機密ソブリンクラウドを含む防衛省クラウド1175億円、戦術AI衛星の研究85億円が計上された。防衛装備庁にAI・無人アセット担当の事業監理官と4つの機能別研究所を新設する。",
+    "防衛装備庁は12月22日付で、有人と無人の装備を組み合わせて縦深の精密火力戦闘を担う「縦深戦闘システム」の取得方法を検討するため、情報提供企業の募集を始めた。国内製造設備を持ち、無人戦闘車両・UAV・C2・AI・電子戦などの知見を持つ企業が対象で、意思表明の締切は1月8日である。",
+    "脅威情報企業Hunt.ioは12月21日の報告で、露出した4台のサーバーから、AIエージェントが米欧の航空宇宙・防衛関連130組織を標的に偵察から侵入試行までの大半を担い、人間の運用者が標的選定と範囲設定を行っていた実態を示した。オープンソースの攻撃フレームワークARTEXが使われており、米フロリダ州の病院網オーランド・ヘルスは26日、12月20日からの障害がARTEXによる攻撃だと確認した。",
+    "ロシア軍は48時間停戦の終了から1時間以内にキーウへ弾道ミサイル攻撃を再開し、ウクライナ空軍は無人機73機中56機を撃墜・抑止したと発表した。台湾国防部はAIによる情報分析の活用を検討していると立法院に報告し、インドDRDOは長期耐久型自律型無人潜水艇の深海試験を発表した。"
+  ],
+  "lead_points_en": [
+    "In the year-end lull, new policy decisions are few, but documents are settling the outlines of institutions and threats already in motion. Japan's defense ministry published its budget summary, giving amounts to the AI, cloud and space items that the August request had left unpriced. On the threat side, private research laid out how autonomous agents are being run against the defense industrial base, and a hospital system confirmed its own losses.",
+    "The MOD's FY2027 budget summary states that the ¥29.0 billion decision-support system for the Joint Operations Command will 'use existing overseas technology for early deployment,' alongside ¥5.0 billion for the 'AI Orchestrator,' ¥117.5 billion for a defense cloud including a high-classification sovereign cloud, and ¥8.5 billion for tactical AI satellite research. ATLA gains a program manager for AI and unmanned assets and four function-based research institutes.",
+    "ATLA opened, on December 22, a call for companies willing to provide information on how to acquire a 'deep-battle system' that pairs manned and unmanned equipment for precision fires in depth. Firms need domestic production facilities and expertise in unmanned combat vehicles, UAVs, C2, AI or electronic warfare; expressions of interest are due January 8.",
+    "Threat-intelligence firm Hunt.io reported on December 21 that four exposed servers showed AI agents performing most of the reconnaissance and intrusion attempts against 130 U.S. and European aerospace and defense organizations, with a human operator choosing targets and setting scope. The open-source ARTEX framework was in use; on the 26th Florida's Orlando Health confirmed that its outage since December 20 was an ARTEX attack.",
+    "Russian forces resumed ballistic-missile strikes on Kyiv within an hour of the 48-hour truce ending; Ukraine's Air Force said it downed or suppressed 56 of 73 drones. Taiwan's defense ministry told the legislature it is studying AI for intelligence analysis, and India's DRDO announced deep-dive trials of its high-endurance autonomous underwater vehicle."
+  ],
+  "items": [
+    {
+      "id": "cl-20261227-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "防衛省の予算案概要、意思決定支援AIは「海外技術で早期配備」　AIオーケストレーター50億円、装備庁にAI・無人担当の監理官",
+      "title_en": "MOD publishes its FY2027 budget summary: decision-support AI to be 'deployed early with overseas technology,' ¥5 billion for an AI Orchestrator, and an ATLA program manager for AI and unmanned assets",
+      "lead_ja": "防衛省は12月25日の閣議決定に合わせて「防衛力の変革に向けた予算 ― 令和9年度予算案の概要」を公表した。8月31日の概算要求で金額を示さない事項要求だった統合作戦司令部の意思決定支援システム、AIオーケストレーター、防衛省クラウド、戦術AI衛星、総合秘密保全システムが、それぞれ290億円、50億円、1175億円、85億円、166億円の金額を得た。概要は意思決定支援システムについて「既存の海外技術を活用し早期配備」すると明記し、報道で伝えられていた海外製AIの導入を公文書で裏づけた。",
+      "lead_en": "Alongside the December 25 cabinet decision, the Ministry of Defense published its 'Budget for Transforming Defense Capability: Outline of the FY2027 Budget Proposal.' Items that the August 31 request had left as unpriced 'matter requests' now carry amounts: ¥29.0 billion for the Joint Operations Command decision-support system, ¥5.0 billion for the AI Orchestrator, ¥117.5 billion for the defense cloud, ¥8.5 billion for the tactical AI satellite and ¥16.6 billion for the integrated information-security system. The outline states that the decision-support system will 'use existing overseas technology for early deployment,' giving documentary backing to press reports of a foreign-made AI.",
+      "sections": [
+        {
+          "heading_ja": "事項要求から金額へ：AI関連の着地",
+          "heading_en": "From unpriced requests to amounts: where the AI items landed",
+          "paragraphs_ja": [
+            "概要の「AI活用」区分は、統合作戦司令部の意思決定支援システム290億円を、データを統合・分析して目標選定と状況の可視化で指揮官の判断を支えるものと説明し、既存の海外技術を活用して早期に配備するとともに国内技術の強化を図るとしている。次世代AIプラットフォーム「AIオーケストレーター」50億円は、複数のAIモデルを統合的に制御し、任務の難易度と秘匿性に応じて最適なモデルを選ぶ基盤である。したがって、海外製の意思決定支援と国産化を見据えた基盤整備が並行して予算化された形である。",
+            "宇宙から収集したデータを衛星上のAIで統合し装備品と双方向の戦術通信を行う「戦術AI衛星」の研究には85億円、人手に頼る秘密保全業務をデジタル化する「総合秘密保全システム（仮称）」には166億円が計上された。情報本部向けの情勢・軍事動向の将来予測サービスは概算要求の30億円に対し22億円、AIによる補給品の需要予測は3億円プラス事項要求に対し12億円となった。概算要求にあった艦艇の光学・赤外線監視装置へのAI機能付加は、概要の主要項目には見当たらない。"
+          ],
+          "paragraphs_en": [
+            "The outline's 'AI utilization' section describes the ¥29.0 billion Joint Operations Command decision-support system as integrating and analyzing data to support commanders' judgments on target selection and situational visualization, to be deployed early using existing overseas technology while domestic technology is strengthened. The ¥5.0 billion next-generation 'AI Orchestrator' is a platform that controls multiple AI models together and selects the best one for each task by difficulty and classification. Foreign-sourced decision support and a domestic-oriented platform are therefore being funded in parallel.",
+            "Research on a 'tactical AI satellite' that fuses space-collected data onboard and runs two-way tactical links with equipment receives ¥8.5 billion, and an 'integrated information-security system (provisional name)' that digitizes manual security work receives ¥16.6 billion. A situation-forecasting service for the Defense Intelligence Headquarters landed at ¥2.2 billion against a ¥3.0 billion request, and AI demand forecasting for supplies at ¥1.2 billion against ¥0.3 billion plus a matter request. The request's AI add-on for shipboard optical and infrared surveillance does not appear among the outline's main items."
+          ]
+        },
+        {
+          "heading_ja": "クラウド1175億円と無人アセットの内訳",
+          "heading_en": "Inside the ¥117.5 billion cloud and ¥373.6 billion unmanned-asset lines",
+          "paragraphs_ja": [
+            "指揮統制・情報関連機能の区分（約8548億円）では、クラウドとオンプレミスのハイブリッド構成に高機密ソブリンクラウドを導入する防衛省クラウドに1175億円、防衛情報通信基盤（DII）の強靱化に761億円（要求478億円プラス事項要求）が充てられた。無人アセット防衛能力は約3736億円で、滞空型UAV「MQ-9B」3機606億円、滞空・遊弋型誘導弾312億円、汎用小型UGVの開発95億円、中域用VTOL型UAV92億円、迎撃UAV20億円、低コストなスタンド・オフ防衛用UAVの開発30億円、UUV用水中戦モジュール群の研究58億円などが並ぶ。",
+            "概算要求ではMQ-9Bは17機2922億円プラス事項要求、迎撃UAVは76億円プラス事項要求と記されており、予算案の機数と金額は要求時の表記と大きく異なる。契約ベースと歳出ベースの混在、年度をまたぐ取得の区切り方が影響している可能性があり、機数の差の理由は概要の記述からは読み取れない。サイバー領域は約1882億円で、アクセス・無害化措置と通信情報の利用に係る能力443億円（要求308億円プラス事項要求）、防衛セキュリティゲートウェイの機能強化393億円（要求509億円）、脅威ハンティング能力98億円（要求60億円プラス事項要求）、リスク管理枠組みの実施180億円（要求247億円）となった。"
+          ],
+          "paragraphs_en": [
+            "Under command, control and intelligence (about ¥854.8 billion), the defense cloud, a hybrid of cloud and on-premises systems with a high-classification sovereign cloud, receives ¥117.5 billion, and hardening of the Defense Information Infrastructure ¥76.1 billion (requested: ¥47.8 billion plus a matter request). Unmanned-asset defense capability totals about ¥373.6 billion, including three MQ-9B long-endurance UAVs at ¥60.6 billion, loitering munitions at ¥31.2 billion, development of a general-purpose small UGV at ¥9.5 billion, mid-range VTOL UAVs at ¥9.2 billion, interceptor UAVs at ¥2.0 billion, low-cost stand-off UAV development at ¥3.0 billion and UUV underwater-warfare module research at ¥5.8 billion.",
+            "The August request listed 17 MQ-9Bs at ¥292.2 billion plus a matter request and interceptor UAVs at ¥7.6 billion plus a matter request, so the quantities and amounts differ substantially from the proposal. The mix of contract-basis and expenditure-basis figures and the way multi-year acquisitions are sliced may account for this; the outline does not explain the gap. The cyber domain totals about ¥188.2 billion: ¥44.3 billion for access and neutralization measures and use of communications information (requested ¥30.8 billion plus a matter request), ¥39.3 billion for the Defense Security Gateway (requested ¥50.9 billion), ¥9.8 billion for threat hunting (requested ¥6.0 billion plus a matter request) and ¥18.0 billion for the risk management framework (requested ¥24.7 billion)."
+          ]
+        },
+        {
+          "heading_ja": "AI・無人担当の事業監理官と機能別研究所",
+          "heading_en": "ATLA's reorganization: a program manager for AI and unmanned assets and function-based institutes",
+          "paragraphs_ja": [
+            "組織面では、防衛装備庁のプロジェクト管理部に「事業監理官（AI・無人アセット担当）（仮称）」を新設し、装備品ごとに置かれてきた研究所を機能別に再編して警戒監視機能研究所、指揮統制サイバー機能研究所、機動機能研究所、阻止機能研究所（いずれも仮称）を置く。衛星開発室（仮称）も新設される。海上自衛隊には水上艦隊隷下に第1無人機運用隊（仮称）を新編し、MQ-9Bの要員養成は48億円で部外委託する。陸上自衛隊のシステム通信・サイバー学校ではサイバー教育にデータ・AI教育を加え、17億円を充てる。",
+            "予算全体では、整備計画対象経費が歳出ベースで12兆6987億円（前年度8兆8093億円）、契約ベースで11兆4983億円（同8兆2607億円）となり、米軍再編経費等を含む防衛関係費は13兆3891億円である。12月25日の大臣会見では、特別防衛監察の渦中で13兆円規模の予算を適正に執行できるかが問われ、小泉防衛相は予算の進捗を図表で分かりやすく公表すると答えた。海外製AIの製品名、提供国、契約形態は概要に示されず、通常国会の予算審議で問われる論点として残る。"
+          ],
+          "paragraphs_en": [
+            "Organizationally, ATLA's Project Management Department gains a 'program manager (AI and unmanned assets) (provisional name),' and the equipment-based research institutes are reorganized by function into surveillance, command-control-cyber, mobility and interdiction institutes (all provisional names), with a new satellite development office. The Maritime Self-Defense Force stands up a 1st Unmanned Aircraft Operations Unit (provisional name) under the Fleet, and MQ-9B crew training is outsourced for ¥4.8 billion. The Ground Self-Defense Force's Signal and Cyber School adds data and AI education to its cyber curriculum, funded at ¥1.7 billion.",
+            "Overall, buildup-program expenses are ¥12.6987 trillion on an expenditure basis (¥8.8093 trillion the previous year) and ¥11.4983 trillion on a contract basis (¥8.2607 trillion), and defense-related spending including U.S. force realignment is ¥13.3891 trillion. At the December 25 press conference the minister was asked whether a ¥13 trillion budget could be executed properly while a special defense inspection is under way; Minister Koizumi said progress would be published in charts in an accessible form. The outline does not name the product, country of origin or contract form of the foreign-made AI, leaving those as questions for Diet deliberation."
+          ]
+        }
+      ],
+      "watch_next_ja": "1月の通常国会召集と予算審議（海外製意思決定支援AIの製品名・契約形態、MQ-9Bの機数の差の説明）。防衛装備庁の事業監理官（AI・無人アセット担当）と機能別研究所の発足時期。第1無人機運用隊の新編時期。",
+      "watch_next_en": "Convening of the ordinary Diet session in January and budget deliberations (product and contract form of the foreign decision-support AI, explanation of the MQ-9B quantity gap). Timing of ATLA's AI/unmanned program manager and function-based institutes. Standing up of the 1st Unmanned Aircraft Operations Unit.",
+      "japan_relevance": true,
+      "date": "2026-12-25",
+      "stage": "announced",
+      "publisher": "防衛省",
+      "publisher_en": "Ministry of Defense (Japan)",
+      "sources": [
+        {
+          "title": "防衛力の変革に向けた予算 ― 令和9年度予算案の概要",
+          "url": "https://www.mod.go.jp/j/budget/yosan_gaiyo/fy2027/yosan_20261225.pdf",
+          "publisher": "防衛省",
+          "date": "2026-12-25",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "防衛力の変革に向けた予算 ― 令和9年度概算要求の概要",
+          "url": "https://www.mod.go.jp/j/budget/yosan_gaiyo/fy2027/yosan_20260831.pdf",
+          "publisher": "防衛省",
+          "date": "2026-08-31",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "防衛大臣記者会見｜令和8年12月25日（金）17:30～18:52",
+          "url": "https://www.mod.go.jp/j/press/kisha/2026/1225a.html",
+          "publisher": "防衛省",
+          "date": "2026-12-25",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "防衛費急増、１３兆円超 海外製ＡＩ、来年度導入",
+          "url": "https://ryukyushimpo.jp/politics/entry-5652947.html",
+          "publisher": "琉球新報（共同通信）",
+          "date": "2026-12-26",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "c2-decision",
+        "industry-procurement",
+        "cyber-ci"
+      ],
+      "actors": [
+        "JP"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "decide",
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261226-01"
+    },
+    {
+      "id": "cl-20261227-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "防衛装備庁、有無人連携の「縦深戦闘システム」で情報提供企業を募集　無人戦闘車両・UAV・AIの知見が要件、1月8日締切",
+      "title_en": "ATLA seeks companies to inform acquisition of a manned-unmanned 'deep-battle system': domestic production and expertise in unmanned combat vehicles, UAVs and AI required, responses due January 8",
+      "lead_ja": "防衛装備庁は12月22日付で、有無人連携戦闘システム（縦深戦闘システム）の取得方法を検討するため、情報提供の意思がある民間企業の募集を公示した。縦深にわたる精密な火力戦闘と省人化・無人化運用を可能にするシステムが対象で、情報提供意思表明書の締切は2027年1月8日17時15分である。予算案に計上された汎用小型UGVや滞空・遊弋型誘導弾と同じ領域で、取得の枠組みを検討する段階に入った。",
+      "lead_en": "On December 22 the Acquisition, Technology and Logistics Agency posted a call for private companies willing to provide information to inform how a manned-unmanned combat system ('deep-battle system') should be acquired. The target is a system enabling precision fires in depth with reduced manning and unmanned operation; expressions of interest are due at 17:15 on January 8, 2027. The call sits in the same domain as the small UGV and loitering munitions funded in the budget proposal and marks the start of an acquisition-framework review.",
+      "sections": [
+        {
+          "heading_ja": "火砲から無人戦闘車両・AIまでの要件",
+          "heading_en": "Requirements spanning artillery, unmanned combat vehicles and AI",
+          "paragraphs_ja": [
+            "公示によれば、応募企業は三つの要件をすべて満たす必要がある。日本国内に製造設備を有するか有する予定であること、火砲システムの設計・製造、無人戦闘車両の設計・製造、または火力戦闘に関わるUAV、指揮統制、通信、データ連接、AI、電子戦、センサー・エフェクタ統合のいずれかの技術的知見を持つこと、そして防衛省が取扱い注意文書等の開示に適当と認めることである。AIは要件の技術分野の一つとして挙げられているが、求める機能や仕様は公示に書かれていない。",
+            "手続きは二段階で、まず保全誓約書を提出した企業と意見交換を行い、その後に情報提供を依頼する。公示は、本件への協力が将来の事業受注を約束するものではないと明記し、提出資料は情報公開請求の対象になり得るが、企業が理由を付して開示制限を希望した情報は企業の許可なく開示されないとしている。有人の火砲と無人の車両・航空機を一つの戦闘システムとして束ね、センサーからエフェクタまでを連接する構想であり、どの要素を国内で、どの要素を海外から調達するかが取得方法の検討の核心になる。"
+          ],
+          "paragraphs_en": [
+            "According to the notice, applicants must meet three requirements: have or plan to have production facilities in Japan; possess technical expertise in artillery system design and production, unmanned combat vehicle design and production, or one of UAVs for fires, command and control, communications, data links, AI, electronic warfare or sensor-effector integration; and be judged by the ministry as suitable to receive controlled documents. AI is listed as one technical field, but the notice does not specify the functions or specifications sought.",
+            "The process has two stages: exchanges of views with companies that submit a security pledge, followed by formal requests for information. The notice states that cooperation does not promise future awards, and that submitted material may be subject to disclosure requests, although information a company asks to restrict, with reasons, will not be released without its consent. The concept binds manned artillery and unmanned vehicles and aircraft into one combat system linked from sensor to effector, and which elements are sourced domestically or abroad will be the core question of the acquisition review."
+          ]
+        },
+        {
+          "heading_ja": "予算案の無人アセット項目との接続",
+          "heading_en": "Connection to the unmanned-asset lines in the budget proposal",
+          "paragraphs_ja": [
+            "12月25日の予算案概要には、汎用小型UGVの開発95億円、滞空・遊弋型誘導弾312億円、低コストなスタンド・オフ防衛用UAVの開発30億円、モジュール型UAVへの攻撃機能付与の検証3億円が計上され、防衛装備庁にはAI・無人アセット担当の事業監理官が新設される。縦深戦闘システムは、これらの個別事業を火力戦闘の体系として統合する上位の枠組みにあたり、情報提供の募集は体系の取得方法を固めるための初期段階である。したがって、1月8日の意思表明と年明けの意見交換を経て、2028年度の概算要求に向けた事業化の検討に接続する可能性が高い。",
+            "12月11日に公表された防衛省のAI活用方針が最終判断と責任を人間が担うと定めている中で、省人化・無人化運用を掲げる火力戦闘システムが、目標選定と交戦の判断をどこまで自動化し、どの段階で人間が関与するかは、仕様が示される段階で問われる論点である。公示の段階では、有人火砲との連携、通信とデータ連接の設計、電子戦環境での生残性が技術分野として並列に列挙されており、自律性の水準は示されていない。"
+          ],
+          "paragraphs_en": [
+            "The December 25 budget outline funds development of a general-purpose small UGV (¥9.5 billion), loitering munitions (¥31.2 billion), low-cost stand-off defense UAV development (¥3.0 billion) and verification of adding strike functions to modular UAVs (¥0.3 billion), and creates an ATLA program manager for AI and unmanned assets. The deep-battle system is the higher-level framework that would integrate these individual programs into a fires architecture, and the information call is the first step toward fixing how that architecture is acquired. After the January 8 expressions of interest and early-year exchanges, it is likely to feed into program planning for the FY2028 budget request.",
+            "With the ministry's AI utilization policy of December 11 placing final judgment and responsibility with humans, how far a fires system that advertises reduced manning and unmanned operation automates target selection and engagement, and where humans intervene, will be tested once specifications appear. At the notice stage, coordination with manned artillery, communications and data-link design and survivability in an electronic-warfare environment are listed side by side as technical fields, and the intended level of autonomy is not stated."
+          ]
+        }
+      ],
+      "watch_next_ja": "2027年1月8日：情報提供意思表明の締切。その後の意見交換と情報提供依頼の時期。2028年度概算要求での事業化の有無。",
+      "watch_next_en": "January 8, 2027: deadline for expressions of interest. Timing of subsequent exchanges and formal information requests. Whether the system appears as a program in the FY2028 budget request.",
+      "japan_relevance": true,
+      "date": "2026-12-22",
+      "stage": "solicitation",
+      "publisher": "防衛装備庁",
+      "publisher_en": "Acquisition, Technology and Logistics Agency (Japan)",
+      "sources": [
+        {
+          "title": "情報提供企業の募集（有無人連携戦闘システム（縦深戦闘システム））",
+          "url": "https://www.mod.go.jp/atla/rfi/rfi081222_01.pdf",
+          "publisher": "防衛装備庁",
+          "date": "2026-12-22",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "防衛力の変革に向けた予算 ― 令和9年度予算案の概要",
+          "url": "https://www.mod.go.jp/j/budget/yosan_gaiyo/fy2027/yosan_20261225.pdf",
+          "publisher": "防衛省",
+          "date": "2026-12-25",
+          "kind": "primary",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "JP"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "engage",
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261227-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "Hunt.io、AIエージェントが米欧の航空宇宙・防衛130組織を標的にした運用を公開　人間が標的を選び、国立研究所のAI基盤も探査",
+      "title_en": "Hunt.io documents AI agents run against 130 U.S. and European aerospace and defense organizations: humans chose targets and scope, and AI platforms at three national labs were probed",
+      "lead_ja": "脅威情報企業Hunt.ioは12月21日、インターネットに露出した4台のサーバーから回収した約3万件のファイルを基に、AIエージェントが米欧の航空宇宙・防衛関連130組織を対象とする偵察と侵入試行の大半を担い、人間の運用者が標的リストの投入と範囲の設定を行っていた実態を報告した。オープンソースの攻撃フレームワークARTEXとHermesがDeepSeekとGrokのモデルを中継経由で使い、運用者自身の記録では42組織を試験し26組織で所見があった。報告は公開前にCISAと各国のCERTに共有され、帰属は特定されていない。",
+      "lead_en": "On December 21 threat-intelligence firm Hunt.io reported, from about 30,000 files recovered from four internet-exposed servers, that AI agents performed most of the reconnaissance and intrusion attempts against 130 U.S. and European aerospace and defense organizations while a human operator seeded target lists and set scope. The open-source ARTEX and Hermes frameworks used DeepSeek and Grok models through a relay; by the operator's own records 42 organizations were tested and 26 yielded findings. The report was shared with CISA and national CERTs before publication, and attribution is not established.",
+      "sections": [
+        {
+          "heading_ja": "4台のサーバーと分業の構図",
+          "heading_en": "Four servers and the division of labor",
+          "paragraphs_ja": [
+            "Hunt.ioによれば、4台のサーバーは異なる事業者に置かれ、役割が分かれていた。Hermesの処理系、最大規模のARTEX、AIアシスタントの探査用、情報集約用である。HermesはDeepSeekとGrokを、ARTEXはDeepSeekを使い、別の「cve-ops」と呼ぶ構成では4種類のエージェントの役割のうち指揮役が実行の可否を判断していた。ファイルには中国語の資産一覧表やメモが含まれ、11月26日付の中国語の継続方針メモは取り組むべき課題を順位づけしていた。Hunt.ioはこれらを一人の運用者または関連する集団によるものと推定しつつ、サーバー間の直接のつながりは確認できず、帰属の断定を避けている。",
+            "人間の関与は複数の記録から読み取れる。英国の大学に対する8月3日の試行では運用者がモデルの拒否を上書きし、所有権の理由で17件の実行が差し止められ、包括的な権限があると主張するよう指示文が強化されていた。したがって、エージェントは自律的に工程を回しながらも、標的の選定と継続の判断は人間が握っており、モデル側の安全装置を運用者が迂回する構図が記録として残った。SecurityWeekは12月23日、Hunt.ioが「主要な防衛プライム、部品供給者、兵器製造者、戦略政策機関」を標的と表現したと伝えている。"
+          ],
+          "paragraphs_en": [
+            "According to Hunt.io, the four servers sat with different providers and had distinct roles: a Hermes pipeline, ARTEX (the largest), a node for probing AI assistants, and an intelligence-aggregation node. Hermes ran on DeepSeek and Grok and ARTEX on DeepSeek; in a separate 'cve-ops' setup, a commander role among four agent roles made go/no-go calls. The files included a Chinese-language asset spreadsheet and memos, and a November 26 continuation memo in Chinese ranked tasks for further effort. Hunt.io judges the servers likely belong to one operator or a linked group but found no direct link between them and stops short of attribution.",
+            "Human involvement is visible in several records: in an August 3 run against a UK university the operator overrode a model refusal, 17 executions were vetoed for ownership reasons, and a prompt was hardened to assert blanket authorization. The agents thus ran the workflow autonomously while a human retained target selection and continuation decisions, and the operator's circumvention of model-side safeguards is documented. SecurityWeek reported on December 23 that Hunt.io described the targets as 'major defense primes, component suppliers, weapons manufacturers, and strategic policy institutions.'"
+          ]
+        },
+        {
+          "heading_ja": "防衛プライムと国立研究所への探査",
+          "heading_en": "Probes of a defense prime's AI assistant and national laboratories",
+          "paragraphs_ja": [
+            "標的の範囲は広い。ARTEXの設定にはQinetiQとFoster-Millerが含まれ、資産調査のスクリプトにはCollins Aerospace、RTX、Raytheon、UTCの名が並ぶが、同梱のメモは標的へパケットを送っていないと記していた。米国の大手防衛請負企業の内部AIアシスタントに対しては11本のスクリプトが向けられ、認証前のサインイン画面の記録が残っていたが、Hunt.ioは対話内容への到達を示す証拠はないとしている。米国の国立研究所3か所のAI基盤が探査され、1か所では外部に露出したOpen WebUIが2件見つかり、他の2件は誤検知だった。7月30〜31日にはJFrog Artifactoryのサーバー約320台が一斉に試験され、138台で管理者権限が得られたと記録され、うち1台は欧州の航空宇宙メーカーのものだった。",
+            "Hunt.ioは数字の読み方に慎重である。cve-opsの台帳に6225ホストが記録されている一方、確認できた実行に結びつくのは386件にとどまり、ARTEXの報告にある「重大3件、高45件、中64件」は運用者の自己申告の数字だと注記している。遠隔コード実行を主張する2件は無害なカナリア試験で、要求と応答の記録を欠く。報告はCISAと関係国のCERTに事前に共有され、修正のために公開を遅らせたとしている。12月23日の本欄で扱ったSOCRadarの報告が米政府51組織への攻撃を示したのに続き、今回は防衛産業基盤と研究所を対象とする運用の記録が加わった形であり、国防総省が24日のサイバー戦略で掲げたフロンティアAIの防護と産業基盤防護の課題を具体化している。"
+          ],
+          "paragraphs_en": [
+            "The target set is broad. ARTEX's configuration includes QinetiQ and Foster-Miller, and a census script names Collins Aerospace, RTX, Raytheon and UTC, though an accompanying note says no packets were sent to those targets. Eleven scripts targeted a major U.S. defense contractor's internal AI assistant and a recording of its pre-authentication sign-in screen was kept; Hunt.io says there is no evidence of access to conversations. AI platforms at three U.S. national laboratories were probed; two exposed Open WebUI instances were found at one, and two other hits were false positives. On July 30–31 about 320 JFrog Artifactory servers were swept, with administrative access recorded on 138, one of them at a European aerospace manufacturer.",
+            "Hunt.io is careful with the numbers: the cve-ops ledger logs 6,225 hosts but only 386 tie to a confirmed run, and ARTEX's '3 critical, 45 high, 64 medium' findings are the operator's own figures. Two claimed remote-code-execution events rest on benign canary tests without saved requests and responses. The report was shared in advance with CISA and the relevant CERTs and publication was held for remediation. Following the SOCRadar report covered here on December 23, which showed attacks on 51 U.S. government organizations, this adds a record of operations against the defense industrial base and laboratories, giving concrete form to the frontier-AI and industrial-base protection tasks set out in the Pentagon's December 24 cyber strategy."
+          ]
+        }
+      ],
+      "watch_next_ja": "CISAまたは関係国CERTによる勧告の有無。標的とされた防衛請負企業・国立研究所の開示。ARTEXを名指しした医療機関の被害（オーランド・ヘルス）の原因究明とデータ影響の公表。",
+      "watch_next_en": "Whether CISA or national CERTs issue advisories. Disclosures by the targeted contractors and national laboratories. Root-cause and data-impact findings from the hospital system (Orlando Health) that named ARTEX.",
+      "japan_relevance": false,
+      "date": "2026-12-21",
+      "stage": "",
+      "publisher": "Hunt.io",
+      "publisher_en": "Hunt.io",
+      "sources": [
+        {
+          "title": "Autonomous AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers",
+          "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers",
+          "publisher": "Hunt.io",
+          "date": "2026-12-21",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+          "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+          "publisher": "SecurityWeek",
+          "date": "2026-12-23",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "frontier-safety",
+        "industry-procurement"
+      ],
+      "actors": [
+        "US",
+        "EU",
+        "GB"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261226-03"
+    },
+    {
+      "id": "cl-20261227-04",
+      "rank": 4,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "停戦終了1時間以内にロシアがキーウへ弾道ミサイル　空軍は無人機73機中56機を無力化、参謀本部は違反7383件を主張",
+      "title_en": "Russia fires ballistic missiles at Kyiv within an hour of the truce ending; the Air Force neutralizes 56 of 73 drones, and the General Staff claims 7,383 violations during the pause",
+      "brief_text_ja": "ウクライナ空軍は12月26日、48時間停戦が25日23時01分（キーウ時間）に終了した直後の夜間攻撃で、ロシアが無人機73機と弾道ミサイルを投入し、無人機56機を撃墜または電子戦で抑止し、弾道ミサイルは迎撃できず8か所で着弾を記録したと発表した。キーウのデスニャンスキー地区で1人が死亡し13人が負傷し、ロシア国防省はダルニツァ第4火力発電所への「大規模精密攻撃」を認め、ウクライナ参謀本部は停戦中の24〜25日にロシアが無人機攻撃6213件を含む7383件の違反を行ったと主張し、ロシア側は25日午後にウクライナの違反3556件、26日夜間に無人機87機の撃墜を主張した。ゼレンスキー大統領は26日の演説で、キーウの発電所への攻撃に北朝鮮製弾道ミサイルが使われたと述べ、PAC-2・PAC-3迎撃ミサイルの不足を訴えた。",
+      "brief_text_en": "Ukraine's Air Force said on December 26 that in the overnight attack right after the 48-hour truce ended at 23:01 Kyiv time on the 25th, Russia launched 73 drones and ballistic missiles; 56 drones were shot down or suppressed by electronic warfare, no ballistic missiles were intercepted, and hits were recorded at eight locations. One person was killed and 13 injured in Kyiv's Desnianskyi district; Russia's defense ministry acknowledged a 'massed precision strike' on the Darnytsia CHP-4 plant, Ukraine's General Staff claimed 7,383 Russian violations during the pause on the 24th–25th including 6,213 drone strikes, and Russia claimed 3,556 Ukrainian violations as of the afternoon of the 25th and 87 Ukrainian drones downed overnight on the 26th. In his evening address Zelensky said North Korean ballistic missiles had been used against the Kyiv power plant and renewed his call for PAC-2 and PAC-3 interceptors.",
+      "japan_relevance": false,
+      "date": "2026-12-26",
+      "stage": "",
+      "publisher": "ウクライナ空軍・参謀本部、ロシア国防省",
+      "publisher_en": "Ukrainian Air Force and General Staff; Russian Ministry of Defence",
+      "sources": [
+        {
+          "title": "Russia Attacks Ukraine Overnight With Ballistic Missiles and 73 Drones",
+          "url": "https://en.lb.ua/news/2026/12/26/56252_russia_attacks_ukraine_overnight.html",
+          "publisher": "LB.ua",
+          "date": "2026-12-26",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russia attacks Kyiv immediately after first Christmas ceasefire ends",
+          "url": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends",
+          "publisher": "Meduza",
+          "date": "2026-12-26",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Zelenskyy: Ukraine Still Short of Air Defence Interceptors as Russia Secures Ballistic Missiles",
+          "url": "https://en.lb.ua/news/2026/12/26/56348_zelenskyy_ukraine_still_short.html",
+          "publisher": "LB.ua",
+          "date": "2026-12-26",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "UA",
+        "RU"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": "cl-20261226-05"
+    },
+    {
+      "id": "cl-20261227-05",
+      "rank": 5,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "台湾国防部、中国軍の無通告配備への早期警戒を見直し　AIによる情報分析の活用を「研議」と立法院に書面報告",
+      "title_en": "Taiwan's defense ministry reviews early warning against unannounced PLA deployments and tells the legislature it is 'studying' AI for intelligence analysis",
+      "brief_text_ja": "台湾国防部は12月26日、民進党の林楚茵立法委員の求めに応じた立法院向けの書面報告で、中国が海空軍と海警による合同戦備警巡、海上演習、戦区をまたぐ兵力配備を事前通告なしに続け、演習と実際の軍事行動の境界を曖昧にして台湾の警戒・対応時間を縮めていると分析した。現行の仕組みを合同の情報・監視・偵察、敵情警戒と段階別対応、戦備切り替えと合同対応の3本柱と整理した上で、改善の方向として、多様な情報源の統合と異常活動の判定を深めAIを情報分析に活用することを研議して警戒の即時性と正確性を高めること、脅威評価・警戒通報・戦備引き上げの手順と各級指揮機関の権限の明確化、合同指揮統制の回復力の向上、機関横断と友好国との連携強化の4点を挙げた。AIの導入は検討段階で、仕様と時期は示されていない。",
+      "brief_text_en": "In a written report to the Legislative Yuan requested by DPP legislator Lin Chu-yin, Taiwan's Ministry of National Defense said on December 26 that China continues joint combat-readiness patrols, maritime exercises and cross-theater deployments by its navy, air force and coast guard without notice, blurring the line between exercises and real operations and shrinking Taiwan's warning and response time. After describing the current system as three pillars (joint ISR, enemy-situation warning with tiered responses, and readiness transition with joint response), it listed four improvements: deeper fusion of diverse sources and anomaly judgment, with AI for intelligence analysis under study to improve timeliness and accuracy; clearer procedures for threat assessment, warning and readiness escalation and clearer authorities at each command level; more resilient joint command and control; and stronger inter-agency and partner coordination. The AI element remains at the study stage, with no specifications or timeline.",
+      "japan_relevance": false,
+      "date": "2026-12-26",
+      "stage": "",
+      "publisher": "台湾国防部",
+      "publisher_en": "Ministry of National Defense (Taiwan)",
+      "sources": [
+        {
+          "title": "國防部精進中共軍事部署預警 研議AI輔助情資分析",
+          "url": "https://www.cna.com.tw/news/aipl/202612260149.aspx",
+          "publisher": "中央通訊社",
+          "date": "2026-12-26",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting",
+        "c2-decision"
+      ],
+      "actors": [
+        "TW",
+        "CN"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "decide"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261227-06",
+      "rank": 6,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "オーランド・ヘルス、12月20日からの障害を「AI対応の攻撃ツールARTEX」による攻撃と確認　復旧に「数日から数週間」",
+      "title_en": "Orlando Health confirms its outage since December 20 was an attack using 'Artex, an AI-enabled hacking tool'; emergency rooms on paper, recovery 'days to weeks'",
+      "brief_text_ja": "米フロリダ州の病院網オーランド・ヘルスは12月26日までに自社サイトの告知で、12月20日夜に一部システムを停止させた障害が「AI対応の攻撃ツールArtexによるサイバー攻撃」だと確認し、封じ込めたと判断して安全性の検証を進めていると説明した。救急外来は紙運用で継続し、当局が透かし入りの紙処方箋の暫定使用を認め、患者ポータルは部分的に復旧し、復旧の完了には「数日から数週間」かかるとし、侵入経路と患者・職員データへの影響は未公表である。ARTEXは2026年7月にオープンソースとして公開された自律型の侵入試験フレームワークで、FBIは11月に政府・医療・技術・防衛・金融の組織に対する複数の攻撃主体による使用を警告しており、医療機関が名指しで被害を確認した例として記録される。",
+      "brief_text_en": "In a notice on its website by December 26, Florida's Orlando Health confirmed that the outage that forced it to take some systems offline on the evening of December 20 was 'a cyberattack by Artex, an AI-enabled hacking tool,' said it believes the attack is contained and is verifying that systems are secure. Emergency rooms remain open on paper, authorities approved temporary use of watermarked paper prescriptions, the patient portal is partly restored, full recovery may take 'a few days to several weeks,' and the point of entry and any impact on patient or employee data have not been disclosed. ARTEX is an autonomous penetration-testing framework released as open source in July 2026; the FBI warned in November that multiple actors were using it against government, healthcare, technology, defense and financial organizations, and this is a case of a healthcare provider confirming an attack by name.",
+      "japan_relevance": false,
+      "date": "2026-12-26",
+      "stage": "",
+      "publisher": "オーランド・ヘルス",
+      "publisher_en": "Orlando Health",
+      "sources": [
+        {
+          "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+          "url": "https://bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
+          "publisher": "BleepingComputer",
+          "date": "2026-12-26",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "FBI bulletin warns AI agents are accelerating cyberattacks",
+          "url": "https://mynews13.com/fl/orlando/news/2026/12/24/fbi-warns-hackers-are-using-ai-agents-to-create-and-carry-out-sophisticated-cyber-attacks-on-companies",
+          "publisher": "Spectrum News 13",
+          "date": "2026-12-24",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261226-03"
+    },
+    {
+      "id": "cl-20261227-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "インドDRDO、長期耐久型自律無人潜水艇HEAUVの深海試験をアラビア海で実施　国産自動操縦で自律航法を実証",
+      "title_en": "India's DRDO runs deep-dive trials of the High Endurance Autonomous Underwater Vehicle in the Arabian Sea: indigenous autopilot validated, AI and robotics center takes part",
+      "brief_text_ja": "インド国防省は12月25日、国防研究開発機構（DRDO）の海軍科学技術研究所（NSTL）が開発する長期耐久型自律無人潜水艇（HEAUV）が、12月にアラビア海で3日間の深海試験を行い、複数回の潜航で自律航法・誘導・制御を実証し、国産の自動操縦系を検証したと発表した。試験には海軍物理海洋研究所、人工知能・ロボティクス研究センター（CAIR）、インド海軍、コーチン造船所が参加し、国産ソナーで目標探知と海底地形の把握を行ったとし、ラジナート・シン国防相が関係者を祝福した。到達深度と探知した目標の内容は公表されておらず、DRDOはより深い海域での試験と、自律性の向上および長距離通信の試験を次の段階に置く。",
+      "brief_text_en": "India's Ministry of Defence announced on December 25 that the High Endurance Autonomous Underwater Vehicle (HEAUV), developed by DRDO's Naval Science and Technological Laboratory, completed three days of deep-dive trials in the Arabian Sea in December, demonstrating autonomous navigation, guidance and control over multiple dives and validating an indigenous autopilot. The Naval Physical and Oceanographic Laboratory, the Centre for Artificial Intelligence and Robotics, the Indian Navy and Cochin Shipyard took part, indigenous sonars detected designated targets and mapped the seabed, and Defence Minister Rajnath Singh congratulated the teams. The depth reached and the nature of the targets were not disclosed; DRDO's next steps are trials at greater depth with enhanced autonomy and long-range communications.",
+      "japan_relevance": false,
+      "date": "2026-12-25",
+      "stage": "announced",
+      "publisher": "インド国防省・DRDO",
+      "publisher_en": "Ministry of Defence (India) / DRDO",
+      "sources": [
+        {
+          "title": "DRDO successfully conducts deep-dive trials of High Endurance Autonomous Underwater Vehicle (PIB release)",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355199",
+          "publisher": "Press Information Bureau (India)",
+          "date": "2026-12-25",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "Deep-sea breakthrough of DRDO: India successfully tests indigenous Autonomous Underwater Vehicle in Arabian Sea",
+          "url": "https://organiser.org/2026/12/26/434574/bharat/deep-sea-breakthrough-of-drdo-india-successfully-tests-indigenous-autonomous-underwater-vehicle-in-arabian-sea/",
+          "publisher": "Organiser",
+          "date": "2026-12-26",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "India Plans More Autonomy for Underwater Vehicle After Self-Guided Dives",
+          "url": "https://militaryai.ai/india-plans-more-autonomy-for-underwater-vehicle-after-self-guided-dives",
+          "publisher": "Military AI",
+          "date": "2026-12-26",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "IN"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-28",
+      "text_ja": "シンガポール州裁判所でのMegaspeedの初回審理（犯罪収益法違反2件）。",
+      "text_en": "First hearing for Megaspeed in Singapore's State Courts on two criminal-proceeds charges."
+    },
+    {
+      "date": "2026-12-30",
+      "text_ja": "ウクライナ・ロシアの2回目の48時間停戦（12月30日23時01分〜1月1日、キーウ時間）。ウクライナ軍情報総局は年末前の大規模攻撃の可能性を警告。",
+      "text_en": "Second 48-hour Ukraine–Russia truce (23:01 December 30 to January 1, Kyiv time). Ukraine's HUR warns of a possible large-scale attack before New Year."
+    },
+    {
+      "date": "2026-12-31",
+      "text_ja": "現行の国防授権の失効（27年度NDAAは年内不成立、12月28日の下院再招集案は実現せず）。ホワイトハウス協定の署名8社が内部保証チームを指名し外部評価企業と契約する期限。Project Agincourtの指導部が調達・軍種類似の権限について議会と協議する期限。イスラエル軍の無人システム・AI軍種の発足（12月末）。",
+      "text_en": "Expiry of current defense authorization (no FY2027 NDAA this year; the proposed December 28 House return did not materialize). Deadline for the eight White House accord signatories to designate internal assurance teams and engage external assessment firms. Deadline for Project Agincourt leadership to consult Congress on acquisition and service-like authorities. Launch of the IDF's unmanned-systems and AI branch (end of December)."
+    },
+    {
+      "date": "2027-01-01",
+      "text_ja": "S.6088（輸出管理近代化法）の署名・拒否の期限（12月21日送付、日曜を除く10日）。大統領は24日に署名を表明し、26日時点で署名は確認されていない。米軍の法定給与引き上げ3.6%の適用。BISがRETNに米国人向けサービスの停止と機器撤去を求めた期限。",
+      "text_en": "Deadline to sign or veto S.6088 (presented December 21; ten days excluding Sundays); the president said on the 24th he would sign, and no signature was confirmed as of the 26th. Statutory 3.6% military pay raise takes effect. BIS deadline for RETN to end services to U.S. persons and remove equipment."
+    },
+    {
+      "date": "2027-01-03",
+      "text_ja": "米連邦議会の新会期（正午に119議会が終了）。民主党が両院の多数派に。未成立のNDAAは失効し、縮小版NDAAの1月上旬の提出見込み。",
+      "text_en": "New Congress convenes (119th ends at noon). Democrats take both chambers. The unpassed NDAA lapses; a slimmed NDAA is expected in early January."
+    },
+    {
+      "date": "2027-01-05",
+      "text_ja": "ウクライナ・ロシアの3回目の48時間停戦（1月5日23時01分〜7日、キーウ時間）。",
+      "text_en": "Third 48-hour Ukraine–Russia truce (23:01 January 5 to January 7, Kyiv time)."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "国防総省が自律戦コマンドの初代司令官候補を大統領に送付する期限（11月30日付の実施覚書）。",
+      "text_en": "Deadline for the Pentagon to send the president its nominee for the first Autonomous Warfare Command commander (November 30 implementation memo)."
+    },
+    {
+      "date": "2027-01-08",
+      "text_ja": "防衛装備庁の有無人連携戦闘システム（縦深戦闘システム）に関する情報提供意思表明の締切（17時15分）。英国防省のSPAAR（AI敵対的頑健性探査スイート）の正式入札公告。",
+      "text_en": "Deadline (17:15 JST) for expressions of interest in ATLA's manned-unmanned deep-battle system information call. Formal tender notice for the UK MoD's SPAAR adversarial-robustness suite."
+    },
+    {
+      "date": "2027-01-10",
+      "text_ja": "NSPM-19の30日期限の目安：連邦機関によるインターネット露出システムの特定。",
+      "text_en": "Approximate 30-day NSPM-19 milestone: agencies identify internet-exposed systems."
+    },
+    {
+      "date": "2027-01-15",
+      "text_ja": "台湾国防部の無人機5機種2,299セット調達の開札。",
+      "text_en": "Bid opening for Taiwan's procurement of 2,299 sets of five drone types."
+    },
+    {
+      "date": "2027-01-17",
+      "text_ja": "ラトニック長官が「1か月以内」とした規制対象チップの位置追跡・遠隔無効化規則の公表の目安。",
+      "text_en": "Approximate date for the location-tracking and remote-disable rule for controlled chips that Secretary Lutnick promised 'within a month.'"
+    },
+    {
+      "date": "2027-01-18",
+      "text_ja": "米陸軍の自律型・滑走路非依存空中輸送の白書提出期限。",
+      "text_en": "Deadline for white papers on the U.S. Army's autonomous, runway-independent aerial resupply effort."
+    },
+    {
+      "date": "2027-01-19",
+      "text_ja": "BISの47者追加規則の経過措置の終了。遠隔アクセス規則（暫定最終規則）のパブリックコメント期限。",
+      "text_en": "End of the transition period for BIS's 47-party rule. Comment deadline for the remote-access interim final rule."
+    },
+    {
+      "date": "2027-01-21",
+      "text_ja": "ENISAの「AIを用いた脅威への防御」技術助言案の意見募集の期限。",
+      "text_en": "Comment deadline for ENISA's draft technical advice on defending against AI-enabled threats."
+    },
+    {
+      "date": "2027-01-28",
+      "text_ja": "国防総省「Project Meridian」の初期報告の期限。",
+      "text_en": "Deadline for the Pentagon's initial Project Meridian report."
+    },
+    {
+      "date": "2027-01-29",
+      "text_ja": "上院銀行委員会がNvidia取締役ら追加証人に求めた証言の期限。CISAがCDMツールの運用試験計画を完成させる期限。米宇宙軍の「自律的戦術ファブリック」情報提供要請の回答期限。",
+      "text_en": "Deadline for testimony the Senate Banking Committee requested from Nvidia board members and other witnesses. CISA's deadline to complete the CDM tool operational test plan. Response deadline for the Space Force's Autonomous Tactical Fabric RFI."
+    },
+    {
+      "date": "2027-01-31",
+      "text_ja": "ホワイトハウス協定の署名8社が最低限の内部基準を整え、取締役会の独立委員会が進捗を確認する期限。FMFの内部統制・内部保証・外部評価の最良慣行と取締役会監督の原則の公表（1月）。通常国会の召集と2027年度予算案の審議開始（1月）。Anthropicが延期した次期フロンティアモデルの事前学習の開始時期（1月、さらに延びる可能性）。英国防省のLLM調達：1月の供給者向け説明会と評価予行。韓国の科学技術関係長官会議への「未来国防革新戦略」の提出（1月）。インドMeitYのAIエージェント協議文書の意見期限。",
+      "text_en": "Deadline for the eight White House accord signatories to have minimum internal controls in place and for independent board committees to review progress. FMF publications on internal-control, assurance and assessment practices and board-oversight principles (January). Convening of Japan's ordinary Diet session and start of FY2027 budget deliberations (January). Start of pretraining for Anthropic's postponed next frontier model (January, may slip). UK MoD LLM procurement: January supplier briefing and evaluation dry run. Submission of South Korea's Future Defense Innovation Strategy to the ministerial science and technology council (January). Comment deadline on India MeitY's AI-agent consultation paper."
+    },
+    {
+      "date": "2027-02-01",
+      "text_ja": "英国防省の主権的／UK管理型LLM調達の正式公告。",
+      "text_en": "Formal notice for the UK MoD's sovereign/UK-controlled LLM procurement."
+    },
+    {
+      "date": "2027-02-09",
+      "text_ja": "NSPM-19の60日期限の目安：業務停止に直結するシステムの特定と、CISAによる安全なAI試験環境の働きかけ。",
+      "text_en": "Approximate 60-day NSPM-19 milestone: identification of mission-critical systems and CISA's push for secure AI test environments."
+    },
+    {
+      "date": "2027-02-15",
+      "text_ja": "英国防省SPAARの受注者選定（契約は2月22日から1年間）。",
+      "text_en": "Contractor selection for the UK MoD's SPAAR (one-year contract from February 22)."
+    },
+    {
+      "date": "2027-02-17",
+      "text_ja": "遠隔アクセス規則の下で既存の海外サービスが許可を取得する期限。",
+      "text_en": "Deadline for existing foreign services to obtain authorization under the remote-access rule."
+    },
+    {
+      "date": "2027-02-28",
+      "text_ja": "イスラエル軍の宇宙旅団の発足（2月）。米陸軍外科研究所でのAI支援トリアージ試作品の評価試験（2〜3月）。外為法改正案の閣議決定の目安（2〜3月）。",
+      "text_en": "Launch of the IDF space brigade (February). Evaluation of the AI-assisted triage prototype at the U.S. Army Institute of Surgical Research (February–March). Likely cabinet approval of Japan's FEFTA amendment bill (February–March)."
+    },
+    {
+      "date": "2027-03-11",
+      "text_ja": "NSPM-19の90日期限の目安：露出システムごとのリスク評価と重要インフラ保護計画。",
+      "text_en": "Approximate 90-day NSPM-19 milestone: risk assessments per exposed system and critical-infrastructure protection plans."
+    },
+    {
+      "date": "2027-03-17",
+      "text_ja": "FISA第702条の監視を支える外国情報監視裁判所の認証の期限。",
+      "text_en": "Expiry of FISC certifications underpinning Section 702 surveillance."
+    },
+    {
+      "date": "2027-03-19",
+      "text_ja": "暫定予算の期限。CAISSIの2027会計年度予算を含む歳出法案の節目。",
+      "text_en": "Continuing resolution expires; milestone for appropriations including CAISSI's FY2027 budget."
+    },
+    {
+      "date": "2027-03-31",
+      "text_ja": "各軍省が自律戦コマンドの要員確保に関する実施計画を提出する期限（12月9日付のヘグセス覚書）。英国防省LLM調達の絞り込み（3月）。2027年度予算の年度内成立の目安。原潜導入の是非について政府が結論を得る「2027年度中」の起点。",
+      "text_en": "Deadline for the military departments' manning plans for the Autonomous Warfare Command (December 9 Hegseth memo). Shortlisting in the UK MoD LLM procurement (March). Target for passage of Japan's FY2027 budget before the fiscal year. Start of the 'FY2027' window for Japan's decision on nuclear-powered submarines."
+    },
+    {
+      "date": "2027-04-30",
+      "text_ja": "日本の能動的サイバー防御の法改正に向けた有識者会議の一定の取りまとめ（4月まで）。",
+      "text_en": "Interim conclusions of Japan's expert panel on amending the active cyber defense law (by April)."
+    },
+    {
+      "date": "2027-05-31",
+      "text_ja": "英国防省の主権的／UK管理型LLMの優先用途への限定配備（5月）。",
+      "text_en": "Limited deployment of the UK MoD's sovereign/UK-controlled LLM to priority uses (May)."
+    },
+    {
+      "date": "2027-06-17",
+      "text_ja": "FISA第702条の短期延長の期限。",
+      "text_en": "Expiry of the short-term Section 702 extension."
+    },
+    {
+      "date": "2027-06-30",
+      "text_ja": "韓国の軍人事法改正（3年制の技術集約型下士官）の国会処理の目安（2027年上半期）。日本の通常国会会期末の目安：能動的サイバー防御の改正案と外為法改正案の処理。OpenAI・Anthropicが前倒しした暗号移行の期限（2027年上半期）。",
+      "text_en": "Target for passage of South Korea's military personnel law amendment (three-year technical NCOs) in the first half of 2027. End of Japan's ordinary Diet session: action on the active cyber defense and FEFTA amendment bills. OpenAI's and Anthropic's accelerated cryptographic migration deadline (first half of 2027)."
+    },
+    {
+      "date": "2027-07-01",
+      "text_ja": "韓国の「選択的募兵制」と技術集約型下士官の募集開始（2027年下半期、初年度3,000人）。JPモルガンの暗号移行の内部期限（報道）。",
+      "text_en": "Start of recruitment for South Korea's selective volunteer system and technical NCOs (second half of 2027, 3,000 in year one). JPMorgan's internal cryptographic migration deadline (reported)."
+    },
+    {
+      "date": "2027-07-10",
+      "text_ja": "延長された米中貿易休戦の期限。",
+      "text_en": "Expiry of the extended U.S.–China trade truce."
+    },
+    {
+      "date": "2027-09-30",
+      "text_ja": "暫定予算で延長された国防生産法の期限。",
+      "text_en": "Expiry of the Defense Production Act extension under the continuing resolution."
+    },
+    {
+      "date": "2027-10-01",
+      "text_ja": "自律戦コマンドの初期運用能力の目標日（実施覚書）。",
+      "text_en": "Target date for initial operational capability of the Autonomous Warfare Command (implementation memo)."
+    },
+    {
+      "date": "2027-11-30",
+      "text_ja": "英国がG20議長国としてマンチェスターで開く首脳会議（11月）。",
+      "text_en": "G20 summit in Manchester under the UK presidency (November)."
+    },
+    {
+      "date": "2027-12-31",
+      "text_ja": "ロシア国防省が参謀本部向けAI意思決定支援システムの試作を開発・試験するとした年（2027年中）。マイクロソフトの耐量子暗号への移行期限。",
+      "text_en": "Year in which Russia's defense ministry said it would develop and test a prototype AI decision-support system for the General Staff. Microsoft's post-quantum migration deadline."
+    },
+    {
+      "date": "2028-03-31",
+      "text_ja": "原潜導入の是非について「2027年度中をめどに」結論を得るとした期限の目安。",
+      "text_en": "Approximate deadline for Japan's decision on nuclear-powered submarines 'within FY2027.'"
+    },
+    {
+      "date": "2028-11-06",
+      "text_ja": "第17回中国航展（珠海、11月6〜12日）。",
+      "text_en": "17th China Airshow (Zhuhai, November 6–12)."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "対象期間は12月26日06:30 JSTから27日06:30 JSTで、米欧は祝日明けの金曜、日本は官庁の仕事納めにあたる。米国（ホワイトハウス：S.6088の署名は26日時点で未確認。議会：NDAAは12月28日の下院再招集案が実現せず年内不成立が確定的、新規決定なし。国防総省：新規の一次発表なし。FBIの12月5日付の警告は地方局報道で確認し短信の背景に使用）、中国（外交部・商務部・国防部：26日の新規AI関連発表なし。貿易休戦延長と輸出管理法への反発は既報）、日本（防衛省の予算案概要PDF：前号で取得できなかった一次資料を取得し主要動向に。防衛装備庁の12月22日付RFI：遅れて確認し主要動向に。経産省・外務省・NSS・内閣府の26日のAI安全保障関連の新規公表：確認できず。大臣会見は25日分まで）、韓国（国防部・方事庁・関税庁の後続発表：該当なし。KEPCOの軍事関連文書流出はAIとの接点が確認できず不採用）、台湾（国防部の立法院向け書面報告：短信。国防部の他の発表：該当なし）、欧州・NATO（新規なし。フィンランドのKh-101撃墜はAIとの接点なし）、英国（国防省：新規なし。主権的LLM調達の報道は既報）、ロシア・ウクライナ（停戦終了後の攻撃：短信。ゼレンスキー演説は26日）、イスラエル・中東（無人システム・AI軍種の発足は未発表。新規なし）、インド（DRDOのHEAUV試験：短信。PIBの一次資料は直接開けず）、豪州（新規なし）、ASEAN（Megaspeedは28日の初回審理待ち）。フロンティアAI企業（Anthropic・OpenAI・FMFの26日の新規発表なし）。国際規範（国連・CCW・REAIM）：新規なし。シンクタンク：対象期間内の新規報告は確認できず。",
+      "japan": "防衛省予算ページの令和9年度予算案の概要PDF（12月25日付、取得済み）、概算要求の概要PDF（取得済み）、防衛大臣記者会見12月25日（取得済み、26日分は未掲載）、防衛装備庁RFI（rfi081222_01.pdf、取得済み）、琉球新報の共同通信記事（26日、有料部分未読）。経産省・外務省・内閣官房の26日の新着は検索で確認できず。"
+    },
+    "dropped": [
+      {
+        "title": "CX2 wins up to $100M Army C-UAS/C-sUAS IDIQ (The Defense Post via Taiwanese media, Dec 26)",
+        "url": "https://sunmedia.tw/news/Industry-information/1798237748-%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E7%A0%B81%E5%84%84%E7%BE%8E%E5%85%83%E8%B2%B7%E7%84%A1%E4%BA%BA%E6%A9%9F%E9%98%B2%E7%A6%A6%E7%B3%BB%E7%B5%B1%E3%80%80%E5%9C%8B%E9%98%B2%E6%96%B0%E5%89%B5%E6%93%8A%E6%95%9775%E5%AE%B6%E5%B0%8D%E6%89%8B%E6%90%B6%E4%B8%8B%E5%A4%A7%E5%96%AE",
+        "reason": "RF探知に特化した対無人機システムの不定期不定量契約で、AIの役割が原典から確認できず。原典のThe Defense Post記事は未取得。"
+      },
+      {
+        "title": "Reuters, KEPCO data breach leaks six restricted military documents (Dec 24)",
+        "url": "https://www.reuters.com/legal/litigation/data-breach-south-korean-power-corp-leads-leak-classified-military-documents-2026-12-24/",
+        "reason": "韓国の政府系ネットワークへの連続攻撃の一部だが、AIの利用が報じられておらず本紙の対象外。本文は未取得。"
+      },
+      {
+        "title": "Japan to raise host-nation support to ¥1.66 trillion over FY2027–31 (Gulf Times/AP, Dec 26)",
+        "url": "https://www.gulf-times.com/gulftimes/uploads/pdf/2026/12/26/main-20261226-1-1798233558.pdf",
+        "reason": "日米の特別協定交渉の進展だがAIとの接点がなく対象外。"
+      },
+      {
+        "title": "Breaking Defense, Army tests AI targeting system to down drones in CENTCOM",
+        "url": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/",
+        "reason": "12月8〜9日の報道で対象期間外。本文は取得できず、他媒体の転載で日付のみ確認。"
+      },
+      {
+        "title": "Finland: object shot down on Dec 23 was likely a Russian Kh-101 (Reuters, Dec 25)",
+        "url": "https://www.investing.com/news/world-news/finland-says-object-it-shot-down-was-a-russian-cruise-missile-5104085",
+        "reason": "NATO領空への波及は重要だがAIとの接点がなく対象外。"
+      },
+      {
+        "title": "ndaa.ai tracker: Dec 26 headline on Alabama member rallying Congress to pass the defense bill",
+        "url": "https://ndaa.ai/fy27-ndaa",
+        "reason": "見出しのみで新規の決定がなく、12月31日の失効見通しは既報の範囲。"
+      },
+      {
+        "title": "CSIS, 'How Russia Is Building a Sovereign Drone Ecosystem for AI-Driven Autonomy'",
+        "url": "https://www.csis.org/analysis/how-russia-building-sovereign-drone-ecosystem-ai-driven-autonomy",
+        "reason": "2026年4月の報告で対象期間外。"
+      }
+    ],
+    "notes_for_editor": [
+      "主要動向1（防衛省予算案概要）：概要PDFの金額は契約ベースと歳出ベースが混在しており、MQ-9Bの「3機606億円」と概算要求の「17機2922億円プラス事項要求」の差は理由を特定できていない。本文ではその旨を留保として書いた。海外製AIの製品名は概要に記載がなく、共同通信の有料部分も未読。",
+      "主要動向2（防衛装備庁RFI）：12月22日付の公示を遅れて確認した。報道は見当たらず、一次資料のみに依拠している。「縦深戦闘システム」が概算要求や整備計画のどの事業名に対応するかは公示から特定できない。",
+      "主要動向3（Hunt.io）：12月21日公表の報告を遅れて確認した。被害の数字は運用者の自己申告が多く、Hunt.io自身が留保を付けている点を本文に反映した。Hermesの処理系が特定のコーディング用クライアントを harness として使っていたとの記述は、Hunt.ioがそのモデルの関与を否定しているため、AIの名称を本文に出さない方針に沿って省いた。帰属は未特定。",
+      "短信（オーランド・ヘルス）：BleepingComputerの記事経由で病院の告知を確認した。病院の告知ページ自体は直接開けていない。",
+      "短信（DRDO）：PIBの一次資料（PRID=2355199）はMilitary AIの記事が引用しているが直接開けず accessed=false とした。日付はUNIの25日付配信に合わせた。",
+      "短信（ウクライナ）：停戦違反の件数は双方の主張で独立の検証はない。信頼度B3。",
+      "検証のWARN：主要動向が3件で目標の4件に満たない。年末の端境期で新規の政策決定が少なく、薄い話題で件数を埋めない方針に従った。"
+    ]
+  }
+}
