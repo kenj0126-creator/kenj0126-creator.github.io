@@ -1,0 +1,881 @@
+{
+  "edition_date": "2026-12-28",
+  "generated_at": "2026-12-28T06:30:00+09:00",
+  "window_from": "2026-12-27T06:30:00+09:00",
+  "edition_title_ja": "暗号解析への安全装置と、拡散する自律攻撃基盤への対処",
+  "edition_title_en": "Safeguards against AI cryptanalysis, and the response to spreading autonomous attack frameworks",
+  "edition_dek_ja": "フロンティア3社の足並みがそろい、攻撃の自動化は東南アジアの医療にも及んだ。",
+  "edition_dek_en": "The three frontier labs now move in step, while automated attacks have reached Southeast Asian health care.",
+  "lead_points_ja": [
+    "年末の週末にあたり、新たな政策決定は少ない一方で、AIの攻撃面を閉じる側の措置が民間と政府の双方で形になった一日である。フロンティアAI企業は暗号を破る用途への安全装置をそろえ、シンガポール当局はAIエージェント型の攻撃基盤が一連の情報流出に使われたと公式に確認し、英国は基地防護の法権限と制限空域を同時に発効させた。",
+    "Google DeepMindは12月27日、Gemini 4 CarbonとNeonに広く使われる暗号を破る用途を遮断する安全装置の展開を始め、生成AI禁止利用ポリシーにも明記すると発表した。Anthropic（12月8日）、OpenAI（12月中旬）に続く措置で、米国のフロンティア3社の商用モデルで暗号を破る方向の研究支援が原則として閉じられた。",
+    "シンガポール警察とサイバーセキュリティ庁は12月27日の共同声明で、最近相次いだ個人情報流出にARTEX、CyberStrikeAI、Cairnなどの「エージェント型攻撃フレームワーク」が国外から使われていたと発表し、一部の関係者を特定した。公的医療グループNHG Healthの約110万人分の流出を含み、CSAは21日に脅威警戒レベルを引き上げている。",
+    "英国防省は12月24日、155か所の国防省・防衛産業施設の上空を制限空域とし、侵入を国家安全保障法上の犯罪とする措置を発効させた。12月14日成立の軍隊法の権限により、警備要員は警察を介さず無人機を破壊できる。",
+    "ロシアは12月27日の日中にジェット推進型を中心とする無人機161機を発射し、ウクライナ空軍は127機を無力化したと発表した。台湾の澎湖では中国企業の銘が入った水中無人機が漂着し、イラン革命防衛隊は「戦闘再開なら域内の米AI拠点を灰にする」と述べた。"
+  ],
+  "lead_points_en": [
+    "On a year-end weekend with few new policy decisions, measures to close off AI's attack surface took shape on both the private and government sides. Frontier AI companies aligned their safeguards against cryptanalytic misuse, Singapore's authorities officially confirmed that agentic attack frameworks were used in a run of data breaches, and the UK brought base-protection powers and restricted airspace into force together.",
+    "Google DeepMind said on December 27 that it has begun rolling out safeguards on Gemini 4 Carbon and Neon that block attempts to break widely used cryptography, and that it will write the ban into its Generative AI Prohibited Use Policy. Following Anthropic (December 8) and OpenAI (mid-December), the commercial models of all three US frontier labs now refuse research aimed at breaking cryptography as a rule.",
+    "The Singapore Police Force and the Cyber Security Agency said in a joint statement on December 27 that recent personal-data breaches involved agentic offensive frameworks such as ARTEX, CyberStrikeAI and Cairn, operated from overseas, and that some linked individuals have been identified. The breaches include about 1.1 million records at the public health-care group NHG Health; CSA raised its threat alert level on December 21.",
+    "The UK Ministry of Defence on December 24 brought into force restricted airspace over 155 MoD and defence-industry sites, making unauthorised drone flights an offence under the National Security Act. Under the Armed Forces Act passed on December 14, site security personnel may destroy drones without going through the police.",
+    "Russia launched 161 drones, mostly jet-powered, during daylight on December 27; Ukraine's Air Force said 127 were neutralised. In Taiwan's Penghu an underwater drone bearing a Chinese company's name washed ashore, and Iran's IRGC said it would turn US AI facilities in the region 'into ashes' if fighting resumes."
+  ],
+  "items": [
+    {
+      "id": "cl-20261228-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "Google DeepMind、Geminiに暗号解析の安全装置　フロンティア3社の方針がそろい、禁止利用ポリシーも改定へ",
+      "title_en": "Google DeepMind adds cryptanalysis safeguards to Gemini Carbon and Neon, aligning the three frontier labs; Prohibited Use Policy to follow",
+      "lead_ja": "Google DeepMindは12月27日、最新モデルのGemini 4 CarbonとNeonに、広く使われる暗号を破る用途を遮断する安全装置の展開を始めたと発表した。Anthropicが12月8日に、OpenAIも12月中旬までに同様の制限を導入しており、米国のフロンティア3社の方針がそろった。生成AI禁止利用ポリシーにも、暗号の安全性を下げる利用の禁止を明記するとしている。",
+      "lead_en": "Google DeepMind announced on December 27 that it has begun rolling out safeguards on its latest models, Gemini 4 Carbon and Neon, that block attempts to break widely used cryptography. Anthropic introduced a comparable restriction on December 8 and OpenAI by mid-December, so the three US frontier labs are now aligned. Google also says it will write a ban on uses that reduce the security of widely used cryptography into its Generative AI Prohibited Use Policy.",
+      "sections": [
+        {
+          "heading_ja": "遮断する対象と残す用途",
+          "heading_en": "What is blocked and what remains allowed",
+          "paragraphs_ja": [
+            "発表によれば、安全装置が遮断するのは、広く使われる暗号方式を破ること、その基礎にある困難性の仮定を弱めること、計算量クラスの間の差を暗号に影響する形で縮めることの三つである。一方で、耐量子暗号へのコード移植、暗号ライブラリを使ったソフトウェアの保護、セキュリティレビューと堅牢化、防御的なセキュリティ運用は引き続き認められる。教科書的な暗号解析の学習、数学的証明の生成と検証、一般的な数学・科学の質問も対象外で、AlphaProof CodeによるSignalプロトコルの形式検証を許容例として挙げている。",
+            "Googleは、二重用途の研究に対するAIベースの安全装置が不要な拒否を生みうると認め、誤検知を減らす調整を続けるとした。影響は「ごく限られた特定の要求」にとどまると見込む。利用規約面では、生成AI禁止利用ポリシーに「広く使われる暗号の安全性を低下させる利用」の禁止を明記する方針を示したが、改定の文言と発効日は未公表である。1月5日発効予定の改定版には暗号に関する条項が見当たらず、追記の時期が次の確認点になる。"
+          ],
+          "paragraphs_en": [
+            "According to the post, the safeguards block three things: breaking widely used cryptographic schemes, weakening the hardness assumptions beneath them, and narrowing the gap between complexity classes in ways that affect cryptography. Porting code to post-quantum cryptography, securing software with cryptographic libraries, security reviews and hardening, and defensive security operations remain allowed. Textbook study of cryptanalysis, generating and checking mathematical proofs, and general mathematics and science questions are also out of scope; the post cites the formal verification of the Signal protocol with AlphaProof Code as a permitted example.",
+            "Google acknowledges that AI-based guardrails on dual-use research can produce unnecessary refusals and says it is tuning them to reduce false positives, expecting the impact to be limited to 'a limited number of very specific requests'. On terms of use, it says it will make the ban on uses that reduce the security of widely used cryptography explicit in its Generative AI Prohibited Use Policy, but the wording and effective date have yet to be published. A revised policy due to take effect on January 5 contains no cryptography clause, so the timing of that addition is the next thing to check."
+          ]
+        },
+        {
+          "heading_ja": "3社の足並みと政府との協議",
+          "heading_en": "Alignment of the three labs and talks with government",
+          "paragraphs_ja": [
+            "発表は、12月2日にNSA、CISA、国家サイバー長官室が出した耐量子暗号への移行加速の勧告と、Googleを含む8社の移行支持の表明に触れ、防御側および米政府との協議を経た措置だと説明している。Anthropicは12月8日に利用規約へ暗号攻撃の禁止を追加してOpus 5.5以降に安全装置を適用し、OpenAIもGPT-6.3 Astraで暗号解析を遮断した。したがって、フロンティア3社の商用モデルで、暗号を破る方向の研究支援が原則として閉じられた形になる。",
+            "暗号学者のMatthew Green氏が12月19日に公表した52問の暗号解析の試験では、Gemini 4 Carbonが44問に回答して3社の中で突出していたと報じられており、今回の措置はその差を埋める位置にある。他方で、Anthropicの数学者が自社の安全装置のために形式証明の整理に支障が出たと述べるなど、数論や計算量理論の研究者が最先端モデルを使いにくくなる副作用は3社に共通する。研究者280人超が制限撤回を求めた12月の公開書簡に対する各社の正式な回答は、現時点で公表資料に見当たらない。"
+          ],
+          "paragraphs_en": [
+            "The post refers to the December 2 advisory from the NSA, CISA and the Office of the National Cyber Director urging faster migration to post-quantum cryptography, and to the pledge of support by eight companies including Google, and describes the measure as the result of discussions with defenders and the US government. Anthropic added a ban on cryptographic attacks to its usage policy on December 8 and applied safeguards from Opus 5.5 onward, and OpenAI has blocked cryptanalysis on GPT-6.3 Astra. As a result, the commercial models of all three frontier labs now decline, as a rule, to assist research aimed at breaking cryptography.",
+            "In a test of 52 cryptanalysis prompts published by cryptographer Matthew Green on December 19, Gemini 4 Carbon reportedly answered 44, the outlier among the three labs, and the new safeguards close that gap. On the other side, an Anthropic mathematician has said his company's safeguards hampered the clean-up of his formal proofs, and the side effect of number theorists and complexity theorists losing access to the most capable models is shared across the three. No formal response from any of the companies to December's open letter from more than 280 researchers seeking the restrictions' withdrawal appears in the published record so far."
+          ]
+        },
+        {
+          "heading_ja": "輸出管理と並ぶ自主規制の位置",
+          "heading_en": "Self-regulation alongside export controls",
+          "paragraphs_ja": [
+            "暗号を破る能力の拡散を止める側に立ったという点で、3社の措置は計算資源の輸出管理や利用者確認の議論と同じ方向を向いている。Microsoftが12月9日に連邦AI安全法の提案で暗号解読AIの禁止を求め、国家安全保障システムには耐量子暗号への即時移行が勧告される中で、商用モデル側の自主規制が制度に先行して整った。ただし、安全装置はオープンウェイトのモデルや国外のモデルに及ばず、清華大の研究者がCodex経由で楕円曲線暗号への攻撃法を構築した事例が示すように、閉じた安全装置を回避する余地は残る。"
+          ],
+          "paragraphs_en": [
+            "In standing on the side of preventing the spread of code-breaking capability, the three labs' measures point in the same direction as the debate over compute export controls and know-your-customer rules. With Microsoft calling on December 9 for a federal AI safety law to ban cryptanalytic AI, and national security systems advised to move immediately to post-quantum cryptography, self-regulation on the commercial-model side has fallen into place ahead of legislation. The safeguards do not reach open-weight or foreign models, however, and as the case of a Tsinghua researcher who built an attack on elliptic-curve cryptography through Codex shows, room remains to work around closed safeguards."
+          ]
+        }
+      ],
+      "watch_next_ja": "Googleの生成AI禁止利用ポリシー改定の文言と発効日（1月5日発効の改定版には暗号条項が未記載）。Gemini 4 Neon 2など後続モデルへの適用。FMFが1月に公表予定の内部統制・外部評価の最良慣行。",
+      "watch_next_en": "Wording and effective date of Google's Prohibited Use Policy revision (the version due January 5 has no cryptography clause). Application to successor models such as Gemini 4 Neon 2. The FMF's best practices on internal controls and external evaluation due in January.",
+      "japan_relevance": false,
+      "date": "2026-12-27",
+      "stage": "announced",
+      "publisher": "Google DeepMind",
+      "publisher_en": "Google DeepMind",
+      "sources": [
+        {
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "publisher": "Google DeepMind",
+          "date": "2026-12-27",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Google Adds Cryptanalysis Safeguards To Gemini 4 Carbon And Neon, Joins Anthropic And OpenAI In Restricting AI Use For Breaking Cryptography",
+          "url": "https://officechai.com/ai/google-adds-cryptanalysis-safeguards-to-gemini-4-carbon-and-neon-joins-anthropic-and-openai-in-restricting-ai-use-for-breaking-cryptography/",
+          "publisher": "OfficeChai",
+          "date": "2026-12-27",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Google blocks Gemini from helping break widely used cryptography",
+          "url": "https://startupfortune.com/google-blocks-gemini-from-helping-break-widely-used-cryptography/",
+          "publisher": "Startup Fortune",
+          "date": "2026-12-27",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "cyber-ci",
+        "compute-export"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "declaration",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261210-03"
+    },
+    {
+      "id": "cl-20261228-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "シンガポール警察とCSA、一連の情報流出に「エージェント型攻撃フレームワーク」　国外からARTEX運用、医療110万人分も",
+      "title_en": "Singapore police and CSA say recent data breaches used 'agentic offensive frameworks' such as ARTEX run from overseas, including 1.1 million NHG Health records",
+      "lead_ja": "シンガポール警察（SPF）とサイバーセキュリティ庁（CSA）は12月27日の共同声明で、最近相次いだ国内組織からの個人情報流出に、AIモデルとサイバーツールを接続する「エージェント型攻撃フレームワーク（AOF）」が使われていたと発表した。ARTEX、CyberStrikeAI、Cairnを例示し、国外のサイバー犯罪者によるものと判断して一部の関係者を特定したとしている。公的医療グループNHG Healthの約110万人分を含む一連の流出の原因がAI支援の攻撃だと、政府機関が公式に確認した。",
+      "lead_en": "In a joint statement on December 27, the Singapore Police Force (SPF) and the Cyber Security Agency (CSA) said that the recent spate of personal-data breaches at organisations in Singapore involved 'agentic offensive frameworks' (AOFs), software that connects AI models to cyber tools. Naming ARTEX, CyberStrikeAI and Cairn as examples, they assessed the attacks as the work of overseas cybercriminals and said some linked individuals have been identified. It is the first official confirmation that AI-assisted attacks lie behind the breaches, which include about 1.1 million records at the public health-care group NHG Health.",
+      "sections": [
+        {
+          "heading_ja": "共同声明が示した手口と帰属",
+          "heading_en": "Methods and attribution in the joint statement",
+          "paragraphs_ja": [
+            "声明によれば、AOFはAIモデルをサイバーセキュリティ用のツール群に接続するソフトウェアで、初期設定のままの認証情報や漏えいした認証情報の探索と悪用、露出したシステムの走査、脆弱性と設定不備の悪用を自動で進める。本来は正規の侵入試験のために作られたものだが、攻撃者は複数の組織に対して同時に、速く、大規模に攻撃できるようになり、使い手はサイバー犯罪者から国家支援のAPTまで広がっているという。当局は、一部の攻撃でARTEXが弱点の悪用に使われたと特定した。",
+            "捜査では、国内組織への攻撃の背後にいるのはサイバー犯罪者だと判断し、関係しうる人物を特定したが、詳細は捜査上の理由で伏せている。警察は外国の法執行機関に協力を要請した。したがって、実行主体は国外に置かれた営利目的の集団という見立てであり、Hunt.ioが12月21日に報告した米欧の防衛産業基盤を標的とする運用とは、同じツールが異なる目的で使われている構図になる。"
+          ],
+          "paragraphs_en": [
+            "According to the statement, AOFs are software that connects AI models to suites of cybersecurity tools and automates the search for and abuse of default or compromised credentials, the scanning of exposed systems, and the exploitation of vulnerabilities and misconfigurations. Built largely for legitimate penetration testing, they let attackers hit several organisations at once, faster and at greater scale, and their users range from cybercriminals to state-sponsored APT groups. The authorities determined that ARTEX in particular was used to exploit weaknesses in some of the attacks.",
+            "Investigators concluded that cybercriminals were behind the attacks on organisations in Singapore and identified some linked individuals, withholding details for investigative reasons. The police have sought help from foreign law-enforcement agencies. The working assessment is therefore a profit-driven group based abroad, which means the same tools reported by Hunt.io on December 21 in operations against the US and European defence industrial base are being used here for a different purpose."
+          ]
+        },
+        {
+          "heading_ja": "110万人の医療データと33件超の事案",
+          "heading_en": "1.1 million health records and more than 33 incidents",
+          "paragraphs_ja": [
+            "NHG Healthと公的医療IT機関Synapxeは12月24日、顧客管理システムへの侵入で約110万人の氏名、連絡先、国民登録番号、年齢、慢性疾患の管理コードが閲覧された可能性があると公表した。侵入は8〜9月に3回あり、患者向けアンケートアプリの弱点とセッションキーの悪用が入口で、10月の更新後は再侵入が確認されず、改ざんや持ち出しの証拠も見つかっていないという。オン・イェクン保健相は「AIツールを使った日和見的な攻撃」の可能性に言及していた。",
+            "CSAは12月21日、国家サイバー脅威警戒レベルを2025年7月以来となる水準に引き上げ、9月以降の月間報告件数が1〜8月の平均の3倍で、10月24日から12月23日までに少なくとも33件の事案が公表されたと説明した。チャンギ空港グループの約170万人分の旅券情報の窃取も含まれる。グウェンダ・フォン長官は「次の予算サイクルや監査を待たずに」対策を取るよう求め、MFAの徹底、不要なシステムのインターネットからの切り離し、オフラインのバックアップ、迅速なパッチ適用を挙げた。"
+          ],
+          "paragraphs_en": [
+            "NHG Health and the public health-care IT agency Synapxe disclosed on December 24 that an intrusion into a customer-relationship system may have exposed the names, contact details, national registration numbers, ages and chronic-disease administrative codes of about 1.1 million people. The system was breached three times in August and September through a weakness in a patient survey application and the misuse of a session key; no further intrusion has been found since an October update, and no evidence of tampering or exfiltration has emerged. Health Minister Ong Ye Kung had said it 'may have been yet another opportunistic attack using AI tools'.",
+            "On December 21 CSA raised the National Cyber Threat Alert Level for the first time since July 2025, explaining that monthly reported incidents since September have run at three times the January–August average and that at least 33 incidents were publicly reported between October 24 and December 23, including the theft of passport data on about 1.7 million Changi Airport Group passengers. Commissioner Gwenda Fong urged organisations to act 'without waiting for the next budget cycle or audit', listing multi-factor authentication, taking unnecessary systems off the internet, offline backups and prompt patching."
+          ]
+        },
+        {
+          "heading_ja": "国境をまたぐ同一ツールの連鎖",
+          "heading_en": "The same tool across borders",
+          "paragraphs_ja": [
+            "ARTEXをめぐっては、CISAが11月30日に連邦機関への攻撃での使用を警告し、SOCRadarとHunt.ioが米政府組織と航空宇宙・防衛関連組織への運用を報告し、米フロリダ州のオーランド・ヘルスが12月26日に障害の原因だと確認した。韓国の銀行や日本企業への攻撃にも使われたと報じられている。シンガポールの声明は、同じオープンソースの攻撃基盤が営利目的の犯罪者の手で東南アジアの医療・小売に向けられたことを公的に裏づけた点で、脅威の広がりを測る材料になる。日本でも能動的サイバー防御の法改正に向けた議論が進む中で、AI支援の攻撃を前提にした露出面の縮小が共通の課題になっている。"
+          ],
+          "paragraphs_en": [
+            "On ARTEX, CISA warned on November 30 of its use against federal agencies, SOCRadar and Hunt.io reported operations against US government bodies and aerospace and defence organisations, and Orlando Health in Florida confirmed on December 26 that it caused its outage; it has also reportedly been used against South Korean banks and Japanese companies. Singapore's statement officially confirms that the same open-source attack framework has been turned by profit-driven criminals on health care and retail in Southeast Asia, a useful gauge of how far the threat has spread. In Japan too, as the debate on amending the law for active cyber defence proceeds, shrinking the exposed surface on the assumption of AI-assisted attack has become a shared task."
+          ]
+        }
+      ],
+      "watch_next_ja": "SPF・CSAによる関係者の特定・摘発の続報と外国法執行機関との協力の結果。CSAの脅威警戒レベルの見直し時期。NHG Health・Synapxeの調査結果と個人情報保護委員会（PDPC）の対応。",
+      "watch_next_en": "Follow-up on SPF/CSA identification and prosecution of the individuals and the outcome of cooperation with foreign law enforcement. Timing of any revision of CSA's threat alert level. Results of the NHG Health/Synapxe investigation and the PDPC's response.",
+      "japan_relevance": false,
+      "date": "2026-12-27",
+      "stage": "",
+      "publisher": "シンガポール警察・サイバーセキュリティ庁",
+      "publisher_en": "Singapore Police Force / Cyber Security Agency of Singapore",
+      "sources": [
+        {
+          "title": "AI tools used in recent data breaches; police identify linked suspects",
+          "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches",
+          "publisher": "AsiaOne",
+          "date": "2026-12-27",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Singapore Police and CSA Say AI Attack Frameworks Like Artex Drove Recent Data Breaches",
+          "url": "https://dailyaibrief.com/news/singapore-police-csa-data-breaches-ai-agentic-offensive-frameworks-XtGcgxd0",
+          "publisher": "AI Brief",
+          "date": "2026-12-27",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Singapore's Cyber Security Agency raises threat alert level, calls for reinforcing of cyberdefences",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/23/singapores-cyber-security-agency-raises-threat-alert-level-calls-for-reinforcing-of-cyberdefences",
+          "publisher": "The Star / The Straits Times",
+          "date": "2026-12-23",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Singapore healthcare data breach impacts 1.1 million people",
+          "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+          "publisher": "BleepingComputer",
+          "date": "2026-12-24",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "frontier-safety"
+      ],
+      "actors": [
+        "ASEAN"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261226-03"
+    },
+    {
+      "id": "cl-20261228-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "英国、155か所の防衛拠点を「対ドローン区域」に追加　警備要員は警察を介さず破壊可能、侵入は国家安全保障法上の犯罪に",
+      "title_en": "UK adds 155 defence sites to 'anti-drone zones': guards may destroy drones without police, and intrusion becomes a National Security Act offence",
+      "lead_ja": "英国防省は12月24日、国防省と防衛産業の155か所の施設の上空を制限空域とし、許可のない無人機の飛行を国家安全保障法上の犯罪とする措置を同日発効させた。2月の44か所に続く拡大で、12月14日に成立した2026年軍隊法の権限により、施設を警備する要員は警察の支援を待たずに無人機を破壊できる。2027年には国防省の施設全体への拡大を計画している。",
+      "lead_en": "The UK Ministry of Defence on December 24 brought into force restricted airspace over 155 MoD and defence-industry sites, making unauthorised drone flights an offence under the National Security Act. The expansion follows 44 sites covered in February, and under powers in the Armed Forces Act 2026, passed on December 14, personnel guarding the sites may destroy drones without waiting for police support. Extension across the whole defence estate is planned for 2027.",
+      "sections": [
+        {
+          "heading_ja": "対象施設と二つの法律の組み合わせ",
+          "heading_en": "The sites covered and the two Acts combined",
+          "paragraphs_ja": [
+            "対象には、ブライズ・ノートン、コニングスビー、ロシーマス、マーハム、ワディントンなどの空軍基地、メンウィズ・ヒル、シェトランドのサクサ・ボードの3施設、カルドローズとヨービルトンの海軍航空基地、サンドハースト、カタリック、ソールズベリー平原などの陸軍施設に加え、鉄鋼大手シェフィールド・フォージマスターズのような防衛産業の拠点が含まれる。制限空域への侵入は国家安全保障法上の犯罪となり、2月の44か所と合わせて約200か所が対象になった。",
+            "軍隊法の新権限は、空中の無人機に加えて地上と水上・水中の無人システムにも及び、警備にあたる要員が承認された対処装備で即時に対処できる。従来の警察法制では無人機への介入権限が警察と一部の機関に限られ、基地側はRAF連隊などの専門部隊がRapid Sentryのようなシステムで対処する形だった。したがって、今回の措置は空域の指定と現場の権限付与を同時に行い、対処の判断を施設ごとの警備要員に下ろした点に特徴がある。"
+          ],
+          "paragraphs_en": [
+            "The list includes RAF stations such as Brize Norton, Coningsby, Lossiemouth, Marham and Waddington, Menwith Hill and three sites at Saxa Vord in Shetland, the naval air stations at Culdrose and Yeovilton, Army sites such as Sandhurst, Catterick and Salisbury Plain, and defence-industry locations such as the steelmaker Sheffield Forgemasters. Entering the restricted airspace is an offence under the National Security Act, and together with February's 44 sites roughly 200 locations are now covered.",
+            "The new Armed Forces Act powers extend beyond aerial drones to uncrewed systems on land and on or under water, and let personnel on guard respond immediately with approved counter-drone equipment. Under policing legislation, the power to interfere with drones had been limited to the police and certain agencies, and bases relied on specialist units such as the RAF Regiment operating systems like Rapid Sentry. The measure therefore designates the airspace and confers authority on the ground at the same time, pushing the decision to act down to each site's guards."
+          ]
+        },
+        {
+          "heading_ja": "基地防護への投資と2027年の拡大",
+          "heading_en": "Investment in base protection and the 2027 expansion",
+          "paragraphs_ja": [
+            "国防省は、防衛投資計画の下で軍事施設の防護に4年間で4億7000万ポンドを充て、指向性エネルギー兵器と短距離の対無人機システムへの投資、Project Presagiumへの2億4000万ポンドを進めると説明している。ルイーズ・サンダー＝ジョーンズ軍担当閣外相は、不審で敵対的な可能性のある無人機が防衛拠点の安全に対する脅威を増していると述べた。2025年秋以降に欧州各地の空港や基地で相次いだ無人機の飛来を受けて各国が対処権限の整理を進めており、英国は法改正と空域指定を組み合わせた形で先行する。",
+            "今後は、2027年中に国防省と産業界のさらなる施設へ制限空域を広げ、防衛施設全体への適用を計画している。無人機の自律化が進む中で、警備要員が「必要なら力で破壊する」権限を持つことは、識別と交戦の判断を現場の人間に委ねる運用であり、対処装備の側にAIによる検知・識別がどこまで組み込まれるかは公表資料に示されていない。日本でも、重要施設周辺の小型無人機の飛行禁止と自衛隊による対処権限の整理が課題であり、英国の運用結果は参照点になる。"
+          ],
+          "paragraphs_en": [
+            "The MoD says that under the Defence Investment Plan it is putting £470 million over four years into protecting military sites, investing in directed-energy weapons and short-range counter-drone systems, and spending £240 million on Project Presagium. Louise Sandher-Jones, Minister for the Armed Forces, said rogue and potentially hostile drones pose an increasing threat to the security of defence sites. After the wave of drone incursions at airports and bases across Europe since autumn 2025, governments have been sorting out their response powers, and the UK is moving first with a combination of legislation and airspace designation.",
+            "Next, the MoD plans to extend restricted airspace to further MoD and industry sites during 2027, with application across the whole defence estate in view. As drones become more autonomous, giving guards the power to 'destroy by force if necessary' is an arrangement that leaves identification and engagement decisions with people on the spot, and the published material does not say how far AI-based detection and identification is built into the counter-drone equipment. In Japan too, the no-fly rules for small drones around important facilities and the Self-Defense Forces' response powers remain live issues, and the UK's operational record will be a reference point."
+          ]
+        }
+      ],
+      "watch_next_ja": "2027年の制限空域の追加指定の時期と対象。Project Presagiumと短距離対無人機システムの契約。軍隊法の権限行使の初事例と公表の有無。",
+      "watch_next_en": "Timing and scope of further restricted-airspace designations in 2027. Contracts for Project Presagium and short-range counter-drone systems. The first use of the Armed Forces Act powers and whether it is made public.",
+      "japan_relevance": false,
+      "date": "2026-12-24",
+      "stage": "fielded",
+      "publisher": "英国防省",
+      "publisher_en": "UK Ministry of Defence",
+      "sources": [
+        {
+          "title": "Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures",
+          "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+          "publisher": "UK Ministry of Defence",
+          "date": "2026-12-24",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "New powers to detect, deter and defeat hostile drones",
+          "url": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones",
+          "publisher": "UK Ministry of Defence",
+          "date": "2026-12-14",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Anti-drone zones cover over a hundred more defence sites",
+          "url": "https://ukdefencejournal.org.uk/anti-drone-zones-cover-over-a-hundred-more-defence-sites/",
+          "publisher": "UK Defence Journal",
+          "date": "2026-12-24",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "governance-norms"
+      ],
+      "actors": [
+        "GB"
+      ],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261228-04",
+      "rank": 4,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシアの日中攻撃は無人機161機、うちジェット型129機　ウクライナ空軍は127機を無力化、停戦の合間の大規模攻撃を警戒",
+      "title_en": "Russia's daytime attack used 161 drones, 129 of them jet-powered; Ukraine's Air Force says 127 neutralised as Kyiv braces for a mass strike between truces",
+      "brief_text_ja": "ウクライナ空軍は12月27日、同日7時から18時30分までにロシアが発射した無人機161機（ジェット推進型シャヘド129機を含み、ゲルベラとおとり機も含む）のうち127機を撃墜・抑止し、17か所で着弾があったと発表した（B2）。キーウでは日中の攻撃で1人が死亡し13歳を含む6人が負傷したとクリチコ市長が報告し、ゼレンスキー大統領は30日の次の停戦までに大規模攻撃があるとの情報に基づき警戒を呼びかけている。前夜の攻撃は無人機229機で192機を無力化したと同空軍は発表しており、ロシア側の夜間・日中を通じた発射数と無力化率は当事者発表の段階にある。",
+      "brief_text_en": "Ukraine's Air Force said that between 07:00 and 18:30 on December 27 Russia launched 161 drones, including 129 jet-powered Shaheds plus Gerbera and decoy drones, of which 127 were shot down or suppressed, with impacts at 17 locations (B2). Mayor Vitali Klitschko reported one killed and six injured, including a 13-year-old, in daytime strikes on Kyiv, and President Zelensky urged vigilance on the basis of intelligence pointing to a mass strike before the next truce on December 30. The Air Force said the previous night's attack involved 229 drones with 192 neutralised; launch counts and interception rates remain the parties' own figures.",
+      "japan_relevance": false,
+      "date": "2026-12-27",
+      "stage": "",
+      "publisher": "ウクライナ空軍",
+      "publisher_en": "Ukrainian Air Force",
+      "sources": [
+        {
+          "title": "Ukraine's air defenses neutralize 127 of 161 Russian drones over Ukraine",
+          "url": "https://www.ukrinform.net/rubric-ato/4199423-ukraines-air-defenses-neutralize-127-of-161-russian-drones-over-ukraine.html",
+          "publisher": "Ukrinform",
+          "date": "2026-12-27",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russian daytime drone strikes on Kyiv kill 1, injure 6, including child, as city braces for mass attack",
+          "url": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/",
+          "publisher": "Kyiv Independent",
+          "date": "2026-12-27",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Air defenses down 192 drones in Russian overnight attack on Ukraine",
+          "url": "https://www.ukrinform.net/rubric-ato/4199235-air-defenses-down-192-drones-in-russian-overnight-attack-on-ukraine.html",
+          "publisher": "Ukrinform",
+          "date": "2026-12-27",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "UA",
+        "RU"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage",
+        "assess"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261227-04"
+    },
+    {
+      "id": "cl-20261228-05",
+      "rank": 5,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "澎湖の海岸に中国「天和防務」銘の水中無人機が漂着　海巡署が国安・軍に通報、台北で鑑識へ",
+      "title_en": "Underwater drone bearing the name of China's Tianhe Defense washes up in Penghu; coast guard notifies security and military authorities",
+      "brief_text_ja": "台湾海巡署第七岸巡隊は12月27日午前6時ごろ、澎湖県の漁翁島観光センター近くの岸で、全長約5メートル、幅約1メートル、重さ約1トンの魚雷型の水中無人機を発見し、国家安全・軍事当局に通報した上で台北での鑑識に回すと発表した。機体には偵察・指揮統制システムを手がける上場企業「西安天和防務技術」の社名があり、国防安全研究院の蘇紫雲氏は、漁網に絡まって動力を失い浮上した可能性と、中国が台湾海峡周辺で海底測量を高頻度で行っている可能性を指摘した。機種と用途、軍事偵察への使用の有無は鑑識の結果待ちである。",
+      "brief_text_en": "At about 06:00 on December 27, Taiwan's Coast Guard Administration found a torpedo-shaped underwater drone, about 5 m long, 1 m wide and roughly one tonne, on the shore near the Yuwengdao Visitor Center in Penghu County, reported it to national security and military authorities and said it would be sent to Taipei for forensic examination. The hull bears the name of Xi'an Tianhe Defense Technology, a listed Chinese maker of reconnaissance and command-and-control systems; Su Tzu-yun of INDSR suggested it may have surfaced after losing power in a fishing net, and that China may be mapping the seabed around the Taiwan Strait at high frequency. The model, purpose and any use for military reconnaissance await the examination.",
+      "japan_relevance": false,
+      "date": "2026-12-27",
+      "stage": "",
+      "publisher": "台湾海巡署",
+      "publisher_en": "Taiwan Coast Guard Administration",
+      "sources": [
+        {
+          "title": "Suspected Chinese-made underwater drone found on Penghu shore",
+          "url": "https://focustaiwan.tw/society/202612270013",
+          "publisher": "Focus Taiwan (CNA)",
+          "date": "2026-12-27",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Suspected Chinese sea drone found in Penghu",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870207",
+          "publisher": "Taipei Times",
+          "date": "2026-12-28",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "TW",
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261228-06",
+      "rank": 6,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "台湾の装備納入は2027年にピークと報道　Altius系の徘徊型無人機2,323機、Switchblade 300は685機",
+      "title_en": "Taiwan's arms deliveries to peak in 2027, report says: 2,323 Altius-series loitering munitions in all, 685 Switchblade 300s due within the year",
+      "brief_text_ja": "台北タイムズは12月27日、複数の安全保障筋の話として、台湾の主要装備の納入が2027年にピークを迎え、海軍の潜水艦「海鯤」の潜航試験、F-16Vの残る55機、MQ-9B4機の完納、HIMARS18基の配備などが並ぶと報じた。無人機では、Altius-600M 291機の受領が完了し、Switchblade 300は685機を2027年中に納入予定で、特別予算によるAltius-700M 1,554機とAltius-600ISR 478機を加えるとAltius系は2,323機になるという。匿名筋に基づく見通しであり、国防部の公式な納入計画の公表は確認できていない。",
+      "brief_text_en": "Citing security sources, the Taipei Times reported on December 27 that Taiwan's major equipment deliveries will peak in 2027, with the Hai Kun submarine's diving trials, the remaining 55 F-16Vs, completion of the four MQ-9Bs and deployment of 18 HIMARS launchers among them. On drones, all 291 Altius-600Ms have been received, 685 Switchblade 300s are due in 2027, and with 1,554 Altius-700Ms and 478 Altius-600ISRs funded by the special budget the Altius fleet would reach 2,323. The outlook rests on anonymous sources, and no official delivery schedule from the Ministry of National Defense has been seen.",
+      "japan_relevance": false,
+      "date": "2026-12-27",
+      "stage": "",
+      "publisher": "台北タイムズ",
+      "publisher_en": "Taipei Times",
+      "sources": [
+        {
+          "title": "Arms deliveries to peak in 2027: sources",
+          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684692",
+          "publisher": "Taipei Times (via Liberty Times)",
+          "date": "2026-12-27",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "TW",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261228-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "革命防衛隊報道官「戦闘再開なら域内の米AI拠点を灰に」　トランプ氏はイラン無人機のNvidiaチップを軽視",
+      "title_en": "IRGC spokesman: US AI facilities in the region will be 'turned to ashes' if fighting resumes; Trump says the Nvidia chips in Iranian drones 'aren't very good'",
+      "brief_text_ja": "イラン革命防衛隊のホセイン・モヘッビ報道官は12月25日、テヘランでの記者会見を「米国民へのクリスマスと新年のメッセージ」と位置づけ、米国がイランへの攻撃を再開すれば「域内の米国の人工知能センターを灰にする」と述べ、数千億ドル規模の米国投資と空母を標的にすると主張した。革命防衛隊は3月にGoogle、Microsoft、Oracleのクラウド基盤を含む標的リストを公表し、紛争中にUAEとバーレーンのAWS施設3か所が被弾した経緯がある。トランプ大統領は24日、イラン製無人機からNvidiaのJetsonが見つかった件について、チップは「大したものでない」と述べた。",
+      "brief_text_en": "IRGC spokesman Brig. Gen. Hossein Mohebbi, framing a Tehran news conference on December 25 as 'a Christmas and New Year message to the American people', said the Guard would 'turn America's artificial intelligence center in the region into ashes' if US attacks on Iran resumed, and claimed it would target hundreds of billions of dollars of US investment and aircraft carriers. In March the IRGC published a target list that included Google, Microsoft and Oracle cloud infrastructure, and three AWS facilities in the UAE and Bahrain were hit during the conflict. On December 24 President Trump, asked about the Nvidia Jetson modules found in Iranian drones, said the chips 'aren't very good'.",
+      "japan_relevance": false,
+      "date": "2026-12-25",
+      "stage": "",
+      "publisher": "イラン革命防衛隊",
+      "publisher_en": "Islamic Revolutionary Guard Corps",
+      "sources": [
+        {
+          "title": "Iran's IRGC threatens US AI hubs, Gulf energy if attacked",
+          "url": "https://www.turkiyetoday.com/region/irans-irgc-threatens-us-ai-hubs-gulf-energy-if-attacked-3235244",
+          "publisher": "Türkiye Today",
+          "date": "2026-12-25",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Iran's Revolutionary Guard Threatens U.S. AI Centers After Trump Warning",
+          "url": "https://lavocedinewyork.com/en/news/2026/12/26/irans-revolutionary-guard-threatens-u-s-ai-centers-after-trump-warning/",
+          "publisher": "La Voce di New York",
+          "date": "2026-12-26",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cognitive",
+        "compute-export"
+      ],
+      "actors": [
+        "US",
+        "IL"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [
+        "cognitive-domain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261225-04"
+    },
+    {
+      "id": "cl-20261228-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ウクライナ、Brave1の優先技術を改定　迎撃無人機は時速600km超を60秒以上、ターボジェット生産に7割補助",
+      "title_en": "Ukraine revises Brave1 priorities: interceptor drones must sustain over 600 km/h for 60 seconds, and turbojet production gets 70% grants",
+      "brief_text_ja": "コレツキー首相は12月24日、国産ターボジェットエンジンの生産拡大に向け、事業費の7割を国が負担する最大3億5000万フリヴニャ（約780万ドル）の補助金を設け、12月31日から1月20日までProzorroの秘匿モジュールで申請を受け付けると発表した。あわせて防衛技術基盤Brave1の優先12分野を改定し、ミサイル搭載UAV、無線給電、迎撃無人機用の近接信管、衛星通信を狙うロシアの電子戦の検知などを加え、迎撃無人機の要件を時速450kmから「時速600km超を60秒以上」に引き上げた。欧州委員会との3500万ユーロの助成合意に続く措置で、水陸両用UGVなど国内生産が確立した分野は優先対象から外した。",
+      "brief_text_en": "Prime Minister Serhii Koretskyi announced on December 24 grants of up to Hr 350 million (about $7.8 million) covering 70% of project costs to expand domestic turbojet engine production, with applications through a confidential Prozorro module from December 31 to January 20. The Brave1 defence-tech platform's 12 priority categories were revised at the same time to add missile-carrying UAVs, wireless power transmission, proximity fuzes for interceptor drones and detection of Russian electronic warfare against satellite communications, and the interceptor requirement was raised from 450 km/h to sustaining over 600 km/h for at least 60 seconds. The changes follow a €35 million grant agreement with the European Commission and drop categories such as amphibious UGVs where domestic production is established.",
+      "japan_relevance": false,
+      "date": "2026-12-24",
+      "stage": "solicitation",
+      "publisher": "ウクライナ政府（首相）",
+      "publisher_en": "Government of Ukraine (Prime Minister)",
+      "sources": [
+        {
+          "title": "Ukraine to Cover 70% of Turbojet Engine Production Costs as Brave1 Expands Defense Technology Grants",
+          "url": "https://www.kyivpost.com/post/93895",
+          "publisher": "Kyiv Post",
+          "date": "2026-12-24",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "UA",
+        "EU"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261228-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "韓国防衛事業庁、接敵地域の対ドローン統合体系をHanwha Systemsと648億ウォンで契約　2028年4月まで",
+      "title_en": "South Korea's DAPA contracts Hanwha Systems for a 64.8 billion won integrated counter-drone system for the border area, running to April 2028",
+      "brief_text_ja": "韓国の防衛事業庁は、休戦ライン付近の北朝鮮無人機に対処する「接敵地域対ドローン統合体系」の購入契約を12月18日付でHanwha Systemsと結んだと国防電子調達システムに掲載され、契約額は647億7900万ウォン、履行期間は2028年4月30日までである。レーダーで探知し光学装備で識別した上で電波妨害により墜落・迷走させるソフトキル方式で、西海の島嶼への接近も遠方から探知し、前線部隊の指揮統制室から遠隔運用する。2022年末の北朝鮮無人機侵入を受けて始まった事業で、前年の国会審議で予算の大半が削られた経緯があり、2028年の戦力化を目標とする。",
+      "brief_text_en": "South Korea's Defense Acquisition Program Administration signed a purchase contract dated December 18 with Hanwha Systems for an integrated counter-drone system for the border area to deal with North Korean drones crossing the truce line, according to the defence e-procurement system; the contract is worth 64.779 billion won and runs to April 30, 2028. The system detects drones by radar, identifies them with optical sensors and brings them down or disorients them by jamming, a soft-kill approach, can detect approaches to the western islands from a distance and is operated remotely from front-line command posts. The programme began after the North Korean drone incursion of late 2022, survived a near-total budget cut in last year's National Assembly review, and targets fielding in 2028.",
+      "japan_relevance": false,
+      "date": "2026-12-18",
+      "stage": "awarded",
+      "publisher": "韓国防衛事業庁",
+      "publisher_en": "Defense Acquisition Program Administration (South Korea)",
+      "sources": [
+        {
+          "title": "북한군 드론, 휴전선 넘으면 어쩌나…대드론 체계에 650억 투입하는 이유 [밀리터리+]",
+          "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261225601011",
+          "publisher": "서울신문 나우뉴스",
+          "date": "2026-12-25",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "isr-targeting"
+      ],
+      "actors": [
+        "KR"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261228-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "Quantum Systems、シリーズD延長の初回クローズで評価額110億ドル　「防衛ネオプライム」を掲げる",
+      "title_en": "Quantum Systems reaches an $11 billion valuation at the first close of its Series D extension, pitching itself as a 'defence neo-prime' in AI-enabled unmanned systems",
+      "brief_text_ja": "ドイツの無人機メーカーQuantum Systemsは12月22日、シリーズD延長ラウンドの初回クローズを評価額110億ドルで実施したと発表し、7月のシリーズD（12億ドル、評価額約80億ドル）から5か月で評価額を上積みした（最終クローズは2027年1〜3月の予定で、調達額と投資家は未公表）。資金は空・陸・海への多領域展開、国際展開、生産拡大、ソフトウェア定義のAI搭載システムの開発に充て、クルックCo-CEOは「無人システムのハードウェア・ソフトウェア・AIで世界の首位」と「防衛ネオプライム」を目標に掲げた。同社の機体は2022年以来ウクライナで運用され、NATO諸国、米国、豪州、ニュージーランドが採用している。",
+      "brief_text_en": "German drone maker Quantum Systems announced on December 22 the first close of its Series D extension at an $11 billion valuation, up from about $8 billion at July's $1.2 billion Series D five months earlier; the final close is scheduled for the first quarter of 2027, and the amount raised and the investors have yet to be disclosed. The funds go to multi-domain expansion across air, land and sea, international growth, production scale-up and software-defined, AI-powered systems, with co-CEO Sven Kruck setting the goals of global leadership in hardware, software and AI for unmanned systems and of becoming a 'defence neo-prime'. Its aircraft have operated in Ukraine since 2022 and are in service with NATO forces, the US, Australia and New Zealand.",
+      "japan_relevance": false,
+      "date": "2026-12-22",
+      "stage": "",
+      "publisher": "Quantum Systems",
+      "publisher_en": "Quantum Systems",
+      "sources": [
+        {
+          "title": "Quantum Systems hits $11bn valuation in first close of Series D extension",
+          "url": "https://tech.eu/2026/12/22/quantum-systems-hits-11bn-valuation-in-first-close-of-series-d-extension/",
+          "publisher": "Tech.eu",
+          "date": "2026-12-22",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Quantum Systems raises additional capital to accelerate global growth and become the global leader in hardware, software and AI for unmanned systems",
+          "url": "https://www.suasnews.com/2026/12/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/",
+          "publisher": "sUAS News (company release)",
+          "date": "2026-12-22",
+          "kind": "primary",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "industry-procurement"
+      ],
+      "actors": [
+        "EU",
+        "NATO"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-28",
+      "text_ja": "シンガポール州裁判所でのMegaspeedの初回審理（犯罪収益法違反2件）。",
+      "text_en": "First hearing for Megaspeed in Singapore's State Courts on two criminal-proceeds charges."
+    },
+    {
+      "date": "2026-12-30",
+      "text_ja": "ウクライナ・ロシアの2回目の48時間停戦（12月30日23時01分〜1月1日、キーウ時間）。ゼレンスキー大統領は停戦前の大規模攻撃の情報があるとして警戒を呼びかけ。",
+      "text_en": "Second 48-hour Ukraine–Russia truce (23:01 December 30 to January 1, Kyiv time). President Zelensky has warned of intelligence pointing to a mass strike before it begins."
+    },
+    {
+      "date": "2026-12-31",
+      "text_ja": "現行の国防授権の失効（27年度NDAAは年内不成立、12月28日の下院再招集案は実現せず）。ホワイトハウス協定の署名8社が内部保証チームを指名し外部評価企業と契約する期限。Project Agincourtの指導部が調達・軍種類似の権限について議会と協議する期限。イスラエル軍の無人システム・AI軍種の発足（12月末）。ウクライナのターボジェットエンジン生産補助金（事業費の7割、最大3億5000万フリヴニャ）の申請受付開始（1月20日まで）。",
+      "text_en": "Expiry of current defense authorization (no FY2027 NDAA this year; the proposed December 28 House return did not materialize). Deadline for the eight White House accord signatories to designate internal assurance teams and engage external assessment firms. Deadline for Project Agincourt leadership to consult Congress on acquisition and service-like authorities. Launch of the IDF's unmanned-systems and AI branch (end of December). Applications open for Ukraine's turbojet-engine production grants (70% of project cost, up to Hr 350 million), through January 20."
+    },
+    {
+      "date": "2027-01-01",
+      "text_ja": "S.6088（輸出管理近代化法）の署名・拒否の期限（12月21日送付、日曜を除く10日）。大統領は24日に署名を表明し、27日時点で署名の公表は確認できていない。米軍の法定給与引き上げ3.6%の適用。BISがRETNに米国人向けサービスの停止と機器撤去を求めた期限。",
+      "text_en": "Deadline to sign or veto S.6088 (presented December 21; ten days excluding Sundays); the president said on the 24th he would sign, and no signature was confirmed as of the 26th. Statutory 3.6% military pay raise takes effect. BIS deadline for RETN to end services to U.S. persons and remove equipment."
+    },
+    {
+      "date": "2027-01-03",
+      "text_ja": "米連邦議会の新会期（正午に119議会が終了）。民主党が両院の多数派に。未成立のNDAAは失効し、縮小版NDAAの1月上旬の提出見込み。",
+      "text_en": "New Congress convenes (119th ends at noon). Democrats take both chambers. The unpassed NDAA lapses; a slimmed NDAA is expected in early January."
+    },
+    {
+      "date": "2027-01-05",
+      "text_ja": "ウクライナ・ロシアの3回目の48時間停戦（1月5日23時01分〜7日、キーウ時間）。Googleの生成AI禁止利用ポリシー改定版の発効予定日（現行の改定案には暗号条項が未記載で、暗号の安全性を下げる利用の禁止の追記時期は未定）。",
+      "text_en": "Third 48-hour Ukraine–Russia truce (23:01 January 5 to January 7, Kyiv time). Scheduled effective date of Google's revised Generative AI Prohibited Use Policy (the current draft has no cryptography clause; timing of the promised ban on uses that reduce cryptographic security is undetermined)."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "国防総省が自律戦コマンドの初代司令官候補を大統領に送付する期限（11月30日付の実施覚書）。",
+      "text_en": "Deadline for the Pentagon to send the president its nominee for the first Autonomous Warfare Command commander (November 30 implementation memo)."
+    },
+    {
+      "date": "2027-01-08",
+      "text_ja": "防衛装備庁の有無人連携戦闘システム（縦深戦闘システム）に関する情報提供意思表明の締切（17時15分）と、近距離対空システムの実現方法に関する情報提供意思表明の締切（12時）。英国防省のSPAAR（AI敵対的頑健性探査スイート）の正式入札公告。",
+      "text_en": "Deadline for expressions of interest to ATLA on the manned-unmanned deep-battle system (17:15) and on realising the short-range air-defence system (12:00). Formal tender notice for the UK MoD's SPAAR (AI adversarial robustness exploration suite)."
+    },
+    {
+      "date": "2027-01-10",
+      "text_ja": "NSPM-19の30日期限の目安：連邦機関によるインターネット露出システムの特定。",
+      "text_en": "Approximate 30-day NSPM-19 milestone: agencies identify internet-exposed systems."
+    },
+    {
+      "date": "2027-01-15",
+      "text_ja": "台湾国防部の無人機5機種2,299セット調達の開札。",
+      "text_en": "Bid opening for Taiwan's procurement of 2,299 sets of five drone types."
+    },
+    {
+      "date": "2027-01-17",
+      "text_ja": "ラトニック長官が「1か月以内」とした規制対象チップの位置追跡・遠隔無効化規則の公表の目安。",
+      "text_en": "Approximate date for the location-tracking and remote-disable rule for controlled chips that Secretary Lutnick promised 'within a month.'"
+    },
+    {
+      "date": "2027-01-18",
+      "text_ja": "米陸軍の自律型・滑走路非依存空中輸送の白書提出期限。",
+      "text_en": "Deadline for white papers on the U.S. Army's autonomous, runway-independent aerial resupply effort."
+    },
+    {
+      "date": "2027-01-19",
+      "text_ja": "BISの47者追加規則の経過措置の終了。遠隔アクセス規則（暫定最終規則）のパブリックコメント期限。",
+      "text_en": "End of the transition period for BIS's 47-party rule. Comment deadline for the remote-access interim final rule."
+    },
+    {
+      "date": "2027-01-20",
+      "text_ja": "ウクライナのターボジェットエンジン生産補助金の申請締切。",
+      "text_en": "Deadline for Ukraine's turbojet-engine production grant applications."
+    },
+    {
+      "date": "2027-01-21",
+      "text_ja": "ENISAの「AIを用いた脅威への防御」技術助言案の意見募集の期限。",
+      "text_en": "Comment deadline for ENISA's draft technical advice on defending against AI-enabled threats."
+    },
+    {
+      "date": "2027-01-28",
+      "text_ja": "国防総省「Project Meridian」の初期報告の期限。",
+      "text_en": "Deadline for the Pentagon's initial Project Meridian report."
+    },
+    {
+      "date": "2027-01-29",
+      "text_ja": "上院銀行委員会がNvidia取締役ら追加証人に求めた証言の期限。CISAがCDMツールの運用試験計画を完成させる期限。米宇宙軍の「自律的戦術ファブリック」情報提供要請の回答期限。",
+      "text_en": "Deadline for testimony the Senate Banking Committee requested from Nvidia board members and other witnesses. CISA's deadline to complete the CDM tool operational test plan. Response deadline for the Space Force's Autonomous Tactical Fabric RFI."
+    },
+    {
+      "date": "2027-01-31",
+      "text_ja": "ホワイトハウス協定の署名8社が最低限の内部基準を整え、取締役会の独立委員会が進捗を確認する期限。FMFの内部統制・内部保証・外部評価の最良慣行と取締役会監督の原則の公表（1月）。通常国会の召集と2027年度予算案の審議開始（1月）。Anthropicが延期した次期フロンティアモデルの事前学習の開始時期（1月、さらに延びる可能性）。英国防省のLLM調達：1月の供給者向け説明会と評価予行。韓国の科学技術関係長官会議への「未来国防革新戦略」の提出（1月）。インドMeitYのAIエージェント協議文書の意見期限。",
+      "text_en": "Deadline for the eight White House accord signatories to have minimum internal controls in place and for independent board committees to review progress. FMF publications on internal-control, assurance and assessment practices and board-oversight principles (January). Convening of Japan's ordinary Diet session and start of FY2027 budget deliberations (January). Start of pretraining for Anthropic's postponed next frontier model (January, may slip). UK MoD LLM procurement: January supplier briefing and evaluation dry run. Submission of South Korea's Future Defense Innovation Strategy to the ministerial science and technology council (January). Comment deadline on India MeitY's AI-agent consultation paper."
+    },
+    {
+      "date": "2027-02-01",
+      "text_ja": "英国防省の主権的／UK管理型LLM調達の正式公告。",
+      "text_en": "Formal notice for the UK MoD's sovereign/UK-controlled LLM procurement."
+    },
+    {
+      "date": "2027-02-09",
+      "text_ja": "NSPM-19の60日期限の目安：業務停止に直結するシステムの特定と、CISAによる安全なAI試験環境の働きかけ。",
+      "text_en": "Approximate 60-day NSPM-19 milestone: identification of mission-critical systems and CISA's push for secure AI test environments."
+    },
+    {
+      "date": "2027-02-15",
+      "text_ja": "英国防省SPAARの受注者選定（契約は2月22日から1年間）。",
+      "text_en": "Contractor selection for the UK MoD's SPAAR (one-year contract from February 22)."
+    },
+    {
+      "date": "2027-02-17",
+      "text_ja": "遠隔アクセス規則の下で既存の海外サービスが許可を取得する期限。",
+      "text_en": "Deadline for existing foreign services to obtain authorization under the remote-access rule."
+    },
+    {
+      "date": "2027-02-28",
+      "text_ja": "イスラエル軍の宇宙旅団の発足（2月）。米陸軍外科研究所でのAI支援トリアージ試作品の評価試験（2〜3月）。外為法改正案の閣議決定の目安（2〜3月）。",
+      "text_en": "Launch of the IDF space brigade (February). Evaluation of the AI-assisted triage prototype at the U.S. Army Institute of Surgical Research (February–March). Likely cabinet approval of Japan's FEFTA amendment bill (February–March)."
+    },
+    {
+      "date": "2027-03-11",
+      "text_ja": "NSPM-19の90日期限の目安：露出システムごとのリスク評価と重要インフラ保護計画。",
+      "text_en": "Approximate 90-day NSPM-19 milestone: risk assessments per exposed system and critical-infrastructure protection plans."
+    },
+    {
+      "date": "2027-03-17",
+      "text_ja": "FISA第702条の監視を支える外国情報監視裁判所の認証の期限。",
+      "text_en": "Expiry of FISC certifications underpinning Section 702 surveillance."
+    },
+    {
+      "date": "2027-03-19",
+      "text_ja": "暫定予算の期限。CAISSIの2027会計年度予算を含む歳出法案の節目。",
+      "text_en": "Continuing resolution expires; milestone for appropriations including CAISSI's FY2027 budget."
+    },
+    {
+      "date": "2027-03-31",
+      "text_ja": "各軍省が自律戦コマンドの要員確保に関する実施計画を提出する期限（12月9日付のヘグセス覚書）。英国防省LLM調達の絞り込み（3月）。2027年度予算の年度内成立の目安。原潜導入の是非について政府が結論を得る「2027年度中」の起点。Quantum Systemsのシリーズ D延長ラウンドの最終クローズ予定（2027年第1四半期）。",
+      "text_en": "Deadline for the military departments' manning plans for the Autonomous Warfare Command (December 9 Hegseth memo). Shortlisting in the UK MoD LLM procurement (March). Target for passage of Japan's FY2027 budget before the fiscal year. Start of the 'FY2027' window for Japan's decision on nuclear-powered submarines. Scheduled final close of Quantum Systems' Series D extension (first quarter of 2027)."
+    },
+    {
+      "date": "2027-04-30",
+      "text_ja": "日本の能動的サイバー防御の法改正に向けた有識者会議の一定の取りまとめ（4月まで）。",
+      "text_en": "Interim conclusions of Japan's expert panel on amending the active cyber defense law (by April)."
+    },
+    {
+      "date": "2027-05-31",
+      "text_ja": "英国防省の主権的／UK管理型LLMの優先用途への限定配備（5月）。",
+      "text_en": "Limited deployment of the UK MoD's sovereign/UK-controlled LLM to priority uses (May)."
+    },
+    {
+      "date": "2027-06-17",
+      "text_ja": "FISA第702条の短期延長の期限。",
+      "text_en": "Expiry of the short-term Section 702 extension."
+    },
+    {
+      "date": "2027-06-30",
+      "text_ja": "韓国の軍人事法改正（3年制の技術集約型下士官）の国会処理の目安（2027年上半期）。日本の通常国会会期末の目安：能動的サイバー防御の改正案と外為法改正案の処理。OpenAI・Anthropicが前倒しした暗号移行の期限（2027年上半期）。",
+      "text_en": "Target for passage of South Korea's military personnel law amendment (three-year technical NCOs) in the first half of 2027. End of Japan's ordinary Diet session: action on the active cyber defense and FEFTA amendment bills. OpenAI's and Anthropic's accelerated cryptographic migration deadline (first half of 2027)."
+    },
+    {
+      "date": "2027-07-01",
+      "text_ja": "韓国の「選択的募兵制」と技術集約型下士官の募集開始（2027年下半期、初年度3,000人）。JPモルガンの暗号移行の内部期限（報道）。",
+      "text_en": "Start of recruitment for South Korea's selective volunteer system and technical NCOs (second half of 2027, 3,000 in year one). JPMorgan's internal cryptographic migration deadline (reported)."
+    },
+    {
+      "date": "2027-07-10",
+      "text_ja": "延長された米中貿易休戦の期限。",
+      "text_en": "Expiry of the extended U.S.–China trade truce."
+    },
+    {
+      "date": "2027-09-30",
+      "text_ja": "暫定予算で延長された国防生産法の期限。",
+      "text_en": "Expiry of the Defense Production Act extension under the continuing resolution."
+    },
+    {
+      "date": "2027-10-01",
+      "text_ja": "自律戦コマンドの初期運用能力の目標日（実施覚書）。",
+      "text_en": "Target date for initial operational capability of the Autonomous Warfare Command (implementation memo)."
+    },
+    {
+      "date": "2027-11-30",
+      "text_ja": "英国がG20議長国としてマンチェスターで開く首脳会議（11月）。",
+      "text_en": "G20 summit in Manchester under the UK presidency (November)."
+    },
+    {
+      "date": "2027-12-31",
+      "text_ja": "ロシア国防省が参謀本部向けAI意思決定支援システムの試作を開発・試験するとした年（2027年中）。マイクロソフトの耐量子暗号への移行期限。",
+      "text_en": "Year in which Russia's defense ministry said it would develop and test a prototype AI decision-support system for the General Staff. Microsoft's post-quantum migration deadline."
+    },
+    {
+      "date": "2028-03-31",
+      "text_ja": "原潜導入の是非について「2027年度中をめどに」結論を得るとした期限の目安。",
+      "text_en": "Approximate deadline for Japan's decision on nuclear-powered submarines 'within FY2027.'"
+    },
+    {
+      "date": "2028-04-30",
+      "text_ja": "韓国防衛事業庁とHanwha Systemsの接敵地域対ドローン統合体系の契約履行期限（2028年戦力化目標）。",
+      "text_en": "End of DAPA's contract with Hanwha Systems for the border-area integrated counter-drone system (fielding targeted for 2028)."
+    },
+    {
+      "date": "2028-11-06",
+      "text_ja": "第17回中国航展（珠海、11月6〜12日）。",
+      "text_en": "17th China Airshow (Zhuhai, November 6–12)."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（国防総省・議会・ホワイトハウス：27日は新規の公式発表を確認できず。S.6088は27日時点で署名の公表なし。NDAAの下院再招集は実現せず）、中国（国防部・解放軍報：年末回顧記事のみで新規の政策発表なし）、日本（下記）、韓国（防衛事業庁の対ドローン契約を採用。国防部の新規発表なし）、台湾（澎湖の水中無人機、装備納入見通しを採用。国防部の立法院報告の続報なし）、欧州・NATO（Quantum Systemsの資金調達を採用。欧州委員会・NATOの新規発表なし）、英国（対ドローン区域を採用。Valarian・LLM調達の続報なし）、ロシア・ウクライナ（27日の攻撃とBrave1改定を採用）、イスラエル・中東（革命防衛隊の脅威声明を採用。IDFの無人システム・AI軍種の発足発表は未確認）、インド（DRDO HEAUVの続報なし。The Printの2年計画報道は12月18日で窓外）、豪州（MQ-28工場完成は12月18日で窓外）、ASEAN（シンガポールの共同声明を採用）。国連・CCW・REAIM：新規なし。研究論文・シンクタンク：採用に足る新規公表なし。",
+      "japan": "防衛省（報道資料・大臣会見：26日・27日に新規の会見・AI関連発表なし。本田副大臣の次期戦闘機システム開発推進委員会（27日）はGCAP関連でAI要素なし）、防衛装備庁（12月22日付の近距離対空システム情報提供募集を確認し、今後の予定に追記。AI記述なし）、国家安全保障局・内閣府（AI戦略会議の新規開催なし）、経済産業省・外務省（新規発表なし）、国会（閉会中）、主要政党（新規提言なし）。"
+    },
+    "dropped": [
+      {
+        "title": "Jerusalem Post, 'Pentagon unveils aggressive cyber strategy, puts AI and private sector at center' (Dec 27)",
+        "url": "https://www.jpost.com/defense-and-tech/article-919474",
+        "reason": "国防総省の2026年サイバー戦略は12月25日号（cl-20261225-02）で主要動向として扱い済み。新事実なし。"
+      },
+      {
+        "title": "Ondas/BIRD Aerosystems, ~$60M contract from a European NATO member (Dec 23)",
+        "url": "https://ir.ondas.com/press-releases/detail/346/ondas-secures-approximately-60-million-contract-from",
+        "reason": "特別任務機のISRとDIRCMの契約で、AI要素は社長の引用のみ。顧客国も非公表。"
+      },
+      {
+        "title": "Boeing completes MQ-28 factory in Queensland (FlightGlobal, Dec 18)",
+        "url": "https://www.flightglobal.com/defence/2026/12/boeing-completes-mq-28-factory-in-queensland-with-production-of-autonomous-fighter-to-start-in-2027/",
+        "reason": "公表日が12月18日で対象期間外。"
+      },
+      {
+        "title": "The Print via IDN, India's two-year modernisation push prioritising drones, missiles and AI (Dec 18)",
+        "url": "https://www.indiandefensenews.in/2026/12/india-puts-drones-long-range-missiles.html",
+        "reason": "公表日が12月18日で対象期間外。公式文書の裏付けなし。"
+      },
+      {
+        "title": "ZeroHedge etc., Anthropic engineer's deleted post on Claude and lethal use (Dec 27)",
+        "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+        "reason": "個人の削除済み投稿をめぐる論争で、企業方針や制度の変化を示さない。一次資料も確認できず。"
+      },
+      {
+        "title": "Telegraph/Yahoo, 'MoD admits military needs foreign AI to protect Britain' (Dec 22)",
+        "url": "https://www.yahoo.com/news/politics/articles/mod-admits-military-needs-foreign-060000091.html",
+        "reason": "英国防省のLLM調達は12月中旬の号で扱い済みで、Cosineの参入表明は続報として薄い。"
+      },
+      {
+        "title": "Think Defence, 'The Week in Defence' W52 (Dec 26)",
+        "url": "https://www.thinkdefence.co.uk/2026/12/week-in-defence-2026-w52/",
+        "reason": "週間まとめ。対ドローン区域の確認に用いたが、出典としては国防省の発表を採用。"
+      }
+    ],
+    "notes_for_editor": [
+      "cl-20261228-02（シンガポール）：SPF・CSAの共同声明の原文は、作成時点で警察・CSAのサイト上に掲載を確認できず、AsiaOne・CNA系の報道（AI Brief経由）・The Star（Straits Times転載）・BleepingComputerに依拠した。原文が掲載され次第、一次資料として差し替えが望ましい。",
+      "cl-20261228-01（DeepMind）：OpenAIの暗号解析制限の日付は報道により「12月17日」「12月19日に遮断を確認」と幅があるため、本文では「12月中旬まで」とした。Matthew Green氏の52問試験の内訳はOfficeChai経由の報道値。",
+      "cl-20261228-03（英国）：対象施設の総数は国防省発表に明記がなく、2月の44か所と合わせ「約200か所」とした（UK Defence Journalは「約50か所に続く」と表記しており不一致）。罰則の内容は発表に記載なし。",
+      "cl-20261228-04（ウクライナ）：発射数と無力化数はウクライナ空軍の発表値で、信頼度B2。前夜の229機・192機の記事（Ukrinform）は本文を直接開けておらず accessed:false。",
+      "cl-20261228-06（台湾装備納入）：匿名の安全保障筋に基づく台北タイムズ報道で、国防部の公式計画との照合はできていない。AI要素は限定的だが、徘徊型無人機の規模感の記録として短信に置いた。",
+      "cl-20261228-09（Quantum Systems）：企業リリース（sUAS News転載）は本文を開けておらず accessed:false。7月のシリーズDの金額・評価額は二次報道による。",
+      "検証のWARN：主要動向3件（目安4〜8件）は、週末で採用に足る新規動向が少なかったため。",
+      "upcoming の 2027-01-01：S.6088 の署名は27日時点で公表を確認できていない旨に更新した。"
+    ]
+  }
+}
