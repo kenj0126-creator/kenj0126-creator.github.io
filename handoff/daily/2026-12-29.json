@@ -1,0 +1,502 @@
+{
+  "edition_date": "2026-12-29",
+  "generated_at": "2026-12-29T06:20:00+09:00",
+  "window_from": "2026-12-28T06:30:00+09:00",
+  "edition_title_ja": "無人兵器の「蓄積」を理由とする武力行使と、署名なき輸出管理法",
+  "edition_title_en": "Force Used Against a Drone 'Build-Up', and an Export-Control Law Without a Signature",
+  "edition_dek_ja": "ハバナ空爆が示した対無人機の先制論理と、チップ規制・軍事企業指定をめぐる米国の制度運用。",
+  "edition_dek_en": "The pre-emptive logic of the Havana strike, and how Washington is running its chip-control and military-company designation machinery.",
+  "lead_points_ja": [
+    "年末の月曜、米国は無人兵器の「秘密裏の蓄積」を理由にキューバを空爆し、チップ輸出管理法は大統領の署名を欠いたまま成立へ向かい、国防総省は裁判所の手続判断に従って中国メモリ大手の軍事企業指定を外した。無人システムの拡散と計算資源の管理をめぐる判断が、いずれも通常の制度の外側または縁で下された一日である。",
+    "米軍は12月28日未明、F-35A4機がハバナ港の海軍造船所の「無人兵器計画」の施設に小直径爆弾を投下したと発表した。ヘグセス長官はキューバが攻撃無人機を「秘密裏に調達・組立・保管・試験」していたと主張し、公開された画像は無人水上艇・水中艇・固定翼機を示すが、脅威の規模と供給元は当事者の主張の段階にある（B3）。キューバは外交関係の停止を表明し、日本政府は論評を避けて邦人約50人の安全確保を優先した。",
+    "トランプ大統領は12月27日、輸出管理近代化法（S.6088）に「署名しない」が「前進は許す」と投稿し、24日の署名表明から3日で立場を変えた。法案は12月21日に送付されており、日曜を除く10日目の1月1日を経て署名なしに成立する見通しである。同盟国に150日以内の装置規制の整合を求める条項は、日本とオランダに直接及ぶ。",
+    "国防総省は長鑫存儲（CXMT）を「中国軍事企業」1260Hリストから削除する通知を連邦官報に送った。8月18日の禾賽判決が求めた事前通知と反論機会の手続に従う措置で、「追加・補足の根拠による再指定を妨げない」と留保し、2023会計年度NDAA5949条による2027年12月からの連邦調達禁止は残る。",
+    "ウクライナ軍は計画目標の処理を戦闘システムDELTAの「Target Hub」に一本化し、1月15日までに紙の報告を廃止する総司令官令を公表した。ロシアは27日夜から28日朝にかけて無人機197機を発射し、ウクライナ空軍は165機を無力化したと発表した（B2）。台湾の国家安全局は北斗の補正データ源となりうる海外企業の測位アンテナ47基を全て撤去したと明らかにした。"
+  ],
+  "lead_points_en": [
+    "On the last Monday of the year the United States bombed Cuba over an alleged covert build-up of unmanned weapons, the chip export-control bill moved toward becoming law without the president's signature, and the Pentagon removed a major Chinese memory maker from its military-company list to comply with a court's procedural ruling. Decisions on the spread of unmanned systems and on the control of compute were each taken outside, or at the edge of, the ordinary institutional process.",
+    "In the early hours of December 28, four F-35As dropped small-diameter bombs on 'unmanned weapons programme' facilities at the Havana naval shipyard, according to the US military. Secretary Hegseth said Cuba had been 'covertly procuring, assembling, storing, and testing' attack drones; released imagery shows unmanned surface and underwater craft and fixed-wing aircraft, but the scale of the threat and its suppliers remain the parties' claims (B3). Cuba announced the suspension of diplomatic relations, and Japan's government withheld judgement and prioritised the safety of about 50 nationals.",
+    "President Trump posted on December 27 that he 'will not sign' the Export Controls Modernization Act (S.6088) but would 'allow' it to move forward, reversing his December 24 pledge to sign within three days. The bill was presented on December 21, so it is expected to become law without signature after January 1, the tenth day excluding Sundays. Its requirement that allies align equipment controls within 150 days bears directly on Japan and the Netherlands.",
+    "The Pentagon sent the Federal Register a notice removing ChangXin Memory Technologies (CXMT) from the Section 1260H 'Chinese military companies' list. The step complies with the D.C. Circuit's August 18 Hesai ruling on advance notice and the right to respond, is 'without prejudice to relisting on additional or supplementary grounds', and leaves intact the federal procurement ban from December 2027 under Section 5949 of the FY2023 NDAA.",
+    "Ukraine's armed forces will route all planned-target handling through the Target Hub module of the DELTA combat system, with a commander-in-chief's order ending paper reporting by January 15. Russia launched 197 drones overnight on December 27–28, of which Ukraine's Air Force says 165 were neutralised (B2). Taiwan's National Security Bureau said all 47 positioning antennas installed by a foreign company, which could serve as a source of BeiDou correction data, have been removed."
+  ],
+  "items": [
+    {
+      "id": "cl-20261229-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 3,
+      "title_ja": "米軍、ハバナの「無人兵器計画」施設をF-35で空爆　攻撃無人機の「秘密裏の蓄積」を理由に、キューバは外交関係を停止",
+      "title_en": "US F-35s strike Havana 'unmanned weapons programme' facilities, citing a covert build-up of attack drones; Cuba suspends diplomatic relations",
+      "lead_ja": "米軍は12月28日未明（米東部時間1時57分）、F-35A4機がハバナ港の海軍造船所にある無人兵器関連の施設に小直径爆弾を投下したと発表した。トランプ大統領はキューバが攻撃用の無人機・ミサイル・無人水中攻撃システムを「大量に蓄積」していたと述べ、ヘグセス戦争長官は「我が国の海岸と本土の射程内にあるこうした兵器を容認しない」と警告した。キューバは「限定的だが全く正当化できない攻撃」と非難して外交関係の停止を表明し、米議会の与野党からは事前協議と証拠の欠如への批判が出ている。",
+      "lead_en": "In the early hours of December 28 (01:57 Eastern), four F-35As dropped small-diameter bombs on unmanned-weapons facilities at the naval shipyard in the port of Havana, the US military said. President Trump said Cuba had 'a large accumulation' of attack drones, missiles and unmanned underwater attack systems, and Secretary of War Hegseth warned that the United States 'will not tolerate such weapons in reach of our shores and homeland'. Cuba condemned a 'limited but completely unjustified attack' and announced the suspension of diplomatic relations, while members of both parties in Congress criticised the absence of consultation and evidence.",
+      "sections": [
+        {
+          "heading_ja": "F-35A4機と小直径爆弾32発の作戦経過",
+          "heading_en": "Four F-35As and 32 small-diameter bombs: how the strike unfolded",
+          "paragraphs_ja": [
+            "ケイン統合参謀本部議長の説明によれば、部隊は27日午後から艦船・航空機・要員の再配置を始め、KC-135とKC-46の空中給油機と情報収集機が先行して離陸した。大統領の実行命令は東部時間1時25分に南方軍のドノバン司令官へ伝えられ、1時57分にF-35A4機がGBU-39小直径爆弾を投下した。大統領は投下数を32発とし、地上部隊の投入はなく、海軍の艦艇も使われていない。F-15EとA-10が上空で待機し、全機が帰投した。",
+            "標的はハバナ海軍造船所の無人システム施設とミサイル施設で、CBSは当局者の話として倉庫4棟が攻撃されたと報じた。ケイン議長は主目的を「キューバの無人兵器計画の破壊」とし、グアンタナモ海軍基地の防護と在ハバナ大使館員の退避準備を副次目的に挙げた。海兵隊の任務部隊がグアンタナモを増強している。同議長は、悪天候とキューバ側への事前通告が付随被害と死傷者を抑えたと述べ、キューバ軍からの射撃はなかったとした。ディアスカネル大統領は負傷者1人と発表している。"
+          ],
+          "paragraphs_en": [
+            "According to Chairman of the Joint Chiefs Gen. Dan Caine, forces began repositioning ships, aircraft and personnel on the afternoon of December 27, with KC-135 and KC-46 tankers and intelligence aircraft launching first. The president's execute order reached SOUTHCOM commander Gen. Francis Donovan at 01:25 Eastern, and at 01:57 four F-35As released GBU-39 small-diameter bombs. Trump put the count at 32 bombs; no ground troops were involved and no naval assets were used. F-15Es and A-10s remained overhead and all aircraft returned to base.",
+            "The targets were unmanned-systems and missile facilities at the Havana naval shipyard; CBS, citing officials, reported four warehouse units were hit. Caine described the primary objective as 'destroying Cuba's unmanned weapons programmes', with the defence of Naval Station Guantanamo and readiness to evacuate embassy personnel as secondary objectives. A Marine task force has reinforced Guantanamo. Caine said weather and advance notice to Cuba kept collateral damage and casualties low, and that Cuban forces did not fire on US aircraft. President Díaz-Canel reported one person injured."
+          ]
+        },
+        {
+          "heading_ja": "無人水上艇・水中艇の画像と未確認の供給元",
+          "heading_en": "Imagery of USVs, UUVs and fixed-wing drones, and unconfirmed suppliers",
+          "paragraphs_ja": [
+            "ヘグセス長官はキューバが攻撃無人機を「秘密裏に調達・組立・保管・試験」していたと主張し、ミラー大統領次席補佐官は「自律戦の致死兵器」が「明白かつ現在の危険」だと述べた。大統領は証拠を「おそらく2か月前」に得たとし、一部の兵器はキューバ製で、他は「非常に高度」で国外から届いたと語ったが、供給国は「言いたくない」と明言を避けた。キューバが米国を攻撃すると述べた記録は見つかっていないと認め、「非常に強い兆候」があるとの説明にとどめた。",
+            "ホワイトハウスと国務省が公開した画像には、弾頭を備えた無人水上艇、魚雷大の無人水中艇、固定翼無人機が写る。USNIニュースによれば、分析者のローリー氏は無人水上艇をウクライナ設計の小型模倣とみて「艦船を沈める能力はおそらくない」とし、サットン氏は水中艇を静止目標向けの「基本的」な機体と評した。ハドソン研究所のゲラ氏は「やや粗雑」としつつグアンタナモには届きうるとし、Axiosは機体がシャヘドやゲランとは異なる外観だと指摘する。したがって、施設の損壊は写真で裏づけられる一方、計画の規模、能力、供給元は米政府の主張の段階にある（B3）。"
+          ],
+          "paragraphs_en": [
+            "Hegseth said Cuba had been 'covertly procuring, assembling, storing, and testing' attack drones, and deputy chief of staff Stephen Miller called 'lethal weapons of autonomous warfare' a 'clear and present danger'. Trump said proof was obtained 'probably two months ago', that some weapons were Cuban-made while others were 'highly sophisticated' and came from elsewhere, and declined to name suppliers ('we don't want to say'). He conceded no statement had been found that Cuba intended to attack the United States, citing 'a very strong indication'.",
+            "Imagery released by the White House and State Department shows unmanned surface vessels fitted with warheads, a torpedo-sized unmanned underwater vehicle and fixed-wing drones. Per USNI News, analyst Chris Rawley judged the USVs to be smaller copies of Ukrainian designs 'likely not capable of sinking a ship', and H I Sutton called the UUV 'basic' and suited to static targets. Hudson's Gil Guerra called the drones 'somewhat crude' while noting they could reach Guantanamo; Defense Priorities' Jennifer Kavanagh said Cuba 'poses no imminent threat'. Axios noted the airframes do not resemble the Shahed-131/136 or Geran. The strike and the damage are thus corroborated by photographs, while the programme's scale, capability and suppliers remain US government claims (B3)."
+          ]
+        },
+        {
+          "heading_ja": "無人兵器の拡散が武力行使の根拠になった",
+          "heading_en": "Drone proliferation as a casus belli",
+          "paragraphs_ja": [
+            "今回の作戦は、相手国による攻撃無人機の取得と蓄積そのものを、本土防衛上の差し迫った脅威として武力行使の理由に据えた点で前例を作った。ウォルツ国連大使はニューオーリンズ港とパナマ運河への脅威、中国・ロシアの情報施設の拡大に言及し、大統領は「我々は終わっていない」「最後まで行くかもしれない」と述べ、報復には「壊滅的で圧倒的な攻撃」で応じると警告した。ケイン議長は南方軍がキューバ軍と連絡を保ち、「同種の標的を監視し続けている」と語った。",
+            "一方で、議会への手続は争点になっている。シューマー上院民主党院内総務は事前協議がなかったとし、ジェフリーズ次期下院議長は証拠が示されていないと批判し、リード上院軍事委員会筆頭理事は「また一つの思慮を欠いた軍事介入」と呼んだ。共和党のマッシー下院議員も「差し迫った脅威は存在しなかった」と述べた。大統領は「議会には伝えた」とし、1月3日には民主党多数の新議会が発足する。戦争権限法上の報告と、無人機脅威に関する情報の開示要求が最初の争点になる。"
+          ],
+          "paragraphs_en": [
+            "The operation sets a precedent in treating an adversary's acquisition and stockpiling of attack drones as an imminent homeland threat justifying the use of force. UN Ambassador Mike Waltz cited threats to the Port of New Orleans and the Panama Canal and the 'expansion of Chinese and Russian intelligence sites'; Trump said 'we're not finished' and 'we may go all the way', warning that retaliation would meet 'a crippling, devastating, and overwhelming attack'. Caine said SOUTHCOM remains in contact with its Cuban counterpart and 'continues to monitor similar targets'.",
+            "The procedure toward Congress is contested. Senate Democratic leader Chuck Schumer said there was no consultation, incoming Speaker Hakeem Jeffries said no evidence had been presented, and Senate Armed Services ranking member Jack Reed called it 'another ill-conceived military intervention'. Republican Rep. Thomas Massie said 'no imminent threat existed', and Rep. Nancy Mace also objected. Trump said 'we told Congress' and that Secretary Rubio had telephoned lawmakers the night before. A Democratic-majority Congress convenes on January 3, and the War Powers report and demands for the intelligence on the drone threat will be its first tests."
+          ]
+        },
+        {
+          "heading_ja": "断交と非難の広がり、論評を避けた日本",
+          "heading_en": "Severed ties, spreading condemnation, and Japan's reticence",
+          "paragraphs_ja": [
+            "キューバのロドリゲス外相は米国との外交関係の停止を発表し、国連大使は2014年の「平和地帯」宣言を引いて国際法違反だと主張した。ディアスカネル大統領は軍の戦闘準備と動員を呼びかけ、攻撃用兵器の保有を否定している。中国、ロシア（ウシャコフ大統領補佐官は「いわれのない侵略」）、イラン、メキシコ、フランス（マクロン大統領は国際法違反と明言）、スペインが非難し、カナダ、英国、イタリア、ドイツは自制を求め、コロンビアとアルゼンチンは支持を表明した。",
+            "高市首相は28日、官邸で記者団に「情報収集に当たっている。邦人の安全確保を最優先に取り組んでいる」と述べ、約50人の在留邦人に被害の情報はないとした。武力行使の国際法上の評価を問われると「法の支配はとても大事だが」と述べたうえで、情報収集中だとして評価を示していない。日米同盟の下で無人機脅威への先制対処を米国が実行した事実は、日本が進める対無人機能力の整備と、同盟国としての法的立場の説明の双方に課題を残す。"
+          ],
+          "paragraphs_en": [
+            "Foreign Minister Bruno Rodríguez announced the suspension of diplomatic relations with the United States, and Cuba's UN ambassador invoked the 2014 'Zone of Peace' proclamation to call the strike a violation of international law. Díaz-Canel urged combat readiness and mobilisation and denied that Cuba holds offensive weapons. China, Russia (Kremlin aide Yuri Ushakov called it 'unprovoked aggression'), Iran, Mexico, France (President Macron said it violated international law) and Spain condemned the strike; Canada, the UK, Italy and Germany urged restraint; Colombia and Argentina's Javier Milei voiced support. China's foreign ministry had already on December 25 urged Washington to stop threatening force against Cuba.",
+            "Prime Minister Sanae Takaichi told reporters on December 28 that the government was 'gathering information' and 'giving top priority to the safety of Japanese nationals', with no reports of harm to the roughly 50 Japanese residents. Asked whether the use of force was lawful, she said 'the rule of law is very important' but offered no assessment while information was being collected. A US pre-emptive strike against a drone threat under the alliance leaves Japan with questions both for its own counter-drone build-up and for how it explains its legal position as an ally."
+          ]
+        }
+      ],
+      "watch_next_ja": "戦争権限法に基づく大統領の議会報告（12月30日目安）と、米政府による無人機の供給元・規模に関する情報の開示。キューバ側の対応と追加攻撃の有無（ケイン議長は「同種の標的を監視」）。1月3日の新議会での公聴会要求。国連安保理での審議。",
+      "watch_next_en": "The president's War Powers report to Congress (due around December 30) and any disclosure of intelligence on the drones' suppliers and scale. Cuba's response and whether further strikes follow (Caine: 'monitoring similar targets'). Hearing demands in the new Congress from January 3. UN Security Council deliberations.",
+      "japan_relevance": false,
+      "date": "2026-12-28",
+      "stage": "",
+      "publisher": "米戦争省・ホワイトハウス",
+      "publisher_en": "US Department of War / White House",
+      "sources": [
+        {"title": "Trump Holds Press Conference on Cuba Strikes (transcript)", "url": "https://webflow.rev.com/transcripts/trump-holds-press-conference-on-cuba-strikes", "publisher": "Rev", "date": "2026-12-28", "kind": "primary", "accessed": true},
+        {"title": "Trump: Precision Strike 'Successful' Against Cuban Drone Threat", "url": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat/", "publisher": "US Department of War", "date": "2026-12-28", "kind": "primary", "accessed": false},
+        {"title": "UPDATED: U.S. F-35s Strike Cuban Drone Facilities in Havana", "url": "https://news.usni.org/2026/12/28/u-s-f-35s-strike-cuban-drone-facilities-in-havana-officials-say", "publisher": "USNI News", "date": "2026-12-28", "kind": "media", "accessed": true},
+        {"title": "F-35 fighters and small diameter bombs: Here's how the US says it struck a weapons facility in Cuba", "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/", "publisher": "Breaking Defense", "date": "2026-12-28", "kind": "media", "accessed": true},
+        {"title": "US launches 'precision strike' against Cuba - as it happened", "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404", "publisher": "ABC News (Australia)", "date": "2026-12-28", "kind": "media", "accessed": true},
+        {"title": "Photos show Cuba's \"somewhat crude\" drone arsenal", "url": "https://www.yahoo.com/news/world/articles/photos-show-cubas-somewhat-crude-142225069.html", "publisher": "Axios (via Yahoo News)", "date": "2026-12-28", "kind": "media", "accessed": true},
+        {"title": "情報収集、邦人保護に全力＝キューバ攻撃、論評避ける―高市首相", "url": "https://www.nippon.com/ja/articles/-/59627", "publisher": "時事通信（nippon.com）", "date": "2026-12-28", "kind": "media", "accessed": true}
+      ],
+      "themes": ["autonomy-laws", "governance-norms"],
+      "actors": ["US", "JP"],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": ["engage"],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261229-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "トランプ大統領、輸出管理近代化法に「署名しない」　1月1日に署名なしで成立の見通し、「中国との関係に深刻な損害」と反転",
+      "title_en": "Trump 'will not sign' the Export Controls Modernization Act but lets it become law; reversal cites 'serious damage' to China ties as January 1 deadline nears",
+      "lead_ja": "トランプ大統領は12月27日午後、チップ輸出管理を強化する輸出管理近代化法（S.6088）について「必要がなく、中国との関係に深刻な損害を与える」として署名を拒み、「この見当違いの法案が前進することは許すが、署名はしない」と投稿した。24日に「拒否権は使わない」と署名を表明してから3日での反転である。法案は12月21日に大統領へ送付されており、憲法の定める日曜を除く10日目の1月1日を過ぎれば署名なしに成立する見通しで、中国商務部はすでに「断固たる反制」を予告している。",
+      "lead_en": "On the afternoon of December 27 President Trump refused to sign the Export Controls Modernization Act (S.6088), writing that it is 'not necessary' and 'does serious damage to our relationship with China', and that he would 'allow this misguided Legislation to move forward, but will not sign it'. The reversal came three days after he said on December 24 that he was 'not going to do a veto' and would sign. The bill was presented on December 21, so under the constitutional ten-day rule excluding Sundays it is expected to become law without signature after January 1, with China's commerce ministry already promising 'resolute countermeasures'.",
+      "sections": [
+        {
+          "heading_ja": "農産物と対中関係を理由にした署名拒否",
+          "heading_en": "'All of that is DEAD': farm exports and China ties as the stated reasons",
+          "paragraphs_ja": [
+            "大統領はTruth Socialで、法案を「ばかげている」「我が国とその国家安全保障にとって悪く危険だ」と呼び、「チップなどを守るために必要な権限を与える法律はすでにある」と主張した。中国が大豆、小麦、トウモロコシ、豚肉を含む米農産物の購入を倍増させる準備をしていたとし、「今やその全てが死んだ」「この敵対的で侮辱的な法案のために、全てが洗い流された」と述べた。",
+            "22日に「様子を見る」、24日にNBCへ署名を表明、27日に署名拒否という経過は、法案の内容への評価が変わったというより、署名という行為の政治的な帰属を避けた選択と読める。拒否権を使えば両院の圧倒的多数（上院は全会一致、下院は331対0）に覆される公算が高く、署名すれば対中関係の悪化の責任を負う。署名なしの成立は、責任を議会に置く第三の道である。"
+          ],
+          "paragraphs_en": [
+            "On Truth Social the president called the bill 'ridiculous' and 'bad and dangerous for our Country, and its National Security', and asserted that 'we already have Legislation that gives us the powers necessary to do what has to be done to protect Chips, etc.' He said China had been preparing to double purchases of US farm goods including soybeans, wheat, corn and pork, and that 'now, all of that is DEAD'; 'one week ago, we had the Best Relationship with China in our History', and 'because of this hostile and insulting Legislation, that is all washed away'. He wrote that the bill hurts farmers 'more than any other Legislation ever put forth'.",
+            "The sequence—'we'll see' on December 22, a warning of 'a massive trade war' to the Wall Street Journal early on December 23, a pledge to sign on NBC on December 24, and refusal on December 27—reads less as a changed assessment of the bill's content than as a choice to avoid political ownership of the signature. A veto would very likely be overridden by the overwhelming majorities (unanimous consent in the Senate, 331–0 in the House); a signature would make the president answerable for the deterioration in China ties. Becoming law without signature is a third path that accepts the law's effect while placing responsibility on Congress."
+          ]
+        },
+        {
+          "heading_ja": "1月1日の10日目とポケット拒否権の余地",
+          "heading_en": "The tenth day on January 1 and the narrow room for a pocket veto",
+          "paragraphs_ja": [
+            "法案は12月21日に送付され、日曜を除く10日目は1月1日で、APは同日に成立する見通しだと伝えた。残る論点は、会期末の休会が法案の返送を妨げる場合に成立しない「ポケット拒否権」の成否である。議会は休会中も数日おきに形式的な会合を開き、上院は休会中に大統領の文書を受け取る権限を事務総長に与えている。1938年のライト判決と1974年のケネディ対サンプソン判決は短い休会中の返送を有効とし、1982年の司法省法律顧問室の意見も会期中のポケット拒否権に否定的である。",
+            "したがって、大統領が1月1日まで何もしなければ法案は成立する公算が高く、仮にポケット拒否権を主張しても法的な争いになる。1月1日に明示的な拒否権を行使した場合、両院は1月3日正午の会期終了までに3分の2で再可決する必要があり、日程は極めて窮屈である。大統領の投稿は不作為による成立を選ぶ意思を示したものであり、企業側は1月1日前後を起点に出荷の保留や許可申請の見直しを組む段階に入る。"
+          ],
+          "paragraphs_en": [
+            "The bill was presented on December 21, making January 1 the tenth day excluding Sundays; the AP reported it is expected to become law on that date. The remaining question is a 'pocket veto', under which a bill fails if an adjournment prevents its return. Congress is holding pro forma sessions every few days, and the Senate has authorised its Secretary to receive presidential messages during recesses. Wright v. United States (1938) and Kennedy v. Sampson (1974) upheld returns during short recesses, and a 1982 Office of Legal Counsel opinion advised against intra-session pocket vetoes.",
+            "If the president does nothing through January 1, the bill is therefore likely to become law, and any pocket-veto claim would be litigated. An express veto on January 1 would require two-thirds votes in both chambers before the Congress ends at noon on January 3, an extremely tight calendar. The president's post signals a choice of enactment by inaction, and companies are now at the stage of planning shipment holds and licence reviews around January 1."
+          ]
+        },
+        {
+          "heading_ja": "施行後の60日・150日と、日本への同調要求",
+          "heading_en": "The 60- and 150-day clocks after enactment, and the demand on Japan",
+          "paragraphs_ja": [
+            "成立後は、H200級の「対象」チップに議会への15日前通知付きの許可制が適用され、ブラックウェル級の対中輸出は禁止、データセンター向けチップには転売防止と所在地検証が課される。遠隔アクセス（クラウド経由の計算資源利用）の規則は60日以内に、同盟国との半導体製造装置規制の整合（MATCH条項）は150日以内に求められる。民事制裁金の上限は120万ドルまたは取引額の4倍に上がる。",
+            "MATCH条項は日本とオランダを名指しに近い形で対象とし、赤沢経産相は22日に「各国が自らの主権の下に連携して輸出管理を行うという前提を毀損する恐れがある」と懸念を示していた。大統領の署名拒否は、同盟国への働きかけが法の要求どおりに進むのかという実施面の不確実性を増やす。一方で中国商務部は実施されれば「必ず断固たる措置で反制する」と繰り返しており、休戦の延長（7月10日まで）の枠外で、レアアースや装置をめぐる反制が1月以降に具体化する可能性がある。"
+          ],
+          "paragraphs_en": [
+            "Once in force, 'covered' chips at the H200 level fall under licensing with 15 days' advance notice to Congress, Blackwell-class exports to China are barred, and data-centre chips face anti-diversion and location-verification requirements. Rules on remote access to compute via the cloud are due within 60 days, and alignment of allied semiconductor-equipment controls (the MATCH provision) within 150 days, extendable once by 90 days. Civil penalties rise to $1.2 million or four times the transaction value, with a ten-year statute of limitations.",
+            "The MATCH provision effectively targets Japan and the Netherlands; Economy Minister Ryosei Akazawa warned on December 22 that it 'risks undermining the premise that each country conducts export controls in coordination under its own sovereignty'. The president's refusal to sign adds uncertainty over whether outreach to allies will proceed as the law requires. China's commerce ministry, meanwhile, has repeated that it 'will resolutely take countermeasures' if the law is implemented, and retaliation over rare earths or equipment could take shape from January, outside the trade truce extended to July 10."
+          ]
+        }
+      ],
+      "watch_next_ja": "1月1日の期限経過と成立の公示（署名なし成立の官報記載）。中国商務部・外交部の反制措置の公告。成立後60日（遠隔アクセス規則）・150日（同盟国の装置規制整合）の起算日。1月3日に上院銀行委員長となるウォーレン議員の監督方針。1月17日目安の位置追跡・遠隔無効化規則。",
+      "watch_next_en": "Passage of the January 1 deadline and formal notice of enactment without signature. Countermeasure announcements by China's commerce and foreign ministries. Start dates for the 60-day (remote access) and 150-day (allied equipment alignment) clocks. Oversight plans of Sen. Warren as Senate Banking chair from January 3. The location-tracking and remote-disablement rule expected around January 17.",
+      "japan_relevance": true,
+      "date": "2026-12-27",
+      "stage": "",
+      "publisher": "米ホワイトハウス（大統領投稿）",
+      "publisher_en": "The White House (presidential post)",
+      "sources": [
+        {"title": "Trump says he won't sign AI chip export bill, cites damage to farmers and China ties", "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties", "publisher": "Fox Business", "date": "2026-12-27", "kind": "media", "accessed": true},
+        {"title": "Trump to Let Chip Export Control Bill Become Law Without Signing", "url": "https://legis1.com/news/ai-chip-export-bill-trump-wont-sign-but-it-will", "publisher": "Legis1", "date": "2026-12-27", "kind": "media", "accessed": true},
+        {"title": "Trump Refuses to Sign China Chip Export Bill, Lets It Become Law Anyway", "url": "https://finance.biggo.com/news/92992d44-f0e6-4b58-b54f-d30dc4a8e53e", "publisher": "BigGo Finance", "date": "2026-12-28", "kind": "media", "accessed": true},
+        {"title": "S. 6088 Likely Becomes Law if Trump Stays Silent Through January 1", "url": "https://traverseintel.com/analysis/s-6088-pocket-veto-119th-congress-export-controls-bill", "publisher": "Traverse Intel", "date": "2026-12-27", "kind": "media", "accessed": true}
+      ],
+      "themes": ["compute-export", "governance-norms"],
+      "actors": ["US", "CN", "JP"],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261225-01"
+    },
+    {
+      "id": "cl-20261229-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "国防総省、CXMTを「中国軍事企業」1260Hリストから削除　禾賽判決の手続要件に従い、別の根拠での再指定は留保",
+      "title_en": "Pentagon removes CXMT from the Section 1260H 'Chinese military companies' list to comply with the Hesai ruling, reserving relisting 'on additional or supplementary grounds'",
+      "lead_ja": "国防総省は12月28日、中国のDRAM大手・長鑫存儲（CXMT）を2026会計年度国防授権法1260条Hに基づく「中国軍事企業」リストから削除する通知を連邦官報に提出した。通知は12月23日付で、29日に正式掲載される。国防副長官は、8月18日にコロンビア特別区巡回控訴裁判所が禾賽科技の訴えを認めた判決に従う措置だと説明し、「追加または補足の根拠による再指定を妨げない」と明記した。市場はマイクロンなどメモリ株の下落で反応した。",
+      "lead_en": "On December 28 the Department of Defense filed with the Federal Register a notice removing ChangXin Memory Technologies (CXMT), China's leading DRAM maker, from the list of 'Chinese military companies' maintained under Section 1260H of the FY2021 NDAA. The notice, dated December 23, is scheduled for publication on December 29. The Deputy Secretary of Defense described it as compliance with the D.C. Circuit's August 18 ruling in favour of Hesai Technology and stated that the removal is 'without prejudice to relisting the company on additional or supplementary grounds'. Markets reacted with falls in Micron and other memory stocks.",
+      "sections": [
+        {
+          "heading_ja": "通知の中身と留保",
+          "heading_en": "What the notice says, and what it reserves",
+          "paragraphs_ja": [
+            "通知（FR Doc. 2026-26493）は調達・維持担当国防次官室の名義で、6月10日に公示された直近のリストからCXMTを削除する国防副長官の決定を伝える。理由は「禾賽科技対国防省」事件における控訴裁判所の判決への対応に限られ、CXMTと中国軍との関係に関する実体的な評価には触れていない。CXMTは2025年1月の更新でテンセント、CATLとともに追加された企業で、自らは軍との関係を否定し、禾賽判決の約10日後に独自の訴訟を起こしていた。",
+            "1260Hリストへの掲載は、評判上の損失に加え、2024会計年度NDAA805条に基づく国防総省との契約禁止など、連邦の調達・支援からの排除につながり、今回の削除でCXMTは当面こうした不利益の対象から外れる。一方で「別の根拠での再指定」を明記した留保は、手続を整えたうえで再び指定する選択肢を残すもので、禾賽やDJIにも同じ経路が想定される。"
+          ],
+          "paragraphs_en": [
+            "The notice (FR Doc. 2026-26493, Docket DOD-2026-OS-2740), issued under the Office of the Under Secretary of Defense for Acquisition and Sustainment, conveys the Deputy Secretary's decision to remove CXMT from the most recent list published on June 10. The stated reason is confined to compliance with the appellate decision in Hesai Technology Co. v. Department of Defense; it says nothing about any change in the substantive assessment of CXMT's ties to the Chinese military. CXMT was added in the January 2025 update alongside Tencent and CATL; it denies military links and filed its own lawsuit about ten days after the Hesai ruling.",
+            "A 1260H listing carries no direct legal sanction, but beyond reputational harm it triggers exclusion from federal procurement and support, including the ban on Pentagon contracting under Section 805 of the FY2024 NDAA. With the removal CXMT escapes those automatic disadvantages, at least for now. The explicit reservation of relisting 'on additional or supplementary grounds' means the department has kept open the option of redesignating once its procedures are in order, and the same path is foreseeable for Hesai and DJI."
+          ]
+        },
+        {
+          "heading_ja": "禾賽判決が求めた事前通知と反論機会",
+          "heading_en": "The advance notice and right of reply the Hesai ruling demanded",
+          "paragraphs_ja": [
+            "コロンビア特別区巡回控訴裁判所は8月18日、3人の判事の全員一致で、国防総省がライダー大手の禾賽科技を指定した際に事前の通知を欠き、依拠した非機密資料を開示せず、反論の実質的な機会を与えなかったことが憲法修正5条の適正手続に反すると判断した。指定が評判の損失と連邦契約からの自動的な排除をもたらす以上、保護される利益に関わると位置づけた。ただし国家安全保障と外交上の現実を理由に指定の取消しは見送り、非機密資料の開示と反論機会の付与を経て再決定するよう差し戻した。",
+            "同じ8月には、DJIについて控訴裁判所が非公開の機密資料のみに依拠した地裁の判断を誤りとして差し戻し（14日）、無錫薬明康徳については地裁が指定の執行を差し止めた（7日）。いずれも手続に関する判断であり、指定の根拠の当否は残されている。CXMTの削除は、国防総省が個別の訴訟の結論を待たずに判例の射程を他の企業へ適用した最初の例である。"
+          ],
+          "paragraphs_en": [
+            "On August 18 a unanimous three-judge panel of the D.C. Circuit held that the Pentagon violated Fifth Amendment due process when it designated the lidar maker Hesai without advance notice, without disclosing the unclassified materials it relied on, and without a meaningful opportunity to respond. Because a designation causes reputational harm and automatic disqualification from federal contracts, it implicates protected interests, and the court rejected the government's 'harmless error' argument. Citing national-security and foreign-policy realities, however, it declined to vacate the designation and remanded for a new decision after disclosure and an opportunity to reply.",
+            "In the same month the appeals court remanded DJI's case for the district court's reliance solely on non-public classified material (August 14), and a district court granted WuXi AppTec a preliminary injunction against enforcement of its designation (August 7). All were procedural rulings that left the substantive basis of the designations untouched. CXMT's removal is the first instance of the department applying the precedent to another company without waiting for its individual case to conclude, and designations incorporating notice, disclosure and reply procedures are likely to become the norm."
+          ]
+        },
+        {
+          "heading_ja": "残る5949条の調達禁止とメモリ株の反応",
+          "heading_en": "The surviving Section 5949 procurement ban and export controls, and the memory-stock reaction",
+          "paragraphs_ja": [
+            "削除後もCXMTを名指しする規制は残る。2023会計年度NDAA5949条は、CXMT、YMTC、SMICの半導体を含む電子製品の連邦政府による調達を、施行から5年後の2027年12月23日から禁止し、連邦調達規則の改正案が市販品を含めて適用する内容で準備されている。商務省の輸出管理は今回の通知の対象外である。したがって、今回の措置はCXMTの米国市場でのリスクのうち、国防総省の指定に由来する部分だけを取り除いた形である。",
+            "市場は28日の取引前にマイクロンが4.2%、SKハイニックスのADRが4.3%下落して反応した。CXMTは世界DRAM市場の約7.7%を占める4位のメーカーである。チップ輸出管理法の成立が目前に迫る中で、議会が対中規制を強める一方、行政は裁判所の手続判断に従って指定を解く構図になり、再指定の有無と手続の整備が1260Hリスト全体（188社）の信頼性を左右する。"
+          ],
+          "paragraphs_en": [
+            "Rules naming CXMT remain after the removal. Section 5949 of the FY2023 NDAA bars federal procurement of electronics containing semiconductors from CXMT, YMTC and SMIC from December 23, 2027, five years after enactment, and a proposed Federal Acquisition Regulation amendment would apply it to commercial off-the-shelf products. Commerce Department export controls are outside the scope of the notice, and restrictions on manufacturing equipment and advanced nodes are unchanged. The step therefore removes only that part of CXMT's US-market risk which stemmed from the Pentagon designation.",
+            "In pre-market trading on December 28 Micron fell 4.2%, SanDisk 4.1%, SK hynix ADRs 4.3%, Seagate 3.0% and Western Digital 2.9%. CXMT held about 7.7% of the global DRAM market in 2025 as the fourth-largest maker, and its 57.92 billion yuan IPO was Asia's largest this year. With the chip export-control law on the verge of enactment, Congress is tightening China controls while the executive lifts a designation to satisfy a court's procedural ruling; whether and how CXMT is relisted, and how the procedures are rebuilt, will shape the credibility of the whole 188-company 1260H list."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月29日の連邦官報掲載。禾賽・DJI・CXMTの訴訟の進行と、国防総省による通知・開示・反論手続を経た再指定の有無。2027年1月の1260Hリスト年次更新の時期と手続。5949条の調達禁止に関する連邦調達規則の最終化。",
+      "watch_next_en": "Federal Register publication on December 29. Progress in the Hesai, DJI and CXMT lawsuits and any redesignation after notice, disclosure and reply procedures. Timing and procedure of the January 2027 annual 1260H update. Finalisation of the FAR rule implementing the Section 5949 procurement ban.",
+      "japan_relevance": false,
+      "date": "2026-12-28",
+      "stage": "",
+      "publisher": "米国防総省（連邦官報）",
+      "publisher_en": "US Department of Defense (Federal Register)",
+      "sources": [
+        {"title": "Notice of Removal of Designated Chinese Military Company (FR Doc. 2026-26493, public inspection)", "url": "https://public-inspection.federalregister.gov/2026-26493.pdf", "publisher": "Federal Register / Department of Defense", "date": "2026-12-28", "kind": "primary", "accessed": true},
+        {"title": "Memory stocks slide as Pentagon removes China's CXMT from Section 1260H list", "url": "https://finance.yahoo.com/markets/stocks/articles/memory-stocks-slide-pentagon-removes-144108446.html", "publisher": "Yahoo Finance", "date": "2026-12-28", "kind": "media", "accessed": true},
+        {"title": "Pentagon Drops CXMT From Its Military List, but a 2027 Federal Ban on Its Chips Still Stands", "url": "https://hwbusters.com/news/pentagon-drops-cxmt-from-its-military-list-but-a-2027-federal-ban-on-its-chips-still-stands/", "publisher": "Hardware Busters", "date": "2026-12-28", "kind": "media", "accessed": true},
+        {"title": "Hesai Wins Appeal as U.S. Court Orders Pentagon to Reconsider Military List Designation Process", "url": "https://finance.biggo.com/news/706fd74c-a06f-4163-93d9-d6617685b429", "publisher": "BigGo Finance", "date": "2026-08-19", "kind": "media", "accessed": true}
+      ],
+      "themes": ["compute-export", "industry-procurement"],
+      "actors": ["US", "CN"],
+      "doc_type": "law-regulation",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261229-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "ウクライナ軍、計画目標の処理をDELTAの「Target Hub」に一本化　総司令官令で1月15日までに全軍で紙の報告を廃止",
+      "title_en": "Ukraine routes all planned-target handling through DELTA's Target Hub; commander-in-chief's order ends paper reporting force-wide by January 15",
+      "lead_ja": "ウクライナ国防省は12月23日、ドラパティ総司令官が署名した命令により、計画目標に関する情報と打撃結果の報告を戦闘システムDELTAの「Target Hub」モジュールだけで扱う統一手順を導入すると発表した。2027年1月15日までに戦術・作戦の両レベルで全軍に適用し、別建ての文書報告を廃止する。空中強襲軍第8軍団と第20軍団が戦闘環境で試験した結果を踏まえた全軍展開で、偵察、無人システム部隊、砲兵を一つのデジタル空間で結ぶ。",
+      "lead_en": "Ukraine's Ministry of Defence announced on December 23 that an order signed by Commander-in-Chief Mykhailo Drapatyi introduces a unified procedure under which information on planned targets and strike results is handled solely in the Target Hub module of the DELTA combat system. It must be in place at tactical and operational levels across the armed forces by January 15, 2027, ending separate document-based reporting. The force-wide rollout follows combat testing by the 8th Air Assault Corps and the 20th Army Corps, and links reconnaissance, unmanned-systems units and artillery in a single digital space.",
+      "sections": [
+        {
+          "heading_ja": "命令の範囲と1月15日の期限",
+          "heading_en": "Scope of the order and the January 15 deadline",
+          "paragraphs_ja": [
+            "命令は、偵察で得た目標データの交換、打撃の計画、結果の報告を一つの手順にまとめ、2027年1月15日以降は計画目標に関する情報をTarget Hub経由でのみ提出するよう定める。レバ国防次官（デジタル開発担当）は「兵士が手で埋める書式の一つ一つが戦闘任務の時間を奪う」とし、「目標データは一度入力され、指揮官はあらゆる段階で全体像を見る」と説明した。参謀本部は21日の発表で、目標の探知から打撃までの時間を短縮し、任務の重複と資源の二重投入を防ぐ狙いを示している。",
+            "展開は軍団と部隊集団の単位で進み、空中強襲軍第8軍団の下にあるクルスク方面の部隊集団が2か月の戦闘試験を経て今年3月に最初に全面導入した。マルティネンコ副総司令官は「偵察、無人システム部隊、砲兵が一つのデジタル空間で働くようになった」と述べた。今回の命令は、前線部隊の運用経験から作られた手順を全軍の規範に格上げし、期限を切って紙の報告を終わらせる点で、個別導入の段階から制度化の段階へ移る節目である。"
+          ],
+          "paragraphs_en": [
+            "The order consolidates the exchange of reconnaissance target data, strike planning and results reporting into one procedure, and from January 15, 2027 information on planned targets is to be submitted only via Target Hub. Deputy Defence Minister Oleksii Reva, responsible for digital development, said that 'every form that a service member fills out manually takes time away from combat work' and that 'target data is entered once, and commanders see the full picture at every stage'. The General Staff said on December 21 that the aim is to shorten the time from detection to strike and to prevent duplicated tasks and double spending of resources.",
+            "Rollout proceeds by corps and force grouping; the Kursk grouping under the 8th Air Assault Corps was the first to implement the module fully in March this year after two months of combat testing. Deputy Commander-in-Chief Col. Artem Martynenko said that 'reconnaissance, unmanned systems units and artillery now work in a single digital space'. The order elevates a procedure built from front-line experience into a force-wide standard and sets a date for ending paper reporting, marking the shift from piecemeal adoption to institutionalisation."
+          ]
+        },
+        {
+          "heading_ja": "DELTAの中核モジュールへの格上げ",
+          "heading_en": "A core DELTA module alongside Mission Control",
+          "paragraphs_ja": [
+            "DELTAは状況認識と指揮統制のための統合環境で、無人機運用を記録して分析用のダッシュボードを生成するMission Controlは、すでに全ての軍団と部隊集団で使われている。Target Hubはこれと並び、どの目標が発見され、誰が担当し、任務が完了したかを全員が同じ画面で確認できるようにする。従来は偵察から司令部、実行部隊へと表計算と報告書で段階ごとに情報が渡っており、各段階での転記と待ち時間が目標処理の遅れを生んでいた。",
+            "国防省と参謀本部の発表は、Target Hubの機能を目標データの一元化と可視化として説明し、自動化や機械学習による目標推薦には触れていない。したがって現段階の効果は、入力の一本化による重複の排除と、指揮官が同じデータを同時に見ることによる調整の短縮に限られる。一方で、全軍の目標処理が単一のデータ構造に集まることは、後続の分析と自動化の基盤を整える意味を持ち、ウクライナが先に導入した無人機運用の記録・分析と合わせて、キルチェーン全体のデータ化が制度として固まりつつある。"
+          ],
+          "paragraphs_en": [
+            "DELTA is an integrated environment for situational awareness and command and control; Mission Control, which records unmanned-systems operations and generates dashboards for analysis, is already in use in every corps and force grouping. Target Hub sits alongside it, letting everyone see on the same screen which target has been found, who is handling it and whether the task is complete. Previously information passed from scouts to headquarters to executing units through spreadsheets and reports at each stage, and the re-keying and waiting at each step delayed target processing.",
+            "The ministry and General Staff announcements describe Target Hub in terms of consolidating and visualising target data and make no mention of automation or machine-learning target recommendation. At this stage the effect is therefore limited to removing duplication through single entry and shortening coordination because commanders see the same data at the same time. Concentrating force-wide target handling in a single data structure nevertheless lays the groundwork for subsequent analysis and automation, and together with the earlier recording and analysis of drone operations, the digitisation of the whole kill chain is becoming institutionalised in Ukraine."
+          ]
+        }
+      ],
+      "watch_next_ja": "2027年1月15日の全軍適用の期限と、参謀本部による導入状況の報告。Target Hubに蓄積されたデータを用いた分析・自動化機能の公表の有無。DELTAの他モジュール（Mission Control等）との統合に関する続報。",
+      "watch_next_en": "The January 15, 2027 deadline for force-wide application and General Staff reporting on implementation. Any announcement of analytics or automation built on Target Hub data. Further news on integration with other DELTA modules such as Mission Control.",
+      "japan_relevance": false,
+      "date": "2026-12-23",
+      "stage": "fielded",
+      "publisher": "ウクライナ国防省",
+      "publisher_en": "Ministry of Defence of Ukraine",
+      "sources": [
+        {"title": "DELTA Target Hub: Ukraine's Armed Forces switch to a single system for planned targets", "url": "https://mod.gov.ua/en/news/ukraine-delta-system-target-hub-planned-targets", "publisher": "Ministry of Defence of Ukraine", "date": "2026-12-23", "kind": "primary", "accessed": true},
+        {"title": "General Staff: The Defense Forces Are Implementing the TargetHub Module of the DELTA Combat System", "url": "https://oboronka.mezha.ua/en/sili-oboroni-vprovadzhuyut-targethub-318453/", "publisher": "Mezha / Oboronka", "date": "2026-12-21", "kind": "media", "accessed": true},
+        {"title": "Ukraine moves all planned strikes onto DELTA targeting hub", "url": "https://ukdefencejournal.org.uk/ukraine-moves-all-planned-strikes-onto-delta-targeting-hub/", "publisher": "UK Defence Journal", "date": "2026-12-27", "kind": "media", "accessed": true}
+      ],
+      "themes": ["c2-decision", "isr-targeting"],
+      "actors": ["UA"],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": ["decide", "engage", "assess"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261229-05",
+      "rank": 5,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシア、27日夜から無人機197機を発射　ウクライナ空軍は165機を無力化と発表、シャヘド型の155機がジェット推進",
+      "title_en": "Russia launches 197 drones overnight; Ukraine's Air Force says 165 neutralised, with 155 of the Shahed-type jet-powered",
+      "brief_text_ja": "ウクライナ空軍は12月28日、27日18時以降にロシアがオリョール、シャタロヴォ、ミレロヴォ、クルスクと占領下クリミアのチャウダ、フヴァルディースケから発射したシャヘド型攻撃無人機、ゲルベラ、おとりのパロディヤ計197機のうち、28日8時までに165機を撃墜・抑止し、15か所で着弾、14か所で残骸落下があったと発表した（B2）。シャヘド型のうち155機がジェット推進型で、前日の日中攻撃（161機中129機）に続き、ジェット型が主力となる構成が定着しつつある。発射数と無力化率は当事者発表の段階にある。",
+      "brief_text_en": "Ukraine's Air Force said on December 28 that from 18:00 on December 27 Russia launched 197 Shahed-type attack drones, Gerberas and Parodiya decoys from Oryol, Shatalovo, Millerovo and Kursk and from Chauda and Hvardiiske in occupied Crimea, of which 165 were shot down or suppressed by 08:00 on December 28, with impacts at 15 locations and debris at 14 (B2). Of the Shahed-type drones 155 were jet-powered, following the previous day's daytime raid (129 of 161), confirming a pattern in which jet-powered models form the bulk of the salvo. Launch counts and interception rates remain the parties' own figures.",
+      "japan_relevance": false,
+      "date": "2026-12-28",
+      "stage": "",
+      "publisher": "ウクライナ空軍",
+      "publisher_en": "Ukrainian Air Force",
+      "sources": [
+        {"title": "Ukraine shoots down 165 Russian drones in overnight attack", "url": "https://www.ukrinform.net/rubric-ato/4199465-ukraine-shoots-down-165-russian-drones-in-overnight-attack.html", "publisher": "Ukrinform", "date": "2026-12-28", "kind": "media", "accessed": true},
+        {"title": "Three-quarters of the drones launched by Russia overnight were jet-powered: how many did air defenses shoot down", "url": "https://unn.ua/en/news/three-quarters-of-the-drones-launched-by-russia-overnight-were-jet-powered-how-many-did-air-defenses-shoot-down", "publisher": "UNN", "date": "2026-12-28", "kind": "media", "accessed": false}
+      ],
+      "themes": ["autonomy-laws", "isr-targeting"],
+      "actors": ["UA", "RU"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["engage", "assess"],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261228-04"
+    },
+    {
+      "id": "cl-20261229-06",
+      "rank": 6,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "台湾国家安全局、北斗の補正データ源となりうる海外企業の測位アンテナ47基を全て撤去　民家の屋上に年500ドルで設置",
+      "title_en": "Taiwan's NSB says all 47 foreign-installed positioning antennas, a potential source of BeiDou correction data, have been removed; hosts were paid US$500 a year",
+      "brief_text_ja": "台湾の国家安全局は12月27日、米国とシンガポールに登記するGEODNET社が住民に年500ドルと高精度測位の無償提供を条件に屋上へ設置させていたGNSS基準局アンテナ47基（桃園11、高雄7など）を、25日までに全て撤去したと明らかにした。当局は、RTK方式で北斗の信号を受けるこれらの局が広く配置されれば中国側が特定地域の補正データを算出でき、有事のミサイル・無人機の精度向上に使われうるほか、中国製部品のバックドアや送信データを介したサイバー攻撃の懸念があると説明した。国家情報工作法に基づく特別班が危険性を評価し、通信伝播委員会と警察が電信管理法で処分したうえで、北斗に対応しうる機器の輸入制限リストの作成と、資金源・協力者の捜査を進める。",
+      "brief_text_en": "Taiwan's National Security Bureau said on December 27 that all 47 GNSS reference-station antennas (11 in Taoyuan, 7 in Kaohsiung, among others) that GEODNET, a company registered in the US and Singapore, had residents host on rooftops in return for US$500 a year and free high-precision positioning had been removed by December 25. Officials said that widely deployed RTK stations receiving BeiDou signals could let China compute correction data for specific areas, potentially improving missile and drone accuracy in a conflict, and raised concerns about backdoors in Chinese-made components and cyber-attacks via the transmitted data. A task force under the National Intelligence Services Act assessed the risk, the NCC and police acted under the Telecommunications Management Act, and the authorities will draw up an import-restriction list for BeiDou-capable equipment and investigate funding sources and local collaborators.",
+      "japan_relevance": false,
+      "date": "2026-12-27",
+      "stage": "",
+      "publisher": "台湾国家安全局",
+      "publisher_en": "National Security Bureau (Taiwan)",
+      "sources": [
+        {"title": "All Chinese navigation devices removed, NSB says", "url": "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870195", "publisher": "Taipei Times", "date": "2026-12-28", "kind": "media", "accessed": true}
+      ],
+      "themes": ["cyber-ci", "isr-targeting"],
+      "actors": ["TW", "CN"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["detect"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261229-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "韓国の国防AI発注、2026年は35件1108億ウォンと集計　姜国防相は2027年を「第2次国防改革」の元年に",
+      "title_en": "South Korea's defence AI orders tallied at 35 projects worth 110.8 billion won in 2026; Defence Minister Kang calls 2027 the first year of a 'second defence reform'",
+      "brief_text_ja": "ソウル経済は12月28日、公共調達サイトと国防電子調達に今年1月1日から12月24日までに公開された国防AI事業が35件、総額1108億ウォンにのぼり、超巨大AI基盤の指揮統制体系の技術開発（242億ウォン、ハンファシステムズとネイバークラウドの企業連合）や国防知能型プラットフォーム高度化（214億ウォン、KT）が大型案件だと報じた。国防AI予算は2025年の280億ウォンから2026年の1244億ウォン、2027年の1899億ウォンへ2年で約6.8倍に増え、来年は国防データ構築291億ウォン、非戦闘任務へのフィジカルAI適用「D.AXプロジェクト」285億ウォンなどが計画されている。姜信哲国防相は同日の政策諮問委員会全体会議で、来年を「AIと先端科学技術に基づく精鋭強軍」へ飛躍する元年とし、有無人複合戦闘体系を中心に軍構造を転換する「第2次国防改革」を本格化させると述べた。",
+      "brief_text_en": "Seoul Economic Daily reported on December 28 that 35 defence AI projects worth a combined 110.8 billion won were posted on the public and defence e-procurement sites between January 1 and December 24 this year, led by technology development for a hyperscale-AI-based command-and-control system (24.2 billion won, a Hanwha Systems consortium with Naver Cloud) and an upgrade of the defence intelligent platform (21.4 billion won, KT). The defence AI budget rises from 28 billion won in 2025 to 124.4 billion in 2026 and 189.9 billion in 2027, about 6.8-fold in two years, with 29.1 billion won for defence data construction and 28.5 billion for the 'D.AX project' applying physical AI to non-combat tasks planned for next year. At a plenary of the ministry's policy advisory committee the same day, Defence Minister Kang Shin-chul called 2027 the first year of a leap to an 'elite force based on AI and advanced science and technology' and said a 'second defence reform' would restructure the military around manned-unmanned combat systems.",
+      "japan_relevance": false,
+      "date": "2026-12-28",
+      "stage": "",
+      "publisher": "韓国国防部・ソウル経済",
+      "publisher_en": "ROK Ministry of National Defense / Seoul Economic Daily",
+      "sources": [
+        {"title": "'미래戰 최종병기' 플랫폼…국방 AI 발주 1100억 돌파", "url": "https://www.sedaily.com/article/20131763", "publisher": "서울경제", "date": "2026-12-28", "kind": "media", "accessed": true},
+        {"title": "강신철 \"내년 2차 국방개혁 본격 추진…AI·드론 기반 정예강군 육성\"", "url": "https://www.hankyung.com/article/202612285664i", "publisher": "한국경제", "date": "2026-12-28", "kind": "media", "accessed": true}
+      ],
+      "themes": ["industry-procurement", "c2-decision"],
+      "actors": ["KR"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["decide"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261225-10"
+    },
+    {
+      "id": "cl-20261229-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ShieldのHivemindがL3Harrisのレーダー狩り無人機を操縦　探索域の変更に1秒未満で再計画",
+      "title_en": "Shield's Hivemind flies L3Harris's radar-hunting Green Wolf: sub-second replanning in a June exercise, with multi-aircraft teaming only simulated",
+      "brief_text_ja": "Shield（旧Shield AI）は、自律ソフトウェアHivemindがL3Harrisの発進型エフェクターGreen Wolfを操縦した事例を公表し、UKディフェンス・ジャーナルが12月27日に伝えた。6月下旬の大規模演習で2機が1時間程度の飛行を複数回行い、洋上の船に置いた電波発信源を敵防空レーダーに見立てて、L3Harrisの飛行ソフトが探索域まで誘導した後にHivemindが経路を計画し、運用者が探索域を途中で動かすと1秒未満で経路を再計画したという。4機を2波で運用し中継機でL3Harrisの電磁戦管理システムDiSCOと結ぶ妨害環境下の試験はハードウェア・イン・ザ・ループの模擬にとどまり、実際の妨害試験には政府の管理射場が必要だとしており、顧客となる軍種は未公表で内容は同社の説明による。",
+      "brief_text_en": "Shield (formerly Shield AI) published a case study in which its Hivemind autonomy software flew L3Harris's Green Wolf launched effect, UK Defence Journal reported on December 27. In a large exercise in late June two aircraft flew several hour-long sorties against an RF emitter on a boat standing in for an enemy air-defence radar; L3Harris flight software took the aircraft to the search area, Hivemind planned the route, and when operators moved the search area mid-flight it replanned in under a second. A test of four Green Wolves in two waves linked by a relay aircraft to L3Harris's DiSCO electromagnetic battle-management system in a jammed environment was a hardware-in-the-loop simulation only, with live jamming trials requiring a controlled government range. No customer service is named and the account is the company's own.",
+      "japan_relevance": false,
+      "date": "2026-12-27",
+      "stage": "",
+      "publisher": "Shield（企業発表）",
+      "publisher_en": "Shield (company case study)",
+      "sources": [
+        {"title": "AI pilot flies Green Wolf radar hunting drones", "url": "https://ukdefencejournal.org.uk/ai-pilot-flies-green-wolf-radar-hunting-drones/", "publisher": "UK Defence Journal", "date": "2026-12-27", "kind": "media", "accessed": true}
+      ],
+      "themes": ["autonomy-laws", "isr-targeting"],
+      "actors": ["US"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["detect", "engage"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261229-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "英防衛AI企業Arondite、シリーズAで3000万ドルを調達　任務統合基盤Cobaltを英軍から欧州の同盟国へ",
+      "title_en": "UK defence-AI firm Arondite raises $30m Series A to extend its Cobalt mission-orchestration platform from British Army and Commando Force units to European allies",
+      "brief_text_ja": "英国の防衛AI企業Arondite（アロンダイト）は、HVが主導しSchroders CapitalとPaladin Capital Group、既存株主のIndex Venturesなどが参加するシリーズAで3000万ドルを調達したと発表し、UKディフェンス・ジャーナルが12月27日に伝えた。同社の「AIネイティブの任務統合基盤」Cobaltは英陸軍第16空中強襲旅団戦闘団と英海軍のUKコマンド部隊との複数百万ポンド規模の契約を持ち、最近は主権AI構想の下で英国防全体への展開を広げる契約を得たという。資金は英国と欧州の同盟国への展開と2027年夏までの人員倍増（現在80人超）に充てるとしており、出資は契約とは別で、意思決定の迅速化に関する効果は同社の主張である。",
+      "brief_text_en": "Arondite, a UK defence-AI company, announced a $30 million Series A led by HV with Schroders Capital, Paladin Capital Group and existing investors including Index Ventures, UK Defence Journal reported on December 27. Its Cobalt 'AI-native mission orchestration platform' holds multi-million-pound contracts with the British Army's 16 Air Assault Brigade Combat Team and the Royal Navy's UK Commando Force, and recently won a contract to extend it across UK defence under the Sovereign AI initiative. The funds will support deployment to UK and allied European forces and a doubling of its 80-plus staff by summer 2027, with an expansion to Norway also announced. The investment is distinct from a contract, and claims about faster decision-making are the company's own.",
+      "japan_relevance": false,
+      "date": "2026-12-27",
+      "stage": "",
+      "publisher": "Arondite（企業発表）",
+      "publisher_en": "Arondite (company announcement)",
+      "sources": [
+        {"title": "British defence AI firm Arondite raises thirty million", "url": "https://ukdefencejournal.org.uk/british-defence-ai-firm-arondite-raises-thirty-million/", "publisher": "UK Defence Journal", "date": "2026-12-27", "kind": "media", "accessed": true}
+      ],
+      "themes": ["industry-procurement", "c2-decision"],
+      "actors": ["GB"],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": ["decide"],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {"date": "2026-12-29", "text_ja": "連邦官報にCXMTの1260Hリスト削除通知（FR Doc. 2026-26493）が正式掲載。", "text_en": "Formal Federal Register publication of the CXMT 1260H removal notice (FR Doc. 2026-26493)."},
+    {"date": "2026-12-30", "text_ja": "戦争権限法に基づくキューバ攻撃の議会報告の期限の目安（攻撃から48時間）。ウクライナ・ロシアの2回目の48時間停戦（12月30日23時01分〜1月1日、キーウ時間）。ゼレンスキー大統領は停戦前の大規模攻撃の情報があるとして警戒を呼びかけ。", "text_en": "Indicative deadline for the War Powers report to Congress on the Cuba strike (48 hours after the strike). Second 48-hour Ukraine–Russia truce (23:01 December 30 to January 1, Kyiv time); Zelensky has warned of intelligence pointing to a mass strike beforehand."},
+    {"date": "2026-12-31", "text_ja": "現行の国防授権の失効（27年度NDAAは年内不成立）。ホワイトハウス協定の署名8社が内部保証チームを指名し外部評価企業と契約する期限。Project Agincourtの指導部が調達・軍種類似の権限について議会と協議する期限。イスラエル軍の無人システム・AI軍種の発足（12月末）。ウクライナのターボジェットエンジン生産補助金の申請受付開始（1月20日まで）。", "text_en": "Expiry of current defence authorities (no FY2027 NDAA this year). Deadline for the eight White House accord signatories to name internal assurance teams and engage external assessors. Deadline for Project Agincourt leadership to consult Congress on acquisition and service-like authorities. Launch of the IDF's unmanned systems and AI branch (end-December). Opening of applications for Ukraine's turbojet engine production subsidy (to January 20)."},
+    {"date": "2027-01-01", "text_ja": "S.6088（輸出管理近代化法）の送付から日曜を除く10日目。大統領は27日に「署名しない」と表明し、署名なしで成立する見通し。米軍の法定給与引き上げ3.6%の適用。BISがRETNに米国人向けサービスの停止と機器撤去を求めた期限。", "text_en": "Tenth day excluding Sundays since presentment of S.6088 (Export Controls Modernization Act); the president said on December 27 he will not sign, so it is expected to become law without signature. 3.6% statutory military pay rise takes effect. BIS deadline for RETN to cease US-person services and remove equipment."},
+    {"date": "2027-01-03", "text_ja": "米連邦議会の新会期（正午に119議会が終了）。民主党が両院の多数派に。未成立のNDAAは失効し、縮小版NDAAの1月上旬の提出見込み。キューバ攻撃に関する公聴会・情報開示の要求が焦点に。", "text_en": "New Congress convenes (119th ends at noon). Democrats hold both chambers. The unpassed NDAA lapses, with a slimmed NDAA expected in early January. Hearing and disclosure demands on the Cuba strike come into focus."},
+    {"date": "2027-01-05", "text_ja": "ウクライナ・ロシアの3回目の48時間停戦（1月5日23時01分〜7日、キーウ時間）。Googleの生成AI禁止利用ポリシー改定版の発効予定日（現行の改定案には暗号条項が未記載）。", "text_en": "Third 48-hour Ukraine–Russia truce (23:01 January 5 to January 7, Kyiv time). Scheduled effective date of Google's revised Generative AI Prohibited Use Policy (current draft lacks a cryptography clause)."},
+    {"date": "2027-01-07", "text_ja": "国防総省が自律戦コマンドの初代司令官候補を大統領に送付する期限（11月30日付の実施覚書）。", "text_en": "Deadline for the Pentagon to send the president its nominee for the first Autonomous Warfare Command commander (November 30 implementation memo)."},
+    {"date": "2027-01-08", "text_ja": "防衛装備庁の有無人連携戦闘システム（縦深戦闘システム）に関する情報提供意思表明の締切（17時15分）と、近距離対空システムの実現方法に関する情報提供意思表明の締切（12時）。英国防省のSPAAR（AI敵対的頑健性探査スイート）の正式入札公告。", "text_en": "ATLA deadlines for expressions of interest on the manned-unmanned 'deep battle system' (17:15) and on approaches to a short-range air-defence system (12:00). Formal UK MoD tender notice for SPAAR (AI adversarial robustness probing suite)."},
+    {"date": "2027-01-10", "text_ja": "NSPM-19の30日期限の目安：連邦機関によるインターネット露出システムの特定。", "text_en": "Indicative 30-day NSPM-19 milestone: federal agencies identify internet-exposed systems."},
+    {"date": "2027-01-15", "text_ja": "ウクライナ軍の計画目標処理をDELTAの「Target Hub」に一本化する総司令官令の全軍適用期限。台湾国防部の無人機5機種2,299セット調達の開札。", "text_en": "Deadline for force-wide application of the Ukrainian commander-in-chief's order routing planned targets through DELTA's Target Hub. Bid opening for Taiwan's procurement of 2,299 drone sets across five types."},
+    {"date": "2027-01-17", "text_ja": "ラトニック長官が「1か月以内」とした規制対象チップの位置追跡・遠隔無効化規則の公表の目安。", "text_en": "Indicative date for the location-tracking and remote-disablement rule for controlled chips that Secretary Lutnick said would come 'within a month'."},
+    {"date": "2027-01-18", "text_ja": "米陸軍の自律型・滑走路非依存空中輸送の白書提出期限。", "text_en": "US Army white-paper deadline on autonomous, runway-independent aerial logistics."},
+    {"date": "2027-01-19", "text_ja": "BISの47者追加規則の経過措置の終了。遠隔アクセス規則（暫定最終規則）のパブリックコメント期限。", "text_en": "End of the transition period for BIS's 47-party addition rule. Comment deadline for the remote-access interim final rule."},
+    {"date": "2027-01-20", "text_ja": "ウクライナのターボジェットエンジン生産補助金の申請締切。", "text_en": "Application deadline for Ukraine's turbojet engine production subsidy."},
+    {"date": "2027-01-21", "text_ja": "ENISAの「AIを用いた脅威への防御」技術助言案の意見募集の期限。", "text_en": "Consultation deadline for ENISA's draft technical advice on defending against AI-enabled threats."},
+    {"date": "2027-01-28", "text_ja": "国防総省「Project Meridian」の初期報告の期限。", "text_en": "Deadline for the Pentagon's initial Project Meridian report."},
+    {"date": "2027-01-29", "text_ja": "上院銀行委員会がNvidia取締役ら追加証人に求めた証言の期限。CISAがCDMツールの運用試験計画を完成させる期限。米宇宙軍の「自律的戦術ファブリック」情報提供要請の回答期限。", "text_en": "Deadline for testimony from Nvidia directors and other witnesses sought by Senate Banking. CISA deadline to complete the CDM tool operational test plan. Response deadline for the US Space Force 'autonomous tactical fabric' RFI."},
+    {"date": "2027-01-31", "text_ja": "ホワイトハウス協定の署名8社が最低限の内部基準を整え、取締役会の独立委員会が進捗を確認する期限。FMFの内部統制・内部保証・外部評価の最良慣行と取締役会監督の原則の公表（1月）。通常国会の召集と2027年度予算案の審議開始（1月）。Anthropicが延期した次期フロンティアモデルの事前学習の開始時期（1月、さらに延びる可能性）。英国防省のLLM調達：1月の供給者向け説明会と評価予行。韓国の科学技術関係長官会議への「未来国防革新戦略」の提出（1月）。インドMeitYのAIエージェント協議文書の意見期限。", "text_en": "Deadline for the eight accord signatories to establish minimum internal standards with independent board committee review. FMF publication of best practices on internal controls, assurance and external assessment and board-oversight principles (January). Convening of Japan's ordinary Diet session and start of FY2027 budget deliberations (January). Anthropic's postponed start of pre-training for its next frontier model (January, may slip). UK MoD LLM procurement: January supplier briefing and evaluation dry run. Submission of Korea's 'Future Defence Innovation Strategy' to the ministerial science and technology meeting (January). Comment deadline on India MeitY's AI-agent consultation paper."},
+    {"date": "2027-02-01", "text_ja": "英国防省の主権的／UK管理型LLM調達の正式公告。", "text_en": "Formal UK MoD notice for the sovereign/UK-controlled LLM procurement."},
+    {"date": "2027-02-09", "text_ja": "NSPM-19の60日期限の目安：業務停止に直結するシステムの特定と、CISAによる安全なAI試験環境の働きかけ。", "text_en": "Indicative 60-day NSPM-19 milestone: identification of mission-critical systems and CISA's push for secure AI test environments."},
+    {"date": "2027-02-15", "text_ja": "英国防省SPAARの受注者選定（契約は2月22日から1年間）。", "text_en": "UK MoD SPAAR supplier selection (one-year contract from February 22)."},
+    {"date": "2027-02-17", "text_ja": "遠隔アクセス規則の下で既存の海外サービスが許可を取得する期限。", "text_en": "Deadline for existing overseas services to obtain licences under the remote-access rule."},
+    {"date": "2027-02-28", "text_ja": "イスラエル軍の宇宙旅団の発足（2月）。米陸軍外科研究所でのAI支援トリアージ試作品の評価試験（2〜3月）。外為法改正案の閣議決定の目安（2〜3月）。", "text_en": "Launch of the IDF space brigade (February). Evaluation of the AI-assisted triage prototype at the US Army Institute of Surgical Research (February–March). Indicative cabinet approval of Japan's FEFTA amendment bill (February–March)."},
+    {"date": "2027-03-11", "text_ja": "NSPM-19の90日期限の目安：露出システムごとのリスク評価と重要インフラ保護計画。", "text_en": "Indicative 90-day NSPM-19 milestone: per-system risk assessments and critical-infrastructure protection plans."},
+    {"date": "2027-03-17", "text_ja": "FISA第702条の監視を支える外国情報監視裁判所の認証の期限。", "text_en": "Expiry of the FISC certifications underpinning Section 702 surveillance."},
+    {"date": "2027-03-19", "text_ja": "暫定予算の期限。CAISSIの2027会計年度予算を含む歳出法案の節目。", "text_en": "Continuing resolution expiry; milestone for appropriations including CAISSI's FY2027 budget."},
+    {"date": "2027-03-31", "text_ja": "各軍省が自律戦コマンドの要員確保に関する実施計画を提出する期限（12月9日付のヘグセス覚書）。英国防省LLM調達の絞り込み（3月）。2027年度予算の年度内成立の目安。原潜導入の是非について政府が結論を得る「2027年度中」の起点。Quantum SystemsのシリーズD延長ラウンドの最終クローズ予定（2027年第1四半期）。", "text_en": "Deadline for service implementation plans on staffing the Autonomous Warfare Command (Hegseth memo of December 9). UK MoD LLM procurement shortlisting (March). Target for passage of Japan's FY2027 budget within the fiscal year. Start of the 'within FY2027' window for a government decision on nuclear-powered submarines. Planned final close of Quantum Systems' Series D extension (Q1 2027)."},
+    {"date": "2027-04-30", "text_ja": "日本の能動的サイバー防御の法改正に向けた有識者会議の一定の取りまとめ（4月まで）。", "text_en": "Interim conclusions of Japan's expert panel on legislative amendments for active cyber defence (by April)."},
+    {"date": "2027-05-31", "text_ja": "英国防省の主権的／UK管理型LLMの優先用途への限定配備（5月）。", "text_en": "Limited deployment of the UK MoD sovereign/UK-controlled LLM to priority use cases (May)."},
+    {"date": "2027-06-17", "text_ja": "FISA第702条の短期延長の期限。", "text_en": "Expiry of the short-term Section 702 extension."},
+    {"date": "2027-06-30", "text_ja": "韓国の軍人事法改正（3年制の技術集約型下士官）の国会処理の目安（2027年上半期）。日本の通常国会会期末の目安：能動的サイバー防御の改正案と外為法改正案の処理。OpenAI・Anthropicが前倒しした暗号移行の期限（2027年上半期）。", "text_en": "Indicative National Assembly passage of Korea's Military Personnel Act amendment (three-year technical NCOs) (H1 2027). Indicative end of Japan's ordinary Diet session: active cyber defence and FEFTA amendment bills. OpenAI's and Anthropic's accelerated cryptographic migration deadline (H1 2027)."},
+    {"date": "2027-07-01", "text_ja": "韓国の「選択的募兵制」と技術集約型下士官の募集開始（2027年下半期、初年度3,000人）。JPモルガンの暗号移行の内部期限（報道）。", "text_en": "Start of recruitment under Korea's 'selective volunteer' scheme and technical NCO track (H2 2027, 3,000 in the first year). JPMorgan's internal cryptographic migration deadline (reported)."},
+    {"date": "2027-07-10", "text_ja": "延長された米中貿易休戦の期限。", "text_en": "Expiry of the extended US–China trade truce."},
+    {"date": "2027-09-30", "text_ja": "暫定予算で延長された国防生産法の期限。", "text_en": "Expiry of the Defense Production Act as extended by the continuing resolution."},
+    {"date": "2027-10-01", "text_ja": "自律戦コマンドの初期運用能力の目標日（実施覚書）。", "text_en": "Target date for the Autonomous Warfare Command's initial operational capability (implementation memo)."},
+    {"date": "2027-11-30", "text_ja": "英国がG20議長国としてマンチェスターで開く首脳会議（11月）。", "text_en": "G20 summit in Manchester under the UK presidency (November)."},
+    {"date": "2027-12-23", "text_ja": "2023会計年度NDAA5949条に基づく、CXMT・YMTC・SMICの半導体を含む電子製品の連邦調達禁止の発効。", "text_en": "Federal procurement ban on electronics containing CXMT, YMTC and SMIC semiconductors takes effect under Section 5949 of the FY2023 NDAA."},
+    {"date": "2027-12-31", "text_ja": "ロシア国防省が参謀本部向けAI意思決定支援システムの試作を開発・試験するとした年（2027年中）。マイクロソフトの耐量子暗号への移行期限。", "text_en": "Year in which Russia's defence ministry said it would develop and test a prototype AI decision-support system for the General Staff (during 2027). Microsoft's post-quantum cryptography migration deadline."},
+    {"date": "2028-03-31", "text_ja": "原潜導入の是非について「2027年度中をめどに」結論を得るとした期限の目安。", "text_en": "Indicative deadline for Japan's decision on nuclear-powered submarines 'around FY2027'."},
+    {"date": "2028-04-30", "text_ja": "韓国防衛事業庁とHanwha Systemsの接敵地域対ドローン統合体系の契約履行期限（2028年戦力化目標）。", "text_en": "Completion deadline for DAPA's forward-area integrated counter-drone system contract with Hanwha Systems (2028 fielding target)."},
+    {"date": "2028-11-06", "text_ja": "第17回中国航展（珠海、11月6〜12日）。", "text_en": "17th China Airshow (Zhuhai, November 6–12)."}
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（戦争省・ホワイトハウス：キューバ空爆の記者会見・声明を採用。war.govの記事は取得できず書き起こしで代替。大統領のS.6088署名拒否投稿を採用。国防総省のCXMT削除通知を連邦官報の公開閲覧版で確認。議会：新規の公式行動なし、キューバ攻撃への議員声明を採用。CRSのCDAO報告（IN12615）は2025年の覚書の解説で新規性なし）、中国（外交部・商務部：28日の新規声明は確認できず。25日の対キューバ声明を背景に使用。解放軍報・国防部：新規の政策発表なし）、日本（下記）、韓国（国防部政策諮問委員会とソウル経済の国防AI発注集計を採用）、台湾（国家安全局のGEODNETアンテナ撤去を採用。経済部の無人機産値・調達発言は12月25日で薄く不採用。国防部：新規発表なし）、欧州・NATO（Aronditeの資金調達を採用。欧州委員会・NATOの新規発表なし。SatVuのNATO契約は衛星でAI要素薄）、英国（UKDJ経由でArondite・Green Wolfを採用。国防省の新規発表なし）、ロシア・ウクライナ（27〜28日の攻撃と国防省のDELTA Target Hub命令を採用。ロシア側：クレムリンの対キューバ声明を背景に使用）、イスラエル・中東（IDFの無人システム・AI軍種の発足発表は未確認。イラン：キューバ攻撃への非難のみ）、インド（新規の公式発表なし）、豪州（キューバ攻撃への政府反応待ちのみ）、ASEAN（シンガポールの続報なし）。国連・CCW・REAIM：新規なし。研究論文・シンクタンク：採用に足る新規公表なし。",
+      "japan": "首相官邸（28日の高市首相のぶら下がり会見：キューバ攻撃への発言を採用。官邸ページは取得できず時事通信で代替）、防衛省（報道資料・大臣会見：28日は定例会見なし、AI関連の新規発表なし）、防衛装備庁（新規の公募・公告なし）、国家安全保障局・内閣府（新規なし）、経済産業省（S.6088署名拒否への反応は確認できず。22日の赤沢経産相発言を再掲）、外務省（キューバ情勢の大臣メッセージは邦人向け注意喚起）、国会（閉会中）、主要政党（新規提言なし）。"
+    },
+    "dropped": [
+      {"title": "The Defense Post, 'White House AI Memo Lists Pentagon Powers to Police Contractors, Supply Chains' (Dec 27)", "url": "https://thedefensepost.com/2026/12/27/white-house-ai-memo-lists-pentagon-powers-to-police-contractors-supply-chains/", "reason": "対象の法的覚書は12月22日公表で、12月23日号（cl-20261223-02）で主要動向として扱い済み。新事実なし。"},
+      {"title": "Legis1/CRS, 'Pentagon Demotes AI Office in Leadership Restructuring' (Dec 28)", "url": "https://legis1.com/news/defense-department-ai-lowers-its-artificial", "reason": "CRS報告IN12615の解説で、対象は2025年8月のファインバーグ副長官覚書と11月のSIO改称。新規の決定を含まない。"},
+      {"title": "The Defense Post, 'Taiwan Sees Drone Output Topping $600M in 2026, Plans to Buy 50,000 Drones' (Dec 28)", "url": "https://thedefensepost.com/2026/12/28/taiwan-drone-output-purchases/", "reason": "経済部長の12月25日の発言で、中央社の報道には「5万機調達」の記述がなく裏付けが取れない。AI要素もない。"},
+      {"title": "Breaking Defense, 'From congressional investigations to a new drone command: 2027 preview' (Dec 28)", "url": "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/", "reason": "年末の展望記事で新規の事実を含まない。"},
+      {"title": "JNS, 'Israel plans production of a million attack drones' (Dec 14)", "url": "https://www.jns.org/news/israel-news/israel-plans-production-of-a-million-attack-drones", "reason": "公表日が12月14日で対象期間外。Calcalistの報道に依拠し公式発表なし。"},
+      {"title": "UK Defence Journal, 'British thermal satellite firm SatVu signs NATO defence deals' (Dec 28)", "url": "https://ukdefencejournal.org.uk/british-thermal-satellite-firm-satvu-signs-nato-defence-deals/", "reason": "熱赤外衛星の契約でAI・自律の要素が薄い。"},
+      {"title": "Shanghai Daily/各紙, Trinidad and Tobago cuts diplomatic ties with Cuba (Dec 25)", "url": "https://www.latercera.com/mundo/noticia/trinidad-y-tobago-rompe-relaciones-diplomaticas-con-cuba-y-la-habana-acusa-influencia-de-eeuu/", "reason": "キューバ情勢の背景にとどまり、AI・無人システムとの接点がない。"}
+    ],
+    "notes_for_editor": [
+      "cl-20261229-01（キューバ空爆）：war.govの公式記事は取得できず（accessed: false）。作戦の詳細はRevの記者会見書き起こしとUSNI・Breaking Defenseの報道に依拠した。無人兵器計画の規模・供給元は米政府の主張の段階にあり、信頼度をB3とした。キューバの外交関係については報道で「断絶」と「停止」の表記が分かれており、本文では「停止」とした。日本の反応を節として含めたが、日本の直接関与ではないためjapan_relevanceはfalseとした。",
+      "cl-20261229-01：攻撃時刻は米東部時間1時57分で統一した。書き起こしにはハバナ時間2時57分との発言があるが、12月のキューバは東部時間と同じUTC-5であり、本文では東部時間のみを記した。",
+      "cl-20261229-02（S.6088）：大統領投稿の全文は確認できず、Fox Business・BigGoの引用に依拠した。成立日は「1月1日の10日目を経て」とし、官報上の成立日付（1月1日か2日か）は確定していない。",
+      "cl-20261229-03（CXMT）：連邦官報の公開閲覧版を一次資料として確認。2024会計年度NDAA805条の契約禁止への言及は一般的な制度説明であり、CXMTへの個別適用の有無は通知に記載がない。1260Hリストの「188社」は8月時点の報道に基づく。",
+      "cl-20261229-04（DELTA Target Hub）：国防省の公表は12月23日で、遅れて確認した資料として当日の新規動向の下に置いた。2026-11-13号にTarget Hubへの言及があるが別の文脈のため continuation_of は空とした。",
+      "cl-20261229-05：UNNの記事は本文を開けず accessed: false とした。",
+      "cl-20261229-07：継続先として12月25日号の未来戦TF（cl-20261225-10）を記したが、内容は別の発表である。"
+    ]
+  }
+}
