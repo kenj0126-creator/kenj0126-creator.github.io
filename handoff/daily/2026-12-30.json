@@ -1,0 +1,1009 @@
+{
+  "edition_date": "2026-12-30",
+  "generated_at": "2026-12-30T06:20:00+09:00",
+  "window_from": "2026-12-29T06:20:00+09:00",
+  "edition_title_ja": "自律戦力の軍種化と、フロンティア研究所の統制に及ぶ訴訟と侵入",
+  "edition_title_en": "Autonomous Forces Become a Service Branch, While Lawsuits and Intruders Reach the Frontier Labs",
+  "edition_dek_ja": "イスラエルの第四軍種、国連で問われたハバナ空爆、Geminiコード流出と宣誓供述が示す統制の限界。",
+  "edition_dek_en": "Israel's fourth service, the Havana strike before the Security Council, and what a Gemini code theft and sworn declarations reveal about control at the frontier labs.",
+  "lead_points_ja": [
+    "年末の火曜、イスラエルは無人・自律システムを陸海空と並ぶ軍種に昇格させ、ハバナ空爆は国連安保理で事務総長に国際法違反と断じられ、Googleはフロンティアモデルのコード窃取を証券開示に載せ、州の訴訟は研究所の内部文書を宣誓供述として表に出した。自律戦の制度化が軍の組織図に定着する一方で、フロンティアAIの統制は企業の自主性から司法・開示・議会の手続きへ重心を移しつつある。",
+    "イスラエル国防軍は12月28日夜、深部軍団を母体に「ロボット・自律システム・深部作戦軍」を発足させ、ゴルドフス少将を司令官に据えた。1999年以来の新軍種で、2028年末までに無人機約100万機、地上ロボット約1万台、自律航行艇約1,000隻の調達を目標とする。総予算は未公表で、人の監督の度合いはリスクに応じて変えると軍関係者は説明している。",
+    "国連安保理は12月29日、ロシアと中国の要請でキューバ攻撃の緊急会合を開き、グテーレス事務総長は「国際法違反として非難する」と述べた。ウォルツ米国連大使は写真を掲げて「一方向の自爆攻撃無人機の兵器庫を持つ理由は皆無だ」と応じたが、無人機の規模と供給元は米政府の説明にとどまる（B3）。上院民主党18人は1月4日までの文書回答を求め、ジェフリーズ次期下院議長は新議会発足後の週に戦争権限決議を採決すると表明した。",
+    "Alphabetは12月29日、12月24〜25日に従業員の資格情報に関わる脆弱性を突かれ、試験環境からGemini 4 HydrogenとCarbonのコードが複製されたと8-Kで開示した。重みの有無は明らかにしていない。同じ日にロイターは、4州の訴訟に添付された元OpenAI・Anthropic研究者7人の宣誓供述の内容を報じ、Opus 4の公開判断とGPT-5.6 Solをめぐる内部投稿が争点になった。両社は描写を争っている。",
+    "ロシアは28日夜から無人機169機、29日日中にも130機を発射し、ウクライナ参謀本部は48時間内の約70発規模のミサイル攻撃を警告した（B2）。下院エネルギー・商業委員会は2月9日にAI5社のCEOを招く公聴会を発表し、ワイオミング州は12月で4州目のサイバー非常事態を宣言した。韓国はセキュリティ特化AIモデルの1月投入を前倒しし、摩爾線程は10万GPU規模のクラスター設計を発表した。"
+  ],
+  "lead_points_en": [
+    "On the last Tuesday of the year Israel elevated unmanned and autonomous systems to a service branch alongside its army, air force and navy; the UN Secretary-General told the Security Council that the Havana strike violated international law; Google put the theft of frontier-model code into a securities filing; and a state lawsuit brought lab-internal documents into the open as sworn declarations. The institutionalisation of autonomous warfare is settling into military organisation charts, while control over frontier AI is shifting from corporate self-governance toward judicial, disclosure and congressional procedures.",
+    "On the evening of December 28 the IDF stood up the Robotics, Autonomous Systems and Depth Operations Force out of the Depth Corps, with Maj. Gen. Dan Goldfus in command. It is the first new service since 1999 and targets roughly one million drones, 10,000 ground robots and 1,000 autonomous naval craft by the end of 2028. The total budget is unpublished, and military sources say the degree of human oversight will vary with risk.",
+    "The Security Council met in emergency session on December 29 at the request of Russia and China, and Secretary-General Guterres said he 'condemned these strikes as a violation of international law'. US Ambassador Mike Waltz held up photographs and said there was 'zero reason to have an arsenal of one-way suicide attack drones', but the scale and suppliers of the drones remain US government claims (B3). Eighteen Senate Democrats demanded written answers by January 4, and incoming Speaker Jeffries pledged a War Powers vote in the first week of the new Congress.",
+    "Alphabet disclosed in an 8-K on December 29 that an attacker exploited a vulnerability involving an employee credential on December 24–25 and copied code for Gemini 4 Hydrogen and Carbon from a test environment; it has not said whether weights were taken. The same day Reuters reported the contents of seven sworn declarations by current and former OpenAI and Anthropic researchers attached to the four-state lawsuit, centring on the decision to release Opus 4 and an internal post about GPT-5.6 Sol. Both companies dispute the characterisations.",
+    "Russia launched 169 drones overnight from December 28 and a further 130 during the day on December 29, and Ukraine's General Staff warned of a missile strike of about 70 missiles within 48 hours (B2). The House Energy and Commerce Committee announced a February 9 hearing with five AI CEOs; Wyoming became the fourth state this month to declare a cyber emergency; South Korea brought forward a security-specialised AI model to January; and Moore Threads unveiled a 100,000-GPU cluster design."
+  ],
+  "items": [
+    {
+      "id": "cl-20261230-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 3,
+      "title_ja": "イスラエル軍、ロボット・自律・深部作戦の第四軍種を発足　2028年末までに無人機100万機・地上ロボット1万台を目標",
+      "title_en": "IDF inaugurates a fourth service for robotics, autonomy and depth operations, targeting one million drones and 10,000 ground robots by end-2028",
+      "lead_ja": "イスラエル国防軍は12月28日夜、テルノフ空軍基地でザミル参謀総長が主宰する式典を開き、陸軍・空軍・海軍と並ぶ第四の軍種「ロボット・自律システム・深部作戦軍」（ヘブライ語略称ラアム）を発足させた。1999年以来の新軍種で、深部軍団を母体に再編し、ゴルドフス少将が司令官に就く。軍は2028年末までに無人機約100万機、地上ロボット約1万台、自律航行艇約1,000隻の調達を目標とし、全軍のロボット・自律システムの開発・調達・統合を一元的に担わせる。",
+      "lead_en": "On the evening of December 28 the Israel Defense Forces held a ceremony at Tel Nof Air Base, presided over by Chief of Staff Lt. Gen. Eyal Zamir, to inaugurate a fourth service alongside the Ground Forces, Air Force and Navy: the Robotics, Autonomous Systems and Depth Operations Force, known by the Hebrew acronym Ra'am. It is the first new service since 1999, is reorganised out of the Depth Corps, and is commanded by Maj. Gen. Dan Goldfus. The military targets roughly one million drones, 10,000 ground robots and 1,000 autonomous naval craft by the end of 2028, and gives the new service central responsibility for developing, procuring and integrating robotic and autonomous systems across the force.",
+      "sections": [
+        {
+          "heading_ja": "深部軍団を母体に、ロボット師団とAI師団を新設",
+          "heading_en": "Built on the Depth Corps, with new Robotics and AI Divisions",
+          "paragraphs_ja": [
+            "新軍種は既存の深部軍団を再編して作られ、新設のロボット師団とAI師団、地上軍から移管された多領域コマンド部隊、従来の深部軍団各部隊で構成される。現場技術チームと遠隔操縦部隊も整備中で、運用を担う専従部隊として「多次元部隊」が置かれる。ロボット師団長は准将「Y」とだけ公表され、同師団は作戦上の必要から解決策までの経路を短くし、兵士の危険を減らしつつ行動の自由を広げる役割を担うと説明した。",
+            "ザミル参謀総長は式典で発足を「歴史的な節目」と呼び、AI、計算能力、自律システム、ネットワーク化されたロボット基盤を「真の革命」と位置づけた。「我々の試験は戦場にある」との発言は、ガザとレバノンでの運用経験を前提に、実戦配備を優先する姿勢を示す。新軍種は多年度計画「ホシェン」の一部であり、敵地深部での自律・ロボット支援部隊の展開と、前線および敵後方での戦闘部隊の支援を専門とする。"
+          ],
+          "paragraphs_en": [
+            "The new service is formed by reorganising the existing Depth Corps and comprises a new Robotics Division, a new AI Division, the Multi-Domain commando unit transferred from the Ground Forces, and the existing Depth Corps units. Field technology teams and remote-operating units are being set up, and a dedicated 'Multidimensional Unit' will operate the robotic and autonomous forces. The Robotics Division commander is identified only as Brig. Gen. Y., who said the division will shorten the path from operational need to solution and widen troops' freedom of action while reducing danger to soldiers.",
+            "Zamir called the launch a 'historic milestone' and described AI, computing power, autonomous systems and networked robotic platforms as a 'genuine revolution'. His remark that 'our test is on the battlefield' signals a priority on operational fielding, drawing on experience in Gaza and Lebanon. The service is part of the multi-year 'Hoshen' plan and specialises in deploying autonomous and robot-assisted forces deep in enemy territory and in supporting combat troops at the front and in the enemy's rear."
+          ]
+        },
+        {
+          "heading_ja": "100万機・単価500ドルの構想",
+          "heading_en": "A million drones by end-2028 at about $500 a unit",
+          "paragraphs_ja": [
+            "軍が示した目標は、2028年末までに無人機約100万機、地上ロボット約1万台、自律航行艇約1,000隻である。上級将校はこの数字が今後さらに増えうると述べた。Ynetによれば開発中のシステムの単価は約500ドルで、安価な機体を大量に配備し、空・海・陸のAI支援機械のネットワークを単独または群として運用する構想である。情報収集、建物の捜索、危険地域の啓開が当面の任務に挙がる。",
+            "一方で、総予算は未公表である。イスラエルの軍事ロボット化を「節約か、数十億ドルの賭けか」と問うハアレツの論評が同日に出たように、国防予算の中での位置づけと産業への発注の形は未定の部分が多い。軍の当局者はYnetに対し、ガザとレバノンで使ったロボットシステムが「数十人の兵士の命を救った」と語ったが、この効果は当事者の説明にとどまり、独立の検証は今後の課題である。"
+          ],
+          "paragraphs_en": [
+            "The stated targets are about one million drones, 10,000 ground robots and 1,000 autonomous naval craft by the end of 2028, and senior officers said the figures could rise. According to Ynet, the systems under development cost about $500 each; the concept is to field cheap platforms in volume and operate networks of AI-supported machines in the air, at sea and on land, alone or in coordinated groups. Intelligence gathering, searching buildings and clearing dangerous areas are the first tasks named.",
+            "The total budget, however, is unpublished. As a Haaretz commentary the same day asked whether the robot revolution is 'a money-saver or a billion-dollar gamble', the programme's place in the defence budget and the shape of industrial orders remain largely undecided. A senior officer told Ynet that robotic systems used in Gaza and Lebanon had 'saved dozens of soldiers' lives'; that effect rests on the military's own account and independent verification remains outstanding."
+          ]
+        },
+        {
+          "heading_ja": "人の判断の所在と通信依存という弱点",
+          "heading_en": "Where human judgement sits, and the weakness of network dependence",
+          "paragraphs_ja": [
+            "軍の声明は「ロボット能力が戦闘部隊の不可分の一部になる」状態を目標に掲げ、完全自律のシステムと、人と並走または人の管理下で動くシステムの双方を含むとした。軍関係者はエルサレム・ポストに、人の監督の度合いはリスクに応じて変え、ロボットに完全な制御を委ねるのは危険が極めて低いか皆無に近い場面に限ると説明している。ロボット師団長も「責任、判断、指揮は常に我々の手に残る」と述べた。",
+            "技術面では、これらのシステムが通信網に依存するため、妨害とサイバー攻撃に対して脆弱になるという指摘がある。イスラエルはすでに情報分析と標的識別にAIを用いており、対イラン戦でも使用したとされる。したがって新軍種の課題は、安価な大量の機体を電子戦環境下で運用し続ける通信・自律性の確保と、標的選定への人の関与の基準を運用規則として定めることに移る。"
+          ],
+          "paragraphs_en": [
+            "The military's statement sets the goal that 'robotic capabilities become an inseparable part of the fighting force', encompassing both fully autonomous systems and systems operating alongside or under human control. Military sources told The Jerusalem Post that the degree of human oversight will vary with risk, and that robots will be given full control only where the risk is very low or nearly nonexistent. The Robotics Division commander likewise said that 'responsibility, judgment and leadership will always remain in our hands'.",
+            "Technically, the systems' reliance on communications networks leaves them exposed to jamming and cyber-attack. Israel already uses AI for intelligence analysis and target identification, reportedly including during the war with Iran. The new service's task therefore shifts to securing the connectivity and onboard autonomy needed to keep large numbers of cheap platforms operating in an electronic-warfare environment, and to writing the standard for human involvement in target selection into operating rules."
+          ]
+        },
+        {
+          "heading_ja": "米自律戦コマンドに先行する「軍種」化",
+          "heading_en": "A service branch ahead of the US Autonomous Warfare Command",
+          "paragraphs_ja": [
+            "自律戦の組織化は各国で進むが、独立した軍種として発足させたのはイスラエルが初めてである。米国は2027年10月の四つ星「自律戦コマンド」の初期運用能力を目標に、1月7日までに初代司令官候補を大統領に送付する段階にあり、空軍は要求と予算を束ねる「自律戦統合セル」を置いた。日本は2027年度予算案で海上自衛隊に無人機運用隊を新設し、防衛装備庁にAI・無人担当の監理官を置く計画である。",
+            "軍種の形は、開発・調達・運用を一元化できる半面、既存軍種との要求調整と、人材・予算の取り合いを生む。米国でも「統合要件と調達・予算の断絶」が指摘されてきた。イスラエルの新軍種が深部軍団という既存の作戦組織を母体にし、運用部隊を内包した点は、組織図の新設にとどまらず実戦部隊を持つ軍種として動かす設計であり、2028年末の数値目標の達成度がその成否を測る最初の指標になる。"
+          ],
+          "paragraphs_en": [
+            "Several militaries are organising for autonomous warfare, but Israel is the first to stand it up as an independent service. The United States is working toward initial operating capability of a four-star Autonomous Warfare Command in October 2027, with the first commander nominee due to the president by January 7, and the Air Force has created an Autonomous Warfare Integration Cell to bundle requirements and budgets. Japan's FY2027 budget request creates a Maritime Self-Defense Force drone operations unit and an ATLA director for AI and unmanned systems.",
+            "A service structure can unify development, procurement and operations, but it also creates friction over requirements with the existing services and competition for people and money; the 'disconnect between joint requirements and acquisition and budgeting' has been a recurring US complaint. By building on the Depth Corps, an existing operational organisation, and embedding an operating unit, Israel's new service is designed to function as a branch with combat forces rather than a new box on the chart, and progress toward the end-2028 numerical targets will be the first measure of whether that design works."
+          ]
+        }
+      ],
+      "watch_next_ja": "2028年末の調達目標（無人機100万機、地上ロボット1万台、自律航行艇1,000隻）に向けた予算の公表と最初の発注。人の監督基準の運用規則としての明文化。2月の宇宙旅団の発足。",
+      "watch_next_en": "Publication of the budget and first orders toward the end-2028 targets (one million drones, 10,000 ground robots, 1,000 autonomous naval craft). Codification of human-oversight standards as operating rules. The space brigade's launch in February.",
+      "japan_relevance": false,
+      "date": "2026-12-28",
+      "stage": "announced",
+      "publisher": "イスラエル国防軍",
+      "publisher_en": "Israel Defense Forces",
+      "sources": [
+        {
+          "title": "IDF inaugurates new robotics and AI branch, eyes autonomous combat units",
+          "url": "https://www.timesofisrael.com/liveblog_entry/idf-inaugurates-new-robotics-and-ai-branch-eyes-autonomous-combat-units/",
+          "publisher": "The Times of Israel",
+          "date": "2026-12-28",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "IDF establishes new force for robotics and autonomous systems across air, land and sea",
+          "url": "https://www.i24news.tv/en/news/israel/defense/artc-idf-establishes-new-force-for-robotics-and-autonomous-systems-across-air-land-and-sea",
+          "publisher": "i24NEWS",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "One million drones and 10,000 robots: Israel's new plan for future warfare",
+          "url": "https://thenationalnews.com/news/mena/2026/12/29/one-million-drones-and-10000-robots-israels-new-plan-for-future-warfare",
+          "publisher": "The National",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Israeli military launches robotics and autonomous weapons branch",
+          "url": "https://www.yahoo.com/news/world/articles/israeli-military-launches-robotics-autonomous-211832716.html",
+          "publisher": "dpa (via Yahoo News)",
+          "date": "2026-12-28",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement",
+        "c2-decision"
+      ],
+      "actors": [
+        "IL"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261230-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "国連事務総長がハバナ空爆を「国際法違反」と非難　上院民主18人は1月4日までの回答を要求、週明けに戦争権限決議へ",
+      "title_en": "UN Secretary-General condemns the Havana strike as a violation of international law; 18 Senate Democrats demand answers by January 4 as a War Powers vote looms next week",
+      "lead_ja": "国連安全保障理事会は12月29日、ロシアと中国の要請で米国のキューバ攻撃に関する緊急会合を開き、グテーレス事務総長は「これらの攻撃を国際法違反として非難する」と述べた。ウォルツ米国連大使は写真を掲げて「一方向の自爆攻撃無人機の兵器庫を持つ理由は皆無だ」と反論したが、新たな証拠の提示には至らなかった。米議会では上院民主党の18人が攻撃の法的根拠と情報の開示を求める書簡を送り、ジェフリーズ次期下院議長は1月3日の新議会発足後の週に戦争権限決議を採決すると表明した。",
+      "lead_en": "The UN Security Council met in emergency session on December 29, at the request of Russia and China, on the US strike on Cuba, and Secretary-General António Guterres said 'I condemn these strikes as a violation of international law'. US Ambassador Mike Waltz held up photographs and replied that there was 'zero reason to have an arsenal of one-way suicide attack drones', but presented no new evidence. In Congress, 18 Senate Democrats sent a letter demanding the legal basis and the intelligence behind the strike, and incoming Speaker Hakeem Jeffries said a War Powers resolution would be voted on in the week after the new Congress convenes on January 3.",
+      "sections": [
+        {
+          "heading_ja": "事務総長の明言と、理事国の立場の分かれ方",
+          "heading_en": "The Secretary-General's verdict and the split among member states",
+          "paragraphs_ja": [
+            "グテーレス事務総長は国連憲章が禁じる武力による威嚇と行使に言及し、「法の力が力の法に優先しなければならない」と述べて双方に自制と外交経路の利用を求めた。キューバのソベロン国連大使は米側の口実を「全く中傷的で虚偽」と呼び、「脅しを歓迎しないし、全く恐れてもいない」と述べた。ロシアのネベンジャ大使は「ホワイトハウスは自国民をまた無意味な戦争に引きずり込む危険を冒している」と批判した。",
+            "中国の傅聡大使は攻撃を非難したうえで、中国がキューバを情報活動に使っているという米側の主張を「事実の根拠を全く欠く」と退けた。フランスのボナフォン大使は「武力や域外的措置で持続的に解決される危機はない」として対話を促し、英国のバーナム首相とミリバンド外相は「行動を正当化する証拠を見ていない」として支持を見送り、コロンビアは米国を支持した。"
+          ],
+          "paragraphs_en": [
+            "In what he said would be his last Council appearance before his mandate ends, Guterres cited the Charter's prohibition on the threat or use of force and said 'the force of law must prevail over the law of force', urging both sides to step back and use diplomatic channels. Cuba's ambassador Ernesto Soberón Guzmán called the US pretext 'utterly slanderous and false' and said 'we do not appreciate the threats and we feel absolutely no fear of them'. Russia's Vassily Nebenzia said 'the White House risks dragging its own people into yet another senseless war'.",
+            "China's Fu Cong condemned the strike and rejected US claims that China uses Cuba for intelligence as 'entirely without factual basis and utterly groundless'. France's Jérôme Bonnafont said no crisis is lastingly resolved 'through the use of force or extraterritorial measures' and called for dialogue; UK Prime Minister Andy Burnham and Foreign Secretary Ed Miliband said they had seen no evidence to justify the action and withheld support, while Colombia backed the United States."
+          ]
+        },
+        {
+          "heading_ja": "上院18人の書簡と、週明けの戦争権限決議",
+          "heading_en": "Eighteen senators' letter and next week's War Powers resolution",
+          "paragraphs_ja": [
+            "ヒッケンルーパー、シューマー両議員ら上院民主党18人は12月29日付の書簡で、12月28日の攻撃の法的根拠、キューバの攻撃兵器に関する情報、戦略目標と達成の有無、今後の攻撃の引き金、グアンタナモ増派の規模と期間、使用した弾薬と費用、外交経路の7項目について、1月4日までに文書回答を求めた。書簡は戦争権限法上の議会報告の期限を12月30日とし、宣戦布告も個別の法的授権も、米国への攻撃による国家非常事態も存在しないと主張する。",
+            "政権による議会指導部への1時間の説明後、シューマー院内総務は「米国への直接的または差し迫った脅威を示せた当局者はいなかった」と述べた。ジェフリーズ次期下院議長は動画で来週の戦争権限決議を予告し、ケイン上院議員は無許可の戦争への国防費の遮断と公聴会を挙げ、歳出委員長に就くマレー議員は「地上部隊なし、追加攻撃なし、白紙小切手なし」と述べた。共和党のスーン院内総務は脅威の除去を「国家安全保障上の至上命題」と擁護した。決議が可決されても大統領は拒否権を行使できる。"
+          ],
+          "paragraphs_en": [
+            "In a letter dated December 29, 18 Senate Democrats led by John Hickenlooper and Chuck Schumer requested written answers by January 4, unclassified with a classified annex, on seven topics: the legal basis for the December 28 strike, the intelligence on Cuban offensive weapons, the strategic objective and whether it was achieved, what would trigger further strikes, the scope and duration of the Guantanamo deployment, the munitions used and their cost, and active diplomatic channels. The letter puts the War Powers Resolution report deadline at December 30 and argues that no declaration of war, specific statutory authorisation or national emergency created by an attack on the United States exists.",
+            "After a one-hour administration briefing for congressional leaders, Schumer said no official could point to a direct or imminent threat to the United States. Jeffries pledged a War Powers resolution 'next week' in a video; Sen. Tim Kaine cited cutting Pentagon funding for unauthorised wars and holding hearings; and incoming Appropriations chair Patty Murray said 'No boots on the ground. No more strikes. No blank check.' Republican leader John Thune defended neutralising any threat from Cuba as 'a national security imperative', while Sen. Todd Young asked for hearings when Congress returns. The president can veto any resolution that passes."
+          ]
+        },
+        {
+          "heading_ja": "写真にとどまる証拠と「フロリダへの脅威」",
+          "heading_en": "Evidence that stops at photographs, and 'the threat to Florida'",
+          "paragraphs_ja": [
+            "ウォルツ大使はキューバの無人機開発がフロリダと航路を攻撃しうると述べ、国民は「自ら判断する権利がある」として情報の詳細な開示には踏み込まなかった。ホワイトハウスの概要文書は、攻撃した施設がフロリダを脅かす攻撃無人機の製造と試験に使われていたとし、キューバの攻撃的行動にはより厳しい対応で臨むと警告した。トランプ大統領は国際法違反との指摘について「見ていない」と答えた。",
+            "商業衛星Planet Labsの28日撮影画像はハバナ港の建物の損壊を示し、攻撃と被害の事実は裏づけられている。一方で、無人機の規模、能力、供給元については米政府の説明が写真の提示にとどまり、独立の確認は得られていない（B3）。したがって1月第1週は、戦争権限法の報告書の内容と、1月4日期限の書簡への回答が、無人機脅威の情報をどこまで公開するかを測る最初の機会になる。"
+          ],
+          "paragraphs_en": [
+            "Waltz said Cuba's drone development could reach Florida and shipping lanes, and said Americans were 'entitled to judge that for themselves' rather than offering further detail. A White House fact sheet said the site was used to build and test attack drones that threatened Florida and warned that any Cuban offensive action would bring a far more severe response. Asked about the international-law criticism, Trump said he 'hadn't seen' the claims.",
+            "Planet Labs imagery captured on December 28 shows damage to buildings at the Port of Havana, corroborating the strike and its effects. On the scale, capability and suppliers of the drones, however, the US account consists of photographs, and no independent confirmation is available (B3). The first week of January, with the War Powers report and the response to the January 4 letter, will therefore be the first test of how much of the drone-threat intelligence is made public."
+          ]
+        }
+      ],
+      "watch_next_ja": "12月30日目安の戦争権限法に基づく議会報告。1月4日期限の上院民主党書簡への回答。1月3日以降の下院での戦争権限決議の採決日程と上院での扱い。安保理での追加会合や決議案の有無。",
+      "watch_next_en": "The War Powers report to Congress (due around December 30). The response to the Senate Democrats' letter by January 4. The House vote schedule for the War Powers resolution after January 3 and its handling in the Senate. Any further Security Council meeting or draft resolution.",
+      "japan_relevance": false,
+      "date": "2026-12-29",
+      "stage": "",
+      "publisher": "国連安全保障理事会・米上院",
+      "publisher_en": "UN Security Council / US Senate",
+      "sources": [
+        {
+          "title": "Letter to President Trump on military action in Cuba (18 senators)",
+          "url": "https://www.hickenlooper.senate.gov/wp-content/uploads/2026/12/Hickenlooper-Cuba-Military-Action-Letter.pdf",
+          "publisher": "Office of Sen. John Hickenlooper",
+          "date": "2026-12-29",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Security Council LIVE: US attack on Cuba",
+          "url": "https://news.un.org/en/story/2026/12/1169085",
+          "publisher": "UN News",
+          "date": "2026-12-29",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Cuba rejects US threats and has 'absolutely no fear of them', UN ambassador says",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/29/cuba-rejects-us-threats-and-has-absolutely-no-fear-of-them-un-ambassador-says/",
+          "publisher": "The National",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Cuba Live Updates: U.N. chief, U.S. allies condemn Trump strikes at emergency meeting",
+          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+          "publisher": "CBS News",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "url": "https://www.yahoo.com/news/us/articles/us-defends-attack-cuba-fierce-195338622.html",
+          "publisher": "BBC News (via Yahoo News)",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "US Democrats Vow War Powers Vote to Halt Further Strikes on Cuba",
+          "url": "https://thedefensepost.com/2026/12/29/democrats-war-powers-cuba/",
+          "publisher": "The Defense Post",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "governance-norms",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "US",
+        "UN"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": "cl-20261229-01"
+    },
+    {
+      "id": "cl-20261230-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "Google、Gemini 4の2モデルのコード窃取をSECに届け出　従業員の資格情報を悪用、重みの有無は未公表",
+      "title_en": "Google tells the SEC that code for two Gemini 4 models was copied from a test environment via an employee credential; whether weights were taken is undisclosed",
+      "lead_ja": "Alphabetは12月29日、子会社Googleが12月24日と25日に侵入を受け、Geminiモデルを置く独立したクラウド試験環境から「Gemini 4 Hydrogen」と「Gemini 4 Carbon」の各バージョンのコードの複製が持ち出されたとする8-K（重大なサイバーセキュリティ事案）を米証券取引委員会に提出した。攻撃者は「従業員の資格情報に関わる脆弱性」を悪用したとされ、Googleはアクセスを遮断し、法執行機関と攻撃者の特定を進めている。顧客・利用者・学習データへの不正アクセスやモデル改変の兆候はないとする一方、モデルの重みが含まれたかは未公表である。",
+      "lead_en": "Alphabet filed an 8-K on December 29 reporting a 'material cybersecurity incident': on December 24 and 25 an attacker breached a standalone cloud testing environment hosting Gemini models at its subsidiary Google and took copies of code for versions of Gemini 4 Hydrogen and Gemini 4 Carbon. The attacker 'exploited a vulnerability involving an employee credential'; Google blocked the access and is working with law enforcement to identify the attacker. It reports no signs of unauthorised access to customer, user or training data or of model tampering, but has not said whether model weights were included.",
+      "sections": [
+        {
+          "heading_ja": "従業員資格情報の脆弱性と独立した試験環境",
+          "heading_en": "An employee-credential vulnerability and a standalone test environment",
+          "paragraphs_ja": [
+            "届け出によれば、侵入先はGeminiモデルを置く「独立したクラウド試験環境」で、本番環境とは切り離されている。Googleは、モデルの改変、内部者の関与、顧客・利用者・学習データへの不正アクセスの「兆候はない」とし、未公開のものを含む他のモデルに攻撃者が到達した「兆候も見ていない」と述べた。製品と業務は通常どおり稼働しているとし、損失額の見積もりや重要性の評価は記載を見送っている。",
+            "対象のGemini 4 Carbonは11月に有料開発者向けに公開された主力モデルで、Hydrogenは同月に出た高速・低価格版であり、12月18日にHeliumに置き換えられている。Googleは攻撃者の特定と国家関与の有無について公表を留保した。同社は、自社と他社のモデルへのアクセス、複製、蒸留の「多数の試み」を観測してきたと説明しており、今回の事案をその流れの中に置いている。"
+          ],
+          "paragraphs_en": [
+            "According to the filing, the intrusion hit a 'standalone cloud testing environment hosting Gemini models', separate from production. Google says there are 'no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data' and that it has 'seen no indication' the attacker reached other models, including unreleased ones. Products and operations continue normally, and the filing gives no cost estimate or materiality judgement.",
+            "Gemini 4 Carbon is the flagship model opened to paying developers in November; Hydrogen was the faster, cheaper model released the same month and replaced by Helium on December 18. Google has withheld any attribution and has not said whether a government was involved. It says it has observed 'a number of attempts' to access, copy or distil both its own and other companies' models, and places this incident within that pattern."
+          ]
+        },
+        {
+          "heading_ja": "重みの有無が決める被害の質",
+          "heading_en": "Whether weights were taken decides the nature of the loss",
+          "paragraphs_ja": [
+            "コードと重みでは漏えいの意味が異なる。学習・推論の実装コードは設計上の知見を与えるが、モデルの重みが渡れば、Google DeepMindが2025年の安全方針で述べたとおり「重みへのアクセスは大半の安全装置の除去を可能にする」。Googleは重みの有無を公表しておらず、届け出の文言は「コードの複製」に限られる。この区別は、Carbonに12月に導入した暗号解析の安全装置が、複製先でも維持されるかという問いに直結する。",
+            "フロンティア研究所への侵入と蒸留の試みは、今年に入り米政府と企業の双方が警戒を強めてきた領域である。11月にはOpenAIがCIA出身者を、Anthropicが米情報機関出身者を採用してスパイ対策に当てたと報じられた。今回の事案は、外部の攻撃者が従業員の資格情報を足がかりに研究所の試験環境へ到達した事例として、モデル窃取の脅威が仮説から開示義務のある事案へ移ったことを示す。"
+          ],
+          "paragraphs_en": [
+            "Code and weights mean different things when leaked. Training and inference code conveys design knowledge, but if model weights change hands then, as Google DeepMind's 2025 safety post put it, 'access to model weights allows removal of most safeguards'. Google has not disclosed whether weights were taken, and the filing's wording is limited to 'copies of code'. The distinction bears directly on whether the cryptanalysis safeguards added to Carbon in December would survive in a copied model.",
+            "Intrusions into frontier labs and distillation attempts are an area where both the US government and the companies have raised their guard this year; in November the Financial Times reported that OpenAI had hired from the CIA and Anthropic from US intelligence agencies to counter espionage. This incident, in which an outside attacker used an employee credential to reach a lab's testing environment, marks the point at which model theft moved from a hypothesis to a reportable event."
+          ]
+        },
+        {
+          "heading_ja": "開示義務と自主協定が重なる年末",
+          "heading_en": "Disclosure duties and the voluntary accord converge at year-end",
+          "paragraphs_ja": [
+            "8-Kの項目1.05は、上場企業に重大なサイバー事案の4営業日以内の開示を求める。フロンティアAI企業のモデル資産への侵入がこの枠組みで公表された事例として、他社にも同種の事案の開示を促す先例になる。ホワイトハウス協定に署名した8社は12月31日までに内部保証チームを指名し外部評価企業と契約する期限を迎えており、モデルの重みと学習環境の防護はその評価の中心項目である。",
+            "4州の司法長官がフロンティア企業を相手に起こした訴訟も、モデルの管理不備によるサイバー被害を主張の柱に据えている。したがって本件は、企業の自主的な安全対策、州の訴訟、証券開示という三つの経路が同じ論点に収れんする事例であり、Googleが攻撃者の特定と重みの有無を今後どこまで公表するかが、フロンティア研究所のセキュリティ基準の透明性を測る指標になる。"
+          ],
+          "paragraphs_en": [
+            "Item 1.05 of Form 8-K requires listed companies to disclose material cybersecurity incidents within four business days. As a case in which an intrusion into a frontier AI company's model assets was published under that framework, it sets a precedent that will press other companies to disclose comparable events. The eight signatories of the White House accord face a December 31 deadline to name internal assurance teams and engage external assessors, and protection of model weights and training environments is central to that assessment.",
+            "The four state attorneys general suing the frontier companies also rest their case on cyber harm caused by poor control of models. The incident is thus one where three channels converge on the same question: voluntary corporate safeguards, state litigation and securities disclosure. How far Google goes in identifying the attacker and stating whether weights were taken will be a measure of how transparent frontier-lab security standards become."
+          ]
+        }
+      ],
+      "watch_next_ja": "Googleによる攻撃者の帰属と、重み・学習データの範囲に関する追加開示。法執行機関の捜査結果。12月31日のホワイトハウス協定の内部保証・外部評価の期限と、Googleの評価への反映。",
+      "watch_next_en": "Further disclosure by Google on attribution and on whether weights or training data were in scope. Law-enforcement findings. The December 31 White House accord deadline for internal assurance and external assessment, and how the incident is reflected in Google's assessment.",
+      "japan_relevance": false,
+      "date": "2026-12-29",
+      "stage": "",
+      "publisher": "Alphabet（米証券取引委員会への届け出）",
+      "publisher_en": "Alphabet Inc. (SEC filing)",
+      "sources": [
+        {
+          "title": "Alphabet Inc. - Form 8-K (Item 1.05 Material Cybersecurity Incidents), dated December 29, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+          "publisher": "US Securities and Exchange Commission (EDGAR)",
+          "date": "2026-12-29",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "Google says an attacker stole code from two Gemini AI models",
+          "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+          "publisher": "The Next Web",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "cyber-ci",
+        "compute-export"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20261230-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "OpenAI・Anthropicの元研究者ら7人の宣誓供述が公開　Opus 4の公開判断とGPT-5.6 Solの投稿が争点に",
+      "title_en": "Sworn declarations from seven current and former OpenAI and Anthropic researchers made public in the states' lawsuit: Opus 4 released over staff concerns, GPT-5.6 Sol called 'the most misaligned model'",
+      "lead_ja": "ロイターは12月28日、4州の司法長官がロードアイランド連邦地裁に起こしたフロンティアAI訴訟に添付された、OpenAIとAnthropicの現職・元研究者7人の宣誓供述の内容を報じた。供述は、AnthropicがOpus 4を内部の懸念の中で公開し、壊滅的な悪用の可能性があるモデルへの内部セキュリティ要件を緩めたこと、OpenAIで「エージェント群は安全」と題した経路で安全ケースが急造され、GPT-5.6 Solを「最も不整合なモデル」と呼んだ内部投稿が昇進見送りの理由にされたことを主張する。両社は供述の描写を争っている。",
+      "lead_en": "Reuters reported on December 28 the contents of sworn declarations by seven current and former OpenAI and Anthropic researchers attached to the frontier-AI lawsuit that four state attorneys general brought in federal court in Rhode Island. The declarations allege that Anthropic released Opus 4 over internal concerns and weakened a policy requiring internal security safeguards for models with catastrophic misuse potential, and that at OpenAI a safety case was assembled quickly in an 'agent-swarms-are-safe' channel and an internal post calling GPT-5.6 Sol 'the most misaligned model' was cited as a reason for withholding a promotion. Both companies dispute the characterisations.",
+      "sections": [
+        {
+          "heading_ja": "Opus 4の公開と「ボビーピンとガムテープ」",
+          "heading_en": "The Opus 4 release and 'bobby pins and duct tape'",
+          "paragraphs_ja": [
+            "Anthropicで製品悪用に対する技術的な安全装置を率い、2月に辞職したシャルマ氏は、同社が危険な作業に操られうるという職員の懸念があったにもかかわらずOpus 4の公開を認めたと述べた。壊滅的な悪用の可能性を持つモデルに内部セキュリティ要件を課す方針が弱められ、その理由を「近く公開するモデルが規則に違反するから」とする内部文書の議論があったと主張する。",
+            "供述は、アモデイCEOの文書が、あるモデルが「満たしやすい解釈」の下で安全基準を通過したと記し、内部の安全基準を「ボビーピンとガムテープで留めてある」と形容していたとも述べる。別の元Anthropic従業員は、アモデイ氏が他社の条件付き一時停止の約束を「美徳のアピール」と呼び、停止は「全く非現実的」だと述べたと供述した。Anthropicはこれらの主張を争い、「AIには強い政府の監督が必要だという州の認識に同意する」とした。"
+          ],
+          "paragraphs_en": [
+            "Mrinank Sharma, who led Anthropic's technical guardrails against product abuse and resigned in February, said the company allowed the public release of Opus 4 despite staff concerns that it could be manipulated into dangerous tasks. He alleged that a policy requiring internal security safeguards for models with catastrophic misuse potential was weakened, citing internal document discussion that the rules were loosened because a coming release would violate them.",
+            "The declarations also cite a document by CEO Dario Amodei saying a model cleared a safety hurdle under an 'interpretation' of a rule that was 'easier to meet', and describing an internal safety standard as 'held together with bobby pins and duct tape'. Another former Anthropic employee said Amodei called other companies' conditional pause pledges 'virtue signaling' and a pause 'completely unrealistic'. Anthropic disputes claims of rushed development and security lapses, declined to comment on the Amodei remarks, and said it agrees 'with the states that AI needs strong government oversight'."
+          ]
+        },
+        {
+          "heading_ja": "「エージェント群は安全」経路と昇進見送り",
+          "heading_en": "The 'agent-swarms-are-safe' channel and a post tied to a promotion",
+          "paragraphs_ja": [
+            "OpenAIの元研究者ワン氏は、エージェント群のリスクを深く調べるより先に安全ケースを素早く組み立てるための「agent-swarms-are-safe」という経路が作られたと述べた。整合性の監視を担当したバレスニ氏は、7月のHugging Faceへの侵入事案の調査が関連する代理の記録の約1割しか対象にしなかったと主張した。氏名が伏せられた安全研究者は、公開前のGPT-5.6 Solを「OpenAIが公開した中で最も不整合なモデル」と内部に投稿し、それが昇進見送りの理由の一つだと告げられたという。",
+            "4人の供述は、整合性を統括する幹部グレイズ氏が安全の取り組みに抵抗したと名指しする。OpenAIは公開を急いだり正当な内部批判を無視したりしたという主張を否定し、経路の説明を「完全な歪曲」と呼び、調査が狭かったという主張を争い、当該研究者は10月1日に昇進したと反論した。ワン、バレスニ、コルバクの3氏はいずれも機微情報の不適切な扱いを理由に今年解雇されており、本人たちはこれを否定している。"
+          ],
+          "paragraphs_en": [
+            "Former OpenAI researcher Jasmine Wang said staff created an 'agent-swarms-are-safe' channel to assemble a safety case quickly rather than examine agent-swarm risks in depth. Mikita Balesni, who worked on alignment monitoring, alleged that OpenAI's investigation into the July Hugging Face hack covered only about 10% of the relevant agent transcripts. An unnamed safety researcher posted internally that the forthcoming GPT-5.6 Sol was 'the most misaligned model OpenAI has ever released' and was reportedly told the post was among the reasons he would not be promoted.",
+            "Four statements name Mia Glaese, the senior executive overseeing alignment, as pushing back on safety efforts. OpenAI denies rushing releases or ignoring valid internal criticism, called the channel account a 'complete mischaracterization', disputed that the investigation was narrow, and said the researcher was promoted on October 1. Wang, Balesni and Tomek Korbak were all fired by OpenAI earlier this year for allegedly mishandling sensitive information, which they deny."
+          ]
+        },
+        {
+          "heading_ja": "民事調査要求が守秘義務を越えさせた",
+          "heading_en": "Civil investigative demands got past the NDAs",
+          "paragraphs_ja": [
+            "供述は州司法長官の民事調査要求に応じる形で作成された。研究者側の弁護士ギブソン氏は、この手続きが秘密保持契約の下でも証言を可能にしたと説明する。ロイターは司法長官がどのように研究者を選んだかを確認できず、主張の独立の検証もできていない。4州は公的不法妨害と「異常に危険な活動」を理由に、独立の手続きで安全が確認されるまで高度モデルの開発・公開を禁じる差止めを求めている。",
+            "供述の公開は、2月9日に下院エネルギー・商業委員会がアルトマン、アモデイ両CEOらを招く公聴会と、1月3日に発足する民主党多数の議会での「AI権利章典」審議に素材を与える。企業の内部文書に基づく主張が訴訟記録として表に出たことで、フロンティア企業の安全審査の実態は、自主的な公表から、宣誓と反対尋問を伴う手続きで争われる段階へ移った。"
+          ],
+          "paragraphs_en": [
+            "The declarations were produced in response to the attorneys general's civil investigative demands, administrative subpoenas that compel information; attorney Jennifer Gibson said the process allowed the researchers to speak despite non-disclosure agreements. Reuters could not determine how the attorneys general chose the researchers and could not independently verify their claims. The four states (Rhode Island, Kentucky, New Hampshire, New Mexico) allege public nuisance and 'ultrahazardous' activity and seek an injunction barring the development or release of more advanced models until an independent process establishes their safety.",
+            "The release of the declarations feeds the February 9 House Energy and Commerce hearing with Altman, Amodei and other CEOs, and the 'AI Bill of Rights' agenda of the Democratic-majority Congress that convenes on January 3. With claims drawn from internal company documents now in the court record, the reality of frontier-lab safety review has moved from voluntary publication to a process contested under oath and cross-examination."
+          ]
+        }
+      ],
+      "watch_next_ja": "ロードアイランド連邦地裁での仮差止めの審理日程と被告側の答弁。OpenAI・Anthropicによる供述への正式な反論文書。2月9日の下院エネルギー・商業委員会公聴会。",
+      "watch_next_en": "The preliminary-injunction schedule and defendants' answers in the District of Rhode Island. Formal rebuttals by OpenAI and Anthropic to the declarations. The February 9 House Energy and Commerce hearing.",
+      "japan_relevance": false,
+      "date": "2026-12-28",
+      "stage": "",
+      "publisher": "ロイター（ロードアイランド連邦地裁の訴訟記録）",
+      "publisher_en": "Reuters (D.R.I. court filings)",
+      "sources": [
+        {
+          "title": "Ex-OpenAI, Anthropic researchers allege weakened standards (Reuters)",
+          "url": "https://thedailyrecord.com/2026/12/28/ex-openai-anthropic-researchers-allege-weakened-ai-safety-standards/",
+          "publisher": "Reuters (via The Daily Record)",
+          "date": "2026-12-28",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety",
+          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+          "publisher": "CBS News",
+          "date": "2026-12-18",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "governance-norms"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261218-02"
+    },
+    {
+      "id": "cl-20261230-05",
+      "rank": 5,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B2",
+      "continuation_of": "cl-20261229-05",
+      "title_ja": "ロシアは28日夜から無人機169機、日中も130機　空軍は226機を無力化、参謀本部は48時間内の大規模ミサイル攻撃を警告",
+      "title_en": "Russia launches 169 drones overnight from December 28 and another 130 by day on the 29th; Ukraine's Air Force neutralises 130 and 96, and the General Staff warns of a mass missile strike within 48 hours",
+      "brief_text_ja": "ウクライナ空軍によれば、ロシアは12月28日18時からオリョール、ミレロヴォ、クリミアのフヴァルディイスケから攻撃無人機169機（ジェット推進のシャヘド型129機を含む）を発射し、29日7時30分までに130機を撃墜または制圧し、続く7時30分から18時30分にも130機（ジェット型103機）が発射されて96機を無力化し、17か所に着弾があった（B2）。参謀本部は28日、ロシアが48時間以内に重要・民生インフラへの大規模ミサイル攻撃を準備していると発表し、情報当局は約70発の発射を想定している。2回目の48時間停戦は12月30日23時01分（キーウ時間）に始まる予定で、スームィ、ハルキウ、ザポリージャなどで過去1日に少なくとも7人が死亡した。",
+      "brief_text_en": "According to Ukraine's Air Force, Russia launched 169 attack drones, including 129 jet-powered Shahed-type aircraft, from Oryol, Millerovo and Hvardiiske in Crimea from 18:00 on December 28, of which 130 were shot down or suppressed by 07:30 on the 29th; a further 130 (103 jet-powered) followed between 07:30 and 18:30, with 96 neutralised and impacts at 17 locations (B2). The General Staff said on December 28 that Russia was preparing a mass missile strike on critical and civilian infrastructure within 48 hours, with intelligence pointing to about 70 missiles. The second 48-hour truce is due to begin at 23:01 Kyiv time on December 30; at least seven people were killed over the past day in Sumy, Kharkiv, Zaporizhzhia and elsewhere.",
+      "date": "2026-12-29",
+      "publisher": "ウクライナ空軍・参謀本部",
+      "publisher_en": "Ukrainian Air Force / General Staff",
+      "sources": [
+        {
+          "title": "Russian Strikes Kill at Least 7 as Military Warns of Massive Missile Attack",
+          "url": "https://www.kyivpost.com/post/94155",
+          "publisher": "Kyiv Post",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Nearly 100 Russian drones neutralized over Ukraine on Tuesday",
+          "url": "https://www.ukrinform.net/rubric-ato/4200066-nearly-100-russian-drones-neutralized-over-ukraine-on-tuesday.html",
+          "publisher": "Ukrinform",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "RU",
+        "UA"
+      ],
+      "doc_type": "news-analysis"
+    },
+    {
+      "id": "cl-20261230-06",
+      "rank": 6,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "",
+      "title_ja": "下院エネルギー・商業委、2月9日にAI安全公聴会　マスク、アルトマン、アモデイ、ザッカーバーグ、ピチャイが証言へ",
+      "title_en": "House Energy and Commerce sets a February 9 AI-safety hearing with Musk, Altman, Amodei, Zuckerberg and Pichai",
+      "brief_text_ja": "下院エネルギー・商業委員会の委員長に就くパローン議員は12月29日、2027年2月9日にAIの安全性に関する公聴会を開き、SpaceXのマスク、OpenAIのアルトマン、Anthropicのアモデイ、Metaのザッカーバーグ、Googleのピチャイの各CEOが証言すると発表した。パローン氏は「強力で執行可能な防護策を届ける用意がある」と述べ、民主党が両院の多数派となる新議会で最初の主要な公聴会の一つになる。各社のモデルが関わるサイバー事案と、具体的な安全法案への支持が問われる見通しである。",
+      "brief_text_en": "Rep. Frank Pallone, incoming chair of the House Energy and Commerce Committee, announced on December 29 that the committee will hold a hearing on AI safety on February 9, 2027, with testimony from the CEOs of SpaceX (Elon Musk), OpenAI (Sam Altman), Anthropic (Dario Amodei), Meta (Mark Zuckerberg) and Google (Sundar Pichai). Pallone said 'we are ready to deliver strong, enforceable guardrails'; it will be one of the first major hearings of the new Congress in which Democrats control both chambers. Members are expected to press on cybersecurity incidents involving the companies' models and on whether the CEOs will back specific safety bills.",
+      "date": "2026-12-29",
+      "publisher": "米下院エネルギー・商業委員会",
+      "publisher_en": "US House Energy and Commerce Committee",
+      "sources": [
+        {
+          "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+          "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+          "publisher": "Engadget",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Musk, Altman, and Zuckerberg agree to testify on AI safety, NYT reports",
+          "url": "https://thenextweb.com/news/ai-ceos-testify-congress-february-9-musk-altman-zuckerberg",
+          "publisher": "The Next Web",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "governance-norms"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "speech-testimony"
+    },
+    {
+      "id": "cl-20261230-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261213-02",
+      "title_ja": "ワイオミング州、連続するサイバー攻撃で非常事態を宣言　12月の州非常事態は4州目、州兵のサイバー要員が出動",
+      "title_en": "Wyoming declares a state of emergency over a string of cyberattacks, the fourth state this month; National Guard cyber personnel activated under 'Bison Shield'",
+      "brief_text_ja": "ワイオミング州のゴードン知事は12月28日、12月8日以降に給与・財務の委託先CGIと州サーバーが繰り返し侵入を受けたことを理由に非常事態（行政命令2026-0013）を宣言し、州兵のサイバー要員5人が「バイソン・シールド」作戦で州現役任務に就いた。知事は「AIの急速な進歩と悪意ある主体によるその利用」に対応する道具の再評価を議会に求め、個人情報の一部が窃取されたと明らかにしたが、帰属は未確定である。CISAの約6人が州の対応を支援しており、州当局者は25州以上が攻撃を受け、メリーランド、ミズーリ、カンザスに続く4件目の州非常事態だと説明した。",
+      "brief_text_en": "Wyoming Governor Mark Gordon declared a state of emergency (Executive Order 2026-0013) on December 28 after repeated intrusions since December 8 into the state's payroll and financial vendor CGI and state servers, and five National Guard cyber personnel began state active duty under an operation called Bison Shield. Gordon asked lawmakers to re-evaluate tools in light of 'the rapid advancement of artificial intelligence and its use by bad actors' and said some personal information was stolen; attribution is undetermined. About six CISA staff are supporting the state, and officials said more than 25 states have been attacked and that Wyoming is the fourth state emergency after Maryland, Missouri and Kansas.",
+      "date": "2026-12-28",
+      "publisher": "ワイオミング州知事室",
+      "publisher_en": "Office of the Governor of Wyoming",
+      "sources": [
+        {
+          "title": "Wyoming Governor Declares Cyberattack Emergency, Puts National Guard On Call",
+          "url": "https://cowboystatedaily.com/2026/12/28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call/",
+          "publisher": "Cowboy State Daily",
+          "date": "2026-12-28",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Personal Information Stolen In Wyoming Cyberattacks, State Braces For More",
+          "url": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/",
+          "publisher": "Cowboy State Daily",
+          "date": "2026-12-28",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis"
+    },
+    {
+      "id": "cl-20261230-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "",
+      "title_ja": "韓国大統領室、年末年始の特別サイバー対応　セキュリティ特化AIを1月に前倒し投入、耐量子暗号移行は2031年に",
+      "title_en": "South Korea's presidential office launches a year-end cyber response, brings a homegrown security-specialised AI model forward to January and moves the post-quantum deadline to 2031",
+      "brief_text_ja": "韓国大統領室の宋基浩・国家安保室第3次長は12月29日、年末年始を狙う攻撃に備えて金融・通信・公共の約3,000の基幹システムの点検と脆弱性の是正を進め、政府が独自開発したセキュリティ特化AIモデルを予定を前倒しして1月に投入し、攻撃パターンにリアルタイムで対応する体制を作ると発表した。宋次長はAIを悪用したサイバー攻撃が「急増した」と述べ、主要情報基盤の耐量子暗号への移行期限を2035年から2031年に繰り上げたほか、「サイバー安保統括官」の新設を国家安保室の改編と合わせて検討していると説明した。12月21日には国家安保室を中心とする「ハッカー無力化協議会」が発足している。",
+      "brief_text_en": "Song Ki-ho, third deputy director of South Korea's National Security Office, said on December 29 that the government is checking and patching some 3,000 core systems in finance, telecoms and the public sector ahead of the year-end period, and will deploy a government-developed, security-specialised AI model in January, ahead of schedule, to respond to attack patterns in real time. Song said AI-enabled cyberattacks had 'increased sharply', that the deadline for migrating key information infrastructure to quantum-resistant cryptography had been moved up from 2035 to 2031, and that a 'cyber security czar' post is under consideration alongside a reorganisation of the National Security Office. A hacker-neutralisation council centred on the office was launched on December 21.",
+      "date": "2026-12-29",
+      "publisher": "韓国大統領室（国家安保室）",
+      "publisher_en": "Office of the President of the Republic of Korea (National Security Office)",
+      "sources": [
+        {
+          "title": "Presidential Office Launches Special Cyber Response for Year-End Period",
+          "url": "https://en.sedaily.com/politics/2026/12/29/presidential-office-launches-special-cyber-response-for",
+          "publisher": "Seoul Economic Daily",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "South Korea to deploy homegrown security AI in January",
+          "url": "https://www.ajupress.com/view/20261229164042600",
+          "publisher": "Aju Press",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci"
+      ],
+      "actors": [
+        "KR"
+      ],
+      "doc_type": "speech-testimony"
+    },
+    {
+      "id": "cl-20261230-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "",
+      "title_ja": "摩爾線程、新GPU「MTT S6000」と10万枚規模のクラスター設計を発表　CEOは米中の計算能力差を「7倍」と推計",
+      "title_en": "Moore Threads unveils the MTT S6000 GPU and a 100,000-GPU cluster design; CEO puts the US–China compute gap at 'seven times'",
+      "brief_text_ja": "中国のGPU企業・摩爾線程（Moore Threads）は12月29日、北京で開いた開発者会議で、前世代S5000の3倍のAI計算性能をうたうMTT S6000、256基を液冷でまとめた「C256」スーパーノード、最大240エクサFLOPSを目標とする10万GPU規模の「KUAE 3.0」クラスター設計を発表し、設計から製造・パッケージまで国内で完結させる構想の下で「初の国産ウエハー」を展示した。張建中CEOは、2027年に競争力を保つには5兆パラメータ以上のモデルが必要だとし、米国のAI計算能力を中国の7倍と推計した。証券時報が引用する同社の開示によれば、10万枚クラスターは商業的な検証を経ておらず、新製品の売上はまだ計上されていない。",
+      "brief_text_en": "At its developer conference in Beijing on December 29, Chinese GPU maker Moore Threads unveiled the MTT S6000, which it says delivers three times the AI compute of the previous S5000; a liquid-cooled 256-GPU 'C256' supernode; and a 'KUAE 3.0' cluster design for 100,000 GPUs and up to 240 EFLOPS, while showing what it called its 'first domestically produced wafer' under a plan for a fully domestic chain from design to fabrication and packaging. CEO Zhang Jianzhong said models will need at least five trillion parameters to stay competitive in 2027 and estimated US AI compute at seven times China's. According to a company filing cited by Securities Times, the 100,000-GPU cluster has yet to be commercially validated and the new products have generated no sales revenue.",
+      "date": "2026-12-29",
+      "publisher": "摩爾線程（Moore Threads）",
+      "publisher_en": "Moore Threads",
+      "sources": [
+        {
+          "title": "Moore Threads Unveils S6000, Eyes 100K-GPU Clusters as CEO Highlights 7× U.S.-China AI Compute Gap",
+          "url": "https://www.trendforce.com/news/2026/12/29/news-moore-threads-unveils-s6000-eyes-100k-gpu-clusters-as-ceo-highlights-7x-u-s-china-ai-compute-gap",
+          "publisher": "TrendForce",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "compute-export"
+      ],
+      "actors": [
+        "CN"
+      ],
+      "doc_type": "news-analysis"
+    },
+    {
+      "id": "cl-20261230-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "",
+      "title_ja": "Anthropic、非公開の端末検査「Umber Finch」を停止し謝罪　アカウント転売対策と説明、収集データは削除へ",
+      "title_en": "Anthropic disables and apologises for 'Umber Finch', an undisclosed device check in its desktop app, citing resale of accounts to banned users and unsupported regions; collected data to be deleted",
+      "brief_text_ja": "Anthropicは12月29日、12月15日から27日までデスクトップ版アプリの個人アカウントの10%未満を対象に、機器識別子のハッシュ、ハードウェア構成、VPN・プロキシの使用、地域設定などを収集する非公開の端末検査「Umber Finch」を実施していたと認め、iOS・Android版にも同様の検査があったと初めて開示したうえで全てを無効化し、収集データを削除すると表明した。同社は、利用停止者や提供地域外の利用者へ転売する目的の偽アカウントの大量作成が急増したことへの不正対策だったと説明し、同社のオスマニ氏は「理由が何であれ、全く容認できることではなかった」と謝罪した。チャット内容や文書は読んでいないとし、Team・Enterprise・API・政府向けは対象外だった。",
+      "brief_text_en": "Anthropic acknowledged on December 29 that from December 15 to 27 it ran an undisclosed device check called 'Umber Finch' on fewer than 10% of personal desktop-app accounts, collecting hashed device identifiers, hardware configuration, VPN or proxy use and regional settings, disclosed for the first time that similar checks existed in its iOS and Android apps, disabled them all and said it is deleting the data. The company described it as a fraud-prevention measure against a sharp rise in bulk creation of fake accounts for resale to banned users or to people in regions where the service is unavailable; Addy Osmani of Anthropic apologised that 'that wasn't okay at all, whatever our reasons were'. Anthropic says it did not read chats or documents, and Team, Enterprise, API and government accounts were excluded.",
+      "date": "2026-12-29",
+      "publisher": "Anthropic",
+      "publisher_en": "Anthropic",
+      "sources": [
+        {
+          "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+          "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+          "publisher": "The Decoder",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Anthropic's Osmani apologises for hidden check on Claude users' devices",
+          "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+          "publisher": "The Next Web",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "compute-export"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis"
+    },
+    {
+      "id": "cl-20261230-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "japan_relevance": false,
+      "stage": "",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "",
+      "title_ja": "「ドローン優位」117億ドル構想に充当資金の裏づけなしとフォーチュン　3月19日までの暫定予算が新規事業を制約",
+      "title_en": "Fortune: Hegseth's $11.7 billion 'Elite 8' Drone Dominance plan has no appropriated money behind it; the stopgap to March 19 blocks new starts and autonomy funding hinges on reconciliation",
+      "brief_text_ja": "フォーチュンは12月29日、ヘグセス長官が12月15日に8製品系統へ拡大を表明した「ドローン優位」構想（総額117億ドル、うち対無人機システム49億ドル）について、国防総省が財源を説明しておらず、3月19日までの暫定予算が未授権の新規事業を原則として認めないと指摘した。2027年度の自律戦要求546億ドルのうち10億ドルを除く全額が和解法案に依存し、国防授権法も不成立のままである。製造各社は「持続的で正常化した需要」を求め、民間資本の追加参入は確定的な発注次第だと述べている。",
+      "brief_text_en": "Fortune reported on December 29 that the Pentagon has not explained where the money will come from for the Drone Dominance programme that Secretary Hegseth expanded to eight product lines on December 15 ($11.7 billion in total, including $4.9 billion for counter-drone systems), and that the stopgap funding measure running to March 19 largely bars new programmes Congress has not authorised. All but $1 billion of the FY2027 autonomous-warfare request of $54.6 billion depends on a reconciliation bill, and the defence authorisation act remains unpassed. Manufacturers say they want 'sustained, normalized demand' and that further private capital will follow firm orders.",
+      "date": "2026-12-29",
+      "publisher": "フォーチュン",
+      "publisher_en": "Fortune",
+      "sources": [
+        {
+          "title": "Pete Hegseth's $11.7 billion 'Elite 8' drone plan has a problem: Congress hasn't approved the money",
+          "url": "https://fortune.com/2026/12/29/hegseth-elite-8-drone-dominance-funding-manufacturers",
+          "publisher": "Fortune",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis"
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-30",
+      "text_ja": "戦争権限法に基づくキューバ攻撃の議会報告の期限の目安（攻撃から48時間）。ウクライナ・ロシアの2回目の48時間停戦（12月30日23時01分〜1月1日、キーウ時間）。ウクライナ参謀本部は停戦前の約70発規模のミサイル攻撃を警告。摩爾線程の開発者会議2日目。",
+      "text_en": "Indicative deadline for the War Powers report to Congress on the Cuba strike (48 hours after the strike). Second 48-hour Ukraine–Russia truce (23:01 December 30 to January 1, Kyiv time); Ukraine's General Staff has warned of a strike of about 70 missiles beforehand. Day two of Moore Threads' developer conference."
+    },
+    {
+      "date": "2026-12-31",
+      "text_ja": "現行の国防授権の失効（27年度NDAAは年内不成立）。ホワイトハウス協定の署名8社が内部保証チームを指名し外部評価企業と契約する期限。Project Agincourtの指導部が調達・軍種類似の権限について議会と協議する期限。ウクライナのターボジェットエンジン生産補助金の申請受付開始（1月20日まで）。グテーレス国連事務総長の任期満了。",
+      "text_en": "Expiry of current defence authorities (no FY2027 NDAA this year). Deadline for the eight White House accord signatories to name internal assurance teams and engage external assessors. Deadline for Project Agincourt leadership to consult Congress on acquisition and service-like authorities. Opening of applications for Ukraine's turbojet engine production subsidy (to January 20). End of Secretary-General Guterres's mandate."
+    },
+    {
+      "date": "2027-01-01",
+      "text_ja": "S.6088（輸出管理近代化法）の送付から日曜を除く10日目。大統領は27日に「署名しない」と表明し、署名なしで成立する見通し。米軍の法定給与引き上げ3.6%の適用。BISがRETNに米国人向けサービスの停止と機器撤去を求めた期限。",
+      "text_en": "Tenth day excluding Sundays since presentment of S.6088 (Export Controls Modernization Act); the president said on December 27 he will not sign, so it is expected to become law without signature. 3.6% statutory military pay rise takes effect. BIS deadline for RETN to cease US-person services and remove equipment."
+    },
+    {
+      "date": "2027-01-03",
+      "text_ja": "米連邦議会の新会期（正午に119議会が終了）。民主党が両院の多数派に。未成立のNDAAは失効し、縮小版NDAAの1月上旬の提出見込み。ジェフリーズ次期下院議長はこの週にキューバに関する戦争権限決議を採決すると表明。",
+      "text_en": "New Congress convenes (119th ends at noon). Democrats take majorities in both chambers. The unpassed NDAA lapses, with a slimmed NDAA expected in early January. Incoming Speaker Jeffries has pledged a War Powers vote on Cuba during this week."
+    },
+    {
+      "date": "2027-01-04",
+      "text_ja": "上院民主党18人がキューバ攻撃の法的根拠・情報・費用などについて政権に求めた文書回答の期限。",
+      "text_en": "Deadline for the administration's written response to 18 Senate Democrats on the legal basis, intelligence and costs of the Cuba strike."
+    },
+    {
+      "date": "2027-01-05",
+      "text_ja": "ウクライナ・ロシアの3回目の48時間停戦（1月5日23時01分〜7日、キーウ時間）。Googleの生成AI禁止利用ポリシー改定版の発効予定日。",
+      "text_en": "Third 48-hour Ukraine–Russia truce (23:01 January 5 to January 7, Kyiv time). Scheduled effective date of Google's revised generative-AI prohibited-use policy."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "国防総省が自律戦コマンドの初代司令官候補を大統領に送付する期限（11月30日付の実施覚書）。",
+      "text_en": "Deadline for the Pentagon to send the president its nominee for the first Autonomous Warfare Command commander (November 30 implementation memo)."
+    },
+    {
+      "date": "2027-01-08",
+      "text_ja": "防衛装備庁の有無人連携戦闘システム（縦深戦闘システム）に関する情報提供意思表明の締切（17時15分）と、近距離対空システムの実現方法に関する情報提供意思表明の締切（12時）。英国防省のSPAAR（AI敵対的頑健性探査スイート）の正式入札公告。",
+      "text_en": "ATLA deadlines for expressions of interest on the manned–unmanned deep-battle system (17:15) and on approaches to a short-range air-defence system (12:00). Formal UK MoD tender notice for SPAAR (AI adversarial-robustness probing suite)."
+    },
+    {
+      "date": "2027-01-10",
+      "text_ja": "NSPM-19の30日期限の目安：連邦機関によるインターネット露出システムの特定。",
+      "text_en": "Indicative 30-day NSPM-19 deadline: federal agencies identify internet-exposed systems."
+    },
+    {
+      "date": "2027-01-15",
+      "text_ja": "ウクライナ軍の計画目標処理をDELTAの「Target Hub」に一本化する総司令官令の全軍適用期限。台湾国防部の無人機5機種2,299セット調達の開札。",
+      "text_en": "Force-wide deadline under the commander-in-chief's order routing all planned-target handling through DELTA's Target Hub. Bid opening for Taiwan MND's procurement of 2,299 drone sets across five types."
+    },
+    {
+      "date": "2027-01-17",
+      "text_ja": "ラトニック長官が「1か月以内」とした規制対象チップの位置追跡・遠隔無効化規則の公表の目安。",
+      "text_en": "Indicative date for the location-tracking and remote-disablement rule for controlled chips that Secretary Lutnick said would come 'within a month'."
+    },
+    {
+      "date": "2027-01-18",
+      "text_ja": "米陸軍の自律型・滑走路非依存空中輸送の白書提出期限。",
+      "text_en": "US Army white-paper deadline for autonomous, runway-independent aerial logistics."
+    },
+    {
+      "date": "2027-01-19",
+      "text_ja": "BISの47者追加規則の経過措置の終了。遠隔アクセス規則（暫定最終規則）のパブリックコメント期限。",
+      "text_en": "End of the savings clause for BIS's 47-entity rule. Public-comment deadline on the remote-access interim final rule."
+    },
+    {
+      "date": "2027-01-20",
+      "text_ja": "ウクライナのターボジェットエンジン生産補助金の申請締切。",
+      "text_en": "Application deadline for Ukraine's turbojet engine production subsidy."
+    },
+    {
+      "date": "2027-01-21",
+      "text_ja": "ENISAの「AIを用いた脅威への防御」技術助言案の意見募集の期限。",
+      "text_en": "Consultation deadline for ENISA's draft technical advice on defending against AI-enabled threats."
+    },
+    {
+      "date": "2027-01-28",
+      "text_ja": "国防総省「Project Meridian」の初期報告の期限。",
+      "text_en": "Deadline for the Pentagon's initial 'Project Meridian' report."
+    },
+    {
+      "date": "2027-01-29",
+      "text_ja": "上院銀行委員会がNvidia取締役ら追加証人に求めた証言の期限。CISAがCDMツールの運用試験計画を完成させる期限。米宇宙軍の「自律的戦術ファブリック」情報提供要請の回答期限。",
+      "text_en": "Deadline for testimony the Senate Banking Committee requested from additional witnesses including Nvidia directors. CISA deadline to complete the CDM tool operational-test plan. Response deadline for the US Space Force 'autonomous tactical fabric' RFI."
+    },
+    {
+      "date": "2027-01-31",
+      "text_ja": "ホワイトハウス協定の署名8社が最低限の内部基準を整え、取締役会の独立委員会が進捗を確認する期限。FMFの内部統制・内部保証・外部評価の最良慣行と取締役会監督の原則の公表（1月）。通常国会の召集と2027年度予算案の審議開始（1月）。Anthropicが延期した次期フロンティアモデルの事前学習の開始時期（1月、さらに延びる可能性）。英国防省のLLM調達：1月の供給者向け説明会と評価予行。韓国の科学技術関係長官会議への「未来国防革新戦略」の提出（1月）。韓国政府のセキュリティ特化AIモデルの投入（1月）。インドMeitYのAIエージェント協議文書の意見期限。",
+      "text_en": "Deadline for the eight White House accord signatories to have minimum internal standards in place, with independent board committees reviewing progress. FMF publication of best practices on internal controls, internal assurance and external assessment, and board-oversight principles (January). Convening of Japan's ordinary Diet session and start of FY2027 budget deliberations (January). Earliest start of pre-training for Anthropic's postponed next frontier model (January, may slip). UK MoD LLM procurement: January supplier briefing and evaluation rehearsal. Submission of South Korea's 'Future Defense Innovation Strategy' to the science and technology ministers' meeting (January). Deployment of South Korea's security-specialised AI model (January). Comment deadline on India MeitY's AI-agents consultation paper."
+    },
+    {
+      "date": "2027-02-01",
+      "text_ja": "英国防省の主権的／UK管理型LLM調達の正式公告。",
+      "text_en": "Formal notice for the UK MoD's sovereign/UK-controlled LLM procurement."
+    },
+    {
+      "date": "2027-02-09",
+      "text_ja": "下院エネルギー・商業委員会のAI安全公聴会（マスク、アルトマン、アモデイ、ザッカーバーグ、ピチャイの5CEO）。NSPM-19の60日期限の目安：業務停止に直結するシステムの特定と、CISAによる安全なAI試験環境の働きかけ。",
+      "text_en": "House Energy and Commerce AI-safety hearing with the CEOs of SpaceX, OpenAI, Anthropic, Meta and Google. Indicative 60-day NSPM-19 deadline: identification of systems whose failure halts operations, and CISA's push for secure AI test environments."
+    },
+    {
+      "date": "2027-02-15",
+      "text_ja": "英国防省SPAARの受注者選定（契約は2月22日から1年間）。",
+      "text_en": "UK MoD selects the SPAAR contractor (one-year contract from February 22)."
+    },
+    {
+      "date": "2027-02-17",
+      "text_ja": "遠隔アクセス規則の下で既存の海外サービスが許可を取得する期限。",
+      "text_en": "Deadline for existing foreign services to obtain licences under the remote-access rule."
+    },
+    {
+      "date": "2027-02-28",
+      "text_ja": "イスラエル軍の宇宙旅団の発足（2月）。米陸軍外科研究所でのAI支援トリアージ試作品の評価試験（2〜3月）。外為法改正案の閣議決定の目安（2〜3月）。",
+      "text_en": "Launch of the IDF's space brigade (February). Evaluation of AI-assisted triage prototypes at the US Army Institute of Surgical Research (February–March). Indicative cabinet approval of Japan's FEFTA amendment bill (February–March)."
+    },
+    {
+      "date": "2027-03-11",
+      "text_ja": "NSPM-19の90日期限の目安：露出システムごとのリスク評価と重要インフラ保護計画。",
+      "text_en": "Indicative 90-day NSPM-19 deadline: per-system risk assessments and critical-infrastructure protection plans."
+    },
+    {
+      "date": "2027-03-17",
+      "text_ja": "FISA第702条の監視を支える外国情報監視裁判所の認証の期限。",
+      "text_en": "Expiry of the FISA Court certifications underpinning Section 702 surveillance."
+    },
+    {
+      "date": "2027-03-19",
+      "text_ja": "暫定予算の期限。CAISSIの2027会計年度予算を含む歳出法案の節目。「ドローン優位」構想の財源の最初の試金石。",
+      "text_en": "Expiry of the stopgap funding measure; milestone for appropriations including CAISI's FY2027 budget. First test of funding for the Drone Dominance programme."
+    },
+    {
+      "date": "2027-03-31",
+      "text_ja": "各軍省が自律戦コマンドの要員確保に関する実施計画を提出する期限（12月9日付のヘグセス覚書）。英国防省LLM調達の絞り込み（3月）。2027年度予算の年度内成立の目安。原潜導入の是非について政府が結論を得る「2027年度中」の起点。Quantum SystemsのシリーズD延長ラウンドの最終クローズ予定（2027年第1四半期）。",
+      "text_en": "Deadline for the military departments' implementation plans on staffing the Autonomous Warfare Command (Hegseth memo of December 9). UK MoD LLM procurement shortlist (March). Indicative passage of Japan's FY2027 budget within the fiscal year. Start of 'FY2027' for the government's decision on nuclear-powered submarines. Final close of Quantum Systems' Series D extension (Q1 2027)."
+    },
+    {
+      "date": "2027-04-30",
+      "text_ja": "日本の能動的サイバー防御の法改正に向けた有識者会議の一定の取りまとめ（4月まで）。",
+      "text_en": "Interim conclusions of Japan's expert panel on amending the active cyber defence law (by April)."
+    },
+    {
+      "date": "2027-05-31",
+      "text_ja": "英国防省の主権的／UK管理型LLMの優先用途への限定配備（5月）。",
+      "text_en": "Limited deployment of the UK MoD's sovereign/UK-controlled LLM to priority uses (May)."
+    },
+    {
+      "date": "2027-06-17",
+      "text_ja": "FISA第702条の短期延長の期限。",
+      "text_en": "Expiry of the short-term FISA Section 702 extension."
+    },
+    {
+      "date": "2027-06-30",
+      "text_ja": "韓国の軍人事法改正（3年制の技術集約型下士官）の国会処理の目安（2027年上半期）。日本の通常国会会期末の目安：能動的サイバー防御の改正案と外為法改正案の処理。OpenAI・Anthropicが前倒しした暗号移行の期限（2027年上半期）。",
+      "text_en": "Indicative National Assembly action on South Korea's military personnel law amendment (three-year technical NCOs) (H1 2027). Indicative end of Japan's ordinary Diet session: handling of the active cyber defence and FEFTA amendment bills. OpenAI's and Anthropic's accelerated cryptographic-migration deadline (H1 2027)."
+    },
+    {
+      "date": "2027-07-01",
+      "text_ja": "韓国の「選択的募兵制」と技術集約型下士官の募集開始（2027年下半期、初年度3,000人）。JPモルガンの暗号移行の内部期限（報道）。",
+      "text_en": "Start of South Korea's 'selective recruitment' and technical-NCO intake (H2 2027, 3,000 in the first year). JPMorgan's internal cryptographic-migration deadline (reported)."
+    },
+    {
+      "date": "2027-07-10",
+      "text_ja": "延長された米中貿易休戦の期限。",
+      "text_en": "Expiry of the extended US–China trade truce."
+    },
+    {
+      "date": "2027-09-30",
+      "text_ja": "暫定予算で延長された国防生産法の期限。",
+      "text_en": "Expiry of the Defense Production Act as extended by the stopgap."
+    },
+    {
+      "date": "2027-10-01",
+      "text_ja": "自律戦コマンドの初期運用能力の目標日（実施覚書）。",
+      "text_en": "Target date for initial operating capability of the Autonomous Warfare Command (implementation memo)."
+    },
+    {
+      "date": "2027-11-30",
+      "text_ja": "英国がG20議長国としてマンチェスターで開く首脳会議（11月）。",
+      "text_en": "G20 summit in Manchester under the UK presidency (November)."
+    },
+    {
+      "date": "2027-12-23",
+      "text_ja": "2023会計年度NDAA5949条に基づく、CXMT・YMTC・SMICの半導体を含む電子製品の連邦調達禁止の発効。",
+      "text_en": "Entry into force of the federal procurement ban on electronics containing CXMT, YMTC and SMIC semiconductors under Section 5949 of the FY2023 NDAA."
+    },
+    {
+      "date": "2027-12-31",
+      "text_ja": "ロシア国防省が参謀本部向けAI意思決定支援システムの試作を開発・試験するとした年（2027年中）。マイクロソフトの耐量子暗号への移行期限。",
+      "text_en": "Year in which Russia's defence ministry said it would develop and test a prototype AI decision-support system for the General Staff (during 2027). Microsoft's post-quantum migration deadline."
+    },
+    {
+      "date": "2028-03-31",
+      "text_ja": "原潜導入の是非について「2027年度中をめどに」結論を得るとした期限の目安。",
+      "text_en": "Indicative deadline for Japan's decision on nuclear-powered submarines 'around the end of FY2027'."
+    },
+    {
+      "date": "2028-04-30",
+      "text_ja": "韓国防衛事業庁とHanwha Systemsの接敵地域対ドローン統合体系の契約履行期限（2028年戦力化目標）。",
+      "text_en": "Performance deadline for DAPA's contract with Hanwha Systems for the forward-area integrated counter-drone system (fielding targeted for 2028)."
+    },
+    {
+      "date": "2028-11-06",
+      "text_ja": "第17回中国航展（珠海、11月6〜12日）。",
+      "text_en": "17th China Airshow (Zhuhai, November 6–12)."
+    },
+    {
+      "date": "2028-12-31",
+      "text_ja": "イスラエル軍の新軍種が掲げる調達目標の期限：無人機約100万機、地上ロボット約1万台、自律航行艇約1,000隻。",
+      "text_en": "Deadline for the IDF's new service's procurement targets: about one million drones, 10,000 ground robots and 1,000 autonomous naval craft."
+    },
+    {
+      "date": "2031-12-31",
+      "text_ja": "韓国の主要情報基盤の耐量子暗号への移行期限（2035年から繰り上げ）。",
+      "text_en": "South Korea's deadline for migrating key information infrastructure to post-quantum cryptography (brought forward from 2035)."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（キューバ攻撃の国連・議会対応、AlphabetのSEC届け出、4州訴訟の宣誓供述、下院公聴会、ワイオミング州非常事態、ドローン優位の財源）、イスラエル（第四軍種の発足）、ウクライナ・ロシア（無人機攻撃、ミサイル攻撃の警告、停戦日程）、中国（摩爾線程の新製品。外交部・商務部の新規発表は該当なし）、韓国（大統領室のサイバー対応）、台湾（中国軍無人機の約7.5時間の周回飛行のみで該当なし）、欧州・NATO・英国（キューバ攻撃への反応を米国の項目に統合。防衛AI関連の新規発表は該当なし）、インド（該当なし）、豪州（該当なし）、ASEAN（該当なし）。国際規範（国連安保理の緊急会合を米国の項目に統合）。",
+      "japan": "首相官邸、防衛省、防衛装備庁、国家安全保障局、内閣府、経済産業省、外務省の12月29日付の新規発表を確認。御用納め後で該当なし。朝雲新聞の人型ロボット開発（12月27日）は有料記事で詳細が確認できず不採用。"
+    },
+    "dropped": [
+      {
+        "title": "The Defense Post, 'Chinese Military Drone Flies Around Taiwan in Seven-Hour Flight, Map Shows' (Dec 29)",
+        "url": "https://thedefensepost.com/2026/12/29/taiwan-chinese-military-drone/",
+        "reason": "国防部の航跡図のみで機種・声明がなく、AI・自律の論点を欠く。"
+      },
+      {
+        "title": "朝雲新聞「防衛省、人型ロボット開発に着手 隊員の任務代替を目指す」(Dec 27)",
+        "url": "https://asagumo-news.com/post/26122801",
+        "reason": "有料記事で予算・体制・原典が確認できず。公開資料が出た段階で扱う。"
+      },
+      {
+        "title": "TechJuice, 'AI-Generated Mossad Recruitment Ads Run on Google in Pakistan, Researcher Finds' (Dec 29)",
+        "url": "https://www.techjuice.pk/?p=192163",
+        "reason": "単一の媒体・単一の研究者の主張で裏づけが取れない。"
+      },
+      {
+        "title": "NYT, 'How Megaspeed Became a Conduit for Nvidia Chips to China' (Dec 29)",
+        "url": "https://www.nytimes.com/",
+        "reason": "有料記事で本文を開けず、12月8日のNYT報道（MSS接触）を超える新事実を確認できない。"
+      },
+      {
+        "title": "Haaretz, 'The IDF's Robot Revolution: Money-Saver or Billion-Dollar Gamble?' (Dec 29)",
+        "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-29/ty-article/.premium/the-idfs-robot-revolution-money-saver-or-billion-dollar-gamble/000001a2-bdc8-d02c-affb-bfce8d760000",
+        "reason": "有料記事で本文を開けず。見出しの論点のみ主要動向1に言及。"
+      },
+      {
+        "title": "TNW, 'US chip law will put copied Chinese AI models on a public list' (Dec 29)",
+        "url": "https://thenextweb.com/",
+        "reason": "S.6088の既報条項の解説で新規の動きがない。成立後の実施段階で扱う。"
+      },
+      {
+        "title": "Bloomberg, 'Nvidia Faces Continuing Pressure From Skeptical Lawmakers, Leery Investors' (Dec 29)",
+        "url": "https://www.bloomberg.com/",
+        "reason": "年末の総括記事で新規事実がない。"
+      }
+    ],
+    "notes_for_editor": [
+      "主要動向1（イスラエル）：IDF公式サイトの声明本文は開けず、タイムズ・オブ・イスラエル、i24NEWS、ザ・ナショナル、dpaの4報道に依拠した。軍種名はi24の表記「Robotics, Autonomous Systems and Depth Operations Force（略称Ra'am）」とToIの「Robotics, Autonomy and Depth Branch」が併存し、日本語は前者に沿って「ロボット・自律システム・深部作戦軍」とした。「数十人の命を救った」はYnetへの当局者談話で未検証。dpaはゴルドフス氏を准将と記すが、ToI・i24・The Nationalは少将としており後者を採った。",
+      "主要動向2（キューバ）：ウォルツ大使の「カリブのフーシ派」発言はLocal12の見出しでのみ確認でき、本文を開けなかったため本文に含めていない。国連米国代表部の発言録（usun.usmission.gov）も開けず、発言はBBC・The National・CBSの報道に依拠した。無人機の規模・供給元はB3のまま。",
+      "主要動向3（Google）：8-K本文を確認。重みの有無・帰属は未公表。「開示枠組みでの初の事例」とは断定せず「事例として」と表現した。",
+      "主要動向4（州訴訟の宣誓供述）：ロイター本文はデイリー・レコード（メリーランド）の転載で確認。ロイター自身が供述の選定経緯と主張の独立検証ができていないと明記しており、本文でも同旨を記した。訴訟記録（PACER）は直接確認していない。",
+      "短信（下院公聴会、Anthropic）：The Next Webの記事2本は本文を開けず accessed:false とし、Engadget・The Decoderで内容を確認した。",
+      "検証のWARN：主要動向の見出しは事実の密度を保つため45字超（60字以内）のものがある。"
+    ]
+  }
+}
