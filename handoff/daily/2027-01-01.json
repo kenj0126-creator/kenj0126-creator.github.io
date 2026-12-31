@@ -1,0 +1,1085 @@
+{
+  "edition_date": "2027-01-01",
+  "generated_at": "2027-01-01T06:25:00+09:00",
+  "window_from": "2026-12-31T06:30:00+09:00",
+  "edition_title_ja": "置き換える暗号の名指しと、無競争・単独応札が問う軍事AI調達",
+  "edition_title_en": "Naming the cryptography to replace, and the no-bid and single-bid tests of military AI procurement",
+  "edition_dek_ja": "米政府は危うい算法と期限を示し、SpaceX契約と台湾の艦載無人機は競争と検証を問われる。",
+  "edition_dek_en": "Washington names the at-risk algorithms and a deadline, while the Pentagon's SpaceX agreement and Taiwan's ship-based drones face questions of competition and verification.",
+  "lead_points_ja": [
+    "年の最終日、米政府はAI研究所の発見で危うくなった暗号を初めて名指しして期限を切り、同じ週に表面化した国防総省のSpaceX無競争契約と台湾の艦載無人機の単独応札は、軍事AIの調達が競争と検証の手続きで試される段階に入ったことを示した。中国は米報告への定型の反論と新年演説の計算基盤への言及で応じた。",
+    "ODNI、ONCD、NSA、CISA、NISTは12月30日、DSA、旧式ディフィー・ヘルマン群、ペアリング型楕円曲線暗号を「直ちに」緩和する対象とし、P-256やEd25519は速やかな移行対象とした。NISTは384ビット未満の曲線の新規使用を2027年末で認めない日程に改め、従来の2035年から8年前倒しした。高官は「比較的低資源の攻撃」と述べ、他国による再現の有無は語らなかった。",
+    "国防総省AI局が9月22日にSpaceXと結んだ無競争協定は上限28億3,771万ドル、拠出済み2,000万ドルで、4023条の実験購入権限に基づく。8日後にマスク氏がProject Meridianの共同座長に就き、監察総監の監査と連邦諮問委員会法訴訟が並行する。",
+    "中国国防部は米軍事力報告を「誤導的」とし、習主席は新年演説で国産AI計算クラスターの整備と建軍100年の国防近代化に触れ、台湾には前年より抑えた表現を使った。台湾では海軍の280機・360億台湾ドルの艦載無人機入札が漢翔1社で不成立となり、立委がV-BATの事故歴と海自機の水没を挙げて仕様見直しを求めた。",
+    "ウクライナ参謀本部は新年停戦の最初の21時間でロシアの違反3,940件（無人機攻撃3,142件）を数え（B3）、Anthropicのアモデイ氏は2027年の最優先を安全保障に置くと表明した。韓国は無人捜索車両Block-Iの開発完了と国防データカタログの公開を示し、米陸軍は3D地形図作成（上限16億ドル）とM-SHORAD増分4の調達案を出した。"
+  ],
+  "lead_points_en": [
+    "On the year's last day, the US government named for the first time the cryptography weakened by AI-lab discoveries and set a deadline, while the Pentagon's no-bid SpaceX agreement and the single bid for Taiwan's ship-based drones, both surfacing the same week, show military AI procurement entering a phase tested by competition and verification procedures. China answered the Pentagon report with a formulaic rebuttal and a New Year address that cited domestic compute.",
+    "On December 30, ODNI, ONCD, NSA, CISA and NIST listed DSA, deprecated Diffie-Hellman groups and pairing-based elliptic-curve cryptography for immediate mitigation, with P-256 and Ed25519 to be transitioned quickly. NIST moved the disallow date for curves below 384 bits to end-2027, eight years earlier than 2035. Officials called it a \"fairly low-resource attack\" and declined to say whether rivals have reproduced it.",
+    "The Pentagon AI office's noncompetitive agreement with SpaceX, signed September 22, carries a $2,837,710,000 ceiling with $20 million obligated, under section 4023 experimental-purchase authority. Eight days later Musk became co-leader of Project Meridian; an inspector-general audit and a Federal Advisory Committee Act lawsuit run in parallel.",
+    "China's defence ministry called the Pentagon report \"misleading\", and Xi's New Year address cited domestic AI computing clusters and defence modernisation in the PLA's centenary year while using softer language on Taiwan than a year ago. In Taiwan, the Navy's 280-aircraft, NT$36 billion ship-based drone tender failed with AIDC as the only bidder, and a legislator cited V-BAT's accident record and the JMSDF loss in demanding revised specifications.",
+    "Ukraine's General Staff counted 3,940 Russian violations (3,142 drone strikes) in the first 21 hours of the New Year truce (B3); Anthropic's Amodei put security first for 2027. South Korea completed its Block-I unmanned reconnaissance vehicle and will open a defence data catalogue, and the US Army issued a draft $1.6 billion 3D-mapping solicitation and the M-SHORAD Increment 4 call."
+  ],
+  "items": [
+    {
+      "id": "cl-20270101-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 3,
+      "title_ja": "米5機関、AI研究所の発見で危うくなった暗号を名指し　DSAなど3群は「直ちに」、P-256は2027年末で新規使用を終了",
+      "title_en": "Five US agencies name the cryptography weakened by AI-lab discoveries: DSA and two other families \"immediately\", P-256 barred for new use after 2027",
+      "lead_ja": "米国の国家情報長官室、国家サイバー長官室、NSA、CISA、NISTは12月30日、12月2日の共同声明の続報として、国内のフロンティア研究所による数学的発見で危うくなった暗号方式を初めて具体的に示した。DSA、旧式のディフィー・ヘルマン群（IKE群22・23・24）、ペアリング型楕円曲線暗号を「直ちに」緩和する対象とし、P-256やEd25519を含む384ビット未満の楕円曲線は速やかな移行対象とした。NISTは同じ曲線の新規使用を2027年12月31日で認めない日程に改め、10月の計画から大幅に前倒しした。",
+      "lead_en": "On December 30, ODNI, the Office of the National Cyber Director, NSA, CISA and NIST followed up their December 2 joint statement by naming, for the first time, the cryptography weakened by mathematical discoveries at US frontier labs. DSA, deprecated Diffie-Hellman groups (IKE groups 22, 23 and 24) and pairing-based elliptic-curve cryptography are to be mitigated \"immediately\"; elliptic curves below 384 bits, including P-256 and Ed25519, are to be transitioned quickly. NIST has rewritten its schedule so that those curves are disallowed for new use after December 31, 2027, far earlier than its October plan.",
+      "sections": [
+        {
+          "heading_ja": "三つの算法群と「直ちに」の中身",
+          "heading_en": "Three algorithm families and what \"immediately\" means",
+          "paragraphs_ja": [
+            "続報の声明は、12月2日の共同声明が名指しを避けた対象を三つの群に絞った。電子記録の署名に使われるDSA、鍵合意に使われる旧式のディフィー・ヘルマン群（IKE群22・23・24）、そしてペアリング型の楕円曲線暗号である。これらを使う組織は、承認済みの暗号への更新、補完的な統制の追加、全面更新までの保護層の追加のいずれかを直ちに講じるべきだとした。優先順位は、算法と露出が同じなら高価値資産を先とし、長期の秘匿が必要な情報、信頼と認証に関わる鍵、インターネットに面した系、移行に要する時間を考慮するよう求めている。",
+            "匿名で記者団に説明した政府高官は、研究所が見つけた手法について、公開要素から秘密鍵を導く一方向計算の近道であり、量子計算機を必ずしも要しないと述べ、「我々はこれを比較的低資源の攻撃と見ている」と語った。重要インフラで最も懸念されるのはDSAであり、政府は数年前から段階的廃止を進めてきたが、運用者がなお依存している可能性があるとして、インターネット接続系を優先するよう促した。声明は、12月2日以降「我々の評価は変わっていない」とし、6月署名の大統領令14412号を根拠に挙げた。"
+          ],
+          "paragraphs_en": [
+            "The follow-up narrows what the December 2 statement left unnamed to three families: DSA, used to sign electronic records; deprecated Diffie-Hellman groups (IKE groups 22, 23 and 24), used for key agreement; and pairing-based elliptic-curve cryptography. Organisations using them should immediately update to approved cryptography, add compensating controls, or add protective layers until a full update is possible. With algorithms and exposure equal, high-value assets come first, weighing long-term confidentiality, trust and authentication keys, internet-facing systems and the time a transition takes.",
+            "Senior officials briefing reporters anonymously described the labs' technique as a shortcut through the one-way mathematics that derives a private key from public components, one that does not necessarily require a quantum computer: \"we view this as a fairly low-resource attack comparatively.\" DSA is the main concern for critical infrastructure; the government began phasing it out years ago, but operators may still depend on it, so internet-connected systems should be prioritised. The statement says the assessment \"has not changed\" since December 2 and cites Executive Order 14412 of June 2026."
+          ]
+        },
+        {
+          "heading_ja": "P-256・Ed25519に2027年末の期限",
+          "heading_en": "A 2027 cutoff for P-256 and Ed25519",
+          "paragraphs_ja": [
+            "第四の群である広く使われる楕円曲線については、NSAのサイバーセキュリティ勧告とNIST・CISAの指針に従って速やかに移行するよう求め、P-384とP-521を除く素体上の曲線、すなわちEC DH P-256、EC DSA P-256、Ed25519などを対象に挙げた。高官の一人は、P-384とP-521への信頼は変わらないと述べた。国家安全保障システムはCNSA 2.0へ移行し、それが実現するまではCNSA 1.0を使うとした。",
+            "NISTは暗号算法移行の一覧表を改め、384ビット未満の楕円曲線（P-256、P-224、Ed25519）を現時点で非推奨とし、2027年12月31日以降は新規の署名や鍵生成に使えない「不許可」とした。10月27日に公表したIR 8547が示した「2030年以降に非推奨、2035年以降に不許可」から、期限は8年早まった。P-384、P-521、Ed448、2048ビット以上のRSAと安全素数ディフィー・ヘルマンは2028年まで許容され、2032年末で不許可となる。ML-KEM-768とML-DSA-65を既定の置き換えとし、既存の署名の検証は引き続き認める。"
+          ],
+          "paragraphs_en": [
+            "For the fourth family, the widely used elliptic curves, the agencies call for a quick transition in line with NSA's cybersecurity advisory and NIST and CISA guidance, listing prime-field curves other than P-384 and P-521 — EC DH P-256, EC DSA P-256 and Ed25519 among them. One official said confidence in P-384 and P-521 is unchanged. National security systems are to move to CNSA 2.0, using CNSA 1.0 until that is feasible.",
+            "NIST revised its algorithm-transition tables: elliptic curves below 384 bits (P-256, P-224, Ed25519) are deprecated now and \"disallowed\" for new signatures and new keys after December 31, 2027. That is eight years earlier than the schedule in IR 8547, published October 27, which had them deprecated after 2030 and disallowed after 2035. P-384, P-521, Ed448, RSA of 2048 bits or more and safe-prime Diffie-Hellman remain acceptable through 2028 and are disallowed after 2032. ML-KEM-768 and ML-DSA-65 are the default replacements, and verification of existing signatures remains permitted."
+          ]
+        },
+        {
+          "heading_ja": "12月2日声明からの前進と残る未公開",
+          "heading_en": "What moved since December 2, and what stays unpublished",
+          "paragraphs_ja": [
+            "12月2日の声明と、それに同調したNSAの国家安全保障システム向け即時移行勧告は、危うい方式を名指ししなかった。今回の算法指定により、企業と各国政府は棚卸しの対象を具体的に定められるようになった。一方で、攻撃手法そのものと、ニューヨーク・タイムズが伝えたAnthropic研究者の試算（楕円曲線暗号の解読費用は数億〜数十億ドル）を裏づける技術的な詳細は、引き続き非公開である。高官は、中国など他国が同じ発見を再現したかについての回答を控えた。",
+            "したがって、移行の圧力は米国の国家安全保障系から民間と同盟国へ広がる段階に入った。EUの工程表は重要インフラに2030年末までの猶予を与えており、米国の2027年末という新期限との差は、国境をまたぐ製品や認証の設計に影響する。日本を含む各国の暗号政策当局が、P-256とEd25519の扱いを米国に合わせるかどうかが次の焦点になる。"
+          ],
+          "paragraphs_en": [
+            "The December 2 statement, and NSA's accompanying call for immediate migration of national security systems, named no algorithms. The new list lets companies and governments scope their inventories concretely. The attack technique itself, and the technical basis for the Anthropic researchers' estimate reported by The New York Times (hundreds of millions to billions of dollars to break elliptic-curve cryptography), remain unpublished. Officials declined to say whether China or another rival has reproduced the discoveries.",
+            "The pressure to migrate is therefore moving from US national security systems to the private sector and allies. The EU roadmap gives critical infrastructure until the end of 2030, and the gap with the new US cutoff of end-2027 will shape cross-border products and certifications. Whether cryptographic authorities in Japan and elsewhere align their treatment of P-256 and Ed25519 with the US timetable is the next question."
+          ]
+        }
+      ],
+      "watch_next_ja": "NISTのSP 800-131A Rev.3とIR 8547 Rev.1の改訂版の公表時期。1月31日のホワイトハウス協定の内部保証体制の期限。EU・日本（CRYPTREC、NISC）の暗号移行工程表の見直しの有無。",
+      "watch_next_en": "Timing of NIST's revised SP 800-131A Rev. 3 and IR 8547 Rev. 1. The January 31 deadline for internal assurance under the White House accord. Whether the EU and Japan (CRYPTREC, NISC) revisit their migration roadmaps.",
+      "japan_relevance": false,
+      "date": "2026-12-30",
+      "stage": "announced",
+      "publisher": "米国家情報長官室・国家サイバー長官室・NSA・CISA・NIST",
+      "publisher_en": "ODNI, ONCD, NSA, CISA and NIST",
+      "sources": [
+        {
+          "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+          "url": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography",
+          "publisher": "CISA",
+          "date": "2026-12-30",
+          "kind": "primary",
+          "accessed": false
+        },
+        {
+          "title": "US officials detail cryptography most at risk from recent AI labs' discoveries",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
+          "publisher": "Nextgov/FCW",
+          "date": "2026-12-30",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "U.S. Government Offers Joint Follow-Up Statement on Post-Quantum Cryptography",
+          "url": "https://thequantuminsider.com/2026/12/31/u-s-government-offers-join-follow-up-statement-on-post-quantum-cryptography",
+          "publisher": "The Quantum Insider",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "NSA names encryption at risk from AI, and much of the web relies on it",
+          "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027",
+          "publisher": "The Next Web",
+          "date": "2026-12-30",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "NIST Deprecates P-256 and Ed25519 With a 2027 Cutoff",
+          "url": "https://postquantum.com/security-pqc/nist-deprecates-p256-ed25519/",
+          "publisher": "PostQuantum.com",
+          "date": "2026-12-30",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "US Names Encryption Methods to Replace First After AI Lab Discoveries",
+          "url": "https://militaryai.ai/us-names-encryption-methods-to-replace-first-after-ai-lab-discoveries/",
+          "publisher": "Military AI",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "cyber-ci"
+      ],
+      "actors": [
+        "US",
+        "EU",
+        "JP"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261204-02"
+    },
+    {
+      "id": "cl-20270101-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "国防総省AI局、SpaceXと上限28.4億ドルの無競争契約を9月に締結　実験購入権限を使い、拠出済みは2,000万ドル",
+      "title_en": "Pentagon AI office signed a no-bid SpaceX agreement in September with a $2.84 billion ceiling under experimental-purchase authority; $20 million obligated",
+      "lead_ja": "国防総省の最高デジタル・AI局が2026年9月22日にSpaceXと無競争の協定を結び、全オプション行使時の上限が28億3,771万ドルに達することが、連邦調達記録の公開を受けて12月29日以降に明らかになった。協定は合衆国法典第10編4023条の実験購入権限に基づき、現時点の拠出は2,000万ドルにとどまる。締結の8日後にヘグセス長官はマスク氏を将来戦研究「Project Meridian」の共同座長に紹介しており、監視団体と調達法の専門家は権限の使い方と利益相反の審査を問題にしている。",
+      "lead_en": "Federal procurement records that surfaced from December 29 show that the Pentagon's Chief Digital and AI Office signed a noncompetitive agreement with SpaceX on September 22, 2026, with a ceiling of $2,837,710,000 if every option is exercised. The agreement rests on the experimental-purchase authority of 10 U.S.C. §4023, and only $20 million has been obligated so far. Eight days after signing, Secretary Hegseth introduced Elon Musk as co-leader of the future-of-warfare study Project Meridian, and watchdogs and procurement scholars are questioning the use of the authority and the handling of conflicts of interest.",
+      "sections": [
+        {
+          "heading_ja": "4023条の実験購入と上限額の開き",
+          "heading_en": "Section 4023 purchases and the gap to the ceiling",
+          "paragraphs_ja": [
+            "協定番号HQ0883269E038の件名は「SpaceX実験購入（4023）」で、製品役務コードはサービスとして提供されるソフトウェアを示すが、SpaceXが何を納めるかは記録に書かれていない。拠出済みは2,000万ドル、2028年4月29日までの現行価値は9億1,500万ドル、2031年4月29日までの上限は28億3,771万ドルである。国防総省の高官は、最初の2,000万ドルの段階を終えた後に事業を修正または終了できると説明している。",
+            "4023条は2025年12月18日成立の2026年度国防授権法1831条で対象が広げられ、要件を満たす実験購入は通常の競争要件を免れる。国防総省の高官は監視団体Midas Projectに対し、「授与前に複数の事業者と接触し、能力、容量、価格を徹底的に評価した」と述べたが、他の事業者名と試験対象は明かさなかった。調達記録はSpaceXの提供物を特定せず、評価の中身も非公開のままである。",
+            "Military.comは、7月にウォール・ストリート・ジャーナルが伝えたSpaceXの軍向けAI計算能力の販売交渉と、「極秘データセンター」に触れたStarshield AI基盤チームの求人23件を挙げつつ、協定との関係を示す公的記録はないとする。Midas Projectの集計では、同局が2024年5月から2026年9月に結んだ61件のうち無競争はSpaceXの2件を含む少数で、今回の上限は次点のGoogleのGenAI.mil向け協定（2日後に締結、上限5億ドル）の5倍を超える。ジョージ・ワシントン大学のティリップマン教授は「実験用に設計された法律で巨額の資金を扱っている」と評した。"
+          ],
+          "paragraphs_en": [
+            "Agreement HQ0883269E038 is titled \"SpaceX Experimental Purchases (4023)\"; its product service code points to software delivered as a service, but the record does not say what SpaceX provides. $20 million is obligated, the current value through April 29, 2028 is $915 million, and the ceiling through April 29, 2031 is $2,837,710,000. A Pentagon official says the programme can be modified or ended after the first $20 million phase.",
+            "Section 4023 was broadened by section 1831 of the FY2026 NDAA, signed December 18, 2025, and qualifying experimental purchases are exempt from ordinary competition requirements. A Pentagon official told the Midas Project that the office \"engaged multiple vendors prior to award to thoroughly evaluate capacity, capability, and pricing\", without naming them or saying what is being tested. The record identifies no deliverable, and the evaluation itself remains unpublished.",
+            "Military.com points to a July Wall Street Journal report on SpaceX talks to sell AI computing capacity to the military and to 23 job postings for a Starshield AI infrastructure team that mention \"Top Secret data centers\", while noting that no public record ties them to the agreement. By the Midas Project's count, SpaceX's two agreements are among the few noncompeted awards out of 61 the office signed between May 2024 and September 2026, and the ceiling is more than five times the next-largest — Google's GenAI.mil agreement, signed two days later with a $500 million ceiling. George Washington University's Jessica Tillipman called it \"a huge amount of money, with a statute designed for experimental use\"."
+          ]
+        },
+        {
+          "heading_ja": "Project Meridianと監察・訴訟の交錯",
+          "heading_en": "Project Meridian, the audit and the lawsuit",
+          "paragraphs_ja": [
+            "9月30日、ヘグセス長官はマスク氏を将来戦の研究「Project Meridian」の共同座長として紹介した。研究はMITREが運営し、初期報告の期限は1月28日である。国防総省はNPRに対し、分析はMITREが担い利益相反の防護措置を適用すると説明し、Military.comも協定とマスク氏の起用を結びつける公的記録はないとする。一方で、監視団体3者は11月2日に同研究が連邦諮問委員会法に違反し助言で利益を得うる人物を含むと提訴しており、政府は却下を申し立て、裁判所は11月23日に記録の保全を命じた。",
+            "国防総省監察総監は11月20日、同種の協定の授与手続きの監査を開始している。協定の11日前に成立した「秘密支出停止法」は、その他取引協定を3年以内にUSAspending.govへ報告するよう求める。今回の公開は、軍の調達記録を90日遅れで掲載する運用の結果であり、民主党が両院の多数を握る1月3日以降の議会では、4023条の使い方とAI調達の透明性が初期の監視課題に加わる公算が大きい。"
+          ],
+          "paragraphs_en": [
+            "On September 30, Hegseth introduced Musk as co-leader of Project Meridian, a study on the future of warfare run by MITRE with initial findings due January 28. The Pentagon told NPR that MITRE conducts the analysis and applies conflict-of-interest safeguards, and Military.com likewise finds no public record linking the agreement to Musk's selection. Three watchdog groups sued on November 2, arguing the study violates the Federal Advisory Committee Act and includes people who could profit from its advice; the government has moved to dismiss, and a judge ordered records preserved on November 23.",
+            "The Pentagon inspector general opened an audit on November 20 into how such agreements are awarded. The Stop Secret Spending Act, enacted eleven days before the agreement, requires other transaction agreements to be reported on USAspending.gov within three years. The disclosure itself results from the 90-day delay applied to military procurement records, and once Democrats hold both chambers from January 3, the use of section 4023 and the transparency of AI procurement are likely to join the early oversight agenda."
+          ]
+        }
+      ],
+      "watch_next_ja": "1月28日のProject Meridian初期報告。国防総省監察総監の監査結果の時期。新議会の軍事委員会・監視委員会での4023条とAI調達に関する質問状。USAspending.govへの追加記録の掲載。",
+      "watch_next_en": "Project Meridian's initial report on January 28. Timing of the inspector general's audit findings. Oversight letters on section 4023 and AI procurement from the new Congress. Further records posted to USAspending.gov.",
+      "japan_relevance": false,
+      "date": "2026-12-29",
+      "stage": "awarded",
+      "publisher": "米国防総省最高デジタル・AI局（調達記録と報道）",
+      "publisher_en": "Pentagon Chief Digital and AI Office (procurement records, via media)",
+      "sources": [
+        {
+          "title": "DoD Gave SpaceX $2.84B No-Bid Deal Days Before Naming Elon Musk to New War Panel",
+          "url": "https://www.military.com/dod-gave-spacex-2-84b-no-bid-deal-days-before-naming-elon-musk-to-new-war-panel",
+          "publisher": "Military.com",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Pentagon AI Office Reportedly Awarded Elon Musk's SpaceX a No-Bid Deal Worth Up to $2.84B Through 2031",
+          "url": "https://www.ibtimes.co.uk/pentagon-ai-office-reportedly-awarded-elon-musks-spacex-no-bid-deal-worth-284b-through-2031-1842152",
+          "publisher": "International Business Times UK",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "SpaceX Lands Pentagon AI Office's Largest Deal Under Testing Law That Skips Bids",
+          "url": "https://militaryai.ai/spacex-lands-pentagon-ai-offices-largest-deal-under-testing-law-that-skips-bids/",
+          "publisher": "Military AI",
+          "date": "2026-12-30",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "SpaceX's $2.84 billion Pentagon contract only commits $20 million",
+          "url": "https://theinference.org/article/pentagon-s-ai-office-awarded-spacex-a-no-bid-deal-worth-up-to-2-84-billion",
+          "publisher": "The Inference",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "c2-decision"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20270101-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "中国国防部、米軍事力報告を「誤導的」と反論　習主席は新年演説で国産AI計算クラスターの整備と国防近代化に言及",
+      "title_en": "China's defence ministry calls the Pentagon report \"misleading\"; Xi's New Year address cites domestic AI computing clusters and defence modernisation",
+      "lead_ja": "中国国防部の張暁剛報道官は12月31日の定例会見で、米国防総省が29日に公表した2026年版の中国軍事力報告を「誤導的」と断じ、「存在しない『中国軍事脅威』を誇張して騒ぎ立てるものだ」と述べた。同日夜、習近平国家主席は新年演説で、国産AI計算クラスターが相次いで整備され大規模モデルが前進していると述べ、人民解放軍の建軍100年にあたる2027年に国防と軍の近代化を進めると語った。台湾については「より多くの台湾同胞が両岸関係の平和的発展に加わることを望む」とし、前年の「統一は止められない」より抑えた表現になった。",
+      "lead_en": "At the December 31 regular briefing, defence ministry spokesperson Zhang Xiaogang called the Pentagon's 2026 China Military Power Report, released on the 29th, \"misleading\" and said it exists \"to hype a 'China military threat' that does not exist\". That evening Xi Jinping's New Year address said domestic AI computing clusters are being built one after another and large models continue to advance, and pledged to push defence and military modernisation in 2027, the PLA's centenary year. On Taiwan he hoped \"more Taiwan compatriots\" would join the peaceful development of cross-strait relations — a softer line than last year's \"reunification cannot be stopped\".",
+      "sections": [
+        {
+          "heading_ja": "台湾と「脅威」に絞られた反論",
+          "heading_en": "A rebuttal focused on Taiwan and the \"threat\" frame",
+          "paragraphs_ja": [
+            "張報道官は深圳衛視の質問に対し、米側は「年々このような誤導的な報告を発表し、中国の国防政策を曲解し、中国の軍事力の発展を臆測し、台湾問題で口を挟んでいる」と述べ、中国は防御的な国防政策を堅持しているとして米国に「偽りの叙述」をやめるよう求めた。反論は台湾正面の攻撃能力に関する記述と「中国軍事脅威」の構図に集中し、報告が企業名を挙げたDeepSeekやアリババのモデル調達、核弾頭「600台」の評価には言及がなかった。同じ会見で報道官は、米国のキューバに対する武力行使に反対し、軍事行動と威圧の停止を求めた。",
+            "環球時報は30日夜の論評で、報告の序文が従来より「政治的な対決色が薄い」としつつ、米軍の「覇権の論理は残っている」と評した。したがって中国側の公式反応は、報告の個別の事実認定に反証を試みるものというより、対話の余地を残した定型の反論にとどまった。遼寧空母打撃群の2か月超の遠海訓練を「年次の通常の配置」と説明した点も、米報告の「作戦テンポの上昇」評価と対になる。"
+          ],
+          "paragraphs_en": [
+            "Answering Shenzhen TV, Zhang said the US \"issues such misleading reports year after year, distorts China's defence policy, speculates about China's military development and meddles on the Taiwan question\", insisted that China keeps a defensive policy, and urged Washington to stop spreading \"false narratives\". The rebuttal concentrated on the report's assessment of cross-strait attack capability and the \"China military threat\" frame; it did not address the report's naming of DeepSeek and Alibaba model acquisitions or its \"600s\" warhead estimate. At the same briefing Zhang opposed US use of force against Cuba and called for an end to military action and coercion.",
+            "Global Times, in a commentary late on the 30th, judged the report's preface \"less politically confrontational\" than before while holding that the US military's \"hegemonic logic remains\". The official response thus stayed within a formulaic rebuttal that leaves room for dialogue rather than contesting individual findings. The description of the Liaoning carrier group's two-month far-seas training as an \"annual routine arrangement\" pairs with the Pentagon's finding of a rising operational tempo."
+          ]
+        },
+        {
+          "heading_ja": "新年演説のAI計算基盤と抑えた台湾表現",
+          "heading_en": "AI compute and a restrained Taiwan line in the New Year address",
+          "paragraphs_ja": [
+            "習主席は演説で「AIは現在急速に発展している」とし、「国産AI計算クラスターが相次いで建設され、AI大規模モデルが前進を続けている」と述べ、AIの発展とガバナンスを併せて進めると語った。2026年のGDPは約148兆元に達する見込みとし、中国経済は「激しい嵐と圧力の中で前進し、強い活力と強靱性を示した」と総括した。2027年には第21回党大会が「中国式現代化の壮大な青写真を描く」とし、建軍100年に向けて国防と軍の近代化を推進すると述べた。",
+            "国産計算クラスターへの言及は、先端AIチップの対中輸出を法律で禁じる米輸出管理近代化法が1月1日に成立する見通しの中で発せられた。台湾については「より多くの台湾同胞が両岸関係の平和的発展に参加することを望む」と述べ、前年の「祖国統一の歴史的大勢は止められない」より穏やかな言い回しを選んだ。一方で、11月の深圳APECでの米中ロ三者の会合が世界の安定に積極的な役割を果たしたと位置づけ、2027年を外交面でも「より有為」な段階と描いた。"
+          ],
+          "paragraphs_en": [
+            "Xi said \"AI is developing rapidly\", that \"domestically produced AI computing clusters are being built one after another and large AI models continue to advance\", and that China will pursue AI development and governance together. He projected 2026 GDP of about 148 trillion yuan and said the economy \"moved forward amid fierce storms and pressure, demonstrating strong vitality and resilience\". The 21st Party Congress in 2027 \"will draw a grand blueprint for Chinese-style modernisation\", and defence and military modernisation will be pushed ahead toward the PLA centenary.",
+            "The reference to domestic compute came as the US Export Controls Modernization Act, which bars advanced AI chips to China by statute, is expected to become law on January 1. On Taiwan he said he hoped \"more Taiwan compatriots will take part in the peaceful development of cross-strait relations\", a gentler phrasing than last year's \"the historical trend of national reunification cannot be stopped\". He also credited the US–China–Russia meeting at the November APEC summit in Shenzhen with a positive role in global stability, casting 2027 as a more ambitious diplomatic phase."
+          ]
+        }
+      ],
+      "watch_next_ja": "1月1日の頼清徳総統の新年談話と台湾国防部の対応。輸出管理近代化法の成立に対する中国商務部・外交部の反応。1月3日開会の米新議会での対中公聴会の日程。",
+      "watch_next_en": "President Lai Ching-te's New Year address and Taiwan's defence ministry response on January 1. Reaction from China's commerce and foreign ministries to enactment of the Export Controls Modernization Act. Scheduling of China hearings in the new US Congress from January 3.",
+      "japan_relevance": false,
+      "date": "2026-12-31",
+      "stage": "",
+      "publisher": "中国国防部・国家主席新年演説",
+      "publisher_en": "China's Ministry of National Defense; presidential New Year address",
+      "sources": [
+        {
+          "title": "国防部新闻发言人就近期涉军问题答记者问",
+          "url": "https://www.news.cn/politics/20261231/29541bd97a434df591368f34f9b11451/c.html",
+          "publisher": "新華社",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "美方发布报告臆测中国军力发展 国防部：无非是想渲染炒作并不存在的\"中国军事威胁\"",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzqie0306309.shtml",
+          "publisher": "新浪財経",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Pentagon's latest China military report strikes measured tone but retains hardline stance: expert",
+          "url": "https://www.globaltimes.cn/page/202612/1377217.shtml",
+          "publisher": "Global Times",
+          "date": "2026-12-30",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Xi Highlights Economic Resilience, AI in New Year Address",
+          "url": "https://en.sedaily.com/world/2026/12/31/xi-highlights-economic-resilience-ai-in-new-year-address",
+          "publisher": "Seoul Economic Daily",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Xi touts economic gains, military ambitions in New Year's address",
+          "url": "https://www.yahoo.com/news/world/articles/xi-touts-economic-gains-military-180350613.html",
+          "publisher": "UPI (via Yahoo News)",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "governance-norms",
+        "compute-export",
+        "c2-decision"
+      ],
+      "actors": [
+        "CN",
+        "US",
+        "TW"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261231-01"
+    },
+    {
+      "id": "cl-20270101-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "台湾海軍の艦載無人機「遠鴞」360億台湾ドル、初回入札は漢翔1社で不成立　立委が仕様とV-BATの事故歴を問題視",
+      "title_en": "Taiwan Navy's NT$36 billion ship-based drone project draws a single bid and fails to award; a legislator challenges the specifications and V-BAT's accident record",
+      "lead_ja": "台湾海軍が280機を調達する艦載垂直離着陸無人機「遠鴞専案」（総額約360億台湾ドル）の初回入札が、漢翔航空工業（AIDC）1社の応札で不成立となった。漢翔は米Shield AIと組みV-BATを提案している。国民党の馬文君立法委員は12月31日、着陸面積25平方メートルなどの性能要件がV-BATに合わせて書かれていると指摘し、海外で報じられた墜落多発と、12月13日に海上自衛隊機が着艦訓練中に水没した事故を挙げて、第2回入札前の仕様見直しと分割調達を求めた。",
+      "lead_en": "The first tender for Taiwan's Navy \"Yuan Xiao\" project — 280 ship-based VTOL drones worth about NT$36 billion — failed after a single bid from Aerospace Industrial Development Corp. (AIDC), which is offering Shield AI's V-BAT. KMT legislator Ma Wen-chun said on December 31 that performance thresholds such as a 25-square-metre landing area were written around the V-BAT, cited reported crash rates abroad and the loss of a Japan Maritime Self-Defense Force V-BAT during deck-landing training on December 13, and called for revised specifications and phased buying before the second opening.",
+      "sections": [
+        {
+          "heading_ja": "280機・360億の計画と単独応札",
+          "heading_en": "A 280-aircraft, NT$36 billion plan and a lone bidder",
+          "paragraphs_ja": [
+            "中央社が8月に伝えた2027年度予算書によれば、遠鴞専案は無人機280機、管制システム140式、輸送車両82両を2026〜2029年度の継続予算約360億台湾ドルで海外調達し、開戦初期の統合火力で指揮系統が損なわれる事態に備えて艦上からの監視と目標指示を担う。GPSが使えない妨害下でも任務を継続できる機体とされ、製造元はShield AIと記されていた。同じ予算では中山科学研究院製の「鋭鳶二型」32機（約168億台湾ドル）も並ぶ。",
+            "馬委員によれば、開札前に事業者から11件の異議が出たが、国防部は競争に関わる仕様を改めず、唯一応札した漢翔との契約を年明け早々に結ぶ構えである。委員は着陸面積25平方メートルと複数の性能要件の組み合わせがV-BATだけに合致するとし、AeroVironmentのJUMP 20を競合候補に挙げた。報道の時点で国防部と海軍の反論は伝えられていない。仕様の是非とは別に、V-BATは自律ソフトウェアHivemindを持つShield AIの主力機であり、採用の成否は台湾の無人機戦力における米国製自律技術の比重を左右する。"
+          ],
+          "paragraphs_en": [
+            "According to the 2027 budget documents reported by CNA in August, the Yuan Xiao project buys 280 aircraft, 140 control systems and 82 transport vehicles from abroad under a continuing 2026–2029 budget of about NT$36 billion, to provide ship-based surveillance and targeting in case joint fires disable command systems early in a conflict. The aircraft are to keep operating in GPS-denied, jammed conditions, and Shield AI is named as the maker. The same budget lists 32 NCSIST-built Rui Yuan II drones at about NT$16.8 billion.",
+            "Ma says bidders lodged eleven objections before the opening, the defence ministry left the competition-related specifications unchanged, and it intends to contract with AIDC, the only bidder, early in the new year. She argues that the 25-square-metre landing area combined with other thresholds fits only the V-BAT and names AeroVironment's JUMP 20 as a competitor. No rebuttal from the ministry or the Navy had been reported. Beyond the specification dispute, V-BAT is the flagship of Shield AI, whose Hivemind autonomy software it carries, so the outcome shapes how much Taiwan's drone force depends on US autonomy technology."
+          ]
+        },
+        {
+          "heading_ja": "事故歴の指摘と海自機の水没",
+          "heading_en": "The accident record and the JMSDF loss",
+          "paragraphs_ja": [
+            "馬委員はロイターの報道を引き、Shield AIが運用する改良型V-BAT約200機のうち18か月で50機超が失われ、元従業員が事故報告の改変を主張していると述べた。2024年には米軍の試験でプロペラにより作業員が指3本を失い、2026年5月にはルーマニアで操作員が負傷した。日本では12月13日午後8時過ぎ、高知県宿毛沖で護衛艦「おおなみ」との着艦訓練中に海上自衛隊のV-BAT1機（推定6億円）が海面に落ちて沈んだと共同通信などが伝えており、委員はこれを飛行安全が未確立である根拠に挙げた。",
+            "委員は、ルーマニアが4機、オランダが12機、台湾の海巡署が12機と小規模に導入している中で、海軍の280機は2024年末までの世界累計納入（約250機）に匹敵すると指摘し、事故記録の独立監査、分割調達、中国製部品の混入防止、年間維持費の開示を求めた。海自機の事故原因が公表されれば、同型機を艦上運用する台湾と日本の双方にとって、着艦時の信頼性を測る共通の材料になる。"
+          ],
+          "paragraphs_en": [
+            "Citing Reuters, Ma said that of about 200 upgraded V-BATs in service, more than 50 were lost within 18 months and former employees allege accident reports were altered. A US test crew member lost three fingers to a propeller in 2024, and an operator was injured in Romania in May 2026. In Japan, Kyodo and others reported that a JMSDF V-BAT (estimated at ¥600 million) fell into the sea and sank shortly after 8 p.m. on December 13 during deck-landing training with the destroyer Onami off Sukumo, Kochi Prefecture; Ma cited the loss as evidence that flight safety is unproven.",
+            "Noting that Romania bought four, the Netherlands twelve and Taiwan's Coast Guard twelve, she said the Navy's 280 would match cumulative worldwide deliveries through 2024 (about 250), and demanded an independent audit of the accident record, phased procurement, safeguards against Chinese-made parts and disclosure of annual maintenance costs. Once the cause of the JMSDF loss is published, it will give both Taiwan and Japan, which operate the same type from ships, a common measure of landing reliability."
+          ]
+        }
+      ],
+      "watch_next_ja": "遠鴞専案の第2回開札の日程と仕様修正の有無。1月15日の台湾国防部による無人機5機種2,299セット調達の開札。海上自衛隊によるV-BAT水没事故の原因公表。",
+      "watch_next_en": "Date of the second Yuan Xiao opening and whether specifications change. The January 15 opening of Taiwan's procurement of 2,299 drone sets across five types. Publication of the JMSDF's findings on the V-BAT loss.",
+      "japan_relevance": true,
+      "date": "2026-12-31",
+      "stage": "solicitation",
+      "publisher": "台湾立法院（馬文君委員）・海軍",
+      "publisher_en": "Taiwan Legislative Yuan (Ma Wen-chun) and ROC Navy",
+      "sources": [
+        {
+          "title": "海軍360億無人機案僅一家投標 馬文君：飛安疑慮未解 為何急買280架？",
+          "url": "https://udn.com/news/story/10930/9972295",
+          "publisher": "聯合新聞網",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "事故頻傳害美軍斷指...海軍垂直起降無人機唯V-BAT？ 藍委批性能綁標大採購",
+          "url": "https://www.chinatimes.com/realtimenews/20261231003227-260417",
+          "publisher": "中時新聞網",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "海軍籌購 32架銳鳶二、280架V-BAT垂直起降無人機",
+          "url": "https://udn.com/news/story/10930/9724987",
+          "publisher": "中央社（聯合新聞網）",
+          "date": "2026-08-31",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "日 해상자위대 무인기, 훈련 중 태평양에 침몰",
+          "url": "https://biz.sbs.co.kr/amp/article/20000352851",
+          "publisher": "SBS Biz（共同通信引用）",
+          "date": "2026-12-15",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "industry-procurement",
+        "isr-targeting",
+        "autonomy-laws"
+      ],
+      "actors": [
+        "TW",
+        "US",
+        "JP"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20270101-05",
+      "rank": 5,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ウクライナ参謀本部、新年停戦の最初の21時間でロシアの違反3,940件　うち無人機攻撃3,142件、ハルキウで子ども死亡",
+      "title_en": "Ukraine's General Staff counts 3,940 Russian violations in the first 21 hours of the New Year truce, including 3,142 drone strikes; a child killed in Kharkiv",
+      "brief_text_ja": "ウクライナ参謀本部は12月31日、30日23時01分（キーウ時間）に始まった2回目の48時間停戦の最初の21時間に、ロシア側の違反が3,940件に達し、内訳は無人機攻撃3,142件、砲撃750件、地上攻撃48件で、民間人3人が死亡し11人が負傷したと発表した（B3）。参謀本部は日付が変わって以降のミサイル攻撃、大規模な無人機攻撃、航空爆弾の投下はなかったとしており、ハルキウ市ネムィシュリャンシク地区ではMolniya型無人機が乗用車に命中して子ども1人が死亡し、同じ地点に2機目が着弾した。クリスマス停戦の第1段階では7,383件の違反が数えられており、米欧州軍が停戦監視と当事者間の連絡の仕組みづくりを支援していると報じられている。",
+      "brief_text_en": "Ukraine's General Staff said on December 31 that Russia committed 3,940 violations in the first 21 hours of the second 48-hour truce, which began at 23:01 Kyiv time on the 30th: 3,142 drone strikes, 750 shelling attacks and 48 ground assaults, killing three civilians and injuring eleven (B3). It reported no missile strikes, large-scale drone attacks or aerial bombs after midnight; in Kharkiv's Nemyshlianskyi district a Molniya drone hit a family car, killing a child, and a second drone struck the same spot. The first, Christmas phase saw 7,383 violations, and US European Command is reported to be helping set up a monitoring and liaison mechanism.",
+      "japan_relevance": false,
+      "date": "2026-12-31",
+      "stage": "",
+      "publisher": "ウクライナ軍参謀本部",
+      "publisher_en": "General Staff of the Armed Forces of Ukraine",
+      "sources": [
+        {
+          "title": "Russia Violates New Year Ceasefire 3,940 Times in 21 Hours, Ukraine Reports",
+          "url": "https://united24media.com/war-in-ukraine/russia-violates-new-year-ceasefire-3940-times-in-21-hours-ukraine-reports-25732",
+          "publisher": "UNITED24 Media",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russian drone kills child in Kharkiv on first full day of New Year truce, mayor says",
+          "url": "https://euromaidanpress.com/2026/12/31/russian-drone-kills-child-in-kharkiv-on-first-full-day-of-new-year-truce-mayor-says-hours-before-the-pause-russian-shelling-left-a-newborn-in-critical-condition-in-kherson/",
+          "publisher": "Euromaidan Press",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "UA",
+        "RU",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": "cl-20261231-06"
+    },
+    {
+      "id": "cl-20270101-06",
+      "rank": 6,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "キューバ大統領「帝国にひざまずかない」、無人機は市販品と主張　国防総省は報復に備えた短期計画を精緻化とNBC",
+      "title_en": "Cuba's president says the island \"will not kneel\" and calls the drones commercial and no threat; Pentagon orders refined short-term plans for retaliation, NBC reports",
+      "brief_text_ja": "ディアスカネル大統領は国営ラジオ・レベルデで「キューバは帝国にひざまずかない」と述べ、米国が攻撃の根拠とした無人機の多くは市販品で脅威にならず、国際的な専門家も脅威の主張を「ばかげている」と評していると主張した。NBCによれば、国防総省は30日の国家安全保障チームの協議を受け、グアンタナモ基地や域内の米資産への報復とキューバ政府の長期的な崩壊に備える短期の緊急対処計画を精緻化するよう指示し、トランプ大統領はルビオ国務長官がハバナの人物と「極めて良い協議」をしたと述べた。中国国防部の張暁剛報道官は31日、米国のキューバに対する武力行使に反対すると述べ、ジェフリーズ次期下院議長は来週に戦争権限決議を進めるとしている。",
+      "brief_text_en": "President Díaz-Canel told state Radio Rebelde that \"Cuba will not kneel before the empire\", arguing that many of the drones cited by Washington are commercial, pose no threat, and have been called \"ridiculous\" as a casus belli by international experts. NBC reports that after a December 30 national security meeting the Pentagon ordered refined short-term contingency plans for retaliation against Guantanamo or regional US assets and for a longer-term collapse of the Cuban government, while Trump said Rubio had held \"extremely good talks\" with figures in Havana. China's defence spokesperson Zhang Xiaogang said on the 31st that Beijing opposes US use of force against Cuba, and incoming Speaker Jeffries says a war-powers resolution advances next week.",
+      "japan_relevance": false,
+      "date": "2026-12-31",
+      "stage": "",
+      "publisher": "キューバ大統領府・米国防総省（報道）・中国国防部",
+      "publisher_en": "Cuban presidency, US Defense Department (via media), China MND",
+      "sources": [
+        {
+          "title": "Trump Letter Tells Congress US Forces Remain 'Postured' to Defend Guantanamo",
+          "url": "https://thedefensepost.com/2026/12/31/trump-letter-congress-forces-guantanamo/",
+          "publisher": "The Defense Post",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Cuban president vows country will not 'kneel' as Trump touts 'good talks'",
+          "url": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626",
+          "publisher": "ABC News (Australia)",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Cuba News Today, December 31, 2026: Trump Sends Congress War Powers Notice, Pentagon Plans for Retaliation",
+          "url": "https://aroundprague.cz/en/news/world/cuba-news-today-december-31-2026-trump-sends-congress-war-powers-notice",
+          "publisher": "Around Prague (NBC・BBC引用)",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "governance-norms"
+      ],
+      "actors": [
+        "US",
+        "CN"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": "cl-20261231-02"
+    },
+    {
+      "id": "cl-20270101-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "アモデイ氏「2027年は安全保障を最優先、モデル開発が遅れても」　計算資源と安全基準を結ぶ法制を「おおむね支持」",
+      "title_en": "Anthropic's Amodei: security comes first in 2027 even if model development slows; \"broadly supportive\" of laws tying research compute to security standards",
+      "brief_text_ja": "Anthropicのダリオ・アモデイCEOは12月30日夜（米国時間）、Xへの投稿で「今週の攻撃による侵害は免れた」としつつ、検知と防止には「なお多くの運が絡みうる」と述べ、2027年は安全保障を最優先にし、「モデル開発が遅れても」投資を大幅に増やすと表明した。優れたモデル開発者の一部をすでに安全保障部門へ移し、1月にさらに移すとし、「IPとモデルが単に盗まれるなら、先行は無意味だ」と書いた。AI研究の計算資源を安全基準に結びつける法制には「おおむね支持」とし、11月に少なくとも6週間延期した次期モデルの事前学習の開始時期には触れなかった。",
+      "brief_text_en": "In a post on X on the evening of December 30 (US time), Anthropic CEO Dario Amodei said the company \"avoided being compromised by this week's attacks\" while warning that detection and prevention \"can still involve a lot of luck\", and that security will be its top priority in 2027, with investment ramped up \"even if it slows down model development\". Some of its best model builders have already moved to security, with more to follow in January: \"Having a lead is pointless if IP and models can simply be stolen.\" He described Anthropic as \"broadly supportive\" of laws linking AI research compute to security standards and did not say when pretraining of the next model, delayed in November by at least six weeks, will begin.",
+      "japan_relevance": false,
+      "date": "2026-12-30",
+      "stage": "",
+      "publisher": "Anthropic（CEOの投稿）",
+      "publisher_en": "Anthropic (CEO post)",
+      "sources": [
+        {
+          "title": "Anthropic security comes first in 2027, even if new models take longer",
+          "url": "https://thenextweb.com/news/amodei-anthropic-security-top-priority-2027",
+          "publisher": "The Next Web",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Anthropic blocks attempted cyberattack following Google AI code theft",
+          "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+          "publisher": "Euronews",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "frontier-safety",
+        "cyber-ci"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20261231-04"
+    },
+    {
+      "id": "cl-20270101-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "韓国防衛事業庁、無人捜索車両Block-Iの体系開発を完了　遠隔操縦と自律走行で機械化部隊の前方偵察へ",
+      "title_en": "South Korea's DAPA completes system development of the Block-I unmanned reconnaissance vehicle, with remote control and autonomous driving for mechanized forces",
+      "brief_text_ja": "防衛事業庁は12月30日、国防科学研究所（ADD）が主管し2022年11月に着手した無人捜索車両Block-Iの体系開発を完了したと発表した。遠隔操縦と自律走行で機械化部隊の戦車などに先行して捜索・偵察を行い、収集した情報を指揮官に送ることで部隊の生存性を高める。防衛事業庁は得られた技術を有・無人複合戦闘体系を含む各種の無人地上体系に適用するとしており、量産と戦力化の時期は示されていない。",
+      "brief_text_en": "DAPA announced on December 30 that system development of the Block-I unmanned reconnaissance vehicle, led by the Agency for Defense Development since November 2022, is complete. Using remote control and autonomous driving, it scouts ahead of tanks and other maneuver units and relays what it collects to commanders to improve survivability. DAPA says the technology will feed various unmanned ground systems including manned-unmanned combat systems; no production or fielding schedule was given.",
+      "japan_relevance": false,
+      "date": "2026-12-30",
+      "stage": "announced",
+      "publisher": "韓国防衛事業庁",
+      "publisher_en": "Defense Acquisition Program Administration (DAPA)",
+      "sources": [
+        {
+          "title": "방사청, 무인수색차량 Block-I 체계개발 완료…수색·정찰 수행",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797243",
+          "publisher": "국제뉴스",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "KR"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20270101-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "韓国国防部、2027年に「国防データカタログ」を民間へ公開　国防AXハブで保有データの一覧を企業・研究者が閲覧可能に",
+      "title_en": "South Korea's defence ministry to open a \"defence data catalogue\" to industry and researchers in 2027 through its defence AX hub",
+      "brief_text_ja": "国防部は12月31日、「2027年に変わる国防業務」を公表し、国防AI転換（AX）ハブを通じて国防データカタログを提供し、企業と研究者が保有データセットの一覧を閲覧できるようにすると説明した。AIモデル開発に必要な実データは保有部隊・部署へ個別に申請する仕組みで、民間のAI技術と国防特化データを組み合わせた国防特化AIモデルの開発につなげる。同じ発表では、時間制予備軍の7,000人への拡大と無人機専門職位の新設も示された。",
+      "brief_text_en": "On December 31 the Ministry of National Defense published its list of defence-affairs changes for 2027, including a defence data catalogue offered through the defence AI transformation (AX) hub so that companies and researchers can browse the datasets it holds. Actual data for AI model development must be requested from the unit or office that owns it; the aim is defence-specific AI models built by combining private AI technology with defence data. The same release expands the part-time standby reserve to 7,000 and creates drone-specialist positions.",
+      "japan_relevance": false,
+      "date": "2026-12-31",
+      "stage": "announced",
+      "publisher": "韓国国防部",
+      "publisher_en": "Ministry of National Defense (ROK)",
+      "sources": [
+        {
+          "title": "국방 데이터 민간에 개방한다…국방부, 2027년 AI·첨단기술 기반 국방 역량 강화",
+          "url": "https://aitimes.kr/news/articleView.html?idxno=43511",
+          "publisher": "인공지능신문",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "c2-decision",
+        "industry-procurement"
+      ],
+      "actors": [
+        "KR"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20270101-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "米陸軍、高速・高高度の3D地形図作成に上限16億ドルの単独発注契約案　有人・無人機のセンサー統合とAI処理経路を要件に",
+      "title_en": "US Army drafts a single-award task-order contract worth up to $1.6 billion for high-speed, high-altitude 3D terrain mapping, with AI-enabled processing pathways",
+      "brief_text_ja": "米陸軍工兵隊傘下の陸軍地理空間センターは12月31日までに、高速・高高度の航空機から高解像度の3D地理空間・地形データを収集・処理・配布する上限16億ドルの単独発注IDIQ契約の調達案と作業要件書案をSAM.govに掲載した。有人・無人航空機の運用、LiDAR、電子光学、SAR、ハイパースペクトル、動画、MASINTのセンサー統合、クラウド処理に加え、AIを用いたデータ経路と処理の作業流れを求め、基本5年と1年のオプション5回で複数の統合軍の地域を対象とする。正式な公告と回答期限は示されていない。",
+      "brief_text_en": "The Army Geospatial Center, under the Corps of Engineers, has posted on SAM.gov a draft solicitation and draft performance work statement for a single-award IDIQ task-order contract worth up to $1.6 billion to collect, process and disseminate high-resolution 3D geospatial and terrain data from higher-altitude, higher-velocity aircraft. It calls for operating manned and unmanned aircraft, integrating LiDAR, EO, SAR, hyperspectral, full-motion video and MASINT sensors, cloud processing and AI-enabled data pathways and workflows, over a five-year base and five one-year options across several combatant commands. No formal solicitation or response deadline has been set.",
+      "japan_relevance": false,
+      "date": "2026-12-31",
+      "stage": "solicitation",
+      "publisher": "米陸軍地理空間センター",
+      "publisher_en": "US Army Geospatial Center",
+      "sources": [
+        {
+          "title": "Army eyeing potential $1.6B contract for 3D mapping operations and tech integration services",
+          "url": "https://defensescoop.com/2026/12/31/army-3d-mapping-operations-task-order-contract/",
+          "publisher": "DefenseScoop",
+          "date": "2026-12-31",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting",
+        "industry-procurement"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "detect"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20270101-11",
+      "rank": 11,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "米陸軍、軽部隊向け「M-SHORAD増分4」の解決策公募　ロボット戦闘車にも載るパレット型、自動化した防空管理支援を要件に",
+      "title_en": "US Army calls for M-SHORAD Increment 4 solutions: a pallet-based system for robotic combat vehicles and light platforms with automated defence-management aids",
+      "brief_text_ja": "米陸軍は12月29日、機動短距離防空（M-SHORAD）増分4の解決策公募をSAM.govに掲載し、その他取引権限で1件以上の試作事業を授与する方針を示した。要件は、ロボット戦闘車や歩兵分隊車両などの軽プラットフォームに車両統合なしで載せられるパレット型で、「車両に搭載されても独立した機能を維持」し、センサー、運動・非運動エネルギー兵器、電子戦を任務に応じて組み替えられるモジュール設計とIBCS-Mとの相互運用性、自動化した防空管理支援で操作員の負荷を減らす簡便な画面、C-130輸送と投下が可能なことである。政府が技術データとソースコードの権利と修理権を得る条件を付し、産業界の提案書は2月5日が期限である。",
+      "brief_text_en": "On December 29 the Army posted a call for solutions for Maneuver-Short Range Air Defense (M-SHORAD) Increment 4 on SAM.gov, planning one or more prototype projects under other transaction authority. It wants a pallet-based payload for robotic combat vehicles, Infantry Squad Vehicles and other light platforms that works without full vehicle integration and \"must maintain independent functionality\", a modular mix of sensors, kinetic and non-kinetic effectors and electronic warfare, interoperability with IBCS-M, automated defence-management aids that cut operator workload through a simple interface, and C-130 transport and air-drop. The government would hold rights to technical data and source code plus right-to-repair access; solution briefs are due February 5.",
+      "japan_relevance": false,
+      "date": "2026-12-29",
+      "stage": "solicitation",
+      "publisher": "米陸軍",
+      "publisher_en": "US Army",
+      "sources": [
+        {
+          "title": "Army issues solicitation for drone-killing M-SHORAD Increment 4 capability",
+          "url": "https://defensescoop.com/2026/12/29/army-solicitation-mshorad-increment-4-air-defense-system/",
+          "publisher": "DefenseScoop",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Call for Solutions for Maneuver-Short Range Air Defense Increment 4",
+          "url": "https://govtribe.com/opportunity/federal-contract-opportunity/call-for-solutions-for-maneuver-short-range-air-defense-increment-4-mosaic2606",
+          "publisher": "GovTribe (SAM.gov record)",
+          "date": "2026-12-29",
+          "kind": "primary",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement",
+        "c2-decision"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20270101-12",
+      "rank": 12,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ウクライナのRatel、無人地上車両にGPSなしの自動操縦を標準搭載　妨害下の航法と人・水障害の回避を主張",
+      "title_en": "Ukraine's Ratel Robotics makes a GPS-independent autopilot standard on its ground robots, claiming navigation under jamming and avoidance of people and water obstacles",
+      "brief_text_ja": "Ratel RoboticsのオスタプチュクCEOは12月29日、同社の無人地上車両に自動操縦を標準搭載し始めたと映像付きで明らかにした。1人の操作員が複数機を同時に扱え、ロシアの電子戦下でGPSなしに走行し、衛星信号の偽装下でも方位を保ち、経路上の人や水の障害を自ら検知して回避すると説明し、「まだ改良中だ」と断った。同社の地上ロボットは2026年に11万2千件超の輸送・後送任務をこなし、年初4か月の国防省の地上無人機調達予算の約37%を占めたとされ、9月には米Swarmerが最大2億2,400万ドルで買収することで合意している。",
+      "brief_text_en": "Ratel Robotics CEO Taras Ostapchuk said on December 29, with video, that the company has begun installing autopilot as standard on its unmanned ground vehicles. One operator can run several robots at once; they move without GPS under Russian electronic warfare, hold orientation during satellite spoofing, and detect and avoid people and water obstacles on the route — \"we're still refining it\", he added. Ratel's robots have completed more than 112,000 logistics and evacuation missions in 2026 and reportedly took about 37% of the defence ministry's ground-drone procurement budget in the first four months of the year; Texas-based Swarmer agreed in September to acquire the company for up to $224 million.",
+      "japan_relevance": false,
+      "date": "2026-12-29",
+      "stage": "fielded",
+      "publisher": "Ratel Robotics",
+      "publisher_en": "Ratel Robotics",
+      "sources": [
+        {
+          "title": "Ukrainian Ratel Ground Drones Gain Full Autopilot to Navigate Without GPS",
+          "url": "https://united24media.com/war-in-ukraine/ukrainian-ratel-ground-drones-gain-full-autopilot-to-navigate-without-gps-25670",
+          "publisher": "UNITED24 Media",
+          "date": "2026-12-29",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "UA",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "sustain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01-01",
+      "text_ja": "S.6088（輸出管理近代化法）が署名なしで成立する見通しの日（送付から日曜を除く10日目）。米軍の法定給与引き上げ3.6%の適用。BISがRETNに米国人向けサービスの停止と機器撤去を求めた期限。ウクライナ・ロシアの2回目の48時間停戦の終了（23時01分、キーウ時間）。頼清徳総統の新年談話。",
+      "text_en": "Expected day S.6088 (Export Controls Modernization Act) becomes law without signature (tenth day excluding Sundays since presentment). Statutory 3.6% military pay raise applies. BIS deadline for RETN to stop US-facing services and remove equipment. End of the second Ukraine–Russia 48-hour truce (23:01 Kyiv time). President Lai Ching-te's New Year address."
+    },
+    {
+      "date": "2027-01-03",
+      "text_ja": "米連邦議会の新会期（正午に第119議会が終了し第120議会が開会）。民主党が両院の多数派に。未成立のNDAAは失効し、縮小版NDAAの1月上旬の提出見込み。この週にCIA長官・国家情報長官が両院情報委員会にキューバ攻撃を非公開で説明。",
+      "text_en": "New Congress convenes (119th ends and 120th begins at noon); Democrats hold both chambers. The unenacted NDAA lapses, with a slimmed NDAA expected in early January. The CIA director and DNI brief the intelligence committees on the Cuba strike in closed session this week."
+    },
+    {
+      "date": "2027-01-04",
+      "text_ja": "上院民主党18人がキューバ攻撃の法的根拠・情報・費用などについて政権に求めた文書回答の期限。",
+      "text_en": "Deadline for the administration's written answers to 18 Senate Democrats on the legal basis, intelligence and cost of the Cuba strike."
+    },
+    {
+      "date": "2027-01-05",
+      "text_ja": "下院がキューバ空爆に反対する戦争権限の合同決議を採決（ミークス次期外交委員長の表明）。ウクライナ・ロシアの3回目の48時間停戦（1月5日23時01分〜7日、キーウ時間）。Googleの生成AI禁止利用ポリシー改定版の発効予定日。",
+      "text_en": "House vote on the war-powers joint resolution opposing the Cuba strike (per incoming Chairman Meeks). Third Ukraine–Russia 48-hour truce (23:01 January 5 to January 7, Kyiv time). Scheduled effective date of Google's revised generative-AI prohibited-use policy."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "国防総省が自律戦コマンドの初代司令官候補を大統領に送付する期限（11月30日付の実施覚書）。ウクライナ・ロシアの捕虜交換の最終段階の暫定日（累計2,200人ずつ）。",
+      "text_en": "Deadline for the Pentagon to send the president its nominee for the first Autonomous Warfare Command commander (November 30 implementation memo). Tentative date for the final stage of the Ukraine–Russia prisoner exchange (2,200 a side in total)."
+    },
+    {
+      "date": "2027-01-08",
+      "text_ja": "防衛装備庁の有無人連携戦闘システム（縦深戦闘システム）に関する情報提供意思表明の締切（17時15分）と、近距離対空システムの実現方法に関する情報提供意思表明の締切（12時）。英国防省のSPAAR（AI敵対的頑健性探査スイート）の正式入札公告。",
+      "text_en": "ATLA deadlines for expressions of interest on the manned-unmanned deep-battle system (17:15) and on approaches to a short-range air-defence system (12:00). UK MOD formal tender notice for SPAAR (AI adversarial robustness suite)."
+    },
+    {
+      "date": "2027-01-10",
+      "text_ja": "NSPM-19の30日期限の目安：連邦機関によるインターネット露出システムの特定。",
+      "text_en": "Approximate 30-day deadline under NSPM-19: federal agencies identify internet-exposed systems."
+    },
+    {
+      "date": "2027-01-15",
+      "text_ja": "ウクライナ軍の計画目標処理をDELTAの「Target Hub」に一本化する総司令官令の全軍適用期限。台湾国防部の無人機5機種2,299セット調達の開札。",
+      "text_en": "Deadline for army-wide application of the commander-in-chief's order consolidating deliberate targeting in DELTA's Target Hub. Bid opening for Taiwan MND's procurement of 2,299 sets of five drone types."
+    },
+    {
+      "date": "2027-01-17",
+      "text_ja": "ラトニック長官が「1か月以内」とした規制対象チップの位置追跡・遠隔無効化規則の公表の目安。",
+      "text_en": "Approximate date for the chip location-tracking and remote-disable rule Secretary Lutnick said would come \"within a month.\""
+    },
+    {
+      "date": "2027-01-18",
+      "text_ja": "米陸軍の自律型・滑走路非依存空中輸送の白書提出期限。",
+      "text_en": "US Army white-paper deadline for autonomous, runway-independent aerial resupply."
+    },
+    {
+      "date": "2027-01-19",
+      "text_ja": "BISの47者追加規則の経過措置の終了。遠隔アクセス規則（暫定最終規則）のパブリックコメント期限。",
+      "text_en": "End of the transition period for BIS's 47-party addition rule. Comment deadline for the remote-access interim final rule."
+    },
+    {
+      "date": "2027-01-20",
+      "text_ja": "ウクライナのターボジェットエンジン生産補助金の申請締切。",
+      "text_en": "Application deadline for Ukraine's turbojet-engine production subsidy."
+    },
+    {
+      "date": "2027-01-21",
+      "text_ja": "ENISAの「AIを用いた脅威への防御」技術助言案の意見募集の期限。",
+      "text_en": "Comment deadline for ENISA's draft technical advice on defending against AI-enabled threats."
+    },
+    {
+      "date": "2027-01-27",
+      "text_ja": "ルビオ国務長官の上院外交委員会での証言（クーンズ次期委員長の招請）。",
+      "text_en": "Secretary Rubio's testimony before the Senate Foreign Relations Committee (invited by incoming Chairman Coons)."
+    },
+    {
+      "date": "2027-01-28",
+      "text_ja": "国防総省「Project Meridian」の初期報告の期限。",
+      "text_en": "Deadline for the Pentagon's initial Project Meridian report."
+    },
+    {
+      "date": "2027-01-29",
+      "text_ja": "上院銀行委員会がNvidia取締役ら追加証人に求めた証言の期限。CISAがCDMツールの運用試験計画を完成させる期限。米宇宙軍の「自律的戦術ファブリック」情報提供要請の回答期限。",
+      "text_en": "Deadline for additional witnesses, including Nvidia directors, sought by the Senate Banking Committee. CISA deadline to complete the CDM tool operational test plan. Response deadline for the US Space Force's autonomous tactical fabric RFI."
+    },
+    {
+      "date": "2027-01-31",
+      "text_ja": "ホワイトハウス協定の署名8社が最低限の内部基準を整え、取締役会の独立委員会が進捗を確認する期限。FMFの内部統制・内部保証・外部評価の最良慣行と取締役会監督の原則の公表（1月）。通常国会の召集と2027年度予算案の審議開始（1月）。Anthropicが延期した次期フロンティアモデルの事前学習の開始時期（1月、さらに延びる可能性）。英国防省のLLM調達：1月の供給者向け説明会と評価予行。韓国の科学技術関係長官会議への「未来国防革新戦略」の提出（1月）。韓国政府のセキュリティ特化AIモデルの投入（1月）。インドMeitYのAIエージェント協議文書の意見期限。",
+      "text_en": "Deadline for the eight White House accord signatories to have minimum internal standards in place and for board independent committees to review progress. FMF publication of best practices on internal controls, assurance and external evaluation and board-oversight principles (January). Japan's ordinary Diet session convenes and FY2027 budget deliberations begin (January). Start of Anthropic's postponed next frontier-model pre-training (January, may slip). UK MOD LLM procurement: supplier briefing and evaluation dry run in January. Submission of Korea's Future Defense Innovation Strategy to the science-and-technology ministers' meeting (January). Launch of Korea's security-specialised AI model (January). Comment deadline for India MeitY's AI-agent consultation paper."
+    },
+    {
+      "date": "2027-02-01",
+      "text_ja": "英国防省の主権的／UK管理型LLM調達の正式公告。",
+      "text_en": "UK MOD formal notice for sovereign/UK-controlled LLM procurement."
+    },
+    {
+      "date": "2027-02-05",
+      "text_ja": "米陸軍M-SHORAD増分4の解決策公募への産業界提案書の期限。",
+      "text_en": "Deadline for industry solution briefs for US Army M-SHORAD Increment 4."
+    },
+    {
+      "date": "2027-02-09",
+      "text_ja": "下院エネルギー・商業委員会のAI安全公聴会（マスク、アルトマン、アモデイ、ザッカーバーグ、ピチャイの5CEO）。NSPM-19の60日期限の目安：業務停止に直結するシステムの特定と、CISAによる安全なAI試験環境の働きかけ。",
+      "text_en": "House Energy and Commerce AI-safety hearing with five CEOs (Musk, Altman, Amodei, Zuckerberg, Pichai). Approximate 60-day NSPM-19 deadline: identify systems whose failure halts operations and CISA outreach on secure AI test environments."
+    },
+    {
+      "date": "2027-02-15",
+      "text_ja": "英国防省SPAARの受注者選定（契約は2月22日から1年間）。",
+      "text_en": "UK MOD SPAAR award (one-year contract from February 22)."
+    },
+    {
+      "date": "2027-02-17",
+      "text_ja": "遠隔アクセス規則の下で既存の海外サービスが許可を取得する期限。",
+      "text_en": "Deadline for existing overseas services to obtain authorisation under the remote-access rule."
+    },
+    {
+      "date": "2027-02-19",
+      "text_ja": "国務省のUSMLカテゴリーIV・XV改正（徘徊型弾薬の項目新設）の暫定最終規則への意見募集の期限（公表から60日）。",
+      "text_en": "Comment deadline (60 days from publication) for the State Department interim final rule revising USML Categories IV and XV, including the new loitering-munitions entry."
+    },
+    {
+      "date": "2027-02-28",
+      "text_ja": "イスラエル軍の宇宙旅団の発足（2月）。米陸軍外科研究所でのAI支援トリアージ試作品の評価試験（2〜3月）。外為法改正案の閣議決定の目安（2〜3月）。",
+      "text_en": "Launch of the IDF space brigade (February). Evaluation of the AI-assisted triage prototype at the US Army Institute of Surgical Research (February–March). Approximate cabinet decision on the FEFTA amendment bill (February–March)."
+    },
+    {
+      "date": "2027-03-11",
+      "text_ja": "NSPM-19の90日期限の目安：露出システムごとのリスク評価と重要インフラ保護計画。",
+      "text_en": "Approximate 90-day NSPM-19 deadline: per-system risk assessments and critical-infrastructure protection plans."
+    },
+    {
+      "date": "2027-03-17",
+      "text_ja": "FISA第702条の監視を支える外国情報監視裁判所の認証の期限。",
+      "text_en": "Expiry of the FISC certifications underpinning FISA Section 702 surveillance."
+    },
+    {
+      "date": "2027-03-19",
+      "text_ja": "暫定予算の期限。CAISSIの2027会計年度予算を含む歳出法案の節目。「ドローン優位」構想の財源の最初の試金石。",
+      "text_en": "Continuing-resolution deadline. Milestone for appropriations including CAISSI's FY2027 budget. First test of funding for the Drone Dominance initiative."
+    },
+    {
+      "date": "2027-03-31",
+      "text_ja": "各軍省が自律戦コマンドの要員確保に関する実施計画を提出する期限（12月9日付のヘグセス覚書）。英国防省LLM調達の絞り込み（3月）。2027年度予算の年度内成立の目安。原潜導入の是非について政府が結論を得る「2027年度中」の起点。Quantum SystemsのシリーズD延長ラウンドの最終クローズ予定（2027年第1四半期）。",
+      "text_en": "Deadline for the military departments' manning implementation plans for Autonomous Warfare Command (December 9 Hegseth memo). UK MOD LLM procurement shortlist (March). Target for passage of Japan's FY2027 budget within the fiscal year. Start of the \"FY2027\" window for a government decision on nuclear-powered submarines. Final close of Quantum Systems' Series D extension (Q1 2027)."
+    },
+    {
+      "date": "2027-04-30",
+      "text_ja": "日本の能動的サイバー防御の法改正に向けた有識者会議の一定の取りまとめ（4月まで）。",
+      "text_en": "Interim conclusions of Japan's expert panel on active cyber defence legislation (by April)."
+    },
+    {
+      "date": "2027-05-31",
+      "text_ja": "英国防省の主権的／UK管理型LLMの優先用途への限定配備（5月）。",
+      "text_en": "Limited deployment of the UK MOD sovereign/UK-controlled LLM to priority uses (May)."
+    },
+    {
+      "date": "2027-06-01",
+      "text_ja": "国務省のUSMLカテゴリーIV・XV改正と商務省の「統合宇宙改革」規則の施行。",
+      "text_en": "Effective date of the State Department's USML Categories IV and XV revision and Commerce's Combined Space Reform rule."
+    },
+    {
+      "date": "2027-06-17",
+      "text_ja": "FISA第702条の短期延長の期限。",
+      "text_en": "Expiry of the short-term FISA Section 702 extension."
+    },
+    {
+      "date": "2027-06-30",
+      "text_ja": "韓国の軍人事法改正（3年制の技術集約型下士官）の国会処理の目安（2027年上半期）。日本の通常国会会期末の目安：能動的サイバー防御の改正案と外為法改正案の処理。OpenAI・Anthropicが前倒しした暗号移行の期限（2027年上半期）。",
+      "text_en": "Target for National Assembly action on Korea's Military Personnel Act amendment (three-year technical NCOs) (H1 2027). End of Japan's ordinary Diet session: action on active cyber defence and FEFTA bills. OpenAI's and Anthropic's accelerated cryptographic migration deadline (H1 2027)."
+    },
+    {
+      "date": "2027-07-01",
+      "text_ja": "韓国の「選択的募兵制」と技術集約型下士官の募集開始（2027年下半期、初年度3,000人）。JPモルガンの暗号移行の内部期限（報道）。",
+      "text_en": "Start of Korea's selective volunteer system and technical NCO recruitment (H2 2027, 3,000 in year one). JPMorgan's internal cryptographic-migration deadline (reported)."
+    },
+    {
+      "date": "2027-07-10",
+      "text_ja": "延長された米中貿易休戦の期限。",
+      "text_en": "Expiry of the extended US–China trade truce."
+    },
+    {
+      "date": "2027-09-30",
+      "text_ja": "暫定予算で延長された国防生産法の期限。",
+      "text_en": "Expiry of the Defense Production Act as extended by the continuing resolution."
+    },
+    {
+      "date": "2027-10-01",
+      "text_ja": "自律戦コマンドの初期運用能力の目標日（実施覚書）。",
+      "text_en": "Target date for Autonomous Warfare Command initial operational capability (implementation memo)."
+    },
+    {
+      "date": "2027-11-30",
+      "text_ja": "英国がG20議長国としてマンチェスターで開く首脳会議（11月）。",
+      "text_en": "G20 summit in Manchester under the UK presidency (November)."
+    },
+    {
+      "date": "2027-12-23",
+      "text_ja": "2023会計年度NDAA5949条に基づく、CXMT・YMTC・SMICの半導体を含む電子製品の連邦調達禁止の発効。",
+      "text_en": "Effective date of the FY2023 NDAA Section 5949 federal procurement ban on electronics containing CXMT, YMTC and SMIC semiconductors."
+    },
+    {
+      "date": "2027-12-31",
+      "text_ja": "ロシア国防省が参謀本部向けAI意思決定支援システムの試作を開発・試験するとした年（2027年中）。マイクロソフトの耐量子暗号への移行期限。NISTの改定日程で、384ビット未満の楕円曲線（P-256、P-224、Ed25519）の新規使用が不許可となる日。",
+      "text_en": "Year in which Russia's MoD said it would prototype and test an AI decision-support system for the General Staff (during 2027). Microsoft's post-quantum cryptography migration deadline. Under NIST's revised schedule, elliptic curves below 384 bits (P-256, P-224, Ed25519) become disallowed for new use."
+    },
+    {
+      "date": "2028-03-31",
+      "text_ja": "原潜導入の是非について「2027年度中をめどに」結論を得るとした期限の目安。",
+      "text_en": "Approximate deadline for the decision on nuclear-powered submarines \"by around FY2027.\""
+    },
+    {
+      "date": "2028-04-30",
+      "text_ja": "韓国防衛事業庁とHanwha Systemsの接敵地域対ドローン統合体系の契約履行期限（2028年戦力化目標）。",
+      "text_en": "Contract completion deadline for DAPA and Hanwha Systems' border-area integrated counter-drone system (2028 fielding target)."
+    },
+    {
+      "date": "2028-11-06",
+      "text_ja": "第17回中国航展（珠海、11月6〜12日）。",
+      "text_en": "17th China Airshow (Zhuhai, November 6–12)."
+    },
+    {
+      "date": "2028-12-31",
+      "text_ja": "イスラエル軍の新軍種が掲げる調達目標の期限：無人機約100万機、地上ロボット約1万台、自律航行艇約1,000隻。",
+      "text_en": "Deadline for the IDF's new branch's procurement targets: about one million drones, 10,000 ground robots and 1,000 autonomous vessels."
+    },
+    {
+      "date": "2030-05-31",
+      "text_ja": "Hanwha Systemsが主管するLLM基盤自律戦闘体系AIエージェント技術開発（233億ウォン）の終了。",
+      "text_en": "End of the Hanwha Systems-led LLM-based autonomous combat system AI agent technology development (23.3 billion won)."
+    },
+    {
+      "date": "2031-12-31",
+      "text_ja": "韓国の主要情報基盤の耐量子暗号への移行期限（2035年から繰り上げ）。",
+      "text_en": "Deadline for migrating Korea's key information infrastructure to post-quantum cryptography (advanced from 2035)."
+    },
+    {
+      "date": "2032-12-31",
+      "text_ja": "NISTの改定日程で、P-384・P-521・Ed448と2048ビット以上のRSA・安全素数DHが不許可となる日（2028年まで許容、以後非推奨）。",
+      "text_en": "Under NIST's revised schedule, P-384, P-521, Ed448 and RSA/safe-prime DH of 2048 bits or more become disallowed (acceptable through 2028, deprecated thereafter)."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（5機関の耐量子暗号続報声明、SpaceX無競争協定の報道、陸軍の3D地形図とM-SHORAD増分4の調達案、キューバ関連の緊急対処計画報道。国防総省の12月31日付契約発表にAI・自律の大型案件は該当なし。NDAAの失効は年末時点で新規報道がなく予定欄に留めた）、中国（国防部の反論、習主席の新年演説）、台湾（海軍の遠鴞専案の単独応札。総統府の元旦開放での無人機展示は該当なし）、日本（官公庁は年末休暇で新規発表なし。海自V-BAT水没は台湾の項目で言及）、韓国（防衛事業庁の無人捜索車両、国防部の2027年業務変更。天里眼衛星の相互撮影はAIの論点を欠き該当なし）、ウクライナ・ロシア（停戦違反の集計、Ratelの自動操縦。ロシア国防省の無人システム軍に関するTASSの一般的な記述は新規性を欠き該当なし）、欧州・NATO・英国（新規の防衛AI発表は該当なし）、イスラエル・中東（フジャイラ沖の自動車運搬船への飛翔体命中は発射体が未特定で、AI・自律の論点を欠き該当なし）、インド・豪州・ASEAN（年末総括記事のみで該当なし）。国際規範（国連・CCWの新規動向は該当なし）。",
+      "japan": "首相官邸、防衛省、防衛装備庁、国家安全保障局、内閣府、経済産業省、外務省の12月31日付の新規発表を確認。年末休暇で該当なし。"
+    },
+    "dropped": [
+      {
+        "title": "CBS News, \"What's in the chip bill that Trump says he won't sign?\" (Dec 31)",
+        "url": "https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/",
+        "reason": "輸出管理近代化法の成立は1月1日（米東部時間）で、本号の作成時点では未成立。12月29日号の主要動向2で既報であり、成立後の号で扱う。"
+      },
+      {
+        "title": "ndaa.ai / Military Times, FY2027 NDAA lapse and special pays (Dec 28–29)",
+        "url": "https://ndaa.ai/",
+        "reason": "12月31日付で失効を確認する新規報道が見当たらず、AI・自律の論点も間接的なため、予定欄の記述に留めた。"
+      },
+      {
+        "title": "The Defense Post, \"Projectile Sets Vehicle Carrier Ablaze off UAE's Fujairah, UKMTO Says\" (Dec 31)",
+        "url": "https://thedefensepost.com/2026/12/31/projectile-vehicle-carrier-fujairah/",
+        "reason": "発射体の種別と行為者が未特定で、無人システム・AIの論点を確認できない。"
+      },
+      {
+        "title": "TASS, \"Space technologies, AI integrated into Russian unmanned systems forces — Defense Ministry\" (Dec 29)",
+        "url": "https://tass.com/defense/2242667",
+        "reason": "具体的な内容を欠く一般的な記述にとどまる。"
+      },
+      {
+        "title": "The Defense Post, \"South Korean Satellites Built to Watch Earth Snap Photos of Each Other\" (Dec 31)",
+        "url": "https://thedefensepost.com/2026/12/31/south-korea-geo-kompsat-satellites/",
+        "reason": "AI・自律の論点を欠く。"
+      },
+      {
+        "title": "Euronews / Reuters follow-ups on the Gemini code theft (Dec 31)",
+        "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+        "reason": "12月31日号の主要動向4の再掲が中心で、新規の事実はアモデイ氏の投稿に限られるため短信3に統合した。"
+      },
+      {
+        "title": "Breaking Defense, \"Getting AI agents under control (hopefully): 2027 preview\" (Dec 30)",
+        "url": "https://breakingdefense.com/2026/12/getting-ai-agents-under-control-hopefully-2027-preview/",
+        "reason": "12月31日号で不採用とした展望記事。新規の事実がない。"
+      }
+    ],
+    "notes_for_editor": [
+      "主要動向1（耐量子暗号）：CISAの続報声明ページとNISTの暗号移行一覧表は本セッションの通信制限で直接開けず、声明本文はThe Quantum Insiderの全文転載、高官ブリーフィングはNextgov、NISTの新日程はPostQuantum.comとThe Next Webの記述に依拠した。CISAの出典は accessed:false。NISTの「2027年12月31日以降不許可」はNIST側の番号付き文書の改訂版が未公表であるとPostQuantum.comが注記しており、公表されれば差し替えが望ましい。",
+      "主要動向2（SpaceX）：協定記録（GovTribe）の直接URLは見つからず、Military.com、IBTimes UK、Military AI、The Inferenceの4報道に依拠した。締結日9月22日はMilitary.comの記述。date は公開が確認された12月29日（Midas Projectの投稿日）とした。The Inferenceの記事にあるAnthropicとSpaceXの「リース」に関する記述は他の報道で確認できず、本文に含めていない。",
+      "主要動向3（中国）：習主席の新年演説の英語全文は作成時点で未掲載で、引用はSeoul Economic Daily（韓国語からの翻訳）とUPIに依拠した。原文との表現の差がありうる。国防部の発言は新華社・新浪の中国語本文から訳出した。",
+      "主要動向4（台湾）：ロイターが報じたとされるV-BATの損耗率（18か月で50機超）と元従業員の主張は、馬文君委員の引用を通じた間接的なものであり、ロイター原文は確認していない。国防部・海軍の反論は報道の時点で未発出。海自機の水没は共同通信を引用したSBS Bizの記事で確認した。",
+      "短信1（停戦違反）：数値はウクライナ参謀本部の集計でB3。Euromaidan Pressの記事は本文を開けず accessed:false。",
+      "短信2（キューバ）：国防総省の緊急対処計画はNBCの匿名高官に基づく報道の再引用で、Around Pragueの集約記事を経由している。ディアスカネル大統領の発言はABC（豪州）で確認した。",
+      "短信6（M-SHORAD）：GovTribeのSAM.gov記録は本文を開けず accessed:false。",
+      "本号の主要動向は4件で、年末休暇のため目安の下限である。件数を埋めるための採用は行っていない。"
+    ]
+  }
+}
