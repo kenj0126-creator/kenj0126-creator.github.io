@@ -1,0 +1,1046 @@
+{
+  "edition_date": "2027-01-03",
+  "generated_at": "2027-01-03T06:20:00+09:00",
+  "window_from": "2027-01-02T06:15:00+09:00",
+  "edition_title_ja": "宇宙・サイバーで始まった対イラン再攻撃と、情報の根拠を問う議会",
+  "edition_title_en": "A renewed Iran campaign opened in space and cyberspace, and a Congress that questions the intelligence",
+  "edition_dek_ja": "非運動的な第一撃、片道攻撃無人機の統合、湾岸への報復、戦争権限をめぐる攻防。",
+  "edition_dek_en": "Non-kinetic first shots, one-way attack drones in the strike package, retaliation across the Gulf, and the fight over war powers.",
+  "lead_points_ja": [
+    "米国とイスラエルによる対イラン作戦の再開は、宇宙・サイバーの先制打撃、片道攻撃無人機と第5世代機・巡航ミサイルの統合、ISRの倍増という2026年に形成された作戦様式を、最高指導者の殺害表明という政治目標に結びつけた。同時に、攻撃を正当化する情報（化学弾頭、50件超の計画）は公開の翌日に議会多数派が交代する中で検証を受けることになり、武力行使の根拠を情報の中身で争う構図はキューバに続いて二つ目となった。",
+    "ケイン統合参謀本部議長は1月2日、「最初の一撃は非運動的だった」と述べ、宇宙・サイバー攻撃で通信、港湾運用、防衛産業の機械、海上通信を妨害した後に350以上の出撃、1,000以上の目標、約1,000発の弾薬を投じたと説明した。統合任務部隊82の片道攻撃無人機はF-35とトマホークに統合された。トランプ大統領はモジタバ・ハメネイ師の死亡を表明したが、イラン側の確認はない（B3）。",
+    "ラトクリフCIA長官はイラン指導部が米軍目標への「化学・生物剤の使用を承認した」とし、カルフェンタニル充填の弾頭開発を主張した。ホワイトハウスは4本の機密解除報告を公開した。CNNは情報が差し迫った脅威を示していないと伝え、ジェフリーズ下院院内総務は3日に多数派となった直後、「来週早々」に戦争を終わらせる拘束力ある法案を進めると表明した。",
+    "イランの報復は弾道ミサイルと無人機で湾岸6か国以上に及び、リヤドとドーハの米大使館に無人機が着弾し、サウジでは迎撃破片で12人が死亡した（B3）。高市首相は「全ての当事者が国際法の原則を尊重するよう求める」と述べ、官邸に情報連絡室を設けた。ウクライナ空軍は停戦明けの無人機107機のうち92機を無力化し、台湾では869億台湾ドルの無人機・無人艇入札が1月から始まる。"
+  ],
+  "lead_points_en": [
+    "The renewed US-Israeli campaign against Iran tied the operational pattern formed in 2026 — pre-emptive space and cyber strikes, one-way attack drones integrated with fifth-generation fighters and cruise missiles, and doubled ISR — to a political objective: the declared killing of the Supreme Leader. At the same time, the intelligence used to justify the strikes (chemical warheads, more than 50 plots) goes before a Congress whose majorities change the day after its release, making this the second case after Cuba in which the basis for force is contested on the intelligence itself.",
+    "Gen. Dan Caine said on January 2 that \"the first shots fired were non-kinetic,\" with space and cyber strikes disrupting communications, port operations, defence-industrial machinery and maritime communications before more than 350 sorties, more than 1,000 targets and nearly 1,000 munitions. Joint Task Force 82's one-way attack drones were integrated with F-35s and Tomahawks. President Trump declared Mojtaba Khamenei dead; Iran has not confirmed it (B3).",
+    "CIA Director John Ratcliffe said Iran's leadership \"has authorized the use of chemical and biological agents\" against US military targets and claimed warheads filled with carfentanil were in development; the White House released four declassified reports. CNN reported that the intelligence shows no imminent threat, and Hakeem Jeffries said House Democrats would advance binding legislation to end the war \"early next week,\" the day after taking the majority on January 3.",
+    "Iran's retaliation with ballistic missiles and drones reached more than six Gulf states; drones hit the US embassies in Riyadh and Doha, and debris from intercepts killed 12 in Saudi Arabia (B3). Prime Minister Sanae Takaichi called on \"all parties to respect the principles of international law\" and set up a liaison office at the Kantei. Ukraine's air force neutralised 92 of 107 Russian drones after the truce, and Taiwan's NT$86.9 billion drone and USV tenders open in January."
+  ],
+  "items": [
+    {
+      "id": "cl-20270103-01",
+      "rank": 1,
+      "tier": "main",
+      "importance": 3,
+      "title_ja": "米・イスラエルが対イラン作戦を再開　第一撃は宇宙・サイバー、片道攻撃無人機をF-35・トマホークと統合し1,000目標へ",
+      "title_en": "US and Israel resume the Iran campaign: first shots in space and cyberspace, one-way attack drones integrated with F-35s and Tomahawks against 1,000 targets",
+      "lead_ja": "米国とイスラエルは1月2日午前2時30分（テヘラン時間、米東部時間1日午後6時）から対イラン作戦を再開し、ケイン統合参謀本部議長は同日午前、フロリダ州マールアラーゴでの記者会見で「最初の一撃は非運動的だった」と述べ、宇宙・サイバー攻撃で通信、港湾運用、防衛産業の機械、海上通信を妨害したと説明した。第一・第二波で350以上の出撃、1,000以上の目標、約1,000発の弾薬を投じ、統合任務部隊82の片道攻撃無人機をF-35やトマホークと統合したと明らかにした。トランプ大統領はモジタバ・ハメネイ最高指導者の死亡を表明したが、イラン政府は確認しておらず、双方の主張は独立に検証されていない（B3）。",
+      "lead_en": "The United States and Israel resumed operations against Iran at 2:30 a.m. Tehran time on January 2 (6 p.m. ET on January 1). At a press conference at Mar-a-Lago that morning, Gen. Dan Caine, Chairman of the Joint Chiefs, said \"the first shots fired were non-kinetic,\" with space and cyber strikes disrupting communications, port operations, defence-industrial machinery and maritime communications. The first two waves involved more than 350 missions and sorties, more than 1,000 targets and nearly 1,000 munitions, and one-way attack drones from Joint Task Force 82 were integrated with F-35s and Tomahawks. President Trump declared Supreme Leader Mojtaba Khamenei dead; Iran has not confirmed it, and neither side's claims have been independently verified (B3).",
+      "sections": [
+        {
+          "heading_ja": "非運動的な第一撃と語られない宇宙能力",
+          "heading_en": "Non-kinetic first shots, and space capabilities left undescribed",
+          "paragraphs_ja": [
+            "ケイン議長は、作戦が宇宙とサイバーの打撃で始まり、通信、港湾の運用、防衛産業基盤の機械、海上通信を妨害した後に運動的火力へ移ったと述べた。宇宙能力の中身は説明を避けたが、宇宙軍は衛星通信を妨害する地上配備システムを保有し、当局者はイラン軍への電子戦で航空機の進入路を開いたと説明している。マインク空軍長官は数か月前に軌道上の兵器の存在を公に認めており、今回の発言は宇宙・サイバー能力が航空作戦の前段として常態化したことを裏づける。",
+            "続く運動的火力は、B-1爆撃機が地下施設の入口と地対地ミサイル陣地にGBU-31を投下し、F-16がJASSMをイランに対して初めて発射し、海軍が北部アラビア湾からトマホークを防空網、ウラン処理施設、弾道ミサイル系統に撃ち込む構成であった。陸軍のHIMARSは防空とミサイル駐屯地を狙い、MC-130Jは開戦1時間以内にファルシ島のIRGC海軍拠点へGBU-43を投下した。ヘグセス国防長官は、2月の「エピック・フューリー」初日と比べ航空・海上戦力とISRが2倍、空中給油が2.5倍、防空が7割増と説明した。"
+          ],
+          "paragraphs_en": [
+            "Caine said the operation opened with space and cyber strikes that disrupted communications, port operations, defence-industrial machinery and maritime communications before kinetic fires followed. He declined to describe the space capabilities. The Space Force fields ground-based systems that jam satellite communications, and officials said it had conducted electronic warfare against Iranian forces to clear the way for aircraft. Air Force Secretary Troy Meink acknowledged months ago that the United States has weapons on orbit, and Caine's remarks confirm from the Chairman himself that space and cyber effects now routinely precede air operations.",
+            "The kinetic phase had B-1 bombers dropping 2,000-pound GBU-31 JDAMs on the entrances of underground facilities and surface-to-surface missile sites, an F-16 firing a JASSM against Iran for the first time, and the Navy launching Tomahawks from the northern Arabian Gulf at air defences, uranium-processing and ballistic-missile systems. Army HIMARS fired at air-defence, missile-garrison and passive-sensor sites, and an MC-130J dropped a GBU-43 on the IRGC Navy's base on Farsi Island within the first hour. Defense Secretary Pete Hegseth put the opening at twice the air power and sea power of the first day of February's Operation Epic Fury, twice the ISR, 2.5 times the aerial refuelling and 70 percent more air defences."
+          ]
+        },
+        {
+          "heading_ja": "統合任務部隊82の片道攻撃無人機と弾薬の持続性",
+          "heading_en": "Joint Task Force 82's one-way attack drones, and the munitions question",
+          "paragraphs_ja": [
+            "ケイン議長は、MQ-9が目標を攻撃しつつイラン上空に残り、「多様な遠隔操縦機」が夜間に再配置されたと述べた。さらに統合任務部隊82と中央特殊作戦軍が片道攻撃無人機の部隊を整備し、F-35やトマホークと統合して「複合的で同期した効果」を生んだと明かしたが、機種や運用の詳細は語らなかった。安価な片道攻撃機を第5世代機と巡航ミサイルと同一の打撃計画に組み込む運用は、ウクライナとイスラエルで実戦化した手法を米軍が大規模作戦の初日に採用したことを示す。",
+            "作戦の規模は第一・第二波で350以上の出撃、1,000以上の目標、約1,000発の弾薬である。ブルームバーグ・エコノミクスのベッカ・ワッサー氏は、トマホーク、JASSM、迎撃ミサイルの消費を踏まえると数週間の作戦でこの速度を保つのは難しいと指摘した。国防総省の集計では2月以来の対イラン戦で米軍人25人が死亡し、約900人が負傷しており、長期化すれば弾薬と人員の双方が制約になる。"
+          ],
+          "paragraphs_en": [
+            "Caine said MQ-9s struck targets and remained over Iran, and that \"remotely piloted aircraft of a variety of types\" repositioned overnight. He added that Joint Task Force 82 and Special Operations Command Central had built a fleet of one-way attack drones and integrated them with high-end systems including the F-35 and Tomahawk for \"combined and synchronized effects,\" but gave no types or details. Putting cheap one-way attack drones into the same strike plan as fifth-generation fighters and cruise missiles shows the US military adopting, on the first day of a major operation, a practice proven in Ukraine and by Israel.",
+            "The scale was more than 350 missions and sorties, more than 1,000 targets and nearly 1,000 munitions in the first two waves. Becca Wasser of Bloomberg Economics said that rate would be hard to sustain over a multi-week campaign given the expenditure of Tomahawks, JASSMs and interceptors. Pentagon figures put US losses in the Iran war since February at 25 service members dead, 11 of them from hostile action, and nearly 900 wounded, so both munitions and personnel become constraints if the campaign runs long."
+          ]
+        },
+        {
+          "heading_ja": "最高指導者の生死と核施設への攻撃",
+          "heading_en": "The Supreme Leader's fate and the strikes on nuclear sites",
+          "paragraphs_ja": [
+            "トランプ大統領は2日、Truth Socialで「アヤトラ、モジタバ・ハメネイは死亡した。最高位の将軍多数も同様だ」と投稿し、アイゼンコット首相は「真の同盟」作戦の初撃で「排除した」と大統領に伝えた。大統領は同日早くニューヨーク・タイムズに生死を「五分五分か七分三分」と語っており、IRGCのヴァヒディ司令官は国営テレビで自らの死亡報道を否定した。イラン政府はハメネイ師の状態を明らかにしておらず、保健省は死者97人、負傷389人と発表している（B3）。",
+            "核施設では、イランがIAEAにフォルドウとイスファハンが「空爆とミサイル攻撃を受けた」と通報し、IAEAはイランの情報に基づき両施設の外部で放射線量の上昇はないとした。イスラエル空軍は昼ごろナタンツへの攻撃を進行中に公表し、テヘランが濃縮能力を「秘密裏に復旧」しようとしていたと主張した。査察官は最も機微な施設への立ち入りを拒まれており、施設内部の被害評価は当事者の申告に依存する。"
+          ],
+          "paragraphs_en": [
+            "On January 2 Trump wrote on Truth Social: \"The Ayatollah, Mojtaba Khamenei, is dead, along with numerous of his highest ranking Generals,\" and Israeli Prime Minister Gadi Eisenkot told him Khamenei had been \"eliminated in the opening strike of Operation True Alliance.\" Earlier the same day Trump had told the New York Times the odds were \"50-50, maybe 70-30,\" and IRGC commander Ahmad Vahidi appeared on state television to deny reports of his own death. Tehran has not clarified Khamenei's condition; Tasnim reported that adviser Saeed Jalili was killed. The health ministry reported 97 dead and 389 wounded (B3).",
+            "On nuclear sites, Iran told the IAEA that Fordow and Isfahan were \"subjected to aerial and missile attacks,\" and the agency said, on Iran's information, that radiation outside both sites had not risen. Around midday the Israeli Air Force announced a strike on Natanz while it was under way, alleging that Tehran was \"working in secret to restore the enrichment capabilities there.\" Inspectors are barred from the most sensitive sites, so damage inside them rests on the parties' own accounts."
+          ]
+        },
+        {
+          "heading_ja": "エピック・フューリーから「真の同盟」への10か月",
+          "heading_en": "Ten months from Epic Fury to True Alliance",
+          "paragraphs_ja": [
+            "戦争は2026年2月28日の米・イスラエルの攻撃で始まり、アリ・ハメネイ師が死亡してモジタバ師が後継した。4月の停戦後も恒久合意の交渉は停滞し、7月8日にトランプ大統領が停戦の終了を宣言して米国単独の攻撃が再開された。エルサレム・ポストによれば今回の攻撃は12月22日のアイゼンコット首相との会談で合意され、Axiosは大統領が12月31日夜に再開を決断したと伝えた。イスラエル軍は200機以上を投入して「真の同盟」と命名し、米側の報道はエピック・フューリーの再開と位置づける。",
+            "IRGCはペルシャ湾とオマーン湾の港へのタンカー入港を禁じ、ホルムズ海峡の閉鎖は続く。ブレント原油は12月31日に7.1%高の90.33ドルで引け、2026年を通じて約48%上昇した。したがって攻撃の再開は、2026年の戦争で形成された「宇宙・サイバーの先制、無人機と有人機の統合、ISRの倍増」という作戦様式を、議会多数派の交代と同盟国の検証を受けながら長期戦に持ち込む局面を開いた。"
+          ],
+          "paragraphs_en": [
+            "The war began with US and Israeli strikes on February 28, 2026, which killed Ali Khamenei; Mojtaba succeeded him. Talks on a lasting deal stalled after an April ceasefire, and on July 8 Trump declared the ceasefire over and US-only strikes resumed. The Jerusalem Post reported that the latest assault was agreed at Eisenkot's December 22 meeting with Trump at Mar-a-Lago, and Axios reported that Trump decided on the evening of December 31 to resume fighting. Israel committed more than 200 aircraft under the name Operation True Alliance, while US reporting frames the campaign as a resumption of Epic Fury.",
+            "The IRGC has barred tankers from docking at Persian Gulf and Gulf of Oman terminals, and the Strait of Hormuz remains closed. Brent settled at $90.33 on December 31, up 7.1 percent, after rising about 48 percent over 2026. The renewed campaign therefore carries the operational pattern formed in 2026 — pre-emptive space and cyber effects, integrated unmanned and crewed strikes, doubled ISR — into a longer war fought under the scrutiny of new congressional majorities and of allies."
+          ]
+        }
+      ],
+      "watch_next_ja": "第三波以降の規模とケイン議長の次回説明。統合任務部隊82の片道攻撃無人機の機種と調達経路の公表。IAEAの追加声明とフォルドウ・ナタンツの被害評価。ハメネイ師の生死に関するイラン政府の公式発表。トマホーク・JASSMの在庫に関する議会への説明。",
+      "watch_next_en": "The scale of the third and later waves and Caine's next briefing. Disclosure of the types and procurement path of JTF-82's one-way attack drones. Further IAEA statements and damage assessments at Fordow and Natanz. An official Iranian statement on Khamenei's fate. Briefings to Congress on Tomahawk and JASSM stocks.",
+      "japan_relevance": false,
+      "date": "2027-01-02",
+      "stage": "",
+      "publisher": "米統合参謀本部・国防総省",
+      "publisher_en": "US Joint Chiefs of Staff / Department of Defense",
+      "sources": [
+        {
+          "title": "'First shots fired' in new U.S. military campaign against Iran were from cyber and space capabilities, Gen. Caine says",
+          "url": "https://defensescoop.com/2027/01/02/iran-war-cyberattacks-gen-caine/",
+          "publisher": "DefenseScoop",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Fighters, Bombers, Missiles, Drones: U.S. Hits 1,000+ Targets as it Reignites War with Iran",
+          "url": "https://www.airandspaceforces.com/fighters-missiles-drones-1000-targets-opening-hours-us-strikes-iran/",
+          "publisher": "Air & Space Forces Magazine",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "US strikes over 1,000 targets in Iran during Operation True Alliance, Caine says",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-920117",
+          "publisher": "The Jerusalem Post",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "ICYMI: President Trump Launches Massive Strikes on Iran's Terror Regime, Vows to Crush the Jihadists Targeting U.S. Leaders",
+          "url": "https://www.whitehouse.gov/releases/2027/01/icymi-president-trump-launches-massive-strikes-on-irans-terror-regime-vows-to-crush-the-jihadists-targeting-u-s-leaders/",
+          "publisher": "ホワイトハウス",
+          "date": "2027-01-02",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "The US and Israel have again attacked Iran. This is what we know so far",
+          "url": "https://www.middleeasteye.net/news/us-and-israel-attack-iran-what-do-we-know-so-far",
+          "publisher": "Middle East Eye",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Iran's Supreme Leader dead, Trump says; Mojtaba Khamenei killed in 'biggest' moment of war (live blog)",
+          "url": "https://www.foxnews.com/live-news/us-launches-new-strikes-against-iran-escalating-pressure-on-tehran",
+          "publisher": "Fox News",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Iran says all three of its main nuclear sites hit in one day",
+          "url": "https://defence-blog.com/iran-says-all-three-of-its-main-nuclear-sites-hit-in-one-day/",
+          "publisher": "Defence Blog",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "U.S. and Israel launch major strikes against Iran",
+          "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+          "publisher": "Axios",
+          "date": "2027-01-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Operation True Alliance: More Than 200 Israeli Aircraft Against Iran",
+          "url": "https://euro-sd.com/2027/01/news/exclusive-news/55045/operation-us-200-israel-iran",
+          "publisher": "European Security & Defence",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "isr-targeting",
+        "autonomy-laws",
+        "cyber-ci"
+      ],
+      "actors": [
+        "US",
+        "IL"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "engage",
+        "assess"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": "cl-20270102-09"
+    },
+    {
+      "id": "cl-20270103-02",
+      "rank": 2,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "攻撃の根拠は「カルフェンタニル弾頭」と「50件超の計画」　民主党は多数派移行後すぐに戦争権限法案、カンナ議員は弾劾へ",
+      "title_en": "The case for the strikes: \"carfentanil warheads\" and \"more than 50 plots\"; Democrats move to war-powers legislation as soon as they take the majority on January 3, and Ro Khanna to articles of impeachment",
+      "lead_ja": "ラトクリフCIA長官は1月2日の記者会見で、イラン指導部が米軍目標への「化学・生物剤の使用を承認した」と述べ、国内に研究所を設けて2か月で弾頭の開発を加速し、一部には合成オピオイドのカルフェンタニルが充填されていると主張した。クレイトン国家情報長官は2026年10月時点で50件超の殺害計画を追跡していたとし、ホワイトハウスは4本の機密解除報告を公開した。一方でCNNは情報が差し迫った脅威を示していないと関係者の話として伝え、民主党は3日に両院の多数派となった直後に戦争を終わらせる拘束力ある法案を進めると表明した。",
+      "lead_en": "At the January 2 press conference CIA Director John Ratcliffe said Iran's leadership \"has authorized the use of chemical and biological agents\" against US military targets, that Iran had set up domestic laboratories and spent two months accelerating warhead work, and that some warheads were filled with the synthetic opioid carfentanil. DNI Jay Clayton said more than 50 lethal plots were being tracked as of October 2026, and the White House published four declassified reports. CNN, citing sources, reported that the intelligence shows no imminent threat, and Democrats said they would advance binding legislation to end the war as soon as they take both chambers on January 3.",
+      "sections": [
+        {
+          "heading_ja": "承認された化学剤と4,000キロの射程という主張",
+          "heading_en": "Authorised chemical agents and a 4,000-kilometre range, as claimed",
+          "paragraphs_ja": [
+            "ラトクリフ長官は、イランが国内研究所で弾頭の開発を加速し、その一部にフェンタニルより強力なカルフェンタニルを充填したと述べ、政権が機密解除資料の公開を始めたと説明した。同長官はイランの最長射程ミサイルが約2,500マイル（4,000キロ）に達して欧州のほぼ全ての首都を射程に収め、米本土への到達を目指していると述べた。クレイトン長官は、イランが核兵器を放棄する信頼できる兆候はないとし、追跡した50件超の計画の一つが英国内の米軍基地を標的にしていたと語った。",
+            "ホワイトハウスは同日、「上級米政府高官に対する計画の状況」（2026年9月時点）など4本の機密解除報告を掲載し、無人機、爆弾、殺し屋を用いた計画、議員を含む高官の行動様式の追跡、NATO首脳会議とG7を標的とした計画を挙げた。作成機関と日付は一部の文書名にしか記されていない。アラグチ外相は「偽のWMD主張」と退け、イランは化学兵器禁止条約の締約国として開発を否定している。報道各社は主張を独立に検証できていないとしている。"
+          ],
+          "paragraphs_en": [
+            "Ratcliffe said Iran had accelerated warhead work in domestic laboratories, filling some with carfentanil, an opioid far more potent than fentanyl, and that the administration had begun releasing declassified material. He said Iran's longest-range missile reaches about 2,500 miles (4,000 km), putting nearly every European capital in range, and that Tehran wants to reach the United States. Clayton said there was no reliable indication Iran would abandon nuclear weapons and that one of the more than 50 plots tracked had targeted US bases in the United Kingdom.",
+            "The White House posted four declassified reports the same day, including \"Status of Plotting Against Senior U.S. Officials\" (as of September 2026), citing plots using drones, bombs and hitmen, pattern-of-life tracking of senior officials including members of Congress, and plots against the NATO summit and the G7. Producing agencies and dates appear only in some file names. Foreign Minister Abbas Araghchi dismissed \"fake WMD claims,\" and Iran, a party to the Chemical Weapons Convention, denies developing such weapons. News organisations say they cannot independently verify the claims."
+          ]
+        },
+        {
+          "heading_ja": "「差し迫った脅威」の有無と議会の巻き返し",
+          "heading_en": "Whether the threat was imminent, and Congress's counter-move",
+          "paragraphs_ja": [
+            "CNNは関係者の話として、イランが化学兵器を開発し米国の目標に使う意図を持つ一方で、情報は差し迫った脅威を示していないと報じた。ABCによれば政権は議会指導部に攻撃が数日続くと説明し、別の関係者は「大統領が満足するまで」と語った。キューバ空爆をめぐって12月31日付の情報機関書簡が差し迫った攻撃の証拠を欠いたのと同じ構図であり、情報の中身が武力行使の正当性を左右する局面が二つ並行する。",
+            "ジェフリーズ下院院内総務は「下院民主党はイランでの無謀で高くつく選択の戦争を終わらせる拘束力ある法案を、来週早々に進める」と述べ、シューマー上院院内総務はルビオ国務長官に戦争の即時終結を求めたと明かした。カンナ下院議員は3日に弾劾条項を提出すると表明し、ケイン上院議員は授権なしに戦費を認めないとした。民主党は3日正午に下院で260対175の多数派となる一方、上院の多数は僅差で、ホワイトハウスは戦争権限決議が米軍を危険にさらすと反論しており、拒否権の壁が残る。ラトクリフ・クレイトン両長官は来週、各委員会に説明する予定である。"
+          ],
+          "paragraphs_en": [
+            "CNN reported, citing sources, that while Iran is developing chemical weapons and wants to use them against US targets, the intelligence shows no imminent threat. ABC reported that the administration told congressional leaders the strikes would last several days, with another source saying \"when the president is satisfied.\" The pattern matches the December 31 intelligence letter on Cuba, which offered no evidence of an imminent attack, so two cases now run in parallel in which the intelligence itself decides the legitimacy of force.",
+            "Hakeem Jeffries said \"House Democrats will advance binding legislation to end the reckless and costly war of choice in Iran. Early. Next. Week,\" and Chuck Schumer said he had told Secretary Rubio the war must end immediately. Ro Khanna said he would introduce articles of impeachment on January 3, and Tim Kaine said Congress would not fund the war without authorisation. Democrats take the House 260-175 at noon on January 3 with a narrow Senate majority; the White House says a war-powers resolution would put US forces at risk, and a veto remains the obstacle. Ratcliffe and Clayton are to brief the committees next week."
+          ]
+        }
+      ],
+      "watch_next_ja": "来週早々の下院での対イラン戦争権限法案と、1月5日予定のキューバ決議の日程。ラトクリフ・クレイトン両長官の情報委員会説明。機密解除4文書の作成機関と日付の確認。戦争権限法の60日期限（3月上旬）。",
+      "watch_next_en": "The House war-powers bill on Iran early next week and the scheduling of the Cuba resolution planned for January 5. The Ratcliffe-Clayton briefings to the intelligence committees. Confirmation of the producing agencies and dates of the four declassified documents. The War Powers Act 60-day mark in early March.",
+      "japan_relevance": false,
+      "date": "2027-01-02",
+      "stage": "",
+      "publisher": "ホワイトハウス・中央情報局・国家情報長官室",
+      "publisher_en": "White House / CIA / ODNI",
+      "sources": [
+        {
+          "title": "Declassified Intelligence Reports on Iranian Lethal Plotting and Terror Machine",
+          "url": "https://www.whitehouse.gov/iranthreats/",
+          "publisher": "ホワイトハウス",
+          "date": "2027-01-02",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "CIA Chief Says Iran's Leaders Cleared Chemical Attacks on US Forces",
+          "url": "https://thedefensepost.com/2027/01/02/cia-chief-says-irans-leaders-cleared-chemical-attacks-on-us-forces/",
+          "publisher": "The Defense Post",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions (Reuters)",
+          "url": "https://www.al-monitor.com/originals/2027/01/trumps-new-iran-strikes-test-democrats-power-rein-his-military-ambitions",
+          "publisher": "Al-Monitor / Reuters",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say (CNN)",
+          "url": "https://kesq.com/news/national-politics/cnn-us-politics/2027/01/02/iran-is-developing-chemical-weapons-and-wants-to-use-them-against-us-targets-but-intel-shows-no-imminent-threat-sources-say/",
+          "publisher": "CNN / KESQ",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": false
+        },
+        {
+          "title": "What we know about Iran strikes, including US using 'Mother of All Bombs' and B-1 bombers",
+          "url": "https://abcnews.com/Politics/iran-strikes-including-us-mother-bombs-1-bombers/story?id=139305779",
+          "publisher": "ABC News",
+          "date": "2027-01-01",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "governance-norms",
+        "isr-targeting"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "official-report",
+      "forums": [],
+      "kill_chain": [
+        "decide"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20270102-02"
+    },
+    {
+      "id": "cl-20270103-03",
+      "rank": 3,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "イランの報復は弾道ミサイルと無人機で湾岸6か国以上へ　リヤドとドーハの米大使館に無人機が着弾、サウジで12人死亡",
+      "title_en": "Iran's retaliation reaches more than six Gulf states with ballistic missiles and drones: drones hit the US embassies in Riyadh and Doha, and intercept debris kills 12 in Saudi Arabia",
+      "lead_ja": "イランは攻撃への報復として、弾道ミサイルと無人機でイスラエルと湾岸の米関連施設を攻撃した（B3）。サウジアラビア国防省はリヤドの米大使館に無人機2機が着弾したと確認し、迎撃された弾道ミサイルの破片が南部リヤドの作業場に落ちて12人が死亡した。ドーハとバグダッドの米公館にも無人機が命中し、マクロン大統領はクウェートとUAE上空で仏軍が無人機を撃墜したと明らかにした。IRGCはジュバイルとラスタヌラの石油施設を狙ったと主張し、石油・産業施設への攻撃には「数倍」の報復を予告している。",
+      "lead_en": "Iran retaliated with ballistic missiles and drones against Israel and US-linked sites across the Gulf (B3). Saudi Arabia's defence ministry confirmed that two drones struck the US Embassy in Riyadh, and debris from intercepted ballistic missiles fell on workshops in southern Riyadh, killing 12. Drones also hit US missions in Doha and Baghdad, and President Macron said French forces had shot down drones over Kuwait and the UAE. The IRGC said it had targeted the Jubail and Ras Tanura oil facilities and warned of a response \"several times greater\" to any strike on Iranian oil or industrial sites.",
+      "sections": [
+        {
+          "heading_ja": "迎撃された弾道ミサイルと迎撃網を越えた無人機",
+          "heading_en": "Ballistic missiles intercepted, drones that got through",
+          "paragraphs_ja": [
+            "サウジ国防省はリヤド方面2発、プリンス・スルタン空軍基地のあるアルハルジ方面7発の弾道ミサイルを全て迎撃したと発表したが、破片が南部リヤドの家具工房に落下して12人が死亡し、13人が負傷した。ヨルダン軍は弾道ミサイル7発を破壊し、カタール内務省は被害なしの迎撃を報告し、バーレーンでは早朝に迎撃の爆発音が二度にわたり聞かれた。UAEではドバイのナド・アル・シェバ地区で迎撃の破片がビルを直撃し、インド人1人が死亡した。",
+            "無人機は迎撃網を越えて着弾した。リヤドの米大使館では限定的な火災と軽微な物的損害が生じ、ドーハでは米大使館とカタール財団のアウサジ・アカデミーが損傷し、バグダッドのグリーンゾーンの米公館にはイラク当局が2発の直撃を確認した。クウェートとバーレーンの大使館も損傷したとウォール・ストリート・ジャーナルが伝えた。ケイン議長は「相手の反撃能力を攻撃した」と述べたが、開戦から半日で6か国以上に報復が及んだ事実は、弾道ミサイルへの迎撃率と低速の無人機への対処の差を改めて示した。"
+          ],
+          "paragraphs_en": [
+            "Saudi Arabia's defence ministry said it intercepted all nine ballistic missiles, two aimed at the Riyadh region and seven at Al-Kharj governorate, home to Prince Sultan Air Base, but debris fell on furniture workshops in southern Riyadh, killing 12 and injuring 13. Jordan's military destroyed seven ballistic missiles, Qatar's interior ministry reported interceptions without damage, and Bahrain heard two rounds of intercept explosions in the early morning. In Dubai, debris from an intercept struck a building in Nad Al Sheba, killing an Indian national.",
+            "Drones got through. At the US Embassy in Riyadh two drones caused a limited fire and minor material damage; in Doha a drone struck the US Embassy and another damaged Awsaj Academy, a Qatar Foundation school; in Baghdad's Green Zone Iraqi authorities confirmed two direct hits on the US compound. The Wall Street Journal reported damage to the embassies in Kuwait and Bahrain as well. Caine said \"we attacked their ability to attack back,\" yet retaliation reaching more than six countries within half a day of the opening strikes again showed the gap between intercept rates against ballistic missiles and the handling of slow drones."
+          ]
+        },
+        {
+          "heading_ja": "エネルギー施設への応酬と仏軍の関与",
+          "heading_en": "Tit-for-tat on energy sites, and France's involvement",
+          "paragraphs_ja": [
+            "IRGC航空宇宙軍は、米・イスラエルによるシャザンド製油所と石油化学施設への攻撃への報復としてジュバイルの石油化学コンビナートとラスタヌラ製油所を狙ったと発表し、UAEのルワイス製油所への攻撃も主張した。サウジ国防省はジュバイルのシェブロン・フィリップスとカヤンの施設が「イランに由来する残忍な攻撃」を受けたと述べた。トランプ大統領はイランが他国のエネルギー施設を攻撃すればイランのエネルギー基盤を破壊すると警告し、IRGCは石油・産業施設への追加攻撃に「数倍」の対応を予告した。IRGCはペルシャ湾・オマーン湾の港へのタンカー入港を禁じている。",
+            "マクロン大統領はXで「我々の部隊はクウェートとUAEで複数の無人機を撃墜した」と述べ、防空フリゲート「フォルバン」をキプロス沖に展開すると発表し、3日に国防評議会を開く。サウジは国連憲章51条を引いて「露骨で無責任な攻撃」を非難し、UAEは「いわれのない侵略」として対応の権利を留保し、カタールとクウェートはテヘランに攻撃停止を求めた。パキスタンはイラン攻撃と湾岸への報復の双方を非難し、オマーンは軍事的解決はないとして自制を促した。"
+          ],
+          "paragraphs_en": [
+            "The IRGC Aerospace Force said it targeted the Jubail petrochemical complex and the Ras Tanura refinery in retaliation for US-Israeli strikes on Iran's Shazand refinery and petrochemical plants, and also claimed a strike on the UAE's Ruwais refinery. Saudi Arabia's defence ministry said the Chevron Phillips and Kayan complexes in Jubail were hit in a \"brutal attack originating from Iran.\" Trump warned that the United States would destroy Iran's energy infrastructure if Iran attacked other countries' energy sites, and the IRGC threatened a response \"several times greater\" to further strikes on oil or industrial facilities. The IRGC has banned tankers from docking at Persian Gulf and Gulf of Oman terminals.",
+            "Macron wrote on X that \"our forces have shot down several drones in Kuwait and the United Arab Emirates,\" announced the deployment of the air-defence frigate Forbin off Cyprus, and convened a defence council for January 3. Saudi Arabia condemned \"blatant and irresponsible attacks\" citing Article 51 of the UN Charter, the UAE called the attacks \"unprovoked aggression\" and reserved the right to respond, and Qatar and Kuwait demanded that Tehran stop. Pakistan condemned both the strikes on Iran and the retaliation against the Gulf, and Oman urged restraint, saying there is no military solution."
+          ]
+        }
+      ],
+      "watch_next_ja": "各国防省による迎撃数と無人機・ミサイルの内訳の公表。ジュバイル・ラスタヌラ・ルワイスの被害の独立確認。仏国防評議会（3日）の決定とフォルバンの展開。IRGCのタンカー入港禁止の執行とホルムズ海峡の通航状況。",
+      "watch_next_en": "Defence ministries' intercept counts broken down by drones and missiles. Independent confirmation of damage at Jubail, Ras Tanura and Ruwais. The French defence council's decisions on January 3 and the Forbin's deployment. Enforcement of the IRGC tanker ban and traffic through Hormuz.",
+      "japan_relevance": false,
+      "date": "2027-01-02",
+      "stage": "",
+      "publisher": "サウジアラビア国防省・IRGC・フランス大統領府",
+      "publisher_en": "Saudi Ministry of Defense / IRGC / Élysée",
+      "sources": [
+        {
+          "title": "Iran Retaliates Across Gulf: 5 US Embassies Targeted, 12 Killed In Saudi Arabia",
+          "url": "https://www.outlookindia.com/international/iran-retaliates-across-gulf-5-us-embassies-targeted-12-killed-in-saudi-arabia",
+          "publisher": "Outlook India",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Iran strikes across Middle East, damaging US embassies as war reignites",
+          "url": "https://www.stripes.com/theaters/middle_east/2027-01-02/iran-retaliation-strikes-us-forces-23925253.html",
+          "publisher": "Stars and Stripes",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Macron: 'French forces have shot down drones over Kuwait and the UAE'",
+          "url": "https://uk.lapresse.it/world-en/2027/01/02/macron-french-forces-have-shot-down-drones-over-kuwait-and-the-uae/",
+          "publisher": "LaPresse",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "The US and Israel have again attacked Iran. This is what we know so far",
+          "url": "https://www.middleeasteye.net/news/us-and-israel-attack-iran-what-do-we-know-so-far",
+          "publisher": "Middle East Eye",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting",
+        "cyber-ci"
+      ],
+      "actors": [
+        "IL",
+        "US"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage",
+        "assess"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20270103-04",
+      "rank": 4,
+      "tier": "main",
+      "importance": 2,
+      "title_ja": "台湾軍の無人機・無人艇869億台湾ドルの入札が1月から順次開始　全部品に「非紅供給網」を要求、海軍VTOL機は再公告へ",
+      "title_en": "Taiwan's NT$86.9 billion drone and USV tenders open from January: every component from a \"non-red supply chain,\" and the Navy's VTOL drone goes back out to tender",
+      "lead_ja": "自由時報は1月2日、台湾軍の無人機・無人艇4案件、計869.4億台湾ドルの入札が1月から順次始まると報じた。軍備局の5機種2,299セット（321.9億元）は1月15日に開札され、海軍の智慧型垂直離着陸無人機280機（359.7億元）は12月の初回入札が漢翔1社で不成立となったため再公告される。いずれも全部品を中国製・中国資本のブランドを除く「非紅供給網」で揃えることを求め、立法院が11月に可決した559億元の無人載具追加予算を原資とする。",
+      "lead_en": "The Liberty Times reported on January 2 that four Taiwanese military drone and unmanned-surface-vessel tenders worth NT$86.94 billion in total will open in succession from January. The Armaments Bureau's 2,299 drones of five types (NT$32.19 billion) are opened on January 15, and the Navy's 280 smart VTOL drones (NT$35.97 billion) go back out to tender after December's first round failed with AIDC as the sole bidder. All require every component to come from a \"non-red supply chain\" excluding Chinese-made and Chinese-owned brands, funded by the NT$55.9 billion supplementary drone budget the Legislative Yuan passed in November.",
+      "sections": [
+        {
+          "heading_ja": "4案件の内訳と1月15日からの日程",
+          "heading_en": "The four tenders and the calendar from January 15",
+          "paragraphs_ja": [
+            "軍備局の案件は中程・小型の自爆型、投弾型、沈浸式、浜海監偵の5種2,299セットで、公開入札・最有利標・グループ別決標の方式を採り、1月15日に開札する。海軍の智慧型VTOL機は無人機280機、管制系統140セット、運搬車両82両で構成され、初回入札で漢翔だけが応札したため再公告の上で2027年初めの決標が見込まれる。第二世代の海上捜索戦術無人機「鋭鳶二型」は32機167.9億元を2026〜29年に調達し、2027年度は8機40.4億元を充てる。",
+            "海軍陸戦隊の小型自爆無人艇120隻（19.9億元）は公告前で、1月の入札と第1四半期から4月ごろの契約が見込まれ、海軍全体で約300億元・1,320隻の第一陣にあたる。造船では台船と龍徳造船が応札準備を進め、漢翔は高速固定翼の自爆攻撃機「黒翼X」を展示した。記事は軍備局・海軍・陸戦隊の各案件を記者の取材で整理したもので、国防部の公式発表の直接の引用を含んでいない。"
+          ],
+          "paragraphs_en": [
+            "The Armaments Bureau tender covers 2,299 sets of five types — medium and small loitering munitions, bomb-dropping, immersive and littoral-surveillance drones — by open tender, most-advantageous-bid and award by group, opening on January 15. The Navy's smart VTOL package comprises 280 aircraft, 140 control systems and 82 transport vehicles; with AIDC the sole bidder in the first round, it will be re-announced with award expected early in 2027. The second-generation Albatross II maritime-search tactical drone buys 32 aircraft for NT$16.79 billion over 2026-29, with eight aircraft and NT$4.04 billion in FY2027.",
+            "The Marine Corps' 120 small suicide USVs (NT$1.99 billion) have yet to be announced, with bidding expected in January and a contract between the first quarter and about April, as the first tranche of a navy-wide plan of about NT$30 billion and 1,320 craft. CSBC and Lungteh Shipbuilding are preparing bids, and AIDC displayed its high-speed fixed-wing attack drone \"Black Wing X.\" The article compiles the Armaments Bureau, Navy and Marine Corps programmes from the reporter's own inquiries and carries no direct quotation from an official Ministry of National Defense release."
+          ]
+        },
+        {
+          "heading_ja": "非紅供給網の要件と入札不成立の教訓",
+          "heading_en": "The non-red supply-chain requirement and the lesson of a failed tender",
+          "paragraphs_ja": [
+            "軍は1月15日の無人機案と後続の無人艇案の双方で、全機の部品を非紅供給網で揃えることを求め、中国製または中国資本のブランドを全面的に禁じる。部品の由来を調達条件に組み込む方式は、2026年12月に立法委員が海軍VTOL機の仕様とV-BATの事故歴を問題視した経緯と合わせ、数量と納期に加えて供給網の由来と機体の安全記録が落札を左右する段階に入ったことを示す。",
+            "海軍VTOL機の初回入札が1社で不成立となったことは、280機という規模に応じられる国内供給者の層の薄さを映す。再公告で分割調達や事故記録の独立監査が条件に加わるかが焦点となり、1月15日の軍備局案の応札状況は、台湾の無人機産業が559億元の特別予算を消化できるかを測る最初の指標になる。"
+          ],
+          "paragraphs_en": [
+            "For both the January 15 drone tender and the USV tenders that follow, the military requires every component of every airframe and hull to come from a non-red supply chain, banning Chinese-made or Chinese-owned brands outright. Writing component provenance into the terms, together with legislators' December scrutiny of the Navy VTOL specification and the V-BAT's accident record, marks a stage at which supply-chain origin and safety records, alongside quantity and delivery, decide who wins.",
+            "The Navy VTOL tender failing with a single bidder reflects the thinness of domestic suppliers able to take on 280 aircraft. Whether the re-announcement adds split procurement or an independent audit of accident records is the question to watch, and the field of bidders on January 15 will be the first measure of whether Taiwan's drone industry can absorb the NT$55.9 billion special budget."
+          ]
+        }
+      ],
+      "watch_next_ja": "1月15日の軍備局5機種の開札結果と応札社数。海軍VTOL機の再公告の条件（分割調達・事故記録の監査）。陸戦隊無人艇の公告時期と第1四半期の契約。",
+      "watch_next_en": "The January 15 bid opening for the Armaments Bureau's five types and the number of bidders. The terms of the Navy VTOL re-announcement (split procurement, audit of accident records). Timing of the Marine Corps USV notice and a first-quarter contract.",
+      "japan_relevance": false,
+      "date": "2027-01-02",
+      "stage": "solicitation",
+      "publisher": "台湾国防部（軍備局・海軍）",
+      "publisher_en": "Taiwan MND (Armaments Bureau / Navy)",
+      "sources": [
+        {
+          "title": "國軍無人機艇869億標案1月起陸續登場 「非紅供應鏈」成搶單關鍵",
+          "url": "https://def.ltn.com.tw/article/breakingnews/5690144",
+          "publisher": "自由時報",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "台灣無人機321億大單開跑！ 軍備局採購5型2299套全機禁用中國零組件",
+          "url": "https://news.vocofm.com/%E6%99%82%E6%94%BF/220282/",
+          "publisher": "VOCO News",
+          "date": "2026-12-30",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "TW"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "detect",
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20270101-04"
+    },
+    {
+      "id": "cl-20270103-05",
+      "rank": 5,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "ロシア、停戦明けに無人機107機とKh-59/69を発射　空軍は92機を無力化、参謀本部は停戦違反を9,775件と総括",
+      "title_en": "Russia launches 107 drones and Kh-59/69 missiles as the truce ends; Ukraine's air force neutralises 92, and the General Staff's final count of truce violations is 9,775",
+      "brief_text_ja": "ウクライナ空軍は、1月1日18時から始まった攻撃でロシアが無人機107機（うちジェット推進型シャヘド46機）とKh-59/69誘導ミサイルを発射し、2日8時までに92機（ジェット型34機を含む）を撃墜・制圧したと発表し、9か所で着弾を記録した（B3）。参謀本部は12月30日23時01分から1月1日23時01分までの48時間停戦におけるロシアの違反を最終的に9,775件（無人機攻撃8,068件、砲撃1,615件、地上攻撃92件）とし、民間人16人が死亡、44人が負傷したと総括した。正教クリスマスに合わせた3回目の停戦は1月5日23時01分から7日までの予定である。",
+      "brief_text_en": "Ukraine's air force said Russia launched 107 drones (46 of them jet-powered Shaheds) and Kh-59/69 guided missiles from 6 p.m. on January 1, and that 92 drones, including 34 jet-powered Shaheds, were shot down or suppressed by 8 a.m. on January 2, with hits recorded at nine locations (B3). The General Staff's final tally for the 48-hour truce from 11:01 p.m. December 30 to 11:01 p.m. January 1 was 9,775 Russian violations — 8,068 drone strikes, 1,615 shelling incidents and 92 assaults — with 16 civilians killed and 44 injured. A third truce around Orthodox Christmas is scheduled from 11:01 p.m. on January 5 to January 7.",
+      "japan_relevance": false,
+      "date": "2027-01-02",
+      "stage": "",
+      "publisher": "ウクライナ空軍・参謀本部",
+      "publisher_en": "Ukrainian Air Force / General Staff",
+      "sources": [
+        {
+          "title": "9,775 New Year Truce Violations, 16 Civilians Killed as Russia Launches 107 Drones at Ukraine",
+          "url": "https://www.kyivpost.com/post/94360",
+          "publisher": "Kyiv Post",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Russia Attacks Ukraine Overnight With 107 Drones and Kh-59/69 Missiles",
+          "url": "https://en.lb.ua/news/2027/01/02/57232_russia_attacks_ukraine_overnight.html",
+          "publisher": "LB.ua",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "isr-targeting"
+      ],
+      "actors": [
+        "UA",
+        "RU"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": true,
+      "reliability": "B3",
+      "continuation_of": "cl-20270102-05"
+    },
+    {
+      "id": "cl-20270103-06",
+      "rank": 6,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "高市首相、対イラン攻撃に「全ての当事者が国際法の原則を尊重するよう求める」　官邸に情報連絡室、邦人の被害報告なし",
+      "title_en": "Prime Minister Takaichi on the Iran strikes: \"all parties should respect the principles of international law\"; a liaison office at the Kantei, no reports of harm to Japanese nationals",
+      "brief_text_ja": "高市早苗首相は1月2日、首相官邸で記者団に対し、米・イスラエルの対イラン攻撃について「全ての当事者が国際法の原則を尊重するよう求める」と述べ、直接の評価を避けつつ米国と緊密に意思疎通すると語った。首相は「イランによる核兵器開発は決して許されない」とし、イランに民間船舶とインフラへの攻撃の即時停止を求め、邦人の被害報告はないと説明した。政府は官邸危機管理センターに情報連絡室を設置して周辺国の危険情報を引き上げ、首相は国家安全保障局長および外務事務次官と協議し、原油価格の変動に柔軟に対応してエネルギー供給の安定を図るとした。",
+      "brief_text_en": "Speaking to reporters at the Prime Minister's Office on January 2, Sanae Takaichi said of the US-Israeli strikes on Iran that Japan \"calls on all parties to respect the principles of international law,\" avoiding a direct assessment and saying Japan would stay in close communication with the United States. She said \"nuclear weapons development by Iran must never be allowed,\" called on Iran to halt attacks on civilian shipping and infrastructure at once, and said no reports of harm to Japanese nationals had been received. The government set up an information liaison office at the Kantei's crisis management centre, raised travel advisories for neighbouring countries, and Takaichi met the National Security Secretariat chief and the Vice Minister for Foreign Affairs, pledging a flexible response to oil prices to keep energy supplies stable.",
+      "japan_relevance": true,
+      "date": "2027-01-02",
+      "stage": "",
+      "publisher": "首相官邸",
+      "publisher_en": "Prime Minister's Office of Japan",
+      "sources": [
+        {
+          "title": "高市首相「国際法の尊重」呼び掛け＝イラン攻撃、米と意思疎通",
+          "url": "https://www.nippon.com/ja/articles/-/59728",
+          "publisher": "時事通信 / nippon.com",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "高市首相「重大な関心持ち注視」 イラン攻撃に各地へ波及懸念",
+          "url": "https://www.tokyo-np.co.jp/article/538602",
+          "publisher": "共同通信 / 東京新聞",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": false
+        }
+      ],
+      "themes": [
+        "governance-norms"
+      ],
+      "actors": [
+        "JP",
+        "US"
+      ],
+      "doc_type": "speech-testimony",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20270103-07",
+      "rank": 7,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "イラン系ハッカー集団Handala、攻撃再開を受け「敵の重要インフラへの壊滅的なサイバー攻撃」を指令　実行の確認はなし",
+      "title_en": "Iran-linked hackers Handala order \"devastating cyberattacks against the enemy's critical infrastructure\" after the strikes; no intrusion confirmed",
+      "brief_text_ja": "Handalaは攻撃再開後にTelegramで「敵の重要インフラに対する壊滅的なサイバー攻撃を開始する命令をここに発する」と投稿し、イランの報道機関WANAは同集団が「抵抗の枢軸」のサイバー部隊に「遅滞なく」攻撃するよう命じたと伝えた。現時点で侵害が確認された事例はなく、Recorded Futureはイスラム革命防衛隊系のCyberAv3ngersが米・イスラエル・欧州の水道・エネルギー事業者を狙う可能性を指摘し、APT34、MuddyWater、Moses Staffの指揮統制基盤の再構築を観測したとしている。米当局は2026年4月の共同勧告（AA26-097A）でイラン系主体によるPLCの悪用を警告しており、誇張の多いハクティビストの宣言と国家主体の作戦を区別した監視が求められる。",
+      "brief_text_en": "After the strikes resumed, Handala posted on Telegram: \"An order is hereby issued to launch devastating cyberattacks against the enemy's critical infrastructure,\" and the Iranian outlet WANA reported that the group had ordered cyber units across the \"Axis of Resistance\" to attack \"without delay.\" No compromise has been confirmed so far. Recorded Future flagged the IRGC-linked CyberAv3ngers as a possible threat to water and energy utilities in the United States, Israel and Europe and said it had observed rebuilt command-and-control infrastructure tied to APT34, MuddyWater and Moses Staff. US agencies warned in the April 2026 joint advisory AA26-097A of Iranian-affiliated exploitation of PLCs, and monitoring needs to separate hacktivists' often exaggerated declarations from state operations.",
+      "japan_relevance": false,
+      "date": "2027-01-02",
+      "stage": "",
+      "publisher": "Handala（イラン系ハッカー集団）",
+      "publisher_en": "Handala (Iran-linked hacker group)",
+      "sources": [
+        {
+          "title": "Iran-Linked Hackers Threaten Cyberattacks After New Strikes",
+          "url": "https://insight.tmcnet.com/insight/iran-linked-hackers-threaten-cyberattacks-after-new-strikes-4506ce",
+          "publisher": "TMC Insight",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "Handala Hacker Group Announces Cyberattacks on Enemy Critical Infrastructure",
+          "url": "https://wanaen.com/handala-hacker-group-announces-cyberattacks-on-enemy-critical-infrastructure/",
+          "publisher": "WANA",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "cyber-ci",
+        "cognitive"
+      ],
+      "actors": [
+        "US",
+        "IL"
+      ],
+      "doc_type": "news-analysis",
+      "forums": [],
+      "kill_chain": [
+        "cognitive-domain"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": "cl-20270102-08"
+    },
+    {
+      "id": "cl-20270103-08",
+      "rank": 8,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "中国外交部、米・イスラエルの攻撃を「反対し非難」　EUは最大限の自制、インドは対話、パキスタンはイランの湾岸攻撃も非難",
+      "title_en": "China's foreign ministry \"opposes and condemns\" the US-Israeli strikes; the EU urges maximum restraint, India calls for dialogue, and Pakistan also condemns Iran's attacks on the Gulf",
+      "brief_text_ja": "中国外交部報道官は1月2日、米・イスラエルによるイラン攻撃の再開に「反対し非難する」とし、「軍事的手段では問題を解決できないことを経験が繰り返し示してきた」として「軍事行動の即時停止と事態の悪化を防ぐ努力」を求めた。EUのフォンデアライエン委員長とコスタ欧州理事会議長は「最大限の自制と暴力の連鎖の打破」を求め、英国のバーナム首相はトランプ大統領との電話で軍事行動以外の選択肢を求め、インドのモディ首相は「対話と外交」による解決を訴えた。パキスタンは攻撃への遺憾に加えて「イランによる湾岸諸国とヨルダンへの攻撃を強く非難する」と述べ、サウジアラビアはカタール・パキスタン主導の仲介への復帰を呼びかけた。",
+      "brief_text_en": "A Chinese foreign ministry spokesperson said on January 2 that China \"opposes and condemns\" the renewed US-Israeli strikes on Iran, that \"experience has repeatedly shown that military means cannot resolve problems,\" and that China \"calls for the immediate cessation of military action and efforts to prevent aggravating the situation.\" EU leaders Ursula von der Leyen and António Costa urged all parties to \"exercise maximum restraint, break the spiral of violence,\" UK Prime Minister Andy Burnham pressed for alternatives to military action in a call with Trump, and India's Narendra Modi called for \"dialogue and diplomacy.\" Pakistan, while regretting the hostilities, said it \"strongly condemns the attacks by Iran\" on Gulf states and Jordan, and Saudi Arabia called for a return to Qatari- and Pakistani-led mediation.",
+      "japan_relevance": false,
+      "date": "2027-01-02",
+      "stage": "",
+      "publisher": "中国外交部・欧州委員会・インド首相府",
+      "publisher_en": "China MFA / European Commission / Prime Minister of India",
+      "sources": [
+        {
+          "title": "China condemns renewed U.S.-Israeli strikes on Iran: foreign ministry",
+          "url": "https://english.news.cn/20270102/409542b487234da5bbc4ec95751a78b6/c.html",
+          "publisher": "新華社",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "World reacts to renewed US-Israeli attacks on Iran",
+          "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran",
+          "publisher": "Al Jazeera",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "governance-norms"
+      ],
+      "actors": [
+        "CN",
+        "EU",
+        "IN",
+        "GB"
+      ],
+      "doc_type": "declaration",
+      "forums": [],
+      "kill_chain": [],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20270103-09",
+      "rank": 9,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "米FAA、AI管制ソフトのAir Space Intelligenceに株式取得権を無償で確保　陸軍NGC2の開発企業の一社",
+      "title_en": "The FAA secures a cashless warrant in air-traffic AI firm Air Space Intelligence, reported at up to 10 percent; the company is also one of the Army's NGC2 software vendors",
+      "brief_text_ja": "連邦航空局（FAA）は2026年12月31日、AIで空域の混雑を予測して経路変更を提案する「SMART」を供給するAir Space Intelligenceとの間で、前払いなしの「キャッシュレス」の取り決めにより株式取得のワラントを確保したと発表し、行使の義務はなく、行使益は財務省に納めるか議会の承認を得て航空システムへ再投資するとした。ウォール・ストリート・ジャーナルは上限を10%と報じ、同社は10月に30億ドルの評価額で資金調達し、陸軍の次世代指揮統制（NGC2）のソフトウェア開発企業9社の一社として115万ドルの発注を受けている。SMARTは9月以降1,000便超の経路変更に使われた一方、下院民主党は90日間の評価期間の終了前に全国展開したとして安全評価と管制官の訓練について質問状を送っている。",
+      "brief_text_en": "The Federal Aviation Administration announced on December 31, 2026 that it had secured a warrant for equity in Air Space Intelligence, supplier of SMART, which uses AI to predict airspace congestion and recommend reroutes, through a \"cashless arrangement\" with no upfront cost; the FAA is under no obligation to exercise it, and any proceeds would go to the Treasury or, with congressional approval, be reinvested in the National Airspace System. The Wall Street Journal reported the ceiling at 10 percent. The company raised funds at a $3 billion valuation in October and holds a $1.15 million Army order as one of nine vendors chosen for Next Generation Command and Control (NGC2) software. SMART has been used to reroute more than 1,000 flights since September, while House Democrats have questioned the FAA over safety evaluation and controller training after it expanded nationwide before a planned 90-day evaluation period ended.",
+      "japan_relevance": false,
+      "date": "2026-12-31",
+      "stage": "awarded",
+      "publisher": "米連邦航空局",
+      "publisher_en": "Federal Aviation Administration",
+      "sources": [
+        {
+          "title": "Trump's Transportation Department Signs Groundbreaking Deal with Air Space Intelligence on SMART",
+          "url": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart",
+          "publisher": "FAA",
+          "date": "2026-12-31",
+          "kind": "primary",
+          "accessed": true
+        },
+        {
+          "title": "FAA Secures Option To Acquire Stake in Air Traffic AI Firm",
+          "url": "https://avweb.com/aviation-news/faa-secures-option-stake-ai-air-traffic/",
+          "publisher": "AVweb",
+          "date": "2027-01-01",
+          "kind": "media",
+          "accessed": true
+        },
+        {
+          "title": "US Gets Option to Buy Stake in AI Firm Working on Army Command Software",
+          "url": "https://militaryai.ai/us-gets-option-to-buy-stake-in-ai-firm-working-on-army-command-software/",
+          "publisher": "Military AI",
+          "date": "2027-01-01",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "c2-decision",
+        "industry-procurement"
+      ],
+      "actors": [
+        "US"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "decide"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    },
+    {
+      "id": "cl-20270103-10",
+      "rank": 10,
+      "tier": "brief",
+      "importance": 1,
+      "title_ja": "米欧州特殊作戦軍、Perennial AutonomyのAI無人機を約200万ドルで単独発注　攻撃用と対無人機用の2機種",
+      "title_en": "US Special Operations Command Europe buys Perennial Autonomy's AI drones for about $2 million without competition: the Hornet fixed-wing strike drone and the Bumblebee counter-drone quadcopter",
+      "brief_text_ja": "連邦支出記録によれば、米欧州特殊作戦軍（SOCEUR）は2026年9月29日、エリック・シュミット氏が創業したPerennial Autonomyから固定翼攻撃無人機Hornet V1と、対無人機任務に使われてきたクアッドコプターBumblebee V2を199万9,750ドルで発注し、応札は1社で競争は行われなかった。記録には機数と、同社のより大きな対無人機契約の外で調達した理由の記載がなく、契約状態は「完了」だが支払いは未計上で、納入は確認できない。同社はウクライナ国防省が12月にAI終末誘導でジェット推進型Geran-5を撃墜したと発表した迎撃無人機の開発元であり、欧州の特殊作戦部隊への小口の直接調達は、ウクライナで実証された機体が米軍へ流入する経路の一つを示す。",
+      "brief_text_en": "Federal spending records show that Special Operations Command Europe ordered Hornet V1 fixed-wing strike drones and Bumblebee V2 quadcopters, which have been used to hunt other drones, from Perennial Autonomy, the company founded by Eric Schmidt, for $1,999,750 on September 29, 2026, with a single offer and no competition. The record gives no quantities and no reason for buying outside the company's larger counter-drone contract; the status is \"completed\" but nothing has been paid out, so delivery cannot be confirmed. Perennial developed the interceptor that Ukraine's defence ministry said in December downed a jet-powered Geran-5 with AI terminal guidance, and small direct buys by special operations forces in Europe are one route by which airframes proven in Ukraine enter US service.",
+      "japan_relevance": false,
+      "date": "2027-01-02",
+      "stage": "awarded",
+      "publisher": "米欧州特殊作戦軍（連邦支出記録）",
+      "publisher_en": "SOCEUR (federal spending records)",
+      "sources": [
+        {
+          "title": "US Special Operations Buys $2M of AI Drones Without Competition",
+          "url": "https://dronexl.co/2027/01/02/soceur-hornet-bumblebee-drones-2-million-no-competition/",
+          "publisher": "DroneXL",
+          "date": "2027-01-02",
+          "kind": "media",
+          "accessed": true
+        }
+      ],
+      "themes": [
+        "autonomy-laws",
+        "industry-procurement"
+      ],
+      "actors": [
+        "US",
+        "UA"
+      ],
+      "doc_type": "budget-procurement",
+      "forums": [],
+      "kill_chain": [
+        "engage"
+      ],
+      "battlefield_claim": false,
+      "reliability": "",
+      "continuation_of": ""
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2027-01-03",
+      "text_ja": "米連邦議会の新会期（正午に第119議会が終了し第120議会が開会、下院は民主党260対175）。カンナ下院議員が弾劾条項を提出すると表明。フランスの国防評議会（対イラン情勢）。上院の形式的会期。",
+      "text_en": "New Congress convenes (119th ends at noon, 120th opens; House 260-175 Democratic). Rep. Khanna says he will introduce articles of impeachment. French defence council on Iran. Senate pro forma session."
+    },
+    {
+      "date": "2027-01-04",
+      "text_ja": "上院民主党18人がキューバ攻撃について政権に求めた文書回答の期限。米国と東京の市場再開（対イラン作戦再開と輸出管理近代化法の成立後初の取引日）。",
+      "text_en": "Deadline for the administration's written answers to 18 Senate Democrats on the Cuba strikes. US and Tokyo markets reopen, the first trading day after the renewed Iran campaign and the Export Controls Modernization Act."
+    },
+    {
+      "date": "2027-01-05",
+      "text_ja": "下院がキューバ空爆に反対する戦争権限の合同決議を採決予定（イラン法案との日程調整の可能性）。ウクライナ・ロシアの3回目の48時間停戦（1月5日23時01分〜7日、キーウ時間）。Googleの生成AI禁止利用ポリシー改定版の発効予定日。",
+      "text_en": "House vote planned on the war-powers joint resolution on Cuba (may be rescheduled around the Iran bill). Third 48-hour Ukraine-Russia truce (Jan 5 23:01 to Jan 7, Kyiv time). Google's revised generative-AI prohibited-use policy takes effect."
+    },
+    {
+      "date": "2027-01-07",
+      "text_ja": "国防総省が自律戦コマンドの初代司令官候補を大統領に送付する期限（11月30日付の実施覚書）。ウクライナ・ロシアの捕虜交換の最終段階の暫定日（累計2,200人ずつ）。",
+      "text_en": "Deadline for DoD to send the nominee for the first Autonomous Warfare Command commander to the President. Tentative date for the final stage of the Ukraine-Russia prisoner exchange (2,200 each)."
+    },
+    {
+      "date": "2027-01-08",
+      "text_ja": "防衛装備庁の有無人連携戦闘システム（縦深戦闘システム）に関する情報提供意思表明の締切（17時15分）と、近距離対空システムの実現方法に関する情報提供意思表明の締切（12時）。英国防省のSPAAR（AI敵対的頑健性探査スイート）の正式入札公告。下院民主党が「来週早々」とした対イラン戦争権限法案の週の目安。ラトクリフ・クレイトン両長官の情報委員会説明（週内）。",
+      "text_en": "ATLA deadlines for expressions of interest on the manned-unmanned deep-battle system (17:15) and the short-range air-defence system (12:00). UK MoD formal tender notice for SPAAR. The week of House Democrats' Iran war-powers bill (\"early next week\"). Ratcliffe-Clayton briefings to the intelligence committees."
+    },
+    {
+      "date": "2027-01-10",
+      "text_ja": "中国が2025年10月のレアアース輸出規制を停止した措置の期限。NSPM-19の30日期限の目安：連邦機関によるインターネット露出システムの特定。",
+      "text_en": "Expiry of China's suspension of its October 2025 rare-earth export controls. NSPM-19 30-day mark: federal agencies identify internet-exposed systems."
+    },
+    {
+      "date": "2027-01-15",
+      "text_ja": "ウクライナ軍の計画目標処理をDELTAの「Target Hub」に一本化する総司令官令の全軍適用期限。台湾軍備局の無人機5機種2,299セット（321.9億台湾ドル）の開札。",
+      "text_en": "Deadline for army-wide use of DELTA's Target Hub for deliberate targeting. Taiwan Armaments Bureau bid opening for 2,299 drones of five types (NT$32.19 billion)."
+    },
+    {
+      "date": "2027-01-17",
+      "text_ja": "ラトニック長官が「1か月以内」とした規制対象チップの位置追跡・遠隔無効化規則の公表の目安。",
+      "text_en": "Approximate date for the Commerce rule on location tracking and remote disablement of controlled chips (\"within a month\" per Secretary Lutnick)."
+    },
+    {
+      "date": "2027-01-18",
+      "text_ja": "米陸軍の自律型・滑走路非依存空中輸送の白書提出期限。",
+      "text_en": "US Army white-paper deadline for autonomous, runway-independent aerial resupply."
+    },
+    {
+      "date": "2027-01-19",
+      "text_ja": "BISの47者追加規則の経過措置の終了。遠隔アクセス規則（暫定最終規則）のパブリックコメント期限。",
+      "text_en": "End of the transition period for BIS's 47-entity rule. Comment deadline on the remote-access interim final rule."
+    },
+    {
+      "date": "2027-01-20",
+      "text_ja": "ウクライナのターボジェットエンジン生産補助金の申請締切。",
+      "text_en": "Application deadline for Ukraine's turbojet-engine production subsidy."
+    },
+    {
+      "date": "2027-01-21",
+      "text_ja": "ENISAの「AIを用いた脅威への防御」技術助言案の意見募集の期限。",
+      "text_en": "ENISA consultation deadline on draft technical advice on defending against AI-enabled threats."
+    },
+    {
+      "date": "2027-01-27",
+      "text_ja": "ルビオ国務長官の上院外交委員会での証言（クーンズ次期委員長の招請）。",
+      "text_en": "Secretary Rubio's testimony before the Senate Foreign Relations Committee."
+    },
+    {
+      "date": "2027-01-28",
+      "text_ja": "国防総省「Project Meridian」の初期報告の期限。",
+      "text_en": "Deadline for Project Meridian's initial report."
+    },
+    {
+      "date": "2027-01-29",
+      "text_ja": "上院銀行委員会がNvidia取締役ら追加証人に求めた証言の期限。CISAがCDMツールの運用試験計画を完成させる期限。米宇宙軍の「自律的戦術ファブリック」情報提供要請の回答期限。",
+      "text_en": "Senate Banking deadline for testimony from Nvidia directors and other witnesses. CISA CDM operational-test plan deadline. Space Force 'autonomous tactical fabric' RFI responses due."
+    },
+    {
+      "date": "2027-01-31",
+      "text_ja": "ホワイトハウス協定の署名8社が最低限の内部基準を整え、取締役会の独立委員会が進捗を確認する期限。通常国会の召集と2027年度予算案の審議開始（1月）。台湾海軍の智慧型VTOL無人機280機の再公告と決標（2027年初）。台湾海軍陸戦隊の小型自爆無人艇120隻の入札（1月）。英国防省のLLM調達：1月の供給者向け説明会と評価予行。韓国の「未来国防革新戦略」の提出と、セキュリティ特化AIモデルの投入（1月）。インドMeitYのAIエージェント協議文書の意見期限。ウクライナ・ロシア・米国のアブダビ協議（1月、クレムリン発言）。",
+      "text_en": "White House accord signatories' deadline for minimum internal standards and board review. Japan's ordinary Diet session and FY2027 budget debate (January). Re-tender and award of Taiwan Navy's 280 smart VTOL drones (early 2027). Taiwan Marine Corps bidding for 120 small suicide USVs (January). UK MoD LLM procurement supplier day. Korea's 'Future Defence Innovation Strategy' and security-specialised AI model (January). MeitY AI-agent consultation deadline. Abu Dhabi talks on Ukraine (January, per the Kremlin)."
+    },
+    {
+      "date": "2027-02-01",
+      "text_ja": "英国防省の主権的／UK管理型LLM調達の正式公告。",
+      "text_en": "UK MoD formal notice for sovereign/UK-controlled LLM procurement."
+    },
+    {
+      "date": "2027-02-05",
+      "text_ja": "米陸軍M-SHORAD増分4の解決策公募への産業界提案書の期限。",
+      "text_en": "Industry proposals due for the Army's M-SHORAD Increment 4 call for solutions."
+    },
+    {
+      "date": "2027-02-09",
+      "text_ja": "下院エネルギー・商業委員会のAI安全公聴会（マスク、アルトマン、アモデイ、ザッカーバーグ、ピチャイの5CEO）。NSPM-19の60日期限の目安。",
+      "text_en": "House Energy and Commerce AI-safety hearing with five CEOs. NSPM-19 60-day mark."
+    },
+    {
+      "date": "2027-02-14",
+      "text_ja": "バージニア州のサイバー非常事態宣言（行政命令27号、45日間）の期限の目安。",
+      "text_en": "Approximate expiry of Virginia's cyber state of emergency (EO 27, 45 days)."
+    },
+    {
+      "date": "2027-02-15",
+      "text_ja": "英国防省SPAARの受注者選定（契約は2月22日から1年間）。",
+      "text_en": "UK MoD SPAAR award (one-year contract from Feb 22)."
+    },
+    {
+      "date": "2027-02-17",
+      "text_ja": "遠隔アクセス規則の下で既存の海外サービスが許可を取得する期限。",
+      "text_en": "Deadline for existing overseas services to obtain licences under the remote-access rule."
+    },
+    {
+      "date": "2027-02-19",
+      "text_ja": "国務省のUSMLカテゴリーIV・XV改正（徘徊型弾薬の項目新設）の暫定最終規則への意見募集の期限。",
+      "text_en": "Comment deadline on the State Department's USML Category IV/XV interim final rule."
+    },
+    {
+      "date": "2027-02-28",
+      "text_ja": "イスラエル軍の宇宙旅団の発足（2月）。米陸軍外科研究所でのAI支援トリアージ試作品の評価試験（2〜3月）。外為法改正案の閣議決定の目安（2〜3月）。",
+      "text_en": "IDF space brigade stands up (February). Army AI-assisted triage prototype evaluation (Feb-Mar). Cabinet decision on Japan's FEFTA amendment (Feb-Mar)."
+    },
+    {
+      "date": "2027-03-02",
+      "text_ja": "輸出管理近代化法が求める遠隔・クラウドアクセスの最終規則の公表期限の目安（成立から60日）。対イラン作戦に関する戦争権限法の60日期限の目安（1月1日起算、3月上旬）。",
+      "text_en": "Approximate deadline for BIS's remote/cloud-access final rule under the Export Controls Modernization Act (60 days from enactment). Approximate War Powers Act 60-day mark for the renewed Iran campaign (from January 1, early March)."
+    },
+    {
+      "date": "2027-03-11",
+      "text_ja": "NSPM-19の90日期限の目安：露出システムごとのリスク評価と重要インフラ保護計画。",
+      "text_en": "NSPM-19 90-day mark: per-system risk assessments and critical-infrastructure protection plans."
+    },
+    {
+      "date": "2027-03-17",
+      "text_ja": "FISA第702条の監視を支える外国情報監視裁判所の認証の期限。",
+      "text_en": "Expiry of FISC certifications supporting Section 702 surveillance."
+    },
+    {
+      "date": "2027-03-19",
+      "text_ja": "暫定予算の期限。CAISSIの2027会計年度予算を含む歳出法案の節目。「ドローン優位」構想の財源の最初の試金石。",
+      "text_en": "Continuing resolution expires; FY2027 appropriations milestone; first test of funding for 'drone dominance'."
+    },
+    {
+      "date": "2027-03-31",
+      "text_ja": "各軍省が自律戦コマンドの要員確保に関する実施計画を提出する期限。英国防省LLM調達の絞り込み（3月）。2027年度予算の年度内成立の目安。原潜導入の是非について政府が結論を得る「2027年度中」の起点。Quantum SystemsのシリーズD延長ラウンドの最終クローズ予定。台湾海軍陸戦隊の小型自爆無人艇の契約の目安（第1四半期〜4月）。",
+      "text_en": "Service implementation plans for Autonomous Warfare Command staffing due. UK MoD LLM shortlist (March). Japan's FY2027 budget enactment target. Quantum Systems Series D extension final close. Approximate contract for Taiwan Marine Corps' small suicide USVs (Q1 to April)."
+    },
+    {
+      "date": "2027-04-01",
+      "text_ja": "輸出管理近代化法の90日期限の目安：チョークポイント装置と対象工場の特定、モデル抽出攻撃を行った懸念者の特定。",
+      "text_en": "Approximate 90-day marks under the Export Controls Modernization Act: identification of chokepoint tools and covered fabs, and of persons of concern behind model-extraction attacks."
+    },
+    {
+      "date": "2027-04-30",
+      "text_ja": "日本の能動的サイバー防御の法改正に向けた有識者会議の一定の取りまとめ（4月まで）。",
+      "text_en": "Japan's expert panel interim conclusions on active cyber defence legislation (by April)."
+    },
+    {
+      "date": "2027-05-31",
+      "text_ja": "英国防省の主権的／UK管理型LLMの優先用途への限定配備（5月）。輸出管理近代化法の150日期限の目安：半導体製造装置の国別規制と保守の許可制。",
+      "text_en": "UK MoD limited deployment of sovereign LLMs (May). Approximate 150-day mark under the Export Controls Modernization Act: country-wide SME controls and servicing licences."
+    },
+    {
+      "date": "2027-06-01",
+      "text_ja": "国務省のUSMLカテゴリーIV・XV改正と商務省の「統合宇宙改革」規則の施行。",
+      "text_en": "State's USML Category IV/XV changes and Commerce's 'integrated space reform' rule take effect."
+    },
+    {
+      "date": "2027-06-17",
+      "text_ja": "FISA第702条の短期延長の期限。",
+      "text_en": "Expiry of the short-term Section 702 extension."
+    },
+    {
+      "date": "2027-06-30",
+      "text_ja": "韓国の軍人事法改正の国会処理の目安（2027年上半期）。日本の通常国会会期末の目安：能動的サイバー防御の改正案と外為法改正案の処理。OpenAI・Anthropicが前倒しした暗号移行の期限（2027年上半期）。",
+      "text_en": "Korea's military personnel law revision (H1 2027). End of Japan's ordinary Diet session: active cyber defence and FEFTA bills. OpenAI/Anthropic accelerated cryptographic migration (H1 2027)."
+    },
+    {
+      "date": "2027-07-01",
+      "text_ja": "韓国の「選択的募兵制」と技術集約型下士官の募集開始（2027年下半期）。JPモルガンの暗号移行の内部期限（報道）。",
+      "text_en": "Korea's selective recruitment and technical NCO intake (H2 2027). JPMorgan's internal cryptographic migration deadline (reported)."
+    },
+    {
+      "date": "2027-07-10",
+      "text_ja": "延長された米中貿易休戦の期限。",
+      "text_en": "Expiry of the extended US-China trade truce."
+    },
+    {
+      "date": "2027-09-28",
+      "text_ja": "輸出管理近代化法の270日期限の目安：チップ保安機構に関する規則案の公表。",
+      "text_en": "Approximate 270-day mark under the Export Controls Modernization Act: proposed rules on chip security mechanisms."
+    },
+    {
+      "date": "2027-09-30",
+      "text_ja": "暫定予算で延長された国防生産法の期限。",
+      "text_en": "Expiry of the Defense Production Act extension."
+    },
+    {
+      "date": "2027-10-01",
+      "text_ja": "自律戦コマンドの初期運用能力の目標日（実施覚書）。",
+      "text_en": "Target date for Autonomous Warfare Command initial operational capability."
+    },
+    {
+      "date": "2027-11-30",
+      "text_ja": "英国がG20議長国としてマンチェスターで開く首脳会議（11月）。",
+      "text_en": "G20 summit in Manchester under the UK presidency (November)."
+    },
+    {
+      "date": "2027-12-23",
+      "text_ja": "2023会計年度NDAA5949条に基づく、CXMT・YMTC・SMICの半導体を含む電子製品の連邦調達禁止の発効。",
+      "text_en": "Section 5949 federal procurement ban on electronics containing CXMT, YMTC and SMIC chips takes effect."
+    },
+    {
+      "date": "2027-12-31",
+      "text_ja": "ロシア国防省が参謀本部向けAI意思決定支援システムの試作を開発・試験するとした年（2027年中）。マイクロソフトの耐量子暗号への移行期限。NISTの改定日程で、384ビット未満の楕円曲線（P-256、P-224、Ed25519）の新規使用が不許可となる日。輸出管理近代化法の1年期限の目安：チップ保安機構の暫定最終規則。",
+      "text_en": "Russia's MoD prototype AI decision-support system for the General Staff (during 2027). Microsoft's PQC migration deadline. NIST disallows new use of sub-384-bit curves (P-256, P-224, Ed25519). Approximate one-year mark under the Export Controls Modernization Act: interim final rule on chip security mechanisms."
+    },
+    {
+      "date": "2028-03-31",
+      "text_ja": "原潜導入の是非について「2027年度中をめどに」結論を得るとした期限の目安。",
+      "text_en": "Target for Japan's conclusion on nuclear-powered submarines ('within FY2027')."
+    },
+    {
+      "date": "2028-04-30",
+      "text_ja": "韓国防衛事業庁とHanwha Systemsの接敵地域対ドローン統合体系の契約履行期限（2028年戦力化目標）。",
+      "text_en": "DAPA-Hanwha Systems forward-area counter-drone system contract completion (2028 fielding target)."
+    },
+    {
+      "date": "2028-11-06",
+      "text_ja": "第17回中国航展（珠海、11月6〜12日）。",
+      "text_en": "17th China Airshow (Zhuhai, Nov 6-12)."
+    },
+    {
+      "date": "2028-12-31",
+      "text_ja": "イスラエル軍の新軍種が掲げる調達目標の期限：無人機約100万機、地上ロボット約1万台、自律航行艇約1,000隻。",
+      "text_en": "IDF new service's procurement targets: ~1 million drones, ~10,000 ground robots, ~1,000 autonomous vessels."
+    },
+    {
+      "date": "2030-05-31",
+      "text_ja": "Hanwha Systemsが主管するLLM基盤自律戦闘体系AIエージェント技術開発（233億ウォン）の終了。",
+      "text_en": "End of Hanwha Systems' LLM-based autonomous combat AI-agent programme (23.3 billion won)."
+    },
+    {
+      "date": "2031-12-31",
+      "text_ja": "韓国の主要情報基盤の耐量子暗号への移行期限（2035年から繰り上げ）。",
+      "text_en": "Korea's PQC migration deadline for major information infrastructure (brought forward from 2035)."
+    },
+    {
+      "date": "2032-12-31",
+      "text_ja": "NISTの改定日程で、P-384・P-521・Ed448と2048ビット以上のRSA・安全素数DHが不許可となる日（2028年まで許容、以後非推奨）。",
+      "text_en": "NIST disallows P-384, P-521, Ed448 and RSA-2048+/safe-prime DH (allowed to 2028, deprecated thereafter)."
+    }
+  ],
+  "internal": {
+    "scan": {
+      "regions": "米国（対イラン作戦再開：統合参謀本部議長の記者会見、ホワイトハウスの機密解除文書、議会民主党の対応。国防総省・各軍の1月2日付の他の新規発表は該当なし。SOCEURのPerennial Autonomy発注は支出記録の報道で採用）、イスラエル・中東（「真の同盟」作戦、核施設への攻撃、イランの湾岸への報復、IRGC声明、仏軍の無人機撃墜、Handalaのサイバー指令）、中国（外交部の非難声明。国防部・解放軍報の1月2日付の新規動向は該当なし。商務部の輸出管理近代化法への1月2日付の新声明は見当たらず）、台湾（無人機・無人艇869億元の入札日程。国防部の「回家」MVへの反応は確認できず）、日本（高市首相の官邸ぶら下がり、官邸情報連絡室。防衛省・装備庁・NSS・内閣府・経産省・外務省は年末年始休暇で新規発表なし）、韓国（1月2日付の国防AI関連の新規発表は該当なし。姜国防相の元日発言は1月2日号で既報）、ウクライナ・ロシア（停戦明けの攻撃と参謀本部の最終集計。プーチン大統領・ロシア国防省の1月2日付のAI・無人関連の発言は該当なし）、欧州・NATO・英国（EU・英・仏・独の反応。NATO事務総長の声明は確認できず。ルーマニア上空の無人機迎撃は発信元が未確認のため除外）、インド（モディ首相の自制要請。DRDO・国防省の新規発表は該当なし）、豪州・ASEAN（該当なし）。国際規範（国連安保理の緊急会合の有無は作成時点で確認できず。CCW・REAIMの新規動向は該当なし）。民間AI（Google・OpenAI・Anthropicの1月2日付の新規発表は該当なし。ホワイトハウス協定の12月31日期限の達成に関するSemaforの報道は原文を開けず不採用）。",
+      "japan": "首相官邸（1月2日の首相発言）、外務省（危険情報の引き上げは報道で確認）、防衛省、防衛装備庁、国家安全保障局、内閣府、経済産業省の1月2日付の発表を確認。首相発言と危険情報以外は年末年始休暇で該当なし。"
+    },
+    "dropped": [
+      {
+        "title": "Semafor, \"AI labs hire outside safety auditors under White House accord\" (Dec 31)",
+        "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+        "reason": "クレイトン国家情報長官が協定署名8社の12月31日期限（外部評価者の起用・内部保証チームの指名・取締役会の安全委員会）の達成を語ったとされるが、Semafor原文を本セッションで開けず、二次的な要約（AI Weekly）しか確認できなかった。原文が確認できれば短信または主要動向の候補。"
+      },
+      {
+        "title": "Latin Times, \"Google DeepMind Begins Blocking Gemini From Helping Crack Encryption\" (Dec 28)",
+        "url": "https://www.latintimes.com/google-gemini-cryptography-safeguards-carbon-neon-603525",
+        "reason": "12月27日のGeminiの暗号解読に関する安全策の導入は対象期間より前で、1月5日のポリシー発効は予定欄で扱う。"
+      },
+      {
+        "title": "24/7 Wall St., \"The Pentagon's $2.84 Billion SpaceX AI Deal Is Listed as 'Experimental Purchases'\" (Jan 2)",
+        "url": "https://247wallst.com/investing/2027/01/02/the-pentagons-2-84-billion-spacex-ai-deal-is-listed-as-experimental-purchases/",
+        "reason": "1月1日号の主要動向2の再報で、新規の事実がない。"
+      },
+      {
+        "title": "Storm Media / Bloomberg, \"China Holds Back Big Punches as US Chip Curbs Become Law, Advisers Say\" (Dec 31)",
+        "url": "https://world.storm.mg/articles/1196227",
+        "reason": "12月30日のブルームバーグの有識者取材の再報で、1月2日付の商務部の新規声明や対抗措置の発表は確認できなかった。レアアース規制停止の1月10日期限の際に扱う。"
+      },
+      {
+        "title": "Fox News liveblog / Macron on X: drone intercepted over Romania (Jan 2)",
+        "url": "https://uk.lapresse.it/world-en/2027/01/02/macron-french-forces-have-shot-down-drones-over-kuwait-and-the-uae/",
+        "reason": "ルーマニア上空で迎撃された無人機の発信元が未確認で、イラン情勢との関連づけができないため除外。"
+      },
+      {
+        "title": "IBTimes SG, \"23,000 Could Die in Iran Biological Attack? Trump Declassifies Chilling Maps\" (Jan 2)",
+        "url": "https://www.ibtimes.sg/23000-could-die-iran-biological-attack-trump-declassifies-chilling-maps-tehran-linked-hackers-98350",
+        "reason": "死者数の推計と「地図」の出所が確認できず、機密解除文書のPDF本文も未確認のため、数値は採用しなかった。"
+      }
+    ],
+    "notes_for_editor": [
+      "主要動向1（対イラン作戦）：ケイン議長の発言はDefenseScoop、Air & Space Forces Magazine、エルサレム・ポストの3媒体の記者会見報道に依拠し、国防総省の会見記録は作成時点で未公開。空母打撃群の名称は媒体により異なる（JPostはエイブラハム・リンカーン、ASFはセオドア・ルーズベルトとジョージ・H・W・ブッシュ）ため本文から外した。F-16が発射したミサイルはDefenseScoop・JPostが「JASM」と表記しているがJASSMと解釈した。ハメネイ師の死亡はトランプ大統領とアイゼンコット首相の発言で、イラン側の確認はなく、B3とした。イラン保健省の死傷者数はMiddle East Eye経由で独立の検証はない。作戦名は、イスラエル側が「True Alliance」、米側の報道はEpic Furyの再開と扱いが分かれる。日付は統合参謀本部議長の会見日（1月2日、米東部時間）とし、攻撃開始は米東部時間1月1日午後6時であることを本文に記した。",
+      "主要動向2（情報の根拠）：CNNの「差し迫った脅威を示していない」との報道はKESQに配信された見出しと要約の範囲で、本文は通信制限で開けなかった（accessed: false）。ホワイトハウスの機密解除4文書はPDF本文を開いておらず、索引ページの題名と「2026年9月時点」のファイル名のみを確認した。ラトクリフ長官の発言はThe Defense Postの報道に依拠し、会見の書き起こしは未確認。民主党の上院多数の議席数は報道で示されていない。",
+      "主要動向3（報復）：各国の被害・迎撃数はサウジ国防省、ヨルダン軍、カタール内務省、ドバイ・メディア・オフィス、イラク当局の発表を報道経由で引用し、独立の検証はないためB3とした。Outlook Indiaの大使館5か所の記述のうちクウェートとバーレーンはウォール・ストリート・ジャーナルの伝聞。IRGCのジュバイル・ラスタヌラ・ルワイスへの攻撃は主張で、サウジ国防省はジュバイルの被害を確認した一方、ラスタヌラとルワイスの被害は未確認。マクロン大統領の「複数の無人機」は機数が未公表。",
+      "主要動向4（台湾）：自由時報の記事は記者の取材に基づく整理で、国防部の公式公告の直接引用はない。VOCO Newsの12月30日付記事は開けなかった（accessed: false）。案件の金額は記事の数字を合計して869.4億元と整合することを確認した。",
+      "短信1（ウクライナ）：空軍と参謀本部の集計は当事者発表で、B3とした。",
+      "短信2（高市首相）：発言の引用はnippon.com掲載の時事通信記事に依拠し、東京新聞（共同）は開けなかった（accessed: false）。官邸サイトの発言録は作成時点で未掲載。",
+      "短信3（Handala）：Telegram投稿の引用はThe NationalをTMC Insightが引用したもので、原投稿は未確認。WANAはイラン側の媒体。実行された攻撃の確認はなく、戦場関連の主張ではないため信頼度コードは付けていない。",
+      "短信5（FAA）：陸軍NGC2の9社の一社とする記述と115万ドルの発注額はMilitary AIの記述に依拠し、FAAの発表には国防用途の言及がない。10%の上限はウォール・ストリート・ジャーナル経由の報道。12月31日公表で対象期間より前のため短信の後方に置いた。",
+      "短信6（SOCEUR）：DroneXLの単一媒体で、連邦支出記録（USAspending）の原票は未確認。機数と納入は確認できないことを本文に明記した。",
+      "検証のWARN：Middle East Eyeの同一URLを主要動向1と3で共用しているが、別の記述を参照している。主要動向1の出典数が多いのは複数媒体の会見報道を突き合わせたため。"
+    ]
+  }
+}
